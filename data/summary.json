@@ -1,0 +1,61 @@
+{
+ "exposed": [
+  [
+   "The disappearing first rung",
+   "Entry-level hiring in AI-exposed jobs, and the cheap gigs new artists start on.",
+   "j1a1a"
+  ],
+  [
+   "Pirated training data",
+   "Part of the 'stolen work' charge was literally true and ended in a $1.5B settlement.",
+   "c1a"
+  ],
+  [
+   "Cheap, scalable abuse",
+   "Voice-clone fraud and nonconsensual sexual images at huge scale.",
+   "d2a1"
+  ],
+  [
+   "Power and lobbying",
+   "A few firms, record spending, and a push to block state rules.",
+   "k1a"
+  ],
+  [
+   "Tests that can be gamed",
+   "Nobody can yet verify what an advanced model is really aiming at.",
+   "x1a1a1a"
+  ],
+  [
+   "Your own enthusiasm",
+   "Users felt 20% faster while actually being 19% slower.",
+   "m4a1"
+  ]
+ ],
+ "weak": [
+  [
+   "Your prompt's energy and water",
+   "Per use, it's tiny; the real issue is how and where data centers get built.",
+   "e1b1"
+  ],
+  [
+   "The election apocalypse",
+   "The 2024 predictions mostly didn't come true.",
+   "d1"
+  ],
+  [
+   "'Never, for everyone'",
+   "As a personal rule it's respectable. As a universal rule it has to condemn spam filters and protein folding.",
+   "n4a1"
+  ],
+  [
+   "Which harm needs 'never'?",
+   "Every specific harm has a fix short of refusing AI altogether.",
+   "n2"
+  ],
+  [
+   "Absolutism",
+   "The typical skeptic wants rules and a slower pace, not a ban.",
+   "m2a1"
+  ]
+ ]
+}

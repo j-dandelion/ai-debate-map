@@ -1,0 +1,104 @@
+{
+ "id": "use",
+ "area": "ethics",
+ "open": "against",
+ "name": "Is using AI wrong at all?",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "o0",
+   "w": "c",
+   "t": "Using AI makes you complicit",
+   "s": 2,
+   "x": "Every prompt adds to demand for the data centers, the scraped data and the underpaid labelers. If the system is built on harms, using it endorses them.",
+   "src": [],
+   "n": [
+    "o1",
+    "o2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "o1",
+   "w": "d",
+   "t": "The benefits are enormous",
+   "s": 3,
+   "x": "AlphaFold won a share of the 2024 Chemistry Nobel and has been used by more than two million people in 190 countries. AI security scanning found over 10,000 serious software vulnerabilities in a few weeks of one project. Refusing AI means refusing those too.",
+   "src": [
+    "nobel",
+    "uu",
+    "glasswing"
+   ],
+   "n": [
+    "o1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "o1a",
+   "w": "c",
+   "t": "Those benefits don't come from your chatbot use",
+   "s": 2,
+   "x": "Protein folding and security scanning don't depend on anyone generating images. A critic can support AI for science and still object to consumer uses that carry the harms without the big payoffs.",
+   "src": [],
+   "n": [
+    "o1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "o1a1",
+   "w": "d",
+   "t": "Consumer use pays for the research",
+   "s": 1,
+   "x": "Money from everyday products funds the computing power and the labs that produce the breakthroughs.",
+   "src": [],
+   "n": [],
+   "cx": "Whether everyday use is the price of the breakthroughs or a separate choice.",
+   "tk": "I find the critic's distinction persuasive. You can be very pro-AI for science and still think some consumer products aren't worth what they cost. That's a more precise position than just 'pro' or 'anti'.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "o2",
+   "w": "d",
+   "t": "One person's use changes nothing",
+   "s": 2,
+   "x": "One person's prompts are a rounding error in energy, data and revenue.",
+   "src": [],
+   "n": [
+    "o2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "o2a",
+   "w": "c",
+   "t": "Everyone saying that adds up to the whole",
+   "s": 2,
+   "x": "The same logic excuses every shared harm, from littering to not voting. Philosophers argue about this (it's called the collective action problem), but 'I'm just one person' doesn't settle it.",
+   "src": [],
+   "n": [
+    "o2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "o2a1",
+   "w": "d",
+   "t": "So use the levers that actually work",
+   "s": 3,
+   "x": "Policy, company decisions and where real money goes shift outcomes far more than one person abstaining. Use AI, and push for better rules.",
+   "src": [],
+   "n": [],
+   "cx": "Whether ethics is mostly about keeping your own hands clean or about changing the system.",
+   "tk": "This is roughly where I land. Using AI thoughtfully while backing guardrails seems more effective than abstaining. I don't think people who abstain are irrational, though. They're choosing a different lever.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

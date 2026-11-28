@@ -1,0 +1,114 @@
+{
+ "id": "water",
+ "area": "ethics",
+ "open": "against",
+ "name": "Water and local impact",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "w0",
+   "w": "c",
+   "t": "Data centers drain water from communities",
+   "s": 2,
+   "x": "Cooling uses water, mostly treated drinking water drawn from local public systems. About a quarter of data centers sit in areas already under water stress.",
+   "src": [
+    "wef",
+    "pipe"
+   ],
+   "n": [
+    "w1",
+    "w2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w1",
+   "w": "d",
+   "t": "Per prompt, it's about five drops",
+   "s": 2,
+   "x": "Google measured 0.26 mL per typical prompt. Worldwide, data-center water use is small next to farming or manufacturing.",
+   "src": [
+    "google"
+   ],
+   "n": [
+    "w1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w1a",
+   "w": "c",
+   "t": "That leaves out the power plant's water",
+   "s": 2,
+   "x": "Researcher Shaolei Ren points out that Google counts on-site cooling but not the water used off-site to generate the electricity, which can be a large share. Global totals also hide strain on particular towns.",
+   "src": [
+    "ren"
+   ],
+   "n": [
+    "w1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w1a1",
+   "w": "d",
+   "t": "Then it's a question of where they're built",
+   "s": 3,
+   "x": "National totals are manageable. The problem is particular sites in the wrong places. Some newer facilities use closed-loop or recycled-water cooling that consumes almost nothing.",
+   "src": [
+    "toms"
+   ],
+   "n": [
+    "w1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w1a1a",
+   "w": "c",
+   "t": "And siting is going badly",
+   "s": 3,
+   "x": "A June 2026 Guardian analysis found about two-thirds of the 809 data centers planned in the US are headed for areas that had drought in the past year. Host towns' water systems can face costly upgrades, and communities often can't get basic water figures before projects are approved.",
+   "src": [
+    "toms",
+    "pipe"
+   ],
+   "n": [],
+   "cx": "Whether bad siting is a reason to oppose AI or a reason to regulate data centers.",
+   "tk": "Here the critics have the facts right about local harm, and the defenders have the better conclusion: this is a fight over zoning and disclosure, not proof that using AI is unethical.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "w2",
+   "w": "d",
+   "t": "Communities push back, so the system works",
+   "s": 2,
+   "x": "In the first three months of 2026, local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
+   "src": [
+    "wef"
+   ],
+   "n": [
+    "w2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w2a",
+   "w": "c",
+   "t": "That pushback is the 'anti-AI' movement",
+   "s": 2,
+   "x": "The people you'd call reflexively anti-AI are often the ones showing up at those zoning meetings. Their opposition is what's making the system work.",
+   "src": [],
+   "n": [],
+   "cx": "Whether local resistance is obstruction or accountability.",
+   "tk": "I'd count this one for the critics. A lot of the real accountability right now comes from people the industry would write off as anti-AI.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

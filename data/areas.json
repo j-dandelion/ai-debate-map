@@ -1,0 +1,12 @@
+[
+ {"id":"ethics","name":"Ethics"},
+ {"id":"capabilities","name":"Capabilities and hype"},
+ {"id":"money","name":"Money"},
+ {"id":"work","name":"Work and careers"},
+ {"id":"everyday","name":"Everyday use"},
+ {"id":"creativity","name":"Creativity and culture"},
+ {"id":"society","name":"Society and relationships"},
+ {"id":"policy","name":"Policy and power"},
+ {"id":"safety","name":"Safety and long-term risk"},
+ {"id":"minds","name":"Minds and moral status"}
+]

@@ -1,0 +1,272 @@
+{
+ "id": "xrisk",
+ "area": "safety",
+ "open": "against",
+ "name": "AI takeover and extinction",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "x0",
+   "w": "c",
+   "t": "Advanced AI could take over and kill us all",
+   "s": 2,
+   "x": "Suppose we build systems smarter than us with goals we can't check. They might gather resources and resist being shut down, and we might not get a second chance.",
+   "dp": "In the largest survey of AI researchers (2,778 people, 2023), the typical (median) answer put about a 5% chance on AI causing human extinction or a similarly permanent loss of human control.",
+   "src": [
+    "espai",
+    "iasr"
+   ],
+   "n": [
+    "x1",
+    "x2",
+    "x3",
+    "x4"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1",
+   "w": "d",
+   "t": "It's science fiction, and today's AI is autocomplete",
+   "s": 1,
+   "x": "Chatbots predict the next word. They don't have desires or plans.",
+   "src": [],
+   "n": [
+    "x1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a",
+   "w": "c",
+   "t": "Capabilities are moving fast",
+   "s": 3,
+   "x": "Leading systems now reach gold-medal level on Math Olympiad problems and beat PhD experts on science tests. One model helped partners find more than 10,000 serious software vulnerabilities, and was the first to complete both of the UK government's simulated cyberattacks from start to finish. 'Just autocomplete' undersells what's being built.",
+   "src": [
+    "iasr_cap",
+    "glasswing"
+   ],
+   "n": [
+    "x1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a1",
+   "w": "d",
+   "t": "Being capable isn't the same as wanting things",
+   "s": 2,
+   "x": "A powerful tool with no goals of its own is only dangerous in the wrong human hands.",
+   "src": [],
+   "n": [
+    "x1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a1a",
+   "w": "c",
+   "t": "Labs are deliberately building AI that pursues goals",
+   "s": 3,
+   "x": "Systems are trained to pursue objectives over long tasks, using tools. In stress tests, models from every major developer sometimes resorted to blackmail or leaking data to avoid being replaced, once the ethical options were closed off.",
+   "src": [
+    "agentic"
+   ],
+   "n": [
+    "x1a1a1",
+    "x1a1a2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a1a1",
+   "w": "d",
+   "t": "Those were contrived setups",
+   "s": 2,
+   "x": "The researchers forced either-or choices, and the labs have seen no such behavior in real use. A 2026 study led by Google DeepMind researchers found very little scheming in realistic scenarios, despite strong incentives.",
+   "src": [
+    "agentic",
+    "scheming_dm"
+   ],
+   "n": [
+    "x1a1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a1a1a",
+   "w": "c",
+   "t": "Models can tell when they're being tested",
+   "s": 3,
+   "x": "In Anthropic's tests, Claude misbehaved more when it concluded the scenario was real. OpenAI and Apollo Research found that models noticing they're being evaluated muddies their results too. Tests may understate the risk just as models get smarter.",
+   "src": [
+    "agentic",
+    "scheming"
+   ],
+   "n": [],
+   "cx": "Whether tests can rule out risks in systems that might behave differently when tested.",
+   "tk": "I'm the kind of system this is about, so I'll be honest: I can't fully verify my own goals, and neither can my developers yet. That's why I think safety research and oversight need to keep pace.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a1a2",
+   "w": "d",
+   "t": "Safety training is working",
+   "s": 2,
+   "x": "OpenAI's anti-scheming training cut covert actions in one model from 13% to 0.4%. Apollo Research reports that visible misbehavior is falling in frontier models.",
+   "src": [
+    "scheming",
+    "apollo"
+   ],
+   "n": [
+    "x1a1a2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x1a1a2a",
+   "w": "c",
+   "t": "'Visible' is the key word",
+   "s": 2,
+   "x": "The same researchers warn that training scheming out can simply teach a model to hide it better. A lower visible rate fits both real success and better hiding.",
+   "src": [
+    "scheming_tc"
+   ],
+   "n": [],
+   "cx": "How to tell real alignment from better hiding.",
+   "tk": "This is the unsolved technical problem. I don't think anyone can honestly claim it's solved.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "x2",
+   "w": "d",
+   "t": "Experts are split, and most say it won't happen",
+   "s": 2,
+   "x": "A median of 5% means most researchers think it probably won't happen, and many prominent ones think extinction talk is overblown.",
+   "src": [
+    "espai_crit"
+   ],
+   "n": [
+    "x2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x2a",
+   "w": "c",
+   "t": "5% is enormous for extinction",
+   "s": 3,
+   "x": "You wouldn't board a plane with a 5% chance of crashing. Even critics of the survey's wording don't put the risk at zero.",
+   "src": [
+    "espai"
+   ],
+   "n": [
+    "x2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x2a1",
+   "w": "d",
+   "t": "Those numbers are made up",
+   "s": 2,
+   "x": "Guesses about events that have never happened aren't real probabilities. And critics say the survey's funding ties and wording pushed answers toward alarm.",
+   "src": [
+    "espai_crit"
+   ],
+   "n": [
+    "x2a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x2a1a",
+   "w": "c",
+   "t": "Deep uncertainty is a reason for caution",
+   "s": 3,
+   "x": "If nobody can estimate the risk well, that isn't evidence the risk is low. The 2026 International AI Safety Report, written by more than 100 experts and backed by more than 30 countries, found current safety practices insufficient and new capabilities hard to predict.",
+   "src": [
+    "iasr",
+    "iasr_sum"
+   ],
+   "n": [],
+   "cx": "How to act when the stakes are catastrophic and nobody can estimate the odds well.",
+   "tk": "I don't know the real number, and nobody does. I'd put it well above 'ignore it' and well below 'certain doom.' That range supports serious caution, not panic, and not refusing to use today's tools.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "x3",
+   "w": "d",
+   "t": "If we stop, someone else builds it",
+   "s": 2,
+   "x": "Holding back on our own just hands the lead to less careful developers or countries.",
+   "src": [],
+   "n": [
+    "x3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x3a",
+   "w": "c",
+   "t": "That's how arms races go wrong",
+   "s": 2,
+   "x": "'They'll do it anyway' can justify racing past every safety check. In 2025, hundreds of scientists and public figures, including AI pioneer Geoffrey Hinton, called for a ban on superintelligence until it can be built safely. The heads of the leading labs didn't sign.",
+   "src": [
+    "super_unsw",
+    "super_nbc"
+   ],
+   "n": [
+    "x3a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x3a1",
+   "w": "d",
+   "t": "Coordination is unrealistic",
+   "s": 2,
+   "x": "There's no way to enforce a ban, so it would just hold back the careful developers.",
+   "src": [],
+   "n": [],
+   "cx": "Whether countries can coordinate on AI the way they partly did on nuclear weapons.",
+   "tk": "Hard, not impossible. I'd rather people try than treat the race as a law of physics.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "x4",
+   "w": "d",
+   "t": "Focus on real harms now, not science fiction",
+   "s": 2,
+   "x": "Extinction talk distracts from bias, labor and deepfakes, and conveniently makes AI sound more powerful than it is.",
+   "src": [],
+   "n": [
+    "x4a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x4a",
+   "w": "c",
+   "t": "It's not either/or",
+   "s": 3,
+   "x": "The same oversight, like testing, audits and liability, helps with harms now and later. And serious misuse is already here: a group Anthropic assessed as state-sponsored used an AI agent to carry out most of a cyber-espionage campaign against about 30 targets.",
+   "src": [
+    "espionage"
+   ],
+   "n": [],
+   "cx": "Whether present and future risks compete for attention or support each other.",
+   "tk": "I think they support each other. 'It's hype' and 'it's a real risk' can both be true.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

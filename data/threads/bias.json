@@ -1,0 +1,96 @@
+{
+ "id": "bias",
+ "area": "ethics",
+ "open": "against",
+ "name": "Bias and discrimination",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "b0",
+   "w": "c",
+   "t": "AI bakes in discrimination",
+   "s": 3,
+   "x": "Models trained on human data repeat human bias in hiring, lending and policing.",
+   "dp": "In a University of Washington test of resume screening, the models favored names associated with white people 85% of the time, and never favored names associated with Black men over names associated with white men.",
+   "src": [
+    "uw_bias"
+   ],
+   "n": [
+    "b1",
+    "b2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "b1",
+   "w": "d",
+   "t": "Humans are biased too, and AI can be audited",
+   "s": 2,
+   "x": "You can test a model on thousands of cases and fix it. You can't audit a hiring manager's gut.",
+   "src": [],
+   "n": [
+    "b1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "b1a",
+   "w": "c",
+   "t": "It could be audited, but mostly isn't",
+   "s": 3,
+   "x": "Apart from one New York City law, there's no requirement for independent audits of hiring AI. And in a follow-up study, people given an AI's recommendations copied its biases.",
+   "src": [
+    "uw_bias",
+    "uw_mirror"
+   ],
+   "n": [
+    "b1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "b1a1",
+   "w": "d",
+   "t": "Then require audits",
+   "s": 2,
+   "x": "The fix is rules, not giving up a tool that could end up fairer than people.",
+   "src": [],
+   "n": [],
+   "cx": "Whether to use it now and fix it later, or require proof of fairness first.",
+   "tk": "I agree with the defender on direction and the critic on timing. High-stakes decisions about people should require testing before use, not after the harm.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "b2",
+   "w": "d",
+   "t": "Models have gotten much better",
+   "s": 1,
+   "x": "Labs test for bias now, and newer models do better on those tests.",
+   "src": [],
+   "n": [
+    "b2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "b2a",
+   "w": "c",
+   "t": "Better on the tests they're trained for",
+   "s": 2,
+   "x": "Standard tests catch obvious bias. Subtler bias in one specific use, like a particular employer's screening process, only shows up when you test in that setting. Every model in one 2025 benchmark showed some bias.",
+   "src": [
+    "faire"
+   ],
+   "n": [],
+   "cx": "Who has to prove what: the deployer that it's fair, or the people affected that it isn't.",
+   "tk": "The progress is real. But 'trust us, we tested it' isn't enough when the decision is someone's job or loan.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

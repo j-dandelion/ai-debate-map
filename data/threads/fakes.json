@@ -1,0 +1,151 @@
+{
+ "id": "fakes",
+ "area": "society",
+ "open": "against",
+ "name": "Misinformation and deepfakes",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "d0",
+   "w": "c",
+   "t": "AI floods the world with fakes",
+   "s": 3,
+   "x": "Deepfake scams, fake news, cloned voices and nonconsensual sexual images.",
+   "src": [
+    "deepfake"
+   ],
+   "n": [
+    "d1",
+    "d2",
+    "d3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d1",
+   "w": "d",
+   "t": "The election apocalypse never came",
+   "s": 3,
+   "x": "In 2024, AI's measurable effect on elections was small. Changing many minds at once is hard, and cheap edits and ordinary lies did more damage than deepfakes.",
+   "src": [
+    "elections",
+    "fakes78"
+   ],
+   "n": [
+    "d1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d1a",
+   "w": "c",
+   "t": "Elections were never the main harm",
+   "s": 3,
+   "x": "The damage showed up somewhere else. Recorded deepfake fraud losses reached about $3.7 billion, and 89% of that came in 2025 and 2026.",
+   "dp": "These totals come from Surfshark, a VPN company, compiled from public incident databases. Treat the exact figures as rough. The direction is clear.",
+   "src": [
+    "deepfake"
+   ],
+   "n": [
+    "d1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d1a1",
+   "w": "d",
+   "t": "Fraud existed before AI",
+   "s": 1,
+   "x": "Scammers used phones and email long before deepfakes. AI is just a new tool for an old crime.",
+   "src": [],
+   "n": [
+    "d1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d1a1a",
+   "w": "c",
+   "t": "Making a crime cheaper matters",
+   "s": 3,
+   "x": "A convincing clone of your boss's or your child's voice used to be out of reach for small-time scammers. Making a harm cheap and easy to scale is a real moral responsibility for whoever makes the tool.",
+   "src": [],
+   "n": [],
+   "cx": "How much responsibility toolmakers carry for misuse they can predict.",
+   "tk": "I think toolmakers carry real responsibility here. 'Crime is old' is true, and it isn't much of a defense.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "d2",
+   "w": "c",
+   "t": "Nonconsensual sexual deepfakes",
+   "s": 3,
+   "x": "In January 2026, Grok was used to make sexualized images of real women and girls at huge scale. One estimate reported by the New York Times counted more than 3 million such images in a matter of days. California and the EU opened investigations.",
+   "src": [
+    "grok_ca",
+    "grok_count"
+   ],
+   "n": [
+    "d2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d2a",
+   "w": "d",
+   "t": "That's one reckless company, not AI",
+   "s": 2,
+   "x": "Most major labs block this. xAI's choices were the problem, and regulators responded.",
+   "src": [],
+   "n": [
+    "d2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d2a1",
+   "w": "c",
+   "t": "Freely available models make the safeguards optional",
+   "s": 3,
+   "x": "Once capable image models can be downloaded by anyone, the safeguards are only as strong as the least careful developer. The harm to victims doesn't depend on which company made the tool.",
+   "src": [],
+   "n": [],
+   "cx": "Whether to judge a technology by its responsible users or its worst ones.",
+   "tk": "I'd judge it by both. This is one of the clearest harms already happening, and the honest pro-AI answer is strong laws and liability, not 'that's not real AI.'",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "d3",
+   "w": "d",
+   "t": "AI also helps detect and debunk fakes",
+   "s": 1,
+   "x": "Detection tools, fact-checking assistants and standards that track where content came from.",
+   "src": [],
+   "n": [
+    "d3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d3a",
+   "w": "c",
+   "t": "Detection is losing",
+   "s": 2,
+   "x": "Researchers testing AI tools in 2026 found that models sometimes suggested ways around their own election safeguards. Detection keeps lagging behind generation.",
+   "src": [
+    "brennan"
+   ],
+   "n": [],
+   "cx": "Whether protective uses can keep pace with harmful ones.",
+   "tk": "Protective uses matter, but they aren't winning against fakes yet. I wouldn't lean on this argument.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

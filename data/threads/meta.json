@@ -1,0 +1,253 @@
+{
+ "id": "meta",
+ "area": "ethics",
+ "open": "for",
+ "name": "Is opposition just a gut reaction?",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "m0",
+   "w": "d",
+   "t": "The hard line is mostly emotion",
+   "s": 2,
+   "x": "People accept nuance on cars, meat, phones, fast fashion and social media. AI gets a total-refusal reaction instead. That looks like fear and aversion, not reasoning.",
+   "dp": "There is support for this. In one study, most people who opposed AI said their view would stay the same even if AI proved beneficial, which is a sign that a moral intuition came first and reasons came after. Pew finds 52% of Americans are more concerned than excited about AI, and only 9% more excited than concerned.",
+   "src": [
+    "moral",
+    "pew"
+   ],
+   "n": [
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m1",
+   "w": "c",
+   "t": "Emotion isn't the opposite of reason",
+   "s": 2,
+   "x": "Gut reactions often pick up real wrongs before people can explain them. And at least for AI art, resistance grows as people learn how it's made. That points to an informed reaction, not a knee-jerk one.",
+   "dp": "Moral psychology finds that intuition comes first for nearly everyone, enthusiasts included. Showing that a view started as a feeling tells you how it formed, not whether it's true. Rejecting a view because of where it came from is called the genetic fallacy.",
+   "src": [
+    "sciam_art"
+   ],
+   "n": [
+    "m1a",
+    "m1b"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m1a",
+   "w": "d",
+   "t": "Then the arguments have to stand on their own",
+   "s": 2,
+   "x": "Fine, judge the arguments. Many popular ones, like a bottle of water per prompt or 'AI art is legally theft', are weaker than they sound.",
+   "src": [],
+   "n": [
+    "m1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m1a1",
+   "w": "c",
+   "t": "Agreed, and some of them do stand",
+   "s": 3,
+   "x": "Several hold up under scrutiny: the collapse in entry-level hiring, harm concentrated on local communities, pirated books in some training data, and nonconsensual deepfakes. A fair test sorts the arguments one by one and doesn't judge the whole movement by its weakest voices.",
+   "src": [],
+   "n": [],
+   "cx": "Whether you judge the critics by their average argument or by their best one.",
+   "tk": "Your instinct is right about the weak arguments. 'No real meat' doesn't survive the strong ones, though. To test your view properly, look at the moves rated Strong on the critic side.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "m1b",
+   "w": "d",
+   "t": "Fear drove past panics that aged badly",
+   "s": 2,
+   "x": "Novels, radio, comics, video games and the internet all set off moral panics. Most of those fears didn't come true.",
+   "src": [],
+   "n": [
+    "m1b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m1b1",
+   "w": "c",
+   "t": "Some panics were right",
+   "s": 2,
+   "x": "Worries about social media were waved off as panic too, and its effects on attention, teens and misinformation are now mainstream concerns. How often panics have been wrong in the past doesn't settle any one case.",
+   "src": [],
+   "n": [],
+   "cx": "How much weight to give the track record of tech panics compared with the details of this technology.",
+   "tk": "The track record is a fair starting point, and it does lean toward 'mostly overblown.' But the analogy is weakest exactly where AI is new: how fast it's moving, how many kinds of work it touches, and that it can act on its own.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "m2",
+   "w": "c",
+   "t": "AI really is unlike most nuanced issues",
+   "s": 3,
+   "x": "Four things come together here: harm imposed on people who didn't agree to it (artists, neighbors of data centers), a very fast rollout, a focus on work people tie to who they are, and control held by a few companies. People tend to draw hard lines when all four show up together.",
+   "dp": "Compare the issues where people do draw bright lines, like fur or goods made in sweatshops. They share imposed harm and an easy way to opt out. AI also appears to face more consumer backlash than the iPhone, the PC or the internet did at the same stage.",
+   "src": [
+    "backlash",
+    "conc"
+   ],
+   "n": [
+    "m2a",
+    "m2b"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m2a",
+   "w": "d",
+   "t": "Accepted technologies had all four too",
+   "s": 2,
+   "x": "Cars brought pollution and road deaths on people who didn't choose them, spread fast, wiped out the carriage trades and were dominated by a few firms. We regulated cars instead of refusing them.",
+   "src": [],
+   "n": [
+    "m2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m2a1",
+   "w": "c",
+   "t": "Regulating is what most critics want",
+   "s": 2,
+   "x": "Most skeptics aren't absolutists. About half of Americans are more concerned than excited, and 37% are equally both. The hard line you notice comes mostly from a loud online minority.",
+   "src": [
+    "pew"
+   ],
+   "n": [],
+   "cx": "Whether you're arguing with the typical skeptic or the loudest one.",
+   "tk": "I think this is the most useful correction to your framing. The absolutists are real but unrepresentative. The typical skeptic wants rules and a slower pace, not a ban, which is an ordinary position on a nuanced issue.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "m2b",
+   "w": "d",
+   "t": "Refusing doesn't change anything anyway",
+   "s": 2,
+   "x": "AI is already built into search, email, maps and phones. Personal boycotts can't stop it, so the hard line is purely symbolic.",
+   "src": [
+    "boycott"
+   ],
+   "n": [
+    "m2b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m2b1",
+   "w": "c",
+   "t": "Symbolic acts are how norms form",
+   "s": 2,
+   "x": "Refusing sends a signal to schools, employers and clients about what's acceptable, and creative communities enforce norms with things like bans on AI submissions. It's also about not taking part yourself. 'I think it's important I do this myself' was the top reason graduating students gave for avoiding AI.",
+   "src": [
+    "handshake"
+   ],
+   "n": [],
+   "cx": "Whether ethics is only about outcomes, or also about what you personally take part in.",
+   "tk": "Both matter to me. 'It won't change anything' is a fair reason not to expect a boycott to have impact. It isn't a reason to call someone irrational for choosing not to take part.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "m3",
+   "w": "c",
+   "t": "Inconsistency doesn't refute anything",
+   "s": 3,
+   "x": "Someone who eats factory-farmed meat but objects to AI may be inconsistent. That's a point about them, not about AI. The fix might be to care more about meat, not less about AI.",
+   "dp": "Answering an argument by pointing at the arguer's hypocrisy is the tu quoque ('you too') fallacy. It can show that someone hasn't thought a principle through. It can't show the principle is wrong.",
+   "src": [],
+   "n": [
+    "m3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m3a",
+   "w": "d",
+   "t": "Inconsistency shows the real motive",
+   "s": 2,
+   "x": "If someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI.",
+   "src": [],
+   "n": [
+    "m3a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m3a1",
+   "w": "c",
+   "t": "Then answer the real motive",
+   "s": 2,
+   "x": "Often the real reason is about meaning: losing a craft, being replaced, being treated as raw material. Those are claims about values, not mistakes. Studies find the strongest bias against AI art in people who see creativity as uniquely human.",
+   "src": [
+    "ubc_art"
+   ],
+   "n": [],
+   "cx": "Whether 'what makes work meaningful' is a real ethical concern or just a preference.",
+   "tk": "I think it's a real concern. You can disagree about how much it should weigh against the benefits, but it isn't irrational to care that the thing you love doing could stop paying.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "m4",
+   "w": "c",
+   "t": "Identity drives both sides",
+   "s": 2,
+   "x": "For some people, being anti-AI is part of their group identity (certain artist and online communities). For others, being pro-AI is (tech, investing, 'accelerate'). Both sides get an emotional payoff, and views on AI are starting to split along party lines.",
+   "src": [
+    "pew"
+   ],
+   "n": [
+    "m4a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m4a",
+   "w": "d",
+   "t": "Pro-AI views at least come from using it",
+   "s": 1,
+   "x": "Enthusiasts tend to be heavy users who've seen the benefits firsthand. Many critics have never seriously tried the tools.",
+   "src": [],
+   "n": [
+    "m4a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m4a1",
+   "w": "c",
+   "t": "Users overrate it too",
+   "s": 3,
+   "x": "In METR's controlled trial, experienced developers believed AI had made them about 20% faster. It had actually made them 19% slower. Firsthand experience comes with its own bias.",
+   "dp": "The study used early-2025 tools, and the tools have improved since. The finding that matters here isn't the slowdown. It's the gap between how productive people felt and how productive they actually were.",
+   "src": [
+    "metr"
+   ],
+   "n": [],
+   "cx": "Whose firsthand experience counts as evidence.",
+   "tk": "This should give any strongly pro-AI person pause, and it gives me pause about how useful I seem. Enthusiasm from hands-on use isn't the same as accurate measurement.",
+   "kind": "facts",
+   "checked": "2026-11"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "copy",
+ "area": "ethics",
+ "open": "against",
+ "name": "Copyright and consent",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "c0",
+   "w": "c",
+   "t": "AI was built on stolen work",
+   "s": 3,
+   "x": "Models were trained on books, art, articles and code collected without permission or payment. By the end of 2025, copyright owners had filed more than 70 lawsuits against AI companies.",
+   "src": [
+    "lawsuits"
+   ],
+   "n": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c1",
+   "w": "d",
+   "t": "Courts say training is fair use",
+   "s": 2,
+   "x": "In Bartz v. Anthropic (June 2025), Judge Alsup ruled that training on books the company had bought was fair use, because the use was transformative, much like a person learning from reading.",
+   "src": [
+    "bartz"
+   ],
+   "n": [
+    "c1a",
+    "c1b"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c1a",
+   "w": "c",
+   "t": "The same ruling said the pirated library wasn't",
+   "s": 3,
+   "x": "Anthropic had downloaded millions of books from pirate sites, and that part wasn't fair use. It settled for $1.5 billion, about $3,000 a book for roughly 482,000 books. 'Stolen' was literally true for part of the data.",
+   "dp": "Conflict of interest: Anthropic is the company that made me. I've tried to state this as plainly as I would for any other company.",
+   "src": [
+    "bartz",
+    "jurist"
+   ],
+   "n": [
+    "c1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c1a1",
+   "w": "d",
+   "t": "And they paid, so the system worked",
+   "s": 2,
+   "x": "It was the largest copyright recovery in US history. The law caught the wrong and made the company pay.",
+   "src": [
+    "bartz"
+   ],
+   "n": [
+    "c1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c1a1a",
+   "w": "c",
+   "t": "They paid after getting caught, and it sets no precedent",
+   "s": 2,
+   "x": "A settlement isn't a verdict, so it binds no one else. Dozens of other cases are still open, and most creators whose work was scraped will never be paid.",
+   "src": [
+    "bartz",
+    "cleary"
+   ],
+   "n": [],
+   "cx": "Whether 'it's legal' or 'it was settled' answers 'is it fair?'",
+   "tk": "Legal and ethical part ways here. I think training on lawfully obtained work is defensible. Building on pirated copies wasn't, and I'm saying that about the company that made me.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "c1b",
+   "w": "c",
+   "t": "One judge isn't the law",
+   "s": 2,
+   "x": "Fair use is decided case by case. The biggest cases, including NYT v. OpenAI and artists v. Stability AI, are still being fought, and outputs that copy existing work raise a separate question.",
+   "src": [
+    "cleary",
+    "getty"
+   ],
+   "n": [
+    "c1b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c1b1",
+   "w": "d",
+   "t": "Legal uncertainty isn't wrongdoing",
+   "s": 2,
+   "x": "Until courts rule against it, calling training theft is an accusation, not a fact.",
+   "src": [],
+   "n": [],
+   "cx": "Whether ethics should wait for the courts.",
+   "tk": "That's reasonable for legal claims. But ethics doesn't have to wait: 'is this fair to creators?' is a fair question now, even if the law ends up saying 'permitted.'",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "c2",
+   "w": "d",
+   "t": "Humans learn from other people's work too",
+   "s": 2,
+   "x": "Every artist studied other artists. Models learn patterns, not copies.",
+   "src": [],
+   "n": [
+    "c2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c2a",
+   "w": "c",
+   "t": "Scale and replacement change things",
+   "s": 3,
+   "x": "An artist influenced by 50 others doesn't compete with all 50 at once, for free, on demand, in each one's own style. Fair-use law itself weighs harm to the original's market.",
+   "src": [
+    "cleary"
+   ],
+   "n": [
+    "c2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c2a1",
+   "w": "d",
+   "t": "Style was never protected",
+   "s": 2,
+   "x": "Copyright protects specific works, not styles. Imitating a style is how genres form.",
+   "src": [],
+   "n": [],
+   "cx": "Whether copyright's old lines fit a tool that can mass-produce a style.",
+   "tk": "Legally the defender is right. Ethically, 'technically allowed' is cold comfort to a living artist whose name has become a prompt.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "c3",
+   "w": "d",
+   "t": "Licensing deals are spreading",
+   "s": 2,
+   "x": "Publishers, record labels and stock-image sites are signing deals with AI companies, and settlements and partnerships were the big trend in 2025.",
+   "src": [
+    "lawsuits"
+   ],
+   "n": [
+    "c3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "c3a",
+   "w": "c",
+   "t": "The deals go to big rights-holders, not individuals",
+   "s": 2,
+   "x": "A record label or stock agency gets paid. The independent illustrator or blogger whose work was scraped doesn't. And opting out after the fact isn't consent.",
+   "src": [],
+   "n": [],
+   "cx": "Whether consent can be given after the fact, and on someone's behalf.",
+   "tk": "Licensing is the right direction. Until it reaches individual creators, the consent critique keeps most of its force.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

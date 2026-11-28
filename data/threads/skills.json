@@ -1,0 +1,97 @@
+{
+ "id": "skills",
+ "area": "society",
+ "open": "against",
+ "name": "Skills, learning and cheating",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "s0",
+   "w": "c",
+   "t": "AI makes people stop thinking",
+   "s": 2,
+   "x": "Handing off writing and problem-solving lets those skills weaken.",
+   "src": [
+    "mit_brain",
+    "iasr_sum"
+   ],
+   "n": [
+    "s1",
+    "s2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "s1",
+   "w": "d",
+   "t": "Calculators and GPS didn't make us dumber",
+   "s": 2,
+   "x": "People hand skills off to tools all the time and spend their attention elsewhere.",
+   "src": [],
+   "n": [
+    "s1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "s1a",
+   "w": "c",
+   "t": "Writing and reasoning aren't arithmetic",
+   "s": 2,
+   "x": "Writing is how people figure out what they think. In an MIT study that measured brain activity, ChatGPT users showed the weakest engagement and the worst recall of what they had written. The 2026 International AI Safety Report also notes early evidence that relying on AI weakens critical thinking and encourages 'automation bias', the habit of trusting AI output without checking it.",
+   "dp": "The MIT study is small (54 people) and hadn't been peer-reviewed. Treat it as an early signal.",
+   "src": [
+    "mit_brain",
+    "iasr_sum"
+   ],
+   "n": [
+    "s1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "s1a1",
+   "w": "d",
+   "t": "It depends how you use it",
+   "s": 3,
+   "x": "In the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement. Use it as support, not a substitute.",
+   "src": [
+    "mit_brain"
+   ],
+   "n": [],
+   "cx": "Whether most people will use AI the healthy way.",
+   "tk": "I agree with the defender on how it works and the critic on what people will actually do: the easy path is to hand everything off. Students and beginners are most at risk.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "s2",
+   "w": "c",
+   "t": "Cheating is wrecking education",
+   "s": 2,
+   "x": "Students hand in AI-written work, teachers can't reliably tell, and grades and degrees lose their meaning.",
+   "src": [],
+   "n": [
+    "s2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "s2a",
+   "w": "d",
+   "t": "Schools need to change how they test",
+   "s": 2,
+   "x": "Oral exams, in-class writing and projects that use AI openly.",
+   "src": [],
+   "n": [],
+   "cx": "Whether the tool or the institution should do the adapting.",
+   "tk": "Testing will adapt. In the meantime, the transition is doing real damage to the students caught in the middle. Both are true.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

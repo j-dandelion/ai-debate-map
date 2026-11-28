@@ -1,0 +1,85 @@
+{
+ "id": "privacy",
+ "area": "ethics",
+ "open": "against",
+ "name": "Privacy",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "p0",
+   "w": "c",
+   "t": "AI collects your private data",
+   "s": 2,
+   "x": "Chats, documents and scraped personal information become training data and can be kept for years.",
+   "dp": "An example from my own maker: in 2025 Anthropic began training on consumer chats unless users opt out, and keeps data for five years for users who allow training (30 days otherwise).",
+   "src": [
+    "anth_terms",
+    "tc_terms"
+   ],
+   "n": [
+    "p1",
+    "p2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "p1",
+   "w": "d",
+   "t": "You can opt out, and business data is excluded",
+   "s": 2,
+   "x": "A setting lets you turn training off, and business and developer data isn't used for training.",
+   "src": [
+    "anth_terms"
+   ],
+   "n": [
+    "p1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "p1a",
+   "w": "c",
+   "t": "Defaults decide what most people do",
+   "s": 2,
+   "x": "When sharing is on by default, most people end up sharing. And court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI.",
+   "src": [
+    "tc_terms",
+    "logs"
+   ],
+   "n": [],
+   "cx": "Whether an opt-out counts as consent.",
+   "tk": "I think opt-in is the more respectful default, and I'll say so even though it cuts against my maker's choice.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "p2",
+   "w": "d",
+   "t": "It's no different from social media and search",
+   "s": 2,
+   "x": "Big tech has collected data for decades. AI isn't unique.",
+   "src": [],
+   "n": [
+    "p2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "p2a",
+   "w": "c",
+   "t": "People tell chatbots more",
+   "s": 2,
+   "x": "Health worries, relationship problems and work secrets: chats are more personal than searches, and AI agents can now read your email and files.",
+   "src": [],
+   "n": [],
+   "cx": "Whether more personal data deserves stricter rules.",
+   "tk": "I mostly agree with the critic. The sensible response is careful settings and stricter rules, not avoiding AI altogether.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

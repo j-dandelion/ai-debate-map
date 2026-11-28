@@ -1,0 +1,136 @@
+{
+ "id": "art",
+ "area": "creativity",
+ "open": "against",
+ "name": "Artists and creative work",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "a0",
+   "w": "c",
+   "t": "AI is gutting creative livelihoods",
+   "s": 3,
+   "x": "Illustrators, writers, translators and voice actors are losing paid work to cheap generated content.",
+   "dp": "Freelancers in the fields most exposed to AI saw about 2% fewer contracts and about 5% lower earnings. Another study found 21% fewer job postings for easily automated writing and coding work within eight months of ChatGPT's launch.",
+   "src": [
+    "freelance",
+    "mgmtsci"
+   ],
+   "n": [
+    "a1",
+    "a2",
+    "a3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "a1",
+   "w": "d",
+   "t": "Photography didn't kill painting",
+   "s": 2,
+   "x": "Each new medium, from photography to recorded music to digital art, displaced some work but also created new forms and more creative work overall.",
+   "src": [],
+   "n": [
+    "a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "a1a",
+   "w": "c",
+   "t": "The speed and the price are different",
+   "s": 3,
+   "x": "Photography took decades to spread and still needed a skilled operator. Generative tools turn out passable work in seconds for almost nothing, and they were trained on the work of the same artists they now compete with.",
+   "src": [],
+   "n": [
+    "a1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "a1a1",
+   "w": "d",
+   "t": "High-end work is doing fine",
+   "s": 2,
+   "x": "On Upwork, earnings for high-value writing contracts rose after generative AI arrived. It's the cheap, repetitive work that dropped.",
+   "src": [
+    "upwork"
+   ],
+   "n": [
+    "a1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "a1a1a",
+   "w": "c",
+   "t": "Cheap work is how artists get started",
+   "s": 3,
+   "x": "The small gigs are the apprenticeship. If they disappear, fewer people ever reach the high end. It's the same pattern as the entry-level jobs data.",
+   "src": [
+    "canaries"
+   ],
+   "n": [],
+   "cx": "Whether a shrinking way into creative careers is an acceptable price for cheaper content.",
+   "tk": "I think this is one of the strongest critiques on the map. 'The top is doing fine' doesn't answer 'the ladder is gone.'",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "a2",
+   "w": "d",
+   "t": "AI opens creativity up to everyone",
+   "s": 2,
+   "x": "People who can't draw, or can't afford an illustrator, can now make things.",
+   "src": [],
+   "n": [
+    "a2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "a2a",
+   "w": "c",
+   "t": "Getting an output isn't the same as creating",
+   "s": 2,
+   "x": "Many artists say the value is in the making. And opening up a skill by training on the unpaid work of skilled people moves value from them to everyone else.",
+   "src": [
+    "ubc_art"
+   ],
+   "n": [],
+   "cx": "Whether creativity lives in the result or in the process.",
+   "tk": "I think both are real goods. Someone making their first comic with AI gets something real, and so does the artist who would have been paid for it. The real question is compensation, not whose joy counts.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "a3",
+   "w": "d",
+   "t": "Markets change and nobody's owed a career",
+   "s": 1,
+   "x": "Nobody guaranteed typesetters or elevator operators their jobs either.",
+   "src": [],
+   "n": [
+    "a3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "a3a",
+   "w": "c",
+   "t": "Soon that applies to everyone",
+   "s": 2,
+   "x": "If AI keeps improving, 'nobody's owed a job' covers programmers, analysts and eventually most office work. It's a principle worth checking you'd still accept when it's your job.",
+   "src": [],
+   "n": [],
+   "cx": "Whether you'd accept the principle for everyone, yourself included.",
+   "tk": "'Nobody's owed a career' is true, but it isn't an ethical argument for anything. It ends the conversation instead of answering it.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

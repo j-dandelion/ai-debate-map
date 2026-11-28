@@ -1,0 +1,173 @@
+{
+ "id": "energy",
+ "area": "ethics",
+ "open": "against",
+ "name": "Energy and climate",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "e0",
+   "w": "c",
+   "t": "AI is burning energy in a climate crisis",
+   "s": 2,
+   "x": "Data-center electricity use is set to more than double by 2030, and AI is the main driver. In the US, data centers account for nearly half of the growth in electricity demand.",
+   "dp": "IEA projects about 945 TWh by 2030, a bit more than Japan uses today. Demand from data centers built for AI is set to more than quadruple. A typical AI data center uses as much power as 100,000 households, and the largest ones under construction will use 20 times that.",
+   "src": [
+    "iea"
+   ],
+   "n": [
+    "e1",
+    "e2",
+    "e3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e1",
+   "w": "d",
+   "t": "Per use, it's tiny",
+   "s": 3,
+   "x": "Google measured a typical Gemini text prompt at 0.24 Wh, less than nine seconds of TV, and says it cut that 33-fold in a year. Chatting is a rounding error next to driving or heating your home.",
+   "src": [
+    "google"
+   ],
+   "n": [
+    "e1a",
+    "e1b"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e1a",
+   "w": "c",
+   "t": "A typical text prompt isn't the whole picture",
+   "s": 2,
+   "x": "Reasoning models, image and video generation and agents running for hours use far more. Per-prompt figures leave out training, and they leave out the huge total number of prompts.",
+   "dp": "Google's own figure is for the median text prompt in the Gemini app. Even Google says the narrower 'chips only' method (0.10 Wh) is an underestimate.",
+   "src": [
+    "google"
+   ],
+   "n": [
+    "e1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e1a1",
+   "w": "d",
+   "t": "The total is still small worldwide",
+   "s": 2,
+   "x": "Even in 2030, data centers come to just under 3% of the world's electricity. The IEA calls the emissions increase small for the energy sector, and says it could be offset by efficiency gains that AI makes possible.",
+   "src": [
+    "iea_dem",
+    "iea"
+   ],
+   "n": [
+    "e1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e1a1a",
+   "w": "c",
+   "t": "'Could be offset' is carrying a lot",
+   "s": 2,
+   "x": "Those offsets depend on adoption choices that haven't been made yet. Meanwhile, natural gas is expanding now to meet data-center demand. A small share that grows about 15% a year is still a real addition.",
+   "src": [
+    "iea",
+    "iea_dem"
+   ],
+   "n": [],
+   "cx": "Whether to judge AI's energy use by its share today, by how fast it's growing, or by what that energy buys.",
+   "tk": "For an individual user, energy is one of the weaker reasons to stay away from AI. For the industry, it's a real planning problem, but not a moral case against AI itself.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "e1b",
+   "w": "c",
+   "t": "Your personal footprint is the wrong frame",
+   "s": 3,
+   "x": "Nobody serious says one prompt is the problem. The problem is decisions about the industry's build-out: new gas plants, strain on the grid, and costs that can land on household power bills.",
+   "src": [
+    "ferc",
+    "wri"
+   ],
+   "n": [
+    "e1b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e1b1",
+   "w": "d",
+   "t": "Then fix energy policy, don't refuse AI",
+   "s": 3,
+   "x": "Make data centers pay their own grid costs and buy clean power. Regulators have started: in June 2026 FERC ordered grid operators to justify or reform their rates for data centers and other very large users.",
+   "src": [
+    "ferc"
+   ],
+   "n": [],
+   "cx": "Whether a harm that regulation can fix is a reason to oppose the technology itself.",
+   "tk": "This seems like the honest resolution to me. The critic is right about the build-out and wrong to conclude 'never use AI.' Pricing and siting rules are where the leverage is.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "e2",
+   "w": "d",
+   "t": "AI will help solve climate change",
+   "s": 1,
+   "x": "Grid optimization, discovering new materials, better weather forecasts.",
+   "src": [],
+   "n": [
+    "e2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e2a",
+   "w": "c",
+   "t": "That's a promise, not a balance sheet",
+   "s": 2,
+   "x": "The emissions are certain and happening now. The climate benefits are hoped for and depend on who uses AI for what. Most computing power today goes to chat, code and media, not climate work.",
+   "src": [],
+   "n": [],
+   "cx": "How to weigh certain costs now against uncertain benefits later.",
+   "tk": "Fair hit. 'AI will fix climate' is the pro-AI argument I'd drop first, unless you can point to specific results already in use.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "e3",
+   "w": "d",
+   "t": "Lots of things use energy, so why single out AI?",
+   "s": 2,
+   "x": "Streaming, gaming, crypto, air conditioning and holiday lights all use energy too.",
+   "src": [],
+   "n": [
+    "e3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e3a",
+   "w": "c",
+   "t": "Because it's new and growing fastest",
+   "s": 2,
+   "x": "New demand gets extra scrutiny because there's still time to choose how it's built. The IEA expects data-center use to grow more than four times faster than electricity use in every other sector.",
+   "src": [
+    "iea_dem"
+   ],
+   "n": [],
+   "cx": "Whether being new justifies more scrutiny than older uses get.",
+   "tk": "Some extra scrutiny for new, fast-growing demand is reasonable. Treating AI as uniquely evil while ignoring older uses isn't.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

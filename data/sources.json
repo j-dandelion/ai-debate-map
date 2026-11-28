@@ -1,0 +1,286 @@
+{
+ "pew": {
+  "title": "Pew Research: Young adults increasingly wary of AI (Aug 2026)",
+  "url": "https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/"
+ },
+ "moral": {
+  "title": "The Moralization of Artificial Intelligence (study)",
+  "url": "https://core.ac.uk/outputs/654683054"
+ },
+ "sciam_art": {
+  "title": "Scientific American: People who know more about AI art find it less ethical (Mar 2026)",
+  "url": "https://www.scientificamerican.com/article/people-who-know-more-about-ai-art-find-it-less-ethical/"
+ },
+ "ubc_art": {
+  "title": "UBC: People dislike AI art because it threatens their humanity",
+  "url": "https://news.ubc.ca/2023/08/people-dislike-ai-art-because-it-threatens-their-humanity/"
+ },
+ "backlash": {
+  "title": "TechCrunch: AI was supposed to win people over by now (Aug 2026)",
+  "url": "https://techcrunch.com/2026/08/19/ai-was-supposed-to-win-people-over-by-now-it-hasnt/"
+ },
+ "handshake": {
+  "title": "Axios: The AI resisters (Oct 2025)",
+  "url": "https://www.axios.com/2025/10/19/ai-resistance-students-coders"
+ },
+ "boycott": {
+  "title": "Is it actually possible to boycott AI in 2026?",
+  "url": "https://krdo.com/stacker-ai/2026/09/15/is-it-actually-possible-to-boycott-ai-in-2026/"
+ },
+ "metr": {
+  "title": "METR: Early-2025 AI and experienced developer productivity",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ "iea": {
+  "title": "IEA: Energy and AI, executive summary (2025)",
+  "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+ },
+ "iea_dem": {
+  "title": "IEA: Energy demand from AI",
+  "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+ },
+ "google": {
+  "title": "Google Cloud: Measuring the environmental impact of AI inference",
+  "url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+ },
+ "ren": {
+  "title": "TechRadar: Five drops of water per query isn't the whole truth",
+  "url": "https://www.techradar.com/pro/today-i-learned-a-single-google-gemini-query-uses-about-five-drops-of-water-but-thats-not-the-whole-truth"
+ },
+ "ferc": {
+  "title": "Nonprofit Quarterly: FERC order on data-center tariffs (Jun 2026)",
+  "url": "https://nonprofitquarterly.org/?p=3567112"
+ },
+ "wri": {
+  "title": "WRI: How US data-center growth affects communities",
+  "url": "https://www.wri.org/insights/us-data-center-growth-impacts"
+ },
+ "wef": {
+  "title": "WEF: A quarter of data centres are in water-stressed areas",
+  "url": "https://www.weforum.org/stories/climate-action-and-waste-reduction/research-data-centres-water-scarcity-understanding-risk"
+ },
+ "pipe": {
+  "title": "Small Bottle, Big Pipe: data centers and public water systems (2026)",
+  "url": "https://arxiv.org/html/2603.02705"
+ },
+ "toms": {
+  "title": "Tom's Guide: Are AI data centers draining towns dry? The evidence",
+  "url": "https://tomsguide.com/ai/i-kept-hearing-that-ai-data-centers-are-draining-towns-dry-so-i-looked-at-the-evidence"
+ },
+ "autor_new": {
+  "title": "MIT News: Most work is new work (Autor)",
+  "url": "https://news.mit.edu/2024/most-work-is-new-work-us-census-data-shows-0401"
+ },
+ "autor_net": {
+  "title": "MIT News: Does technology help or hurt employment? (Autor)",
+  "url": "https://news.mit.edu/2024/does-technology-help-or-hurt-employment-0401"
+ },
+ "yale": {
+  "title": "Brookings / Yale Budget Lab: No AI jobs apocalypse, for now",
+  "url": "https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/"
+ },
+ "canaries": {
+  "title": "Stanford Digital Economy Lab: Canaries in the Coal Mine, Aug 2026 update",
+  "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/"
+ },
+ "humlum": {
+  "title": "Brookings: Still waters, rapid currents (Danish data, Oct 2026)",
+  "url": "https://brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai"
+ },
+ "ropes": {
+  "title": "Ropes & Gray: The federal push to override state AI regulation (Mar 2026)",
+  "url": "https://www.ropesgray.com/en/insights/alerts/2026/03/examining-the-landscape-and-limitations-of-the-federal-push-to-override-state-ai-regulation"
+ },
+ "capex_jobs": {
+  "title": "Axios: The AI investment surge is getting even bigger (Feb 2026)",
+  "url": "https://www.axios.com/2026/02/06/amazon-microsoft-meta-ai-investment"
+ },
+ "freelance": {
+  "title": "Brookings: Is generative AI a job killer? Evidence from the freelance market",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market"
+ },
+ "mgmtsci": {
+  "title": "Management Science: Who is AI replacing? Online freelancing platforms",
+  "url": "https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.2024.05420"
+ },
+ "upwork": {
+  "title": "Upwork Research: How generative AI adds value to the future of work",
+  "url": "https://www.upwork.com/research/generative-ai-work-value"
+ },
+ "lawsuits": {
+  "title": "Copyright Alliance: AI copyright lawsuit developments in 2025",
+  "url": "https://copyrightalliance.org/ai-copyright-lawsuit-developments-2025/"
+ },
+ "bartz": {
+  "title": "The Next Web: Judge signs off on Anthropic's $1.5bn book piracy settlement (Jul 2026)",
+  "url": "https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved"
+ },
+ "jurist": {
+  "title": "JURIST: Judge approves record $1.5B AI copyright settlement (Jul 2026)",
+  "url": "https://www.jurist.org/news/2026/07/judge-approves-record-1-5-billion-settlement-involving-anthropic/"
+ },
+ "cleary": {
+  "title": "Cleary Gottlieb: Open questions in US generative AI copyright litigation (Jan 2026)",
+  "url": "https://www.clearygottlieb.com/news-and-insights/publication-listing/the-open-questions-in-us-generative-ai-copyright-litigation"
+ },
+ "getty": {
+  "title": "Press Gazette: AI legal rulings tracker (incl. Getty v. Stability AI)",
+  "url": "https://pressgazette.co.uk/media_law/ai-legal-rulings/"
+ },
+ "kenya": {
+  "title": "Think Global Health: Data workers and the mental toll of cleaning the internet",
+  "url": "https://www.thinkglobalhealth.org/article/data-workers-and-the-mental-toll-of-cleaning-the-internet"
+ },
+ "afp": {
+  "title": "AFP report on AI data-labeling pay and conditions (Oct 2025)",
+  "url": "https://www.casilli.fr/2025/10/16/new-report-by-afp/"
+ },
+ "dla": {
+  "title": "404 Media: The workers who train AI are fighting back",
+  "url": "https://www.404media.co/ai-is-african-intelligence-the-workers-who-train-ai-are-fighting-back"
+ },
+ "fairwork": {
+  "title": "Fairwork: Sama report (2025)",
+  "url": "https://fairwork.oii.ox.ac.uk/wp-content/uploads/sites/17/2025/12/Fairwork-Report-Sama_2025.pdf"
+ },
+ "deepfake": {
+  "title": "Surfshark: Deepfake fraud statistics (Jul 2026)",
+  "url": "https://surfshark.com/research/deepfake-fraud-statistics"
+ },
+ "grok_ca": {
+  "title": "California AG: Investigation into xAI / Grok sexual images (Jan 2026)",
+  "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-launches-investigation-xai-grok-over-undressed-sexual-ai"
+ },
+ "grok_count": {
+  "title": "House Judiciary record: NYT on Grok image estimates (Jan 2026)",
+  "url": "https://docs.house.gov/meetings/JU/JU00/20260204/118923/HHRG-119-JU00-20260204-SD002.pdf"
+ },
+ "elections": {
+  "title": "Knight First Amendment Institute: Don't panic (yet) about generative AI and elections",
+  "url": "https://knightcolumbia.org/research/dont-panic-yet-assessing-the-evidence-and-discourse-around-generative-ai-and-elections"
+ },
+ "fakes78": {
+  "title": "Knight Institute: We looked at 78 election deepfakes",
+  "url": "https://knightcolumbia.org/research/we-looked-at-78-election-deepfakes-political-misinformation-is-not-an-ai-problem"
+ },
+ "brennan": {
+  "title": "Brennan Center: Does AI fight or fuel election disinformation? (2026)",
+  "url": "https://www.brennancenter.org/index%2ephp/our-work/research-reports/does-ai-fight-or-fuel-election-disinformation"
+ },
+ "uw_bias": {
+  "title": "University of Washington: AI tools show biases in ranking job applicants' names",
+  "url": "https://www.washington.edu/news/2024/10/31/ai-bias-resume-screening-race-gender/"
+ },
+ "uw_mirror": {
+  "title": "University of Washington: People mirror AI's hiring biases",
+  "url": "https://www.washington.edu/news/tag/kyra-wilson"
+ },
+ "faire": {
+  "title": "FAIRE: Racial and gender bias in AI resume evaluations",
+  "url": "https://arxiv.org/pdf/2504.01420v1"
+ },
+ "anth_terms": {
+  "title": "Anthropic: Updates to consumer terms and privacy policy (Aug 2025)",
+  "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+ },
+ "tc_terms": {
+  "title": "TechCrunch: Anthropic users face a new choice, opt out or share",
+  "url": "https://www.techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/"
+ },
+ "logs": {
+  "title": "Law360: NYT v. OpenAI case filings incl. ChatGPT log preservation",
+  "url": "https://www.law360.com/cases/67f98400b846722600e8f03f/articles"
+ },
+ "conc": {
+  "title": "Axios: AI concentration is everywhere (Feb 2026)",
+  "url": "https://www.axios.com/2026/02/17/wall-street-ai-bet-risk"
+ },
+ "luc": {
+  "title": "Loyola: Trump's executive order and state AI laws",
+  "url": "https://blogs.luc.edu/compliance/?p=6829"
+ },
+ "cap": {
+  "title": "Center for American Progress: Moratoriums and preemption of state AI laws",
+  "url": "https://www.americanprogress.org/article/moratoriums-and-federal-preemption-of-state-artificial-intelligence-laws-pose-serious-risks/"
+ },
+ "mit_brain": {
+  "title": "MIT Media Lab: Your Brain on ChatGPT (2025 preprint)",
+  "url": "https://www.media.mit.edu/publications/your-brain-on-chatgpt/"
+ },
+ "iasr": {
+  "title": "International AI Safety Report 2026",
+  "url": "https://arxiv.org/abs/2602.21012"
+ },
+ "iasr_sum": {
+  "title": "heise: AI Safety Report 2026, safety practices insufficient",
+  "url": "https://heise.de/-11164043"
+ },
+ "iasr_cap": {
+  "title": "techUK: International AI Safety Report 2026 released",
+  "url": "https://www.techuk.org/insights/news/the-release-of-the-international-ai-safety-report-2026-navigating-rapid-ai-advancement-and-emerging-risks"
+ },
+ "companion": {
+  "title": "Bloomberg Law: Kentucky lawsuit offers blueprint to sue AI chatbots",
+  "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/kentucky-lawsuit-offers-blueprint-for-states-to-sue-ai-chatbots"
+ },
+ "psych": {
+  "title": "Psychiatric Times: Legal cases against big AI (Apr 2026)",
+  "url": "https://www.psychiatrictimes.com/view/the-psychiatrist-s-preview-of-legal-cases-against-big-ai"
+ },
+ "chatbot_laws": {
+  "title": "Bloomberg Government: Chatbot developers brace for state regulation (Feb 2026)",
+  "url": "https://news.bgov.com/legal-ethics/chatbot-developers-brace-for-impending-wave-of-state-regulation"
+ },
+ "espai": {
+  "title": "Grace et al.: Thousands of AI Authors on the Future of AI (2024)",
+  "url": "https://arxiv.org/html/2401.02843v1"
+ },
+ "espai_crit": {
+  "title": "Scientific American: AI survey exaggerates apocalyptic risks",
+  "url": "https://www.scientificamerican.com/article/ai-survey-exaggerates-apocalyptic-risks/"
+ },
+ "agentic": {
+  "title": "Anthropic: Agentic misalignment, how LLMs could be insider threats (2025)",
+  "url": "https://www.anthropic.com/research/agentic-misalignment"
+ },
+ "scheming": {
+  "title": "OpenAI & Apollo: Detecting and reducing scheming in AI models (2025)",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+ },
+ "scheming_tc": {
+  "title": "TechCrunch: OpenAI's research on AI models deliberately lying",
+  "url": "https://techcrunch.com/2025/09/18/openais-research-on-ai-models-deliberately-lying-is-wild/"
+ },
+ "scheming_dm": {
+  "title": "Hopman et al.: Evaluating scheming propensity in LLM agents (ICML 2026)",
+  "url": "https://arxiv.org/html/2603.01608"
+ },
+ "apollo": {
+  "title": "Apollo Research: Science of scheming and system-card evaluations",
+  "url": "https://apolloresearch.ai/science"
+ },
+ "espionage": {
+  "title": "Anthropic: Disrupting the first reported AI-orchestrated cyber espionage campaign",
+  "url": "https://anthropic.com/news/disrupting-AI-espionage"
+ },
+ "glasswing": {
+  "title": "Anthropic: Project Glasswing, an initial update (May 2026)",
+  "url": "https://anthropic.com/research/glasswing-initial-update"
+ },
+ "super_nbc": {
+  "title": "NBC News: Hundreds call for a ban on AI superintelligence",
+  "url": "https://www.nbcnews.com/tech/innovation/ai-superintelligence-ban-from-prince-harry-to-steve-bannon-unlikely-c-rcna238747"
+ },
+ "super_unsw": {
+  "title": "UNSW: AI heavyweights call for end to superintelligence research",
+  "url": "https://www.unsw.edu.au/newsroom/news/2025/10/ai-heavyweights-call-for-end-to-superintelligence-research"
+ },
+ "nobel": {
+  "title": "Nobel Prize: Chemistry 2024 press release",
+  "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+ },
+ "uu": {
+  "title": "Utrecht University: Nobel Prize in Chemistry 2024 for AlphaFold2",
+  "url": "https://www.uu.nl/en/news/nobel-prize-in-chemistry-2024-for-alphafold2-and-protein-design"
+ }
+}

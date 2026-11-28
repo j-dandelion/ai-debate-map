@@ -1,0 +1,187 @@
+{
+ "id": "jobs",
+ "area": "work",
+ "open": "against",
+ "name": "Jobs",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "j0",
+   "w": "c",
+   "t": "AI will take people's jobs",
+   "s": 2,
+   "x": "Companies openly sell AI as a way to do the same work with fewer people, and more Americans now expect AI to cost jobs than did two years ago.",
+   "src": [
+    "pew"
+   ],
+   "n": [
+    "j1",
+    "j2",
+    "j3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1",
+   "w": "d",
+   "t": "Technology always creates more jobs",
+   "s": 2,
+   "x": "About six in ten US jobs today are in occupations that didn't exist in 1940. New technology keeps inventing new work.",
+   "src": [
+    "autor_new"
+   ],
+   "n": [
+    "j1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1a",
+   "w": "c",
+   "t": "Not lately, and not for the same people",
+   "s": 3,
+   "x": "The same research finds that since 1980, automation has wiped out more jobs than new work has created. The new jobs went to high-paid professionals and low-paid service workers, which hollowed out the middle.",
+   "src": [
+    "autor_net"
+   ],
+   "n": [
+    "j1a1",
+    "j1a2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1a1",
+   "w": "d",
+   "t": "Overall employment is fine so far",
+   "s": 2,
+   "x": "Yale's Budget Lab found the mix of US jobs stable for 33 months after ChatGPT came out. Stanford finds no sign of job loss across the whole economy.",
+   "src": [
+    "yale",
+    "canaries"
+   ],
+   "n": [
+    "j1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1a1a",
+   "w": "c",
+   "t": "Look at young workers",
+   "s": 3,
+   "x": "Employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, and the gap has kept widening since 2025. It shows up as fewer hires rather than layoffs. The bottom rung of the ladder is disappearing.",
+   "src": [
+    "canaries"
+   ],
+   "n": [
+    "j1a1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1a1a1",
+   "w": "d",
+   "t": "The cause isn't settled",
+   "s": 2,
+   "x": "Danish data shows early-career jobs falling in AI-exposed occupations, but not at the firms actually adopting AI. The Stanford authors also say their data can't prove how much of the decline is caused by AI.",
+   "src": [
+    "humlum",
+    "canaries"
+   ],
+   "n": [],
+   "cx": "How far to act on early, disputed evidence when the people affected are just starting their careers.",
+   "tk": "The evidence on cause really is mixed. But entry-level hiring in AI-exposed jobs is down sharply, and a pro-AI position is at its weakest when it shrugs that off.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1a2",
+   "w": "d",
+   "t": "Job loss is a policy problem",
+   "s": 2,
+   "x": "Retraining, wage insurance and a safety net are the answer. The technology isn't the villain.",
+   "src": [],
+   "n": [
+    "j1a2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j1a2a",
+   "w": "c",
+   "t": "The policy isn't showing up",
+   "s": 2,
+   "x": "There's still no significant federal AI law, and federal effort has gone into blocking state AI rules instead. Saying 'policy will handle it' while no policy is coming is an IOU.",
+   "src": [
+    "ropes",
+    "luc"
+   ],
+   "n": [],
+   "cx": "Whether you can support a disruptive technology on the condition of policies that don't exist yet.",
+   "tk": "This is a fair hit on the pro-AI side. The honest position is 'AI plus a real plan for the transition,' and the second half deserves as much attention as the first.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "j2",
+   "w": "d",
+   "t": "Productivity makes everyone richer",
+   "s": 2,
+   "x": "Cheaper services, new products and more output over all.",
+   "src": [],
+   "n": [
+    "j2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j2a",
+   "w": "c",
+   "t": "The gains go to whoever owns the capital",
+   "s": 2,
+   "x": "Building AI takes huge amounts of money but not many workers, and a handful of companies account for a massive share of the investment. Without some way of sharing the gains, 'everyone' means shareholders.",
+   "src": [
+    "capex_jobs"
+   ],
+   "n": [],
+   "cx": "Whether growth that isn't broadly shared counts as a benefit to society.",
+   "tk": "Mostly right about who gets the money. But cheap access to expertise, like legal, medical or coding help, does reach ordinary people, which is part of why I'm not fully on the critic's side here.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "j3",
+   "w": "d",
+   "t": "It helps workers more than it replaces them",
+   "s": 2,
+   "x": "In jobs where AI is used alongside workers rather than instead of them, employment is flat or rising.",
+   "src": [
+    "canaries"
+   ],
+   "n": [
+    "j3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j3a",
+   "w": "c",
+   "t": "Then it depends which jobs",
+   "s": 2,
+   "x": "The same data shows declines concentrated where AI takes over tasks. Whether AI assists or replaces is a design and business choice, and pressure to cut costs pushes toward replacing.",
+   "src": [
+    "canaries"
+   ],
+   "n": [],
+   "cx": "Whether companies will choose to assist workers without being pushed.",
+   "tk": "This is the heart of the jobs debate, and it's a choice, not a law of nature. I'd judge companies by which way they steer it.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

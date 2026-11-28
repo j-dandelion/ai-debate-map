@@ -1,0 +1,97 @@
+{
+ "id": "power",
+ "area": "policy",
+ "open": "against",
+ "name": "Big-tech power",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "k0",
+   "w": "c",
+   "t": "AI concentrates power in a few companies",
+   "s": 3,
+   "x": "The biggest cloud companies could spend up to about $700 billion on AI in 2026. The eight largest companies, all tech firms with AI ambitions, make up nearly half the S&P 500.",
+   "src": [
+    "conc"
+   ],
+   "n": [
+    "k1",
+    "k2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "k1",
+   "w": "d",
+   "t": "Competition is fierce, and open models exist",
+   "s": 2,
+   "x": "There are several competing labs, downloadable open models, and prices that keep falling.",
+   "src": [],
+   "n": [
+    "k1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "k1a",
+   "w": "c",
+   "t": "Competition among a few giants is still concentration",
+   "s": 3,
+   "x": "Building the most advanced models takes computing power only a handful of companies and governments can afford. The industry and its allies have pushed to block state AI laws, and a December 2025 executive order set up a Justice Department task force to challenge them.",
+   "src": [
+    "ropes",
+    "luc"
+   ],
+   "n": [
+    "k1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "k1a1",
+   "w": "d",
+   "t": "Fifty different state laws would be bad policy",
+   "s": 2,
+   "x": "One national standard is reasonable. And the Senate voted 99 to 1 against a blanket ban on state rules, so the democratic process is pushing back.",
+   "src": [
+    "cap"
+   ],
+   "n": [],
+   "cx": "Whether a 'national standard' means real rules or no rules.",
+   "tk": "A national standard is fine in principle. Overriding state laws without putting anything in their place is what critics are right to fight.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "k2",
+   "w": "d",
+   "t": "Every big tech wave had dominant firms",
+   "s": 2,
+   "x": "Railroads, oil, telephones, search. Antitrust law eventually caught up with each of them.",
+   "src": [],
+   "n": [
+    "k2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "k2a",
+   "w": "c",
+   "t": "AI may help them escape correction",
+   "s": 2,
+   "x": "If the same companies control the most capable systems and much of the information people see, the usual political checks weaken. AI stocks drove about 70% of the S&P 500's gains in 2025, which raises the cost of reining them in.",
+   "src": [
+    "conc"
+   ],
+   "n": [],
+   "cx": "Whether existing checks are strong enough for this much concentration.",
+   "tk": "I think pro-AI people underrate this one. You can love the tools and still want them in fewer hands.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

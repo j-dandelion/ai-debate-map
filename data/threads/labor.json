@@ -1,0 +1,86 @@
+{
+ "id": "labor",
+ "area": "ethics",
+ "open": "against",
+ "name": "Hidden labor",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "l0",
+   "w": "c",
+   "t": "AI runs on exploited workers",
+   "s": 3,
+   "x": "Labeling and content moderation are outsourced to places like Kenya. A Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
+   "src": [
+    "kenya"
+   ],
+   "n": [
+    "l1",
+    "l2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "l1",
+   "w": "d",
+   "t": "Those wages are good locally",
+   "s": 2,
+   "x": "Many young people seek out these jobs because unemployment is high, and the pay can beat local alternatives.",
+   "src": [
+    "kenya"
+   ],
+   "n": [
+    "l1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "l1a",
+   "w": "c",
+   "t": "The issue is trauma and protection, not pay rates",
+   "s": 3,
+   "x": "Workers describe lasting psychological harm, weak mental-health support, sudden layoffs and retaliation for organizing. Kenya has no law regulating data-labeling work, and workers have formed unions such as the Data Labelers Association to push back.",
+   "src": [
+    "afp",
+    "dla",
+    "fairwork"
+   ],
+   "n": [],
+   "cx": "Whether 'better than the local alternatives' excuses risky work without protections.",
+   "tk": "This is the sweatshop debate again, and I land where most people do: the jobs can be good, the conditions are the problem, and the buyers have leverage they aren't using.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "l2",
+   "w": "d",
+   "t": "Every supply chain has this problem",
+   "s": 2,
+   "x": "Phones, clothes, coffee. Why boycott AI in particular?",
+   "src": [],
+   "n": [
+    "l2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "l2a",
+   "w": "c",
+   "t": "Agreed, so push on all of them",
+   "s": 2,
+   "x": "The consistent position is to demand standards across every supply chain. AI companies are among the richest in the world, and paying their moderators fairly would cost them little.",
+   "src": [
+    "dla"
+   ],
+   "n": [],
+   "cx": "Whether a common problem is a reason to tolerate it.",
+   "tk": "A fair point about consistency, and it cuts both ways: it doesn't make AI special, and it doesn't make the harm go away.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

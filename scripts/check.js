@@ -1,25 +1,62 @@
-// Validates src/data.js: ids, links, sources, end points, reachability. Prints balance stats.
-const fs = require("fs"), path = require("path");
-eval(fs.readFileSync(path.join(__dirname, "../src/data.js"), "utf8") + ";global.D={SRC,THREADS,NODES,EXPOSED,WEAK}");
-const { SRC, THREADS, NODES, EXPOSED, WEAK } = D;
-const by = {}, par = {}, err = [];
+// Validates data/ and prints a balance report.
+// Errors (exit 1): broken structure. Warnings: lopsided threads, opening imbalance, stale evidence.
+const load = require("./assemble.js");
+const { SRC, AREAS, PERSPECTIVES, SUMMARY, THREADS, NODES } = load();
+const err = [], warn = [];
+const by = {}, par = {}, home = {};
+const areaIds = new Set(AREAS.map(a => a.id));
+const OPEN = ["against", "for", "question"], KINDS = ["values", "facts", "prediction"];
+
 for (const n of NODES) { if (by[n.id]) err.push("duplicate id " + n.id); by[n.id] = n; }
+for (const t of THREADS) {
+  if (!areaIds.has(t.area)) err.push(`thread ${t.id}: unknown area ${t.area}`);
+  if (!OPEN.includes(t.open)) err.push(`thread ${t.id}: bad open ${t.open}`);
+  if (!Array.isArray(t.sides) || t.sides.length !== 2) err.push(`thread ${t.id}: needs two side labels`);
+  const walk = id => { if (!by[id]) return err.push(`thread ${t.id}: missing node ${id}`); home[id] = t.id; by[id].n.forEach(walk); };
+  walk(t.root);
+}
 for (const n of NODES) {
   for (const c of n.n) { if (!by[c]) err.push(`missing child ${c} of ${n.id}`); if (par[c]) err.push("two parents: " + c); par[c] = n.id; }
-  for (const s of n.src) if (!SRC[s]) err.push(`unknown source ${s} in ${n.id}`);
-  if (![1, 2, 3].includes(n.s)) err.push("bad strength " + n.id);
-  if (!["c", "d"].includes(n.w)) err.push("bad speaker " + n.id);
+  for (const s of n.src || []) if (!SRC[s]) err.push(`unknown source ${s} in ${n.id}`);
+  for (const x of n.xr || []) if (!by[x.to]) err.push(`cross-link from ${n.id} to missing ${x.to}`);
+  if (!["c", "d", "q"].includes(n.w)) err.push("bad side " + n.id);
+  if (n.w === "q" && par[n.id]) err.push("question node must be a thread opening: " + n.id);
+  if (n.w !== "q" && ![1, 2, 3].includes(n.s)) err.push("bad strength " + n.id);
+  if (!/^\d{4}-\d{2}$/.test(n.checked || "")) err.push("missing checked date (YYYY-MM) " + n.id);
   const end = n.n.length === 0;
   if (end && !(n.cx && n.tk)) err.push("end point missing cx/tk: " + n.id);
-  if (!end && (n.cx || n.tk)) err.push("non-end has cx/tk: " + n.id);
+  if (end && !KINDS.includes(n.kind)) err.push("end point missing kind: " + n.id);
+  if (!end && (n.cx || n.tk || n.kind)) err.push("non-end has cx/tk/kind: " + n.id);
+  if (!home[n.id]) err.push("not in any thread: " + n.id);
 }
-const seen = new Set(), walk = id => { seen.add(id); by[id].n.forEach(walk); };
-THREADS.forEach(t => by[t.root] ? walk(t.root) : err.push("bad root " + t.id));
-NODES.forEach(n => { if (!seen.has(n.id)) err.push("unreachable " + n.id); });
-[...EXPOSED, ...WEAK].forEach(e => { if (!by[e[2]]) err.push("summary points to missing " + e[2]); });
-const side = w => NODES.filter(n => n.w === w), ends = NODES.filter(n => !n.n.length);
-console.log(`${NODES.length} moves, ${THREADS.length} threads, ${ends.length} end points, ${Object.keys(SRC).length} sources`);
-console.log(`strong: critic ${side("c").filter(n => n.s === 3).length}/${side("c").length}, defender ${side("d").filter(n => n.s === 3).length}/${side("d").length}`);
-console.log(`last word: critic ${ends.filter(n => n.w === "c").length}, defender ${ends.filter(n => n.w === "d").length}`);
-if (err.length) { console.error("ERRORS:\n" + err.join("\n")); process.exit(1); }
-console.log("OK");
+for (const p of PERSPECTIVES) for (const t of p.threads || []) if (!THREADS.find(x => x.id === t)) err.push(`perspective ${p.id}: unknown thread ${t}`);
+for (const e of [...SUMMARY.exposed, ...SUMMARY.weak]) if (!by[e[2]]) err.push("summary points to missing " + e[2]);
+
+// Balance report
+const pad = (s, k) => String(s).padEnd(k);
+console.log(pad("thread", 14) + pad("open", 9) + pad("moves", 7) + pad("strong c/d", 12) + "last word c/d");
+for (const t of THREADS) {
+  const ids = Object.keys(home).filter(i => home[i] === t.id).map(i => by[i]);
+  const ends = ids.filter(n => !n.n.length);
+  const lc = ends.filter(n => n.w === "c").length, ld = ends.filter(n => n.w === "d").length;
+  const sc = ids.filter(n => n.w === "c" && n.s === 3).length, sd = ids.filter(n => n.w === "d" && n.s === 3).length;
+  console.log(pad(t.id, 14) + pad(t.open, 9) + pad(ids.length, 7) + pad(`${sc}/${sd}`, 12) + `${lc}/${ld}`);
+  if (ends.length >= 3 && Math.max(lc, ld) / ends.length > 0.75 && !t.balance)
+    warn.push(`${t.id}: one side has the last word in ${Math.max(lc, ld)} of ${ends.length} branches; add a reply or a "balance" note explaining why`);
+}
+const ends = NODES.filter(n => !n.n.length);
+const ops = OPEN.map(o => THREADS.filter(t => t.open === o).length);
+console.log(`\n${NODES.length} moves, ${THREADS.length} threads, ${ends.length} end points, ${Object.keys(SRC).length} sources`);
+console.log(`openings: against ${ops[0]}, for ${ops[1]}, question ${ops[2]}`);
+console.log(`strong: c ${NODES.filter(n => n.w === "c" && n.s === 3).length}/${NODES.filter(n => n.w === "c").length}, d ${NODES.filter(n => n.w === "d" && n.s === 3).length}/${NODES.filter(n => n.w === "d").length}`);
+console.log(`last word: c ${ends.filter(n => n.w === "c").length}, d ${ends.filter(n => n.w === "d").length}`);
+const sided = ops[0] + ops[1];
+if (sided && Math.max(ops[0], ops[1]) / sided > 0.6) warn.push(`openings lean one way: ${ops[0]} against vs ${ops[1]} for (limit 60%)`);
+const now = new Date(), stale = NODES.filter(n => { const [y, m] = (n.checked || "0-0").split("-").map(Number); return (now.getFullYear() - y) * 12 + now.getMonth() + 1 - m > 6; });
+if (stale.length) warn.push(`${stale.length} moves have evidence last checked over 6 months ago: ${stale.slice(0, 8).map(n => n.id).join(", ")}${stale.length > 8 ? "…" : ""}`);
+const missing = PERSPECTIVES.filter(p => p.status === "missing");
+if (missing.length) warn.push(`${missing.length} perspectives still missing: ${missing.map(p => p.id).join(", ")}`);
+
+if (warn.length) console.log("\nWARNINGS:\n- " + warn.join("\n- "));
+if (err.length) { console.error("\nERRORS:\n- " + err.join("\n- ")); process.exit(1); }
+console.log("\nOK");
