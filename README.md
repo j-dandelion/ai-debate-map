@@ -75,3 +75,7 @@ CI runs both on every push. Errors fail the build (including a strong move witho
 - `xr`: optional links to moves in other debates where this argument continues.
 
 Reader feedback lives in the artifact's database: `feedback/<user>` (readable only by the owner and editors) and `disputes/<user>` (readable by all, so the page can count them).
+
+## Improvement loop
+
+Work sessions follow `LOOP.md`. Research notes and leads that carry between sessions are in `research/`, and each run is logged in `docs/loop-log.md`.

@@ -1,6 +1,6 @@
 # Plan: a continuous-improvement agent loop
 
-Status: **proposal, waiting on the owner's decisions** (see the end).
+Status: **built** (Nov 28, 2026). The runbook is `LOOP.md`. The owner's decisions below replace the approval tiers and schedule in this proposal.
 
 ## Goal
 
@@ -93,3 +93,11 @@ The standing rule still holds: every merge to `main` that changes `data/` or `sr
 2. **Cadence:** as proposed, or slower (weekly depth).
 3. **Reading reader submissions:** the loop needs to read the feedback and disputes database. Reasons on disputes are currently visible to anyone with the public link, so this may be the moment to make them private.
 4. **Notifications:** a phone push after each run, only when something needs you, or email.
+
+## Owner decisions (Nov 28, 2026)
+
+- **No approval gate.** Every change that passes self-review or a reviewer subagent ships right away. The owner reviews the live results later. The approval tiers above are dropped.
+- **History is the undo button.** One commit per unit, never rewritten, so any change can be reverted.
+- **No scheduled tasks for now.** The owner starts runs and says how long to work.
+- **Persistent research.** Findings and leads are saved in `research/` for the next run.
+- **Listen to real arguments** on Reddit, X and elsewhere (see `research/listening.md`).
