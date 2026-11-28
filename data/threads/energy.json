@@ -2,7 +2,7 @@
  "id": "energy",
  "area": "ethics",
  "open": "against",
- "name": "\"AI is burning energy in a climate crisis\"",
+ "name": "\"AI is bad for the environment\"",
  "sides": [
   "Critic",
   "Defender"
@@ -12,9 +12,9 @@
   {
    "id": "e0",
    "w": "c",
-   "t": "AI is burning energy in a climate crisis",
+   "t": "AI is bad for the environment",
    "s": 2,
-   "x": "Data-center electricity use is set to more than double by 2030, and AI is the main driver. In the US, data centers account for nearly half of the growth in electricity demand.",
+   "x": "AI's footprint goes beyond electricity: rising company emissions, new gas plants, local air pollution and electronic waste. Data-center electricity use is set to more than double by 2030, and AI is the main driver.",
    "dp": "IEA projects about 945 TWh by 2030, a bit more than Japan uses today. Demand from data centers built for AI is set to more than quadruple. A typical AI data center uses as much power as 100,000 households, and the largest ones under construction will use 20 times that.",
    "src": [
     "iea"
@@ -22,9 +22,24 @@
    "n": [
     "e1",
     "e2",
-    "e3"
+    "e3",
+    "e4",
+    "e5",
+    "e6"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "by": "Climate and environmental advocates; some researchers who study data centers",
+   "body": [
+    "People who make this argument usually mean several different things. The first is electricity and climate: data centers are using more power, and some of it comes from new gas plants. The second is local harm: air pollution from power plants and backup generators, water for cooling, and land. The third is the hardware itself, which is made from mined and manufactured materials and becomes waste when it is replaced.",
+    "Defenders usually grant that the build-out is real. They say one prompt uses very little, that all US data centers combined use a small fraction of the water that golf courses and lawns do when only on-site cooling is counted, that newer designs recirculate or reuse cooling water, that most of the harm comes from how power is made and where facilities are built, and that regulation can change both. They also point to clean-energy purchases and to possible climate benefits.",
+    "The replies below follow those threads. The data-center water question has its own debate. A useful way to read each claim is to ask whether it is about one person's use, the industry's total, or a particular place."
+   ],
+   "xr": [
+    {
+     "to": "w0",
+     "note": "Water use has its own debate."
+    }
+   ]
   },
   {
    "id": "e1",
@@ -170,6 +185,157 @@
    "cx": "Whether being new justifies more scrutiny than older uses get.",
    "tk": "Some extra scrutiny for new, fast-growing demand is reasonable. Treating AI as uniquely evil while ignoring older uses isn't.",
    "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "e4",
+   "w": "d",
+   "s": 2,
+   "t": "Big tech is buying record amounts of clean power",
+   "x": "The Clean Energy Buyers Association says tech companies bought record amounts of clean energy in 2024 and 2025. Google says its Mesa, Arizona data center is powered by 86% clean electricity, a company-reported figure for a single site. Solar, wind, geothermal, hydro and nuclear deals are being signed to power the build-out.",
+   "by": "Tech companies; many energy analysts",
+   "src": [
+    "fortune_clim",
+    "axios_google",
+    "sp_netzero"
+   ],
+   "n": [
+    "e4a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e4a",
+   "w": "c",
+   "s": 2,
+   "t": "Their emissions are still rising",
+   "x": "Google reported that its greenhouse gas emissions, on its own \"ambition-based\" count, rose 18% in 2025, its largest annual increase. Microsoft reported a 25% rise in its 2025 fiscal year, and says part of that came from pausing its use of some renewable-energy certificates. Google's average share of carbon-free electricity, matched hour by hour, slipped to 65% from 66%. Google's sustainability chief wrote that its AI build-out is outpacing the grid's shift to clean power. All of these are company-reported figures.",
+   "by": "Climate advocates and sustainability researchers",
+   "src": [
+    "axios_google",
+    "axios_ms",
+    "sp_netzero",
+    "ewk_emis"
+   ],
+   "n": [
+    "e4a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e4a1",
+   "w": "d",
+   "s": 2,
+   "t": "The electricity side is improving; the rise is in building",
+   "x": "Google says its electricity-related emissions fell 3% from 2024, even as its electricity use rose 37%. Its supply-chain emissions, from making hardware and building data centers, rose about 25%, which is where most of the increase came from. Its direct emissions, mostly from backup generators, rose 20%.",
+   "by": "Tech companies; some energy analysts",
+   "src": [
+    "axios_google",
+    "ewk_emis",
+    "google_env26"
+   ],
+   "n": [],
+   "cx": "Whether the companies are on track to cut AI's climate impact, or only to offset their own growth.",
+   "tk": "Both are true at once: clean-power buying is real and record-sized, and total emissions still rose. The question that matters is the trend over the next few years, and for now the companies' own reports are the main evidence.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "e5",
+   "w": "d",
+   "s": 2,
+   "t": "Pollution comes from how power is made, not from AI itself",
+   "x": "Data centers add to air pollution mainly through the power plants that feed them and the backup generators on site, which often burn diesel. Cleaner power and tighter rules on generators address the source.",
+   "by": "Some energy analysts; AI companies",
+   "src": [
+    "lung_dc",
+    "unpaid_toll"
+   ],
+   "n": [
+    "e5a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e5a",
+   "w": "c",
+   "s": 2,
+   "t": "The health costs are real, uneven and mostly unpriced",
+   "x": "An MIT study estimated that extra air pollution from the electricity US data centers used in 2023 caused about 650 premature deaths, many of them far from the sites. A Caltech and UC Riverside preprint projects a US public health cost of more than $20 billion in 2028 in a high-growth scenario, and says some low-income communities, partly because they sit near power plants and backup generators, bear a disproportionate share.",
+   "by": "Public health researchers; environmental justice groups",
+   "src": [
+    "mit_aq",
+    "unpaid_toll",
+    "caltech_aq"
+   ],
+   "n": [
+    "e5a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e5a1",
+   "w": "d",
+   "s": 2,
+   "t": "Those are modeled estimates, and rules can address them",
+   "x": "The figures come from models, and the results depend on assumptions about how fast data centers grow and how clean the grid becomes. The preprint's authors recommend reporting standards for air pollution and payments to the hardest-hit communities, which are policy fixes rather than reasons to avoid AI.",
+   "by": "Some energy analysts; policy analysts",
+   "src": [
+    "caltech_aq",
+    "unpaid_toll"
+   ],
+   "n": [],
+   "cx": "How much weight modeled health costs deserve, and who should pay them.",
+   "tk": "The numbers are uncertain, but the pattern holds across studies: the costs land on particular communities and are rarely counted when data centers are approved. That points to disclosure and who-pays rules.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "e6",
+   "w": "d",
+   "s": 2,
+   "t": "AI's electronic waste is small next to the total",
+   "x": "One modeling study, covering only large language models, estimates generative AI could add 1.2 to 5 million tonnes of e-waste in total from 2020 to 2030. The world produced about 62 million tonnes of e-waste in 2022 alone.",
+   "by": "AI developers; some sustainability researchers",
+   "src": [
+    "ewaste_nat",
+    "ewaste_ieee"
+   ],
+   "n": [
+    "e6a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e6a",
+   "w": "c",
+   "s": 2,
+   "t": "It could grow hundreds of times over in seven years",
+   "x": "The same study estimates generative-AI e-waste could rise from about 2,600 tonnes in 2023 to between 400,000 and 2.5 million tonnes a year in 2030, if no waste-reduction steps are taken. Fast chip advances make older hardware obsolete quickly. The authors present their numbers as modeled estimates of the potential scale, not measurements.",
+   "by": "Sustainability researchers",
+   "src": [
+    "ewaste_nat",
+    "ewaste_ieee"
+   ],
+   "n": [
+    "e6a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "e6a1",
+   "w": "d",
+   "s": 2,
+   "t": "Reuse and recycling could cut a large share of it",
+   "x": "The authors say keeping data-center equipment in use longer, reusing parts and recycling could cut e-waste by 16% to 86%, depending on how many of these steps are adopted.",
+   "by": "Circular-economy researchers",
+   "src": [
+    "ewaste_scimex"
+   ],
+   "n": [],
+   "cx": "Whether AI's hardware waste is a new problem or one that existing e-waste rules can handle.",
+   "tk": "The waste figures are projections from one modeling study, so treat them as a rough scale. Recycling and reuse rules for data-center hardware look like the right lever.",
+   "kind": "prediction",
    "checked": "2026-11"
   }
  ]

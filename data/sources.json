@@ -1154,5 +1154,89 @@
  "bartz_order": {
   "title": "U.S. Copyright Office: Bartz v. Anthropic, fair use summary (N.D. Cal. 2025)",
   "url": "https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf"
+ },
+ "unpaid_toll": {
+  "title": "Estimating and addressing the public health impact of data centers (arXiv preprint, 2024, updated 2026)",
+  "url": "https://arxiv.org/abs/2412.06288"
+ },
+ "mit_aq": {
+  "title": "MIT News: Study reveals data centers' long-distance damage to air quality (2026)",
+  "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119"
+ },
+ "caltech_aq": {
+  "title": "Caltech: Air pollution and the public health costs of AI",
+  "url": "https://eas.caltech.edu/news/air-pollution-and-the-public-health-costs-of-ai"
+ },
+ "lung_dc": {
+  "title": "American Lung Association: State of the Air 2026, data center factsheet",
+  "url": "https://www.lung.org/getmedia/364c77cd-5713-4761-929b-887e03d0bd56/SOTA-2026-Data-Center-Factsheet.pdf"
+ },
+ "google_env26": {
+  "title": "Google: 11th annual Environmental Report (Jun 2026)",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/2026-environmental-report/"
+ },
+ "axios_google": {
+  "title": "Axios: Google's AI boom sends emissions, power use soaring (Jun 2026)",
+  "url": "https://axios.com/2026/06/30/google-ai-boom-emissions-power-use"
+ },
+ "axios_ms": {
+  "title": "Axios: Microsoft's AI boom collides with its climate goals (Jul 2026)",
+  "url": "https://axios.com/2026/07/09/microsoft-ai-data-centers-climate-goals"
+ },
+ "sp_netzero": {
+  "title": "S&P Global: AI build-out tests tech sector's emissions trajectory (Sep 2026)",
+  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/092326-path-to-net-zero-ai-build-out-tests-tech-sectors-emissions-trajectory"
+ },
+ "ewk_emis": {
+  "title": "eWeek: Big Tech carbon emissions rise as AI data center expansion accelerates (2026)",
+  "url": "https://www.eweek.com/news/big-tech-emissions-ai-data-centers/"
+ },
+ "fortune_clim": {
+  "title": "Fortune: Big Tech's climate goals meet AI data centers and fossil fuels (Mar 2026)",
+  "url": "https://fortune.com/2026/03/29/big-tech-climate-change-goals-data-centers-ai-fossil-fuels/"
+ },
+ "ewaste_nat": {
+  "title": "Wang et al.: E-waste challenges of generative artificial intelligence (Nature Computational Science, 2024)",
+  "url": "https://doi.org/10.1038/s43588-024-00712-6"
+ },
+ "ewaste_ieee": {
+  "title": "IEEE Spectrum: Generative AI has a massive e-waste problem (2024)",
+  "url": "https://spectrum.ieee.org/e-waste-2669544726"
+ },
+ "ewaste_scimex": {
+  "title": "Scimex: Generative AI could create 1,000 times more e-waste by 2030 (news release, 2024)",
+  "url": "https://www.scimex.org/newsfeed/generative-ai-could-create-1-000-times-more-e-waste-by-2030"
+ },
+ "tnw_golf": {
+  "title": "The Next Web: Data centers vs. golf courses water use, the numbers are more complicated (2026)",
+  "url": "https://thenextweb.com/news/oleary-data-centers-water-golf-courses-comparison"
+ },
+ "smallbottle": {
+  "title": "Small Bottle, Big Pipe: impact of data centers on public water systems (arXiv preprint, 2026)",
+  "url": "https://arxiv.org/abs/2603.02705"
+ },
+ "ms_water": {
+  "title": "Microsoft: Understanding water use at Microsoft datacenters",
+  "url": "https://local.microsoft.com/blog/understanding-water-use-at-microsoft-datacenters/"
+ },
+ "dck_reuse": {
+  "title": "Data Center Knowledge: Why data centers rarely reuse cooling water",
+  "url": "https://www.datacenterknowledge.com/cooling/why-data-centers-rarely-reuse-cooling-water"
+ },
+ "gcsaa_2024": {
+  "title": "GCSAA: Golf courses reduce water usage by 31 percent, national survey (Dec 2025)",
+  "url": "https://www.gcsaa.org/who-we-are/media/news/2025/12/30/golf-courses-reduce-water-usage-by-31-percent-according-to-national-survey"
+ },
+ "lbnl_dc": {
+  "title": "Lawrence Berkeley National Laboratory: 2024 United States Data Center Energy Usage Report",
+  "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637.pdf"
+ },
+ "epa_outdoor": {
+  "title": "EPA WaterSense: Residential outdoor water use in the United States",
+  "url": "https://www.epa.gov/sites/production/files/2021-06/documents/ws-labeled-irrigation-products_facts-and_outdoor-tips.pdf"
+ },
+ "utilitydive_khi": {
+  "title": "Utility Dive: US data centers could quadruple water use by 2028 (2026)",
+  "url": "https://www.utilitydive.com/news/us-data-centers-could-4x-water-use-by-2028-double-electricity-by-2030-khi/825774/"
  }
 }

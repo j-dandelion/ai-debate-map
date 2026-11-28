@@ -21,9 +21,16 @@
    ],
    "n": [
     "w1",
-    "w2"
+    "w2",
+    "w3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "e0",
+     "note": "Energy, pollution and waste are covered in the environment debate."
+    }
+   ]
   },
   {
    "id": "w1",
@@ -110,6 +117,59 @@
    "cx": "Whether local resistance is obstruction or accountability.",
    "tk": "I'd count this one for the critics. A lot of the real accountability right now comes from people the industry would write off as anti-AI.",
    "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "w3",
+   "w": "d",
+   "s": 2,
+   "t": "On site, all data centers combined use far less water than golf courses or lawns",
+   "x": "Lawrence Berkeley National Laboratory estimated that US data centers directly consumed about 17 billion gallons of water in 2023, roughly 48 million gallons a day. The golf industry's 2024 survey puts US golf course irrigation at about 531 billion gallons a year, or about 1.45 billion a day, and EPA puts residential outdoor water use, mainly lawn and garden watering, at 8 to 9 billion gallons a day. These counts leave out the water used at power plants to generate data centers' electricity, which the lab put at about 211 billion gallons in 2023.",
+   "by": "AI companies and data-center developers; some water analysts",
+   "src": [
+    "lbnl_dc",
+    "gcsaa_2024",
+    "epa_outdoor"
+   ],
+   "n": [
+    "w3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w3a",
+   "w": "c",
+   "s": 2,
+   "t": "The comparison leaves out power-plant water, local supply and growth",
+   "x": "Counts differ by what they include. The Berkeley lab put on-site use at about 17 billion gallons in 2023 and water used at power plants to supply data centers at about 211 billion, roughly twelve times as much. A 2026 analysis found golf courses got only about 7 to 9% of their applied water from municipal supplies between 2005 and 2024, while data centers mostly draw on local public systems. Lawns are often watered from municipal systems too, so that point applies to golf more than to lawns. The lab projects on-site use could double or quadruple by 2028, while golf use is falling, and one analysis that counts power-plant water has data centers overtaking golf courses by about 2028.",
+   "by": "Water researchers; local officials",
+   "src": [
+    "lbnl_dc",
+    "smallbottle",
+    "pipe",
+    "utilitydive_khi",
+    "tnw_golf"
+   ],
+   "n": [
+    "w3a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "w3a1",
+   "w": "d",
+   "s": 2,
+   "t": "Newer designs recirculate their water or use almost none",
+   "x": "Closed-loop, direct-to-chip cooling keeps water circulating in a sealed system, though it can raise electricity use. Microsoft says some of its sites use recycled or reclaimed water, and that evaporative sites, which use water mainly on hot days, cycle it two to five times before sending the rest to the local wastewater system. These are company statements. Data Center Knowledge reports that most existing data centers use evaporative cooling and rarely reuse the water.",
+   "by": "Data-center operators; cooling engineers",
+   "src": [
+    "ms_water",
+    "dck_reuse"
+   ],
+   "n": [],
+   "cx": "Whether the industry's water use will follow its best new designs or today's average facility.",
+   "tk": "The best new designs use almost no water, and the average existing facility still uses a lot. What matters most to a community is which kind is being built near it.",
+   "kind": "prediction",
    "checked": "2026-11"
   }
  ]

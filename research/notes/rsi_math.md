@@ -28,3 +28,15 @@ Applied 43 fixes (self-report caveats, paraphrase fixes, title fixes, copyright 
 - **mathai gaps:** Bloom's Oct 6 move to remove open/solved labels; OpenAI's Oct 6 batch of Erdős claims; Tao's "proof indigestion" essay (Aug 2026); the Leiden Declaration; the Fields statement endorsements; an unverified Nov 20 claim of a Riemann hypothesis proof (secondary reports only).
 - **Unchecked:** `consc_state` (arXiv 2605.06965) cited in cn0; the ri2b1 claim about compute (the paper says the compute evidence is "mixed").
 - **Disclosure:** Anthropic is a source for the rsi self-reports and the defendant in the copyright branch; consider a one-line neutrality note in the about page.
+
+---
+# Notes: environment debate broadening (energy, water), 2026-11-28
+Energy debate renamed "AI is bad for the environment" and broadened (emissions, air pollution, e-waste); water debate got a comparison branch (w3). Independent review applied (24 fixes). Open items:
+- **e6a1 (reuse/recycling) has no critic reply.** Possible: only about 22% of global e-waste is formally recycled; data-security concerns limit reuse of hardware. All three new energy branches end on the Defender; consider a Critic reply.
+- **e4a1:** Microsoft and Google report two ledgers (location-based and market-based). The GHG Protocol is revising Scope 2 rules toward hourly matching, which bears on Google's 65% figure.
+- **Mesa 86% clean electricity** is a photo caption in Axios; basis (hourly or annual) and year unknown. Check Google's report.
+- **BloombergNEF** says total corporate clean-power deals fell 10% in 2025 (Big Tech 49% of activity). Conflicts with the "record purchases" claim; sort out tech-only totals.
+- **Google's water consumption** rose about 34% (Google report, unchecked); could link e4a to the water debate.
+- **w3a still carries three points** (counts, local supply, growth). Splitting growth into its own reply would be cleaner.
+- **The 449 million gallons a day figure** (golf comparison) could not be traced to a primary source; it was dropped.
+- **Water reuse:** Microsoft's "evaporative sites cycle water 2 to 5 times" is a company statement; most existing sites rarely reuse cooling water (Data Center Knowledge, trade press).
