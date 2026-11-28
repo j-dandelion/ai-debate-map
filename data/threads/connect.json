@@ -50,7 +50,13 @@
     "h1a1"
    ],
    "checked": "2026-11",
-   "why": "Specific lawsuits and a state action, described as allegations."
+   "why": "Specific lawsuits and a state action, described as allegations.",
+   "xr": [
+    {
+     "to": "ps0",
+     "note": "Related: 'Chatbots are pushing people into delusions'"
+    }
+   ]
   },
   {
    "id": "h1a1",

@@ -11,6 +11,7 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 
 ## Gaps
 
+- **"AI is inevitable" (inevitabilism).** A common pro-AI framing ("resistance is pointless, it's coming anyway") and a common critique of it (inevitability is a sales pitch that shuts down choices). A huge Hacker News thread in July 2025. It could be a new reply in `meta` or `never`, or its own small debate. (Listening, Nov 28.)
 - **AI agents acting on their own.** One example: a coding agent that wiped a user's drive (reported by Tom's Hardware via a Reddit post). There's no debate about agents yet: autonomy, who's responsible, whether to grant access. Check overlap with `responsible` and `trust` first.
 - **Anthropic and defense contracts.** Debated on Reddit in January 2026. Check what `military` and `hypocrisy` already cover. Disclose the conflict of interest.
 - **Anti-AI sentiment as a social identity.** Seen on Tildes and Substack: some people avoid using AI in front of peers for fear of being seen as "one of them." `meta` has "Identity drives both sides"; this could deepen it.

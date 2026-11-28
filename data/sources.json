@@ -930,5 +930,69 @@
  "drug_timeline": {
   "title": "Impakter: Is AI hype in drug development about to turn into reality? (10 to 15 years, over $2 billion per drug)",
   "url": "https://impakter.com/is-ai-hype-in-drug-development-about-to-turn-into-reality/"
+ },
+ "apa_psychosis": {
+  "title": "APA Monitor on Psychology: Understanding \"AI psychosis\" (Sep 2026)",
+  "url": "https://www.apa.org/monitor/2026/09/ai-psychosis"
+ },
+ "openai_mh_est": {
+  "title": "Business Insider via Yahoo: OpenAI estimates how many ChatGPT users show signs of mental health emergencies (Oct 2025)",
+  "url": "https://www.yahoo.com/news/articles/openai-estimates-many-chatgpt-users-212704493.html"
+ },
+ "ucsf_logs": {
+  "title": "UCSF: Psychiatrists hope chat logs can reveal the secrets of AI psychosis (Jan 2026)",
+  "url": "https://www.ucsf.edu/news/2026/01/431366/psychiatrists-hope-chat-logs-can-reveal-secrets-ai-psychosis"
+ },
+ "sciam_psychosis": {
+  "title": "Scientific American: How AI chatbots may fuel psychotic thinking",
+  "url": "https://scientificamerican.com/article/how-ai-chatbots-may-be-fueling-psychotic-episodes"
+ },
+ "lancet_morrin": {
+  "title": "The Guardian via inkl: Lancet Psychiatry review on chatbots fueling delusional thinking (Mar 2026)",
+  "url": "https://www.inkl.com/news/new-study-raises-concerns-about-ai-chatbots-fueling-delusional-thinking"
+ },
+ "aarhus_2026": {
+  "title": "PsyPost: Aarhus study links ChatGPT use to worsened psychiatric symptoms (Feb 2026)",
+  "url": "https://www.psypost.org/ai-and-mental-health-new-research-links-use-of-chatgpt-to-worsened-psychiatric-symptoms/"
+ },
+ "mittr_delusions": {
+  "title": "MIT Technology Review: The hardest question to answer about AI-fueled delusions (Mar 2026)",
+  "url": "https://www.technologyreview.com/2026/03/23/1134527/the-hardest-question-to-answer-about-ai-fueled-delusions/"
+ },
+ "openai_syco": {
+  "title": "OpenAI: Expanding on what we missed with sycophancy (May 2025)",
+  "url": "https://openai.com/index/expanding-on-sycophancy/"
+ },
+ "tc_4o_retired": {
+  "title": "TechCrunch: OpenAI removes access to sycophancy-prone GPT-4o (Feb 2026)",
+  "url": "https://techcrunch.com/2026/02/13/openai-removes-access-to-controversial-chatgpt-4o-model"
+ },
+ "cityam_mh": {
+  "title": "City A.M.: OpenAI's safety upgrade and its mental health figures",
+  "url": "https://www.cityam.com/?p=2373760"
+ },
+ "columbia_psychosis": {
+  "title": "Columbia Magazine: Your chatbot is a terrible therapist (Jul 2026)",
+  "url": "https://magazine.columbia.edu/print/pdf/node/14706"
+ },
+ "psypost_rare": {
+  "title": "PsyPost: \"AI psychosis\" appears rare but real (Oct 2026)",
+  "url": "https://www.psypost.org/ai-psychosis-appears-rare-but-real-and-first-episode-patients-may-be-most-vulnerable-study-suggests/"
+ },
+ "sb243_tc": {
+  "title": "TechCrunch: California becomes first state to regulate AI companion chatbots (Oct 2025)",
+  "url": "https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots"
+ },
+ "sb243_mofo": {
+  "title": "Morrison Foerster: New York and California enact AI companion laws (Nov 2025)",
+  "url": "https://www.mofo.com/resources/insights/251120-new-york-and-california-enact-landmark-ai"
+ },
+ "newstack_delusions": {
+  "title": "The New Stack: Does ChatGPT encourage dangerous delusions?",
+  "url": "https://thenewstack.io/does-chatgpt-encourage-dangerous-delusions/"
+ },
+ "mcgill_psychosis": {
+  "title": "McGill Office for Science and Society: A journey into \"AI psychosis\"",
+  "url": "https://www.mcgill.ca/oss/article/critical-thinking-technology/journey-ai-psychosis"
  }
 }
