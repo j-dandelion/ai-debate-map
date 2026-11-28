@@ -994,5 +994,17 @@
  "mcgill_psychosis": {
   "title": "McGill Office for Science and Society: A journey into \"AI psychosis\"",
   "url": "https://www.mcgill.ca/oss/article/critical-thinking-technology/journey-ai-psychosis"
+ },
+ "tractor_sf": {
+  "title": "Startup Fortune: The anti-AI backlash is starting to sound like a farmer refusing a tractor (Jun 2026)",
+  "url": "https://startupfortune.com/the-anti-ai-backlash-is-starting-to-sound-like-a-farmer-refusing-a-tractor-and-everyone-is-noticing/"
+ },
+ "ers_transform": {
+  "title": "USDA ERS: The 20th century transformation of U.S. agriculture and farm policy (2005)",
+  "url": "https://www.ers.usda.gov/publications/44198"
+ },
+ "sb_farmjobs": {
+  "title": "strategy+business: U.S. farms still feed the world, but farm jobs dwindle",
+  "url": "https://strategy-business.com/blog/US-Farms-Still-Feed-the-World-But-Farm-Jobs-Dwindle"
  }
 }
