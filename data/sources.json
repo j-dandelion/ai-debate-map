@@ -694,5 +694,21 @@
  "power_progress": {
   "title": "Acemoglu and Johnson: Power and Progress",
   "url": "https://shapingwork.mit.edu/power-and-progress"
+ },
+ "gradual": {
+  "title": "Kulveit et al.: Gradual disempowerment, systemic existential risks from incremental AI (2025)",
+  "url": "https://arxiv.org/abs/2501.16946"
+ },
+ "anth_asl3": {
+  "title": "Anthropic: Activating AI Safety Level 3 protections (2025)",
+  "url": "https://www.anthropic.com/news/activating-asl3-protections"
+ },
+ "openai_bio": {
+  "title": "OpenAI: Preparing for future AI capabilities in biology (2025)",
+  "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology"
+ },
+ "ai_act_14": {
+  "title": "EU AI Act, Article 14: Human oversight",
+  "url": "https://artificialintelligenceact.eu/article/14/"
  }
 }

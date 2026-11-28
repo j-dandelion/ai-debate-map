@@ -58,3 +58,12 @@ The first two reader disputes came from the map's owner.
 
 - **fa1 "The Church isn't rejecting AI": lowered from solid to weak.** The move is accurate, but it doesn't answer the dignity concern: whether the Church wants a ban has no bearing on whether AI makes work less human. The reader also pointed out that the dignity debate leaned on one religious authority. It now opens with the secular and religious case together, and adds three lines of argument: meaning beyond pay, care, and skill loss.
 - **ab0 "AI will create abundance for everyone": kept at solid.** The reader rated it strong. The benefits trend holds up, but "for everyone" is a prediction that the strong reply "Abundance for whom?" isn't yet answered on. The reader's reason did expose a missing view, which is now on the map as "Abundance breaks up power instead of feeding it," with replies on both sides.
+
+## Extinction debate restructure, November 28, 2026
+
+A reader pointed out that "It's science fiction, and today's AI is autocomplete" merged two dismissals from opposite camps, and that labeling the worried side "Critic" made "Capabilities are moving fast" read like a typical anti-AI point. In this debate, it's the worried side that believes AI is very capable.
+
+- Sides are now "Worried" and "Not worried", and every move says who usually argues it (the new `by` field).
+- "Today's AI is just autocomplete" (AI-hype skeptics) and "Being capable isn't the same as wanting things" (AI optimists) are now separate moves.
+- New branch from the most common real-world form of the objection, "There's no realistic path from smart AI to killing everyone", with replies on gradual disempowerment, cyber and bio routes, and misuse versus autonomy.
+- x5b1 "Those are people misusing AI, not AI taking over" is rated strong (see its why-note).

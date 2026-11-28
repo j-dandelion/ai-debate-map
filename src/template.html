@@ -161,6 +161,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .card h3{margin:4px 0 6px;font-size:21px;line-height:1.2;font-weight:600}
 .card p{margin:0 0 8px}
 .stale{font-size:13px;color:var(--gold)}
+.card .by{font-size:13px;color:var(--soft);margin:-2px 0 8px;font-style:italic}
 details.why summary{color:var(--gold)}
 details.why p{color:var(--text)}
 .srcs{font-size:13px;margin:8px 0 0;padding:0;list-style:none;color:var(--soft)}
@@ -308,6 +309,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
  .atlas svg{display:none}
 }
 @media(min-width:761px){.sheet.peek,.sheet.full{bottom:12px}}
+@media(min-width:761px){.stage::after{content:"";position:absolute;top:0;right:0;bottom:0;width:14px;background:var(--base);z-index:7;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -329,7 +331,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
   <div class="heromore">
    <details><summary>How to read the map</summary>
     <div class="howto">
-     <div class="hstep"><span class="hx"><i class="sw c"></i><i class="sw d"></i></span><span><b>Two sides per debate.</b> Pink is the side more skeptical of AI, blue the side more favorable. Each debate names its own sides.</span></div>
+     <div class="hstep"><span class="hx"><i class="sw c"></i><i class="sw d"></i></span><span><b>Two sides per debate.</b> Pink is usually the side more wary of AI, blue the side more enthusiastic. Each debate names its own sides, and where the usual camps cross over, moves say who usually argues them.</span></div>
      <div class="hstep"><span class="hx"><span class="pips d"><i class="f"></i><i class="f"></i><i></i></span></span><span><b>Rated for strength.</b> Weak, solid or strong, by how well a move holds up against the evidence and the best reply. <button class="linkbtn" data-rubric="1">How ratings work</button></span></div>
      <div class="hstep"><span class="hx"><i class="sw e"></i></span><span><b>Down to the core.</b> Every branch ends where the real disagreement is: about values, facts, or predictions.</span></div>
     </div>
@@ -553,7 +555,7 @@ function renderSheet(){
  $("#ccur").innerHTML=`<b class="who"><span class="${n.w}">${esc(side(n))}</span></b><span>${esc(n.t)}</span>`;
  const earlier=path.slice(0,-1),shown=earlier.length>4?earlier.slice(-3):earlier;
  $("#trail").innerHTML=(earlier.length>shown.length?`<button data-id="${earlier[0]}"><span class="tw q">…</span><span>${earlier.length-shown.length} earlier moves, back to the opening</span></button>`:"")+shown.map(x=>{const k=BY[x];return `<button data-id="${x}" title="Go back to this move"><span class="tw ${k.w}">${esc(side(k))}</span><span>${esc(k.t)}</span></button>`}).join("");
- let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3><p>${esc(n.x)}</p>`;
+ let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3>${n.by?`<p class="by">Usually argued by ${esc(n.by.charAt(0).toLowerCase()+n.by.slice(1))}</p>`:""}<p>${esc(n.x)}</p>`;
  if(months(n.checked)>6)h+=`<p class="stale">Evidence last checked ${esc(monthName(n.checked))}. It may be out of date.</p>`;
  if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
  if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;

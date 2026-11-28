@@ -22,6 +22,10 @@ Create `data/threads/<id>.json`:
 - Keep the opening mix balanced. The checker warns if either `against` or `for` passes 60% of the debates that open with a side.
 - Link to existing sub-debates with `xr` instead of copying them.
 
+## Saying who argues a move
+
+Add an optional `"by"` to a move to say which camp usually makes it, for example `"by": "People skeptical of AI hype, who are usually critics of AI in other debates"`. The page shows it as "Usually argued by …". Use it wherever the usual alignment flips. In the extinction debate, for example, the worried side believes AI is very capable, and some AI critics are on the unworried side. Name camps, not individuals, unless a person's position is public and well documented.
+
 ## Standards for a move
 
 - **Recognizable:** someone who holds the view would say "yes, that's what I mean."
