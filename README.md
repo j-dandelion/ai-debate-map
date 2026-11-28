@@ -52,6 +52,8 @@ python3 scripts/build.py   # write dist/index.html
 python3 scripts/thumb.py   # optional: write dist/thumb.png (needs Playwright + Chrome); publish it alongside index.html
 ```
 
+**Publishing rule:** every push that changes `data/` or `src/` is followed by a rebuild and a republish of `dist/index.html` (and `dist/thumb.png` if the look changed) to the live artifact, so the page and the repo never drift apart.
+
 CI runs both on every push. Errors fail the build (including a strong move without a `why` note). Warnings flag lopsided debates (one side has over 75% of the last words with no `balance` note), an opening mix where one side has more than 60% of the openings, evidence older than six months, and missing perspectives.
 
 ## Data format (one move)
