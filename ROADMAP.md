@@ -67,10 +67,10 @@ The map has two axes. **Topic** is what the debate is about. **Opening** is wher
 - [x] Issue templates for the four kinds of feedback.
 - [ ] **Decide who gets access.** Feedback writes need the share menu's Contributor level. View-only visitors (including anyone outside the organization) can read and copy but can't submit. If the map goes wider, consider a public repo or a separate form.
 
-## Phase 5: Keep the evidence current ✓ (automated) / ongoing
+## Phase 5: Keep the evidence current (partly done)
 
 - [x] Moves whose `checked` date is over six months old get a "may be out of date" note on the page and a warning in `check.js`.
-- [x] Quarterly scheduled sweep: re-verifies the watch list below, re-checks stale moves, reads new feedback and disputes from the database, and proposes changes on a branch for review.
+- [ ] Quarterly scheduled sweep (not yet set up, waiting on the owner's approval): re-verifies the watch list below, re-checks stale moves, reads new feedback and disputes from the database, and proposes changes on a branch for review.
 - **Watch list:**
   - NYT v. OpenAI summary judgment
   - Stanford "Canaries" updates

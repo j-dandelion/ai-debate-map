@@ -44,4 +44,4 @@ Only change a perspective to `covered` after someone who holds the view, or thei
 
 ## Reader feedback
 
-Readers with Contributor access can use "My view isn't here" and "I'd rate this differently" on the live page. Submissions land in the artifact database (`feedback/*`, `disputes/*`), where the quarterly sweep triages them into issues using the templates in `.github/ISSUE_TEMPLATE`.
+Readers with Contributor access can use "My view isn't here" and "I'd rate this differently" on the live page. Submissions land in the artifact database (`feedback/*`, `disputes/*`), to be triaged into issues using the templates in `.github/ISSUE_TEMPLATE`.
