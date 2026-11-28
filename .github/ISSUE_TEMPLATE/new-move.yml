@@ -1,0 +1,19 @@
+name: New reply
+description: A common reply is missing from an existing branch
+labels: [move]
+body:
+  - type: input
+    id: after
+    attributes: { label: Which move does it reply to? }
+    validations: { required: true }
+  - type: dropdown
+    id: side
+    attributes: { label: Side, options: [Critic of AI, Defender of AI] }
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes: { label: The reply, in 1-3 sentences }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Sources }

@@ -1,0 +1,21 @@
+name: Missing perspective
+description: My way of thinking about AI ethics isn't represented
+labels: [perspective]
+body:
+  - type: textarea
+    id: who
+    attributes: { label: Who holds this view?, description: "e.g. disability advocates, religious traditionalists, open-source developers" }
+    validations: { required: true }
+  - type: textarea
+    id: opening
+    attributes: { label: What would they say first?, description: The opening move, in their own words }
+    validations: { required: true }
+  - type: textarea
+    id: reply
+    attributes: { label: What's the strongest reply to it? }
+  - type: input
+    id: where
+    attributes: { label: Where does it fit?, description: An existing thread or move id, or "new thread" }
+  - type: textarea
+    id: sources
+    attributes: { label: Sources or writing by people who hold this view }

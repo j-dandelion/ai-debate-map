@@ -1,0 +1,15 @@
+name: Evidence update
+description: A fact is out of date, wrong, or has a better source
+labels: [evidence]
+body:
+  - type: input
+    id: move
+    attributes: { label: Move id or title }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What changed or is wrong? }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: New source URL }

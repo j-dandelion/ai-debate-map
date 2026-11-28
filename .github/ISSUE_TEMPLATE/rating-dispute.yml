@@ -1,0 +1,16 @@
+name: Rating dispute
+description: A move's strength rating seems wrong
+labels: [rating]
+body:
+  - type: input
+    id: move
+    attributes: { label: Move id or title }
+    validations: { required: true }
+  - type: dropdown
+    id: rating
+    attributes: { label: What rating would you give?, options: [Weak, Solid, Strong] }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Why? Link evidence if you can. }
+    validations: { required: true }

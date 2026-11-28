@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Ethics Argument Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-serious: a study tool for testing your own view, calm and precise
+   IDEA a debate flow sheet: each move a box, each reply a column to the right, the path you took lit up
+   PICTURE the live branching tree of the chosen thread, with the current line of argument highlighted
+   COLOUR deep sea ground, critic in signal pink, defender in sky, white ink
+   TYPE Hanken Grotesk 300 for the big title, Hanken Grotesk for everything else
+   LAYOUT laptop: title strip, thread chips, then tree (left) beside the argument path (right); phone: title, tree, path */
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071b31;--panel:#0e2e50;--line:rgba(143,211,255,.2);--ink:#f2f7fb;--muted:#a8bed2;--sky:#8fd3ff;--pink:#ff5c8a;--cfill:#3a2450;--dfill:#14405f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+button{font:inherit;color:inherit}
+.band{padding:clamp(22px,3.4vw,48px) max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+header.band{padding-top:clamp(20px,2.6vw,36px);padding-bottom:18px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 40px;align-items:start}
+h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.lede{max-width:64ch;margin:0;color:var(--muted)}
+.lede b{color:var(--ink);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);padding:8px 16px;border-bottom:1px solid var(--line)}
+.legend span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.sw{width:14px;height:14px;border-radius:4px;display:inline-block}
+.sw.c{background:var(--cfill);border:2px solid var(--pink)}
+.sw.d{background:var(--dfill);border:2px solid var(--sky)}
+.sw.e{background:transparent;border:2px dashed var(--ink)}
+.coi{margin:0;font-size:14px;color:var(--muted);border-left:1px solid var(--line);padding-left:20px}
+.coi b{color:var(--ink)}
+.bar{background:var(--deep);border-block:1px solid var(--line);padding:10px max(4vw,16px);position:relative;z-index:5}
+.barin{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:12px 24px;align-items:start}
+.cats{display:flex;flex-wrap:wrap;gap:6px 18px}
+.cat{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.cat>i{font-style:normal;font-size:13px;color:var(--muted);margin-right:2px}
+.cats .cat,.cats .chip,.cat>i{flex:none}
+.cat>i{white-space:nowrap}
+.chip{border:1px solid var(--line);background:transparent;border-radius:99px;padding:5px 12px;font-size:14px;cursor:pointer;min-height:34px;white-space:nowrap}
+.chip:hover{border-color:var(--sky)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.search{position:relative}
+.search input{width:100%;font-size:16px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:42px}
+.search input:focus,.chip:focus-visible,.nd:focus-visible,.choice:focus-visible,.btn:focus-visible,.res button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.res{position:absolute;top:calc(100% + 6px);right:0;width:min(440px,92vw);background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4);max-height:60vh;overflow:auto;display:none}
+.res.on{display:block}
+.res button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 14px;cursor:pointer}
+.res button:hover{background:rgba(143,211,255,.08)}
+.res small{display:block;color:var(--muted);font-size:13px}
+.res p{margin:0;padding:12px 14px;color:var(--muted);font-size:14px}
+main.band{padding-top:18px}
+.stage{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+.figbox{position:sticky;top:12px;background:var(--deep);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.fighead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.fighead b{color:var(--ink);font-size:16px}
+.tree{position:relative;overflow:auto}
+.canvas{position:relative}
+.canvas svg{position:absolute;inset:0;pointer-events:none}
+.nd{position:absolute;width:196px;height:64px;border-radius:10px;padding:7px 10px 6px;text-align:left;cursor:pointer;border:1.5px solid;font-size:13px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;opacity:.5;transition:opacity .15s,transform .15s}
+.nd.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 55%,transparent)}
+.nd.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 55%,transparent)}
+.nd.end{border-style:dashed}
+.nd:hover{opacity:1}
+.nd.on{opacity:1}
+.nd.c.on{border-color:var(--pink)}
+.nd.d.on{border-color:var(--sky)}
+.nd.cur{box-shadow:0 0 0 3px var(--ink);opacity:1}
+.nd .tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:600}
+.nd .mt{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}
+.pips{display:inline-flex;gap:2px;vertical-align:middle}
+.pips i{width:9px;height:5px;border-radius:2px;background:rgba(255,255,255,.18)}
+.c .pips i.f,.pips.c i.f{background:var(--pink)}
+.d .pips i.f,.pips.d i.f{background:var(--sky)}
+.path{display:flex;flex-direction:column;gap:6px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card.old{padding:8px 14px;cursor:pointer;background:transparent;display:flex;gap:4px 12px;align-items:baseline;flex-wrap:wrap}
+.card.old .who{flex:none}
+.card.old .who span{display:none}
+.card.old:hover{border-color:var(--sky)}
+.card.old .body{display:none}
+.who{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.who b{font-weight:700}
+.who .c{color:var(--pink)}
+.who .d{color:var(--sky)}
+.card h3{margin:4px 0 6px;font-size:20px;line-height:1.2;font-weight:600}
+.card.old h3{font-size:15px;margin:0;font-weight:600}
+.card p{margin:0 0 8px}
+details{margin:6px 0}
+summary{cursor:pointer;color:var(--sky);font-size:14px;min-height:28px}
+details p{color:var(--muted);margin:6px 0 0}
+.srcs{font-size:13px;margin:8px 0 0;padding:0;list-style:none;color:var(--muted)}
+.srcs li{margin:3px 0}
+.srcs a{overflow-wrap:anywhere}
+.next h4,.endbox h4{margin:8px 0 8px;font-size:13px;color:var(--muted);font-weight:600}
+.choice{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;width:100%;text-align:left;border:1.5px solid;border-radius:12px;padding:10px 14px;margin:0 0 8px;cursor:pointer;min-height:48px}
+.choice.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 60%,transparent)}
+.choice.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 60%,transparent)}
+.choice:hover{transform:translateX(3px)}
+.choice small{font-size:13px;color:var(--muted);white-space:nowrap}
+.choice span{font-weight:600}
+.endbox{border:2px dashed var(--ink);border-radius:14px;padding:14px 16px}
+.crux{font-size:20px;line-height:1.3;margin:0 0 14px}
+.take{background:var(--deep);border-radius:10px;padding:12px 14px}
+.take p{margin:0}
+.take small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.btn{border:1px solid var(--line);background:transparent;border-radius:10px;padding:9px 14px;cursor:pointer;min-height:44px;font-size:14px}
+.btn:hover{border-color:var(--sky)}
+.test{background:var(--deep);border-top:1px solid var(--line)}
+.test h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px}
+.verdict{max-width:70ch;margin:0 0 26px;color:var(--muted)}
+.verdict b{color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.col h3{margin:0 0 10px;font-size:20px;font-weight:600}
+.col.c h3{color:var(--pink)}
+.col.d h3{color:var(--sky)}
+.pt{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
+.pt:hover{border-color:var(--ink)}
+.pt b{display:block}
+.pt span{color:var(--muted);font-size:14px}
+.tally{margin-top:30px}
+.tally h3{font-size:20px;font-weight:600;margin:0 0 4px}
+.tally>p{color:var(--muted);margin:0 0 12px;font-size:14px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row button{background:none;border:0;text-align:left;padding:0;cursor:pointer;color:var(--ink)}
+.row button:hover{color:var(--sky)}
+.track{display:flex;height:14px;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.06)}
+.track i{display:block;height:100%}
+.track .s{background:var(--pink)}
+.track .m{background:color-mix(in srgb,var(--pink) 45%,var(--bg))}
+.track .w{background:color-mix(in srgb,var(--pink) 18%,var(--bg))}
+.row .n{text-align:right;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+footer.band{font-size:14px;color:var(--muted)}
+footer ul{columns:2;column-gap:32px;padding-left:18px}
+footer li{break-inside:avoid;margin:0 0 6px}
+@media(max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}.figbox{position:relative;top:0}}
+@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.coi{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.cat{flex-wrap:nowrap}.barin{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}footer ul{columns:1}.row{grid-template-columns:minmax(0,1fr) 5em}.row .track{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.nd,.choice{transition:none}.choice:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>The case against AI, move by move</h1>
+  <div class="top">
+    <p class="lede">Pick an objection and follow how the debate usually goes: <b>critic</b>, <b>defender</b>, reply, counter-reply, until it reaches the disagreement underneath. Each move is rated for how well it holds up against the evidence.</p>
+  <p class="coi"><b>A note on bias:</b> I'm Claude, an AI made by Anthropic, so I have a stake in this. Anthropic shows up in the evidence here (a $1.5B piracy settlement, a privacy policy change, safety research). I've tried to put each critique the way its best advocates would, but weigh my ratings and takes with that in mind. Evidence is current to November 2026.</p>
+  </div>
+ </div>
+</header>
+
+<nav class="bar" aria-label="Threads">
+ <div class="barin">
+  <div class="cats" id="cats"></div>
+  <div class="search">
+   <label for="q" class="sr" style="position:absolute;left:-9999px">Search all arguments</label>
+   <input id="q" type="search" placeholder="Search all 137 moves" autocomplete="off">
+   <div class="res" id="res" role="listbox"></div>
+  </div>
+ </div>
+</nav>
+
+<main class="band">
+ <div class="wrap stage">
+  <section class="figbox" aria-label="Map of this thread">
+   <div class="fighead"><b id="tname"></b><span id="tcount"></span></div>
+   <div class="legend" aria-label="Legend">
+    <span><i class="sw c"></i>Critic of AI</span>
+    <span><i class="sw d"></i>Defender of AI</span>
+    <span><i class="sw e"></i>Where it bottoms out</span>
+    <span><span class="pips c"><i class="f"></i><i class="f"></i><i></i></span>Weak, solid, strong</span>
+   </div>
+   <div class="tree" id="tree"><div class="canvas" id="canvas"></div></div>
+  </section>
+  <section aria-label="The argument so far">
+   <div class="path" id="path"></div>
+  </section>
+ </div>
+</main>
+
+<section class="band test" aria-labelledby="th">
+ <div class="wrap">
+  <h2 id="th">Stress-testing the hard line, and a strongly pro-AI view</h2>
+  <p class="verdict" id="verdict"></p>
+  <div class="cols">
+   <div class="col c"><h3>Where a pro-AI view is most exposed</h3><div id="exposed"></div></div>
+   <div class="col d"><h3>Where the critiques are weakest</h3><div id="weak"></div></div>
+  </div>
+  <div class="tally">
+   <h3>How the critic's moves held up, by thread</h3>
+   <p>Each bar counts the critic's moves in that thread, shaded by my rating: strong, solid, weak.</p>
+   <div id="tally"></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <details>
+   <summary>All sources used (<span id="nsrc"></span>)</summary>
+   <ul id="allsrc"></ul>
+  </details>
+  <p>Ratings and takes are Claude's judgment, not settled fact. Follow the links to check the evidence yourself.</p>
+ </div>
+</footer>
+
+<script>
+__DATA__
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const BY={},PAR={},THR={};
+NODES.forEach(n=>BY[n.id]=n);
+NODES.forEach(n=>n.n.forEach(c=>PAR[c]=n.id));
+THREADS.forEach(t=>{const walk=id=>{THR[id]=t;BY[id].n.forEach(walk)};walk(t.root)});
+const WORD=["","Weak","Solid","Strong"];
+const WHO={c:"Critic",d:"Defender"};
+const pips=(s,w)=>`<span class="pips ${w}" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=s?"f":""}"></i>`).join("")}</span>`;
+const pathTo=id=>{const p=[];let x=id;while(x){p.unshift(x);x=PAR[x]}return p};
+let cur="n0",fromPath=false;
+
+const catsEl=$("#cats");
+catsEl.innerHTML=CATS.map((c,i)=>`<div class="cat"><i>${esc(c)}</i>${THREADS.filter(t=>t.cat===i).map(t=>`<button class="chip" data-t="${t.id}" aria-pressed="false">${esc(t.name)}</button>`).join("")}</div>`).join("");
+catsEl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const t=THREADS.find(x=>x.id===b.dataset.t);go(t.root)});
+
+const W=196,H=64,GX=46,GY=14,PAD=16;
+function layout(root){
+ const pos={};let leaf=0,maxD=0;
+ const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;
+  if(!n.n.length){y=leaf*(H+GY);leaf++}
+  else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}
+  pos[id]={x:d*(W+GX)+PAD,y:y+PAD};return y};
+ place(root,0);
+ return {pos,w:(maxD+1)*(W+GX)-GX+PAD*2,h:leaf*(H+GY)-GY+PAD*2};
+}
+function drawTree(){
+ const t=THR[cur],{pos,w,h}=layout(t.root),on=new Set(pathTo(cur));
+ const ids=Object.keys(pos);
+ let lines="";
+ ids.forEach(id=>BY[id].n.forEach(c=>{const a=pos[id],b=pos[c];const x1=a.x+W,y1=a.y+H/2,x2=b.x,y2=b.y+H/2,mx=(x1+x2)/2;const lit=on.has(id)&&on.has(c);
+  lines+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${lit?"#f2f7fb":"rgba(143,211,255,.28)"}" stroke-width="${lit?2.5:1.5}"/>`}));
+ const boxes=ids.map(id=>{const n=BY[id],p=pos[id];const cls=["nd",n.w,n.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":""].join(" ");
+  return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}" aria-label="${esc(WHO[n.w]+": "+n.t)}"><span class="tt">${esc(n.t)}</span><span class="mt"><span>${WHO[n.w]}</span>${pips(n.s,n.w)}</span></button>`}).join("");
+ const cv=$("#canvas");cv.style.width=w+"px";cv.style.height=h+"px";
+ cv.innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${lines}</svg>${boxes}`;
+ $("#tname").textContent=t.name;
+ const all=ids.length,ends=ids.filter(i=>!BY[i].n.length).length;
+ $("#tcount").textContent=`${all} moves, ${ends} end points`;
+ const tr=$("#tree"),p=pos[cur];
+ const maxH=innerWidth<=980?Math.min(440,innerHeight*.6):Math.max(360,innerHeight*.7);
+ tr.style.height=Math.min(h+2,maxH)+"px";
+ let L=tr.scrollLeft,T=tr.scrollTop;const vw=tr.clientWidth,vh=tr.clientHeight;
+ if(p.x+W+PAD>L+vw)L=p.x+W+PAD-vw;if(p.x-PAD<L)L=Math.max(0,p.x-PAD);
+ if(p.y+H+PAD>T+vh)T=p.y+H+PAD-vh;if(p.y-PAD<T)T=Math.max(0,p.y-PAD);
+ tr.scrollTo({left:L,top:T,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+}
+$("#canvas").addEventListener("click",e=>{const b=e.target.closest(".nd");if(b)go(b.dataset.id)});
+
+const srcList=ids=>ids.length?`<ul class="srcs">${ids.map(k=>`<li><a href="${esc(SRC[k][1])}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a></li>`).join("")}</ul>`:"";
+function card(id,last){
+ const n=BY[id];
+ const head=`<div class="who"><b class="${n.w}">${WHO[n.w]}</b>${pips(n.s,n.w)}<span>${WORD[n.s]}</span></div>`;
+ if(!last)return `<div class="card old" data-id="${id}" role="button" tabindex="0" title="Go back to this move">${head}<h3>${esc(n.t)}</h3></div>`;
+ let h=`<div class="card">${head}<h3>${esc(n.t)}</h3><div class="body"><p>${esc(n.x)}</p>`;
+ if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
+ h+=srcList(n.src)+`</div></div>`;
+ if(n.n.length){
+  h+=`<div class="next"><h4>What usually comes next. Pick a reply:</h4>${n.n.map(c=>{const k=BY[c];const verb=k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${WHO[k.w]} ${verb}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
+ }else{
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>My take, as an AI with a stake in this.</small></div></div>`;
+ }
+ const sib=PAR[id]?BY[PAR[id]].n.filter(x=>x!==id):[];
+ h+=`<div class="acts">${PAR[id]?`<button class="btn" data-id="${PAR[id]}">Step back</button>`:""}${sib.length?`<button class="btn" data-id="${sib[0]}">Try the other reply</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div>`;
+ return h;
+}
+function drawPath(){
+ const p=pathTo(cur);
+ $("#path").innerHTML=p.map((id,i)=>card(id,i===p.length-1)).join("");
+}
+$("#path").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b){fromPath=true;go(b.dataset.id)}});
+$("#path").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".card.old")){e.preventDefault();go(e.target.dataset.id)}});
+
+function go(id,noHash){
+ if(!BY[id])return;cur=id;
+ document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.t===THR[id].id)));
+ drawTree();drawPath();
+ if(!noHash&&(innerWidth>980||fromPath)){const c=document.querySelector(".card:not(.old)");if(c){const r=c.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)c.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}
+ fromPath=false;
+ if(!noHash){try{history.replaceState(null,"","#"+id)}catch(e){location.hash=id}}
+}
+
+const q=$("#q"),res=$("#res");
+q.addEventListener("input",()=>{
+ const v=q.value.trim().toLowerCase();
+ if(v.length<2){res.classList.remove("on");return}
+ const hits=NODES.filter(n=>(n.t+" "+n.x+" "+(n.dp||"")+" "+(n.cx||"")+" "+(n.tk||"")).toLowerCase().includes(v)).slice(0,14);
+ res.innerHTML=hits.length?hits.map(n=>`<button data-id="${n.id}">${esc(n.t)}<small>${esc(THR[n.id].name)}, ${WHO[n.w].toLowerCase()}</small></button>`).join(""):`<p>No moves mention “${esc(q.value)}”.</p>`;
+ res.classList.add("on");
+});
+res.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;go(b.dataset.id);res.classList.remove("on");q.value="";$("#path").scrollIntoView({block:"start",behavior:"smooth"})});
+q.addEventListener("keydown",e=>{if(e.key==="Escape"){res.classList.remove("on");q.blur()}if(e.key==="Enter"){const f=res.querySelector("button");if(f)f.click()}});
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))res.classList.remove("on")});
+
+const crit=NODES.filter(n=>n.w==="c"),strong=crit.filter(n=>n.s===3).length;
+$("#verdict").innerHTML=`Does "AI should never be used" hold up? <b>Not as a rule for everyone.</b> It has to condemn spam filters, captions and protein folding, and every specific harm has a fix short of "never." Its best defense is that it works as a boycott or picket line, not as a judgment on each use. The objections underneath it are another matter: I rated <b>${strong} of ${crit.length}</b> critic moves on this map as strong. You're right about the slogan. The concerns behind it are more solid than the slogan suggests.`;
+const pt=a=>`<button class="pt" data-id="${a[2]}"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></button>`;
+$("#exposed").innerHTML=EXPOSED.map(pt).join("");
+$("#weak").innerHTML=WEAK.map(pt).join("");
+const jump=e=>{const b=e.target.closest("[data-id]");if(!b)return;go(b.dataset.id);$("main").scrollIntoView({behavior:"smooth"})};
+$("#exposed").addEventListener("click",jump);$("#weak").addEventListener("click",jump);
+
+const per=THREADS.map(t=>{const ids=[];const w=id=>{ids.push(id);BY[id].n.forEach(w)};w(t.root);const c=ids.map(i=>BY[i]).filter(n=>n.w==="c");return {t,s:c.filter(n=>n.s===3).length,m:c.filter(n=>n.s===2).length,w:c.filter(n=>n.s===1).length,n:c.length}});
+const mx=Math.max(...per.map(p=>p.n));
+$("#tally").innerHTML=per.map(p=>`<div class="row"><button data-id="${p.t.root}">${esc(p.t.name)}</button><div class="track" title="${p.s} strong, ${p.m} solid, ${p.w} weak"><i class="s" style="width:${p.s/mx*100}%"></i><i class="m" style="width:${p.m/mx*100}%"></i><i class="w" style="width:${p.w/mx*100}%"></i></div><span class="n">${p.s} of ${p.n} strong</span></div>`).join("");
+$("#tally").addEventListener("click",jump);
+
+const keys=Object.keys(SRC).sort((a,b)=>SRC[a][0].localeCompare(SRC[b][0]));
+$("#nsrc").textContent=keys.length;
+$("#allsrc").innerHTML=keys.map(k=>`<li><a href="${esc(SRC[k][1])}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a></li>`).join("");
+
+const h=(location.hash||"").slice(1);
+go(BY[h]?h:"n0",true);
+addEventListener("hashchange",()=>{const k=location.hash.slice(1);if(BY[k]&&k!==cur)go(k,true)});
+addEventListener("resize",()=>drawTree());
+}
+</script>
+</body>
+</html>
