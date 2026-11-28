@@ -2,7 +2,7 @@
  "id": "noethics",
  "area": "ethics",
  "open": "for",
- "name": "\"There are no real ethical concerns about using AI\"",
+ "name": "\"AI is completely fine, there are no real ethical concerns\"",
  "sides": [
   "Critic",
   "Defender"
@@ -13,7 +13,7 @@
    "id": "ne0",
    "w": "d",
    "s": 1,
-   "t": "There are no real ethical concerns about using AI",
+   "t": "AI is completely fine, there are no real ethical concerns",
    "x": "The common hard-line version from the other direction: AI is a tool like any other, the worries are a moral panic, and using it raises no ethical questions at all.",
    "by": "Some AI enthusiasts and accelerationists, often in tech and online AI communities",
    "body": [

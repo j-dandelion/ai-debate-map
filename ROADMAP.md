@@ -129,7 +129,7 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 - [x] **"AI is built on the Global South, for the Global North"** (ethics). Data colonialism, where models get trained and who they serve, and language coverage. This deepens two perspectives that are only partly covered.
 - [x] **"It's fine if AI eventually replaces us"** (minds). The "successor" view held by some accelerationists, and its critics.
 - [x] **"Will AI spread wealth around, or concentrate it?"** (money). Capital vs. labor, who owns stock, AI leveling skills, cheap AI as a gain, redistribution proposals (AI taxes, a public AI fund), and the gap between countries. Linked to the jobs, abundance and Global South debates.
-- [x] **"There are no real ethical concerns about using AI"** (ethics). The mirror image of "AI should never be used", so both doors start from an equally extreme position.
+- [x] **"AI is completely fine, there are no real ethical concerns"** (ethics). The mirror image of "AI should never be used", so both doors start from an equally extreme position.
 - [ ] Keep adding debates as feedback comes in, and favor whatever readers say is missing most.
 
 ## Phase 10: Upkeep

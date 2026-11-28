@@ -2,7 +2,7 @@
  "id": "skills",
  "area": "society",
  "open": "against",
- "name": "\"AI makes people stop thinking\"",
+ "name": "\"Relying on AI weakens people's thinking\"",
  "sides": [
   "Critic",
   "Defender"
@@ -12,7 +12,7 @@
   {
    "id": "s0",
    "w": "c",
-   "t": "AI makes people stop thinking",
+   "t": "Relying on AI weakens people's thinking",
    "s": 2,
    "x": "Handing off writing and problem-solving lets those skills weaken.",
    "src": [

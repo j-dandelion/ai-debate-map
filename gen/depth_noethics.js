@@ -1,4 +1,4 @@
-// In-depth bodies for the remaining moves of "There are no real ethical concerns about using AI".
+// In-depth bodies for the remaining moves of "AI is completely fine, there are no real ethical concerns".
 const fs = require("fs");
 const p = __dirname + "/../data/threads/noethics.json";
 const t = JSON.parse(fs.readFileSync(p, "utf8"));
