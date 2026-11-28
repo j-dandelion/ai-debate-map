@@ -882,5 +882,53 @@
  "halluhard": {
   "title": "The Decoder: New benchmark shows AI models still hallucinate far too often (2026)",
   "url": "https://the-decoder.com/new-benchmark-shows-ai-models-still-hallucinate-far-too-often/"
+ },
+ "ecmwf_aifs": {
+  "title": "ECMWF: AI forecasts become operational (Feb 2025)",
+  "url": "https://www.ecmwf.int/node/29308"
+ },
+ "aifs_update": {
+  "title": "ECMWF researchers: An update to the AIFS machine-learned forecast model (2025)",
+  "url": "https://arxiv.org/html/2509.18994v1"
+ },
+ "gnome_critique": {
+  "title": "Cheetham and Seshadri: Artificial intelligence driving materials discovery? (Chemistry of Materials, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11044265"
+ },
+ "gnome_404": {
+  "title": "404 Media: Is Google's AI actually discovering millions of new materials?",
+  "url": "https://www.404media.co/google-says-it-discovered-millions-of-new-materials-with-ai-human-researchers/"
+ },
+ "alab_dispute": {
+  "title": "The Register: Chemists dispute an AI robot lab's novel-materials claim (Jan 2024)",
+  "url": "https://www.theregister.com/2024/01/31/ai_chemistry_research_disputed/"
+ },
+ "bcg_drugs": {
+  "title": "BCG: How successful are AI-discovered drugs in clinical trials? (Drug Discovery Today, 2024)",
+  "url": "https://www.bcg.com/publications/2024/how-successful-are-ai-discovered-drugs-in-clinical-trials"
+ },
+ "intuition_fda": {
+  "title": "IntuitionLabs: AI drug discovery and FDA approvals, the 2026 reality check (Oct 2026)",
+  "url": "https://intuitionlabs.ai/articles/ai-drug-discovery-fda-approvals"
+ },
+ "wb_nigeria": {
+  "title": "World Bank: From chalkboards to chatbots, AI tutoring in Nigeria (working paper)",
+  "url": "https://openknowledge.worldbank.org/entities/publication/15e1ff08-15ae-4f7a-b2a8-d146e6c113ee/full"
+ },
+ "voxdev_nigeria": {
+  "title": "VoxDev: How AI tutors improved learning in Nigeria",
+  "url": "https://www.voxdev.org/topic/education/how-ai-tutors-improved-learning-nigeria"
+ },
+ "david_dynamo": {
+  "title": "History News Network: Paul David on why electricity took decades to raise productivity",
+  "url": "https://www.historynewsnetwork.org/article/39689"
+ },
+ "who_roads": {
+  "title": "World Health Organization: Road traffic injuries fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries"
+ },
+ "drug_timeline": {
+  "title": "Impakter: Is AI hype in drug development about to turn into reality? (10 to 15 years, over $2 billion per drug)",
+  "url": "https://impakter.com/is-ai-hype-in-drug-development-about-to-turn-into-reality/"
  }
 }

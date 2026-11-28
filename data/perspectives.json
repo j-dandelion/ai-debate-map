@@ -177,7 +177,8 @@
    "wall",
    "bubble",
    "trust",
-   "slop"
+   "slop",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
@@ -192,7 +193,8 @@
    "abundance",
    "hype",
    "successor",
-   "noethics"
+   "noethics",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
@@ -230,7 +232,8 @@
   "side": "favorable",
   "threads": [
    "accessibility",
-   "never"
+   "never",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
@@ -241,7 +244,8 @@
   "side": "favorable",
   "threads": [
    "privilege",
-   "meta"
+   "meta",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
@@ -254,7 +258,8 @@
    "slowing",
    "safer",
    "health",
-   "use"
+   "use",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
@@ -281,7 +286,8 @@
    "trust",
    "slop",
    "bubble",
-   "noethics"
+   "noethics",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
@@ -328,7 +334,8 @@
    "okay",
    "ethical",
    "disclose",
-   "bubble"
+   "bubble",
+   "benefits"
   ],
   "status": "drafted",
   "signoff": false
