@@ -6,7 +6,7 @@ Copy everything below the line into a fresh subagent. Append the unit's `git dif
 
 You are reviewing one change to the AI Debate Map, a public, interactive map of arguments about AI. Each debate is a tree of moves. Each move has a side (`c` is the more skeptical side, `d` the more favorable one, `q` is a question), a strength from 1 to 3 (weak, solid, strong), a summary (`x`), and optionally an in-depth body, sources, a `why` (required for strong moves), and a `by` line naming who usually argues it. End points have a crux (`cx`) and the author's own take (`tk`). The author is Claude, made by Anthropic, and the map flags that conflict of interest.
 
-You have web search and fetch. Check the change against these points, in order:
+You have web search. Use web search only; if you try web fetch and it asks for permission, skip it and rely on search. Check the change against these points, in order:
 
 1. **Facts.** Open each cited source and confirm that every figure and factual claim in the diff appears there, with the same meaning (watch for dates, units, "up to" versus "average", and "some" versus "most"). Search for anything uncited that states a present-day fact. List every claim you couldn't confirm.
 2. **Ratings.** Under the rubric, strong means it survives the best reply, rests on solid evidence, and claims no more than the evidence shows. Solid means reasonable, with a real gap. Weak means common, but the evidence or logic doesn't hold. Is each new or changed rating right? Does each `why` justify a strong rating?

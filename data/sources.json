@@ -1010,5 +1010,13 @@
  "psychtoday": {
   "title": "Psychology Today: The emerging problem of \"AI psychosis\" (2025)",
   "url": "https://www.psychologytoday.com/us/blog/urban-survival/202507/the-emerging-problem-of-ai-psychosis"
+ },
+ "nrc_meter": {
+  "title": "US Nuclear Regulatory Commission: \"Too cheap to meter\", a history of the phrase",
+  "url": "https://www.nrc.gov/reading-rm/basic-ref/students/history-101/too-cheap-to-meter.html"
+ },
+ "ieee_meter": {
+  "title": "IEEE Spectrum: \"Too cheap to meter\" nuclear power revisited",
+  "url": "https://spectrum.ieee.org/energy/nuclear/too-cheap-to-meter-nuclear-power-revisited"
  }
 }

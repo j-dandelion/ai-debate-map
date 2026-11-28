@@ -320,6 +320,12 @@ footer li{break-inside:avoid;margin:0 0 6px}
  footer ul{columns:1}
  .row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1/-1;grid-row:2}
  .atlas svg{display:none}
+ .stage{scroll-margin-top:calc(var(--tb) + 2px)}
+ h1{font-size:30px;margin-bottom:6px}.lede{font-size:15px;margin-bottom:12px;line-height:1.4}.hero{padding-bottom:8px}
+ .doors{gap:8px}.door{padding:10px 12px 10px;gap:5px;border-radius:14px}.door h2{font-size:18px}.door .dsub{display:none}.door .dn{font-size:12px}
+ .door .ex button{min-height:36px;padding:6px 10px;font-size:13.5px}.door .dacts{padding-top:0}
+ .heromore{margin-top:6px;gap:2px 18px}
+ section{scroll-margin-top:calc(var(--tb) + 4px)}
 }
 @media(min-width:761px){.sheet.peek,.sheet.full{bottom:12px}}
 @media(min-width:761px){.stage::after{content:"";position:absolute;top:0;right:0;bottom:0;width:14px;background:var(--base);z-index:7;pointer-events:none}}
@@ -474,7 +480,8 @@ const readOf=t=>TNODES[t.id].filter(i=>visited.has(i)).length;
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)}
 function months(ch){const [y,m]=(ch||"0-0").split("-").map(Number);const d=new Date();return (d.getFullYear()-y)*12+d.getMonth()+1-m}
 function monthName(ch){const [y,m]=ch.split("-").map(Number);return new Date(y,m-1,1).toLocaleString("en",{month:"long",year:"numeric"})}
-const toStage=()=>$("#stage").scrollIntoView({behavior:reduce?"auto":"smooth",block:isPhone()?"start":"center"});
+let booted=false;const stageOff=()=>{const r=$("#stage").getBoundingClientRect();return r.top<0||r.top>innerHeight*.4};
+const toStage=()=>{const st=$("#stage"),ph=isPhone();st.scrollIntoView({behavior:reduce||ph?"auto":"smooth",block:ph?"start":"center"});if(ph)setTimeout(()=>{const t=st.getBoundingClientRect().top;if(Math.abs(t-(parseInt(getComputedStyle(document.documentElement).getPropertyValue("--tb"))||52))>24)window.scrollBy({top:t-52,behavior:"auto"})},700)};
 
 /* ---------- drawer ---------- */
 $("#lens").innerHTML=`<option value="">Show all perspectives</option>`+["skeptical","favorable","neither"].map(s=>`<optgroup label="${{skeptical:"More skeptical of AI",favorable:"More favorable to AI",neither:"Neither, or it depends"}[s]}">${PERSPECTIVES.filter(p=>p.side===s).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join("")}</optgroup>`).join("");
@@ -631,7 +638,7 @@ function go(id,o={}){
  cur=id;visited.add(id);store.set("visited",[...visited].slice(-1500));
  renderNav();drawTree();renderSheet();markAtlas();
  if(o.focusTree){const b=document.querySelector(".nd.cur");if(b)b.focus({preventScroll:true})}
- if(o.outside)toStage();
+ if(o.outside||(booted&&isPhone()&&!o.keepHist&&stageOff()))toStage();
  if(isPhone()&&$("#sheet").dataset.state==="peek"&&!o.focusTree)setSheet("half");
  if(!o.noHash){try{history.replaceState(null,"","#"+id)}catch(e){}}
 }
@@ -786,7 +793,7 @@ function markAtlas(){const id=THR[cur].id;document.querySelectorAll(".apill").fo
 /* ---------- start ---------- */
 setSheet(isPhone()?"half":"open");
 const h0=(location.hash||"").slice(1);
-go(BY[h0]?h0:"n0",{noHash:true});
+go(BY[h0]?h0:"n0",{noHash:true});booted=true;
 addEventListener("hashchange",()=>{const k=location.hash.slice(1);if(BY[k]&&k!==cur)go(k,{noHash:true})});
 let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{drawTree();drawAtlasLines()},120)});
 drawAtlasLines();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{drawTree();drawAtlasLines()});
