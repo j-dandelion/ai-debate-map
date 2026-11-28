@@ -738,7 +738,7 @@ $("#allsrc").innerHTML=keys.map(k=>`<li><a href="${esc(SRC[k].url)}" target="_bl
 
 /* ---------- start screen ---------- */
 const openThread=id=>{hist=[];go(TBYID[id].root,{outside:true})};
-const DOORS=[["against","c","Starts against AI","Begin with a common objection to AI and see what holds up.",["never","jobs","xrisk"]],["for","d","Starts for AI","Begin with a common case for AI and see what holds up.",["meta","privilege","slowing"]],["question","q","Starts with a question","Begin with an open question and see how people answer it.",["okay","bubble","conscious"]]];
+const DOORS=[["against","c","Starts against AI","Begin with a common objection to AI and see what holds up.",["never","jobs","xrisk"]],["for","d","Starts for AI","Begin with a common case for AI and see what holds up.",["noethics","meta","privilege"]],["question","q","Starts with a question","Begin with an open question and see how people answer it.",["okay","bubble","conscious"]]];
 $("#doors").innerHTML=DOORS.map(([o,w,title,sub,ex])=>`<div class="door ${w}"><span class="dn">${cnt(o)} debates</span><h2>${title}</h2><p class="dsub">${sub}</p><div class="ex">${ex.filter(i=>TBYID[i]).map(i=>`<button data-thread="${i}">${esc(nm(TBYID[i]))}</button>`).join("")}</div><div class="dacts"><button class="mini" data-door="${o}">Surprise me</button><button class="mini" data-browse="${o}">See all ${cnt(o)}</button></div></div>`).join("");
 $("#doors").addEventListener("click",e=>{
  const t=e.target.closest("[data-thread]");if(t){openThread(t.dataset.thread);return}

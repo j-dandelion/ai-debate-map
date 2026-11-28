@@ -9,7 +9,8 @@
    "copy",
    "aiart",
    "sameness",
-   "slop"
+   "slop",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -49,7 +50,8 @@
   "side": "skeptical",
   "threads": [
    "energy",
-   "water"
+   "water",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -145,7 +147,8 @@
   "threads": [
    "fakes",
    "surveil",
-   "health"
+   "health",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -186,7 +189,8 @@
    "agi",
    "abundance",
    "hype",
-   "successor"
+   "successor",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -198,7 +202,8 @@
   "threads": [
    "capture",
    "tool",
-   "race"
+   "race",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -272,7 +277,8 @@
    "okay",
    "trust",
    "slop",
-   "bubble"
+   "bubble",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -294,7 +300,8 @@
   "side": "favorable",
   "threads": [
    "smallbiz",
-   "productivity"
+   "productivity",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false
@@ -330,7 +337,8 @@
   "threads": [
    "hypocrisy",
    "power",
-   "capture"
+   "capture",
+   "noethics"
   ],
   "status": "drafted",
   "signoff": false

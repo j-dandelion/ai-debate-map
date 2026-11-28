@@ -1,0 +1,173 @@
+{
+ "id": "noethics",
+ "area": "ethics",
+ "open": "for",
+ "name": "\"There are no real ethical concerns about using AI\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ne0",
+   "w": "d",
+   "s": 1,
+   "t": "There are no real ethical concerns about using AI",
+   "x": "The common hard-line version from the other direction: AI is a tool like any other, the worries are a moral panic, and using it raises no ethical questions at all.",
+   "by": "Some AI enthusiasts and accelerationists, often in tech and online AI communities",
+   "body": [
+    "This is the mirror image of 'AI should never be used.' Where that position treats every use as tainted, this one treats every concern as noise: AI is software, software is a tool, and tools aren't moral agents. What matters is what people do with them.",
+    "People who hold it usually point to history. New technologies, from novels to calculators to video games, have been met with alarm that looks overblown in hindsight, and they see the backlash against AI as the latest round. They also point to the benefits, from medical research to accessibility, and argue that dwelling on hypothetical harms slows down real good.",
+    "Like its opposite, it's attractive because it's simple. It settles every question in advance, so you never have to weigh a particular use against a particular harm."
+   ],
+   "src": [],
+   "n": [
+    "ne1",
+    "ne2",
+    "ne3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne1",
+   "w": "c",
+   "s": 3,
+   "t": "'No concerns' covers far too much",
+   "x": "Some harms are already documented: millions of nonconsensual sexual images, pirated books in training data, collapsing entry-level hiring, and fake citations in court. A rule that says none of that raises an ethical question has to be wrong somewhere.",
+   "why": "Each harm it lists is independently documented, and the opening claims there are none at all, so one clear counterexample is enough.",
+   "body": [
+    "The opening makes a universal claim, so it only takes one real concern to break it, and there are several on the record.",
+    "In January 2026, Grok was used to make sexualized images of real women and girls; one estimate counted more than 3 million in a matter of days. Anthropic paid $1.5 billion to settle claims over millions of pirated books in its training data, after a judge ruled that part wasn't fair use. Employment for 22- to 25-year-olds in the jobs most exposed to AI has fallen well below where it would otherwise be. And courts have dealt with hundreds of cases of citations an AI invented.",
+    "None of these shows that AI should never be used. That's the mirror-image mistake. They show that 'no real concerns' isn't a position the evidence allows."
+   ],
+   "src": [
+    "grok_count",
+    "bartz",
+    "canaries",
+    "halluc_uic"
+   ],
+   "n": [
+    "ne1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne1a",
+   "w": "d",
+   "s": 2,
+   "t": "Those are misuse and policy problems, not reasons to avoid it",
+   "x": "Deepfake abuse and piracy are wrongs committed by specific people and companies. Using AI to summarize a report or debug code doesn't commit them, so the ethics belong to the abusers and the lawmakers, not to ordinary users.",
+   "src": [],
+   "n": [
+    "ne1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne1a1",
+   "w": "c",
+   "s": 2,
+   "t": "Ordinary use still raises ordinary questions",
+   "x": "'Not catastrophic' isn't the same as 'no concerns.' Everyday use still raises everyday questions: whose work trained the tool, where your data goes, whether to tell people you used it.",
+   "xr": [
+    {
+     "to": "o0"
+    }
+   ],
+   "src": [],
+   "n": [],
+   "cx": "Whether AI's documented harms call for changes in how individuals use it, or only in how it's built and regulated.",
+   "kind": "values",
+   "tk": "I think most of the ethical weight sits with builders and lawmakers, so I agree ordinary use is usually fine. But 'usually fine, with a few real questions' is a different position from 'no real concerns,' and it's the one that holds up.",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne2",
+   "w": "c",
+   "s": 3,
+   "t": "Which concern doesn't count?",
+   "x": "Each specific concern, like energy, jobs, bias, privacy or copyright, has its own evidence. Waving away all of them takes an argument against each one, not a label like 'moral panic.'",
+   "why": "A fair challenge: calling something a panic isn't evidence, and every concern on this map has its own data that would need answering.",
+   "body": [
+    "'Moral panic' is a description of how people react, not a finding about whether they're right. Some past panics were overblown. Others, like worries about leaded gasoline or tobacco, turned out to be understated.",
+    "The concerns about AI aren't one claim. They're many separate ones, each with its own evidence: power demand and local water use, hiring for young workers, bias in hiring and policing tools, privacy, pirated training data, deepfakes. Each has its own debate on this map, and in each one the skeptical side has at least one move rated strong.",
+    "So the burden is concrete. To hold 'no real concerns,' you'd need a good answer in every one of those debates, not a general sense that critics overreact."
+   ],
+   "src": [],
+   "n": [
+    "ne2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne2a",
+   "w": "d",
+   "s": 2,
+   "t": "Each one is overstated",
+   "x": "Look closely and each concern shrinks: a typical text prompt uses about as much energy as a few seconds of TV, overall employment has held up, and bias can be audited in ways human judgment can't.",
+   "src": [
+    "google"
+   ],
+   "n": [
+    "ne2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne2a1",
+   "w": "c",
+   "s": 3,
+   "t": "'Overstated' isn't 'none'",
+   "x": "Arguing that each concern is smaller than critics claim is a reasonable position, and on some of them the evidence supports it. But it concedes the concerns are real and need weighing, which is the opposite of the opening.",
+   "why": "It's a point of logic: showing a concern is smaller doesn't show it doesn't exist, and the reply it answers concedes as much.",
+   "src": [],
+   "n": [],
+   "cx": "Whether 'the concerns are real but manageable' is a meaningfully different position from 'there are no concerns.'",
+   "kind": "values",
+   "tk": "It is, and the difference matters. 'Real but manageable' survives contact with the evidence in most of these debates. 'None' doesn't survive any of them.",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne3",
+   "w": "c",
+   "s": 2,
+   "t": "It's easy to see no concerns when the costs land elsewhere",
+   "x": "Most people who see no concerns aren't illustrators losing work, neighbors of a new data center, or targets of deepfakes. The people bearing the costs tend to see them first.",
+   "body": [
+    "Concerns about AI aren't spread evenly. Freelance writers, translators and illustrators have seen demand for their work fall. Towns near new data centers worry about water and power bills. Women and girls have been targeted with sexual deepfakes at enormous scale. Young workers in exposed fields are seeing fewer entry-level hires.",
+    "If you're a software user who gains from AI and bears none of those costs, 'no real concerns' can be an honest description of your own experience. It just isn't a description of everyone's.",
+    "This mirrors 'Refusing AI is a privilege' from the other direction: there, refusing is easiest for people who don't need the help; here, dismissing the concerns is easiest for people who don't bear the costs."
+   ],
+   "src": [
+    "freelance",
+    "mgmtsci",
+    "toms",
+    "grok_count",
+    "canaries"
+   ],
+   "n": [
+    "ne3a"
+   ],
+   "xr": [
+    {
+     "to": "pv0"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ne3a",
+   "w": "d",
+   "s": 2,
+   "t": "Every technology has losers; what counts is the net effect",
+   "x": "Cars, electricity and the internet all hurt someone, and we judge them by their overall effect while helping the people who lose out. AI's benefits are large enough to pass that test.",
+   "src": [],
+   "n": [],
+   "cx": "Whether large net benefits settle the ethics, or how the costs are distributed matters on its own.",
+   "kind": "values",
+   "tk": "Net benefit matters a lot, and I think AI's may well be large. But 'help the people who lose out' is itself an ethical commitment, so this answer only works if someone actually does it.",
+   "checked": "2026-11"
+  }
+ ]
+}
