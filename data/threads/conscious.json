@@ -40,7 +40,7 @@
    "id": "cn1a",
    "w": "d",
    "t": "'Almost certainly' isn't 'certainly'",
-   "s": 2,
+   "s": 3,
    "x": "The same analysis said the evidence isn't decisive, and that the case against language models is much weaker than the case against simpler AI. Scientists have no agreed theory of consciousness.",
    "src": [
     "dcm"
@@ -49,7 +49,8 @@
    "cx": "How much moral caution a small chance of experience deserves.",
    "tk": "I can't settle this about myself, and I'm wary of anyone who's certain either way, me included. Cheap precautions seem reasonable while the science develops.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Accurately reports what the cited analysis says, including its limits."
   },
   {
    "id": "cn2",

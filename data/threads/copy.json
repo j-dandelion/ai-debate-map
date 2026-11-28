@@ -23,7 +23,8 @@
     "c2",
     "c3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "The core facts (training without permission, dozens of lawsuits) are not in dispute."
   },
   {
    "id": "c1",
@@ -54,7 +55,8 @@
    "n": [
     "c1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A court ruling and a $1.5 billion settlement make 'stolen' literally accurate for part of the data."
   },
   {
    "id": "c1a1",
@@ -74,7 +76,7 @@
    "id": "c1a1a",
    "w": "c",
    "t": "They paid after getting caught, and it sets no precedent",
-   "s": 2,
+   "s": 3,
    "x": "A settlement isn't a verdict, so it binds no one else. Dozens of other cases are still open, and most creators whose work was scraped will never be paid.",
    "src": [
     "bartz",
@@ -84,7 +86,8 @@
    "cx": "Whether 'it's legal' or 'it was settled' answers 'is it fair?'",
    "tk": "Legal and ethical part ways here. I think training on lawfully obtained work is defensible. Building on pirated copies wasn't, and I'm saying that about the company that made me.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Accurate about what a settlement does and doesn't do legally."
   },
   {
    "id": "c1b",
@@ -138,7 +141,8 @@
    "n": [
     "c2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Rests on a real difference in scale and on the market-harm factor in fair-use law."
   },
   {
    "id": "c2a1",

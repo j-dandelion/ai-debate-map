@@ -67,7 +67,8 @@
    "cx": "Whether you judge the critics by their average argument or by their best one.",
    "tk": "Your instinct is right about the weak arguments. 'No real meat' doesn't survive the strong ones, though. To test your view properly, look at the moves rated Strong on the critic side.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Each named argument is backed by strong evidence elsewhere on the map, and it concedes what it should."
   },
   {
    "id": "m1b",
@@ -98,7 +99,7 @@
    "id": "m2",
    "w": "c",
    "t": "AI really is unlike most nuanced issues",
-   "s": 3,
+   "s": 2,
    "x": "Four things come together here: harm imposed on people who didn't agree to it (artists, neighbors of data centers), a very fast rollout, a focus on work people tie to who they are, and control held by a few companies. People tend to draw hard lines when all four show up together.",
    "dp": "Compare the issues where people do draw bright lines, like fur or goods made in sweatshops. They share imposed harm and an easy way to opt out. AI also appears to face more consumer backlash than the iPhone, the PC or the internet did at the same stage.",
    "src": [
@@ -121,7 +122,8 @@
    "n": [
     "m2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "The historical parallel is well known and fits all four features; the reply agrees rather than rebutting it."
   },
   {
    "id": "m2a1",
@@ -179,7 +181,8 @@
    "tk": "This is a real cost of the hard line that critics rarely mention. A norm aimed at companies can end up policing individuals, often the wrong ones.",
    "n": [],
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A peer-reviewed finding about AI detectors shows how enforcing anti-AI norms lands on people who were already disadvantaged."
   },
   {
    "id": "m3",
@@ -192,7 +195,8 @@
    "n": [
     "m3a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Sound logic: inconsistency is a point about the person, not about the claim."
   },
   {
    "id": "m3a",
@@ -272,7 +276,8 @@
    "n": [
     "m4a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A controlled trial directly measured the gap between perceived and actual speed. It claims only that self-reports are biased."
   },
   {
    "id": "m4a1a",
@@ -287,7 +292,8 @@
    "tk": "Both findings hold up. AI seems to help beginners and routine work most, and experts least. Enthusiasts should know which group they're in before trusting their own feeling of speed.",
    "n": [],
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A large field study with a clear measured effect; it correctly limits what the small trial can show."
   }
  ]
 }

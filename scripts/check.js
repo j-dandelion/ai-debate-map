@@ -27,6 +27,8 @@ for (const n of NODES) {
   if (end && !(n.cx && n.tk)) err.push("end point missing cx/tk: " + n.id);
   if (end && !KINDS.includes(n.kind)) err.push("end point missing kind: " + n.id);
   if (!end && (n.cx || n.tk || n.kind)) err.push("non-end has cx/tk/kind: " + n.id);
+  if (n.s === 3 && !n.why) err.push("strong move needs a 'why' note: " + n.id);
+  if (n.s !== 3 && n.why) err.push("'why' is only for strong moves: " + n.id);
   if (!home[n.id]) err.push("not in any thread: " + n.id);
 }
 for (const p of PERSPECTIVES) for (const t of p.threads || []) if (!THREADS.find(x => x.id === t)) err.push(`perspective ${p.id}: unknown thread ${t}`);

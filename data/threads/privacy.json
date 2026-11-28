@@ -44,7 +44,7 @@
    "id": "p1a",
    "w": "c",
    "t": "Defaults decide what most people do",
-   "s": 2,
+   "s": 3,
    "x": "When sharing is on by default, most people end up sharing. And court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI.",
    "src": [
     "tc_terms",
@@ -54,7 +54,8 @@
    "cx": "Whether an opt-out counts as consent.",
    "tk": "I think opt-in is the more respectful default, and I'll say so even though it cuts against my maker's choice.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Defaults are well studied, and the court order is a documented fact."
   },
   {
    "id": "p2",

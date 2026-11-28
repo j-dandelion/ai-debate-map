@@ -52,7 +52,8 @@
     "j1a1",
     "j1a2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Rests on peer-reviewed economics research covering decades."
   },
   {
    "id": "j1a1",
@@ -81,13 +82,14 @@
    "n": [
     "j1a1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A large payroll dataset showing a specific, growing effect in the group most exposed to AI."
   },
   {
    "id": "j1a1a1",
    "w": "d",
    "t": "The cause isn't settled",
-   "s": 2,
+   "s": 3,
    "x": "Danish data shows early-career jobs falling in AI-exposed occupations, but not at the firms actually adopting AI. The Stanford authors also say their data can't prove how much of the decline is caused by AI.",
    "src": [
     "humlum",
@@ -97,7 +99,8 @@
    "cx": "How far to act on early, disputed evidence when the people affected are just starting their careers.",
    "tk": "The evidence on cause really is mixed. But entry-level hiring in AI-exposed jobs is down sharply, and a pro-AI position is at its weakest when it shrugs that off.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Two strong pieces of evidence that limit the causal claim, including the original authors' own caveat."
   },
   {
    "id": "j1a2",
@@ -172,7 +175,8 @@
    "tk": "I think both happen at once: capital captures most of the money, and ordinary people still get real help. A full accounting has to count both.",
    "n": [],
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "The measured gains for less experienced workers are well documented, and the access point follows directly."
   },
   {
    "id": "j3",

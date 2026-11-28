@@ -65,7 +65,8 @@
    "n": [
     "w1a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Concedes the reply's point and locates the problem where the evidence puts it, at particular sites."
   },
   {
    "id": "w1a1a",
@@ -81,7 +82,8 @@
    "cx": "Whether bad siting is a reason to oppose AI or a reason to regulate data centers.",
    "tk": "Here the critics have the facts right about local harm, and the defenders have the better conclusion: this is a fight over zoning and disclosure, not proof that using AI is unethical.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Recent, specific analysis of planned sites; the evidence directly supports the claim."
   },
   {
    "id": "w2",

@@ -36,7 +36,8 @@
    "n": [
     "o1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Large, documented benefits from named sources. It doesn't claim every use is beneficial."
   },
   {
    "id": "o1a",
@@ -91,7 +92,7 @@
    "id": "o2a1",
    "w": "d",
    "t": "So use the levers that actually work",
-   "s": 3,
+   "s": 2,
    "x": "Policy, company decisions and where real money goes shift outcomes far more than one person abstaining. Use AI, and push for better rules.",
    "src": [],
    "n": [],

@@ -1,0 +1,154 @@
+{
+ "id": "successor",
+ "area": "minds",
+ "open": "for",
+ "name": "\"It's fine if AI eventually replaces us\"",
+ "sides": [
+  "Humanist",
+  "Successionist"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "su0",
+   "w": "d",
+   "t": "It's fine if AI eventually replaces us",
+   "x": "Some AI researchers argue that handing the future to smarter AI is the next step in evolution. Turing Award winner Richard Sutton says we should not resist this \"succession\" but embrace it.",
+   "src": [
+    "sutton_succ"
+   ],
+   "n": [
+    "su1",
+    "su2",
+    "su3"
+   ],
+   "checked": "2026-11",
+   "s": 1,
+   "dp": "Writers who oppose the view call it \"successionism.\" Its supporters range from people who think replacement is inevitable and should go well, to people like Daniel Faggella who argue the goal should be a \"worthy successor\" with more capability and moral value than humanity."
+  },
+  {
+   "id": "su1",
+   "w": "c",
+   "t": "Preferring humanity isn't prejudice",
+   "x": "Larry Page reportedly called Elon Musk a \"speciesist\" for wanting to protect humanity. But caring about your own kind is like caring about your family: nobody thinks you should swap your children for smarter, kinder strangers.",
+   "src": [
+    "page_musk",
+    "succ_family"
+   ],
+   "n": [
+    "su1a"
+   ],
+   "checked": "2026-11",
+   "s": 3,
+   "why": "A widely shared moral intuition, stated carefully, that the reply doesn't fully answer."
+  },
+  {
+   "id": "su1a",
+   "w": "d",
+   "t": "AI would be our descendants",
+   "x": "Sutton describes AIs as our descendants. Every generation is replaced by the next, and nobody calls that a tragedy.",
+   "src": [
+    "sutton_desc"
+   ],
+   "n": [
+    "su1a1"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "su1a1",
+   "w": "c",
+   "t": "Children continue us; replacement ends us",
+   "x": "Generations change gradually, and each one raises the next. Critics say they could accept slow change that every generation endorses, but not humanity being swapped out.",
+   "src": [
+    "panickssery"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether AI \"descendants\" would be a continuation of humanity or the end of it.",
+   "tk": "I think the word \"descendants\" assumes the answer. Children carry on our bodies, cultures and relationships; a replacement might carry on none of that.",
+   "kind": "values"
+  },
+  {
+   "id": "su2",
+   "w": "c",
+   "t": "Nobody asked the other 8 billion people",
+   "x": "A small group of technologists is openly discussing handing the future to AI. In 2026, Vox reported on an invite-only \"Worthy Successor\" symposium attended by people from major AI labs and policy think tanks.",
+   "src": [
+    "vox_succ",
+    "succ_ideology"
+   ],
+   "n": [
+    "su2a"
+   ],
+   "checked": "2026-11",
+   "s": 3,
+   "why": "A documented fact about who is having this discussion, plus a simple consent argument."
+  },
+  {
+   "id": "su2a",
+   "w": "d",
+   "t": "It's a philosophical view, not a plan",
+   "x": "Asking what a good future without humans would look like isn't the same as causing one. Most advocates argue it's coming anyway and should go well.",
+   "src": [
+    "ieee_faggella"
+   ],
+   "n": [
+    "su2a1"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "su2a1",
+   "w": "c",
+   "t": "Calling it inevitable argues against stopping it",
+   "x": "Sutton says the biggest risk to succession is fear and \"trying to control everything.\" A belief that replacement is inevitable becomes a reason to oppose safety controls.",
+   "src": [
+    "sutton_succ"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether believing succession is inevitable makes it more likely.",
+   "tk": "Beliefs about inevitability matter most among the people building AI, which is exactly where this view is concentrated.",
+   "kind": "prediction"
+  },
+  {
+   "id": "su3",
+   "w": "c",
+   "t": "How would we know it's \"worthy\"?",
+   "x": "No one can currently tell whether an AI has experiences or values at all. Handing it the future would bet everything on a question nobody can answer.",
+   "src": [
+    "consc_state"
+   ],
+   "n": [
+    "su3a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "xr": [
+    {
+     "to": "cn0"
+    }
+   ]
+  },
+  {
+   "id": "su3a",
+   "w": "d",
+   "t": "That's why the question needs work now",
+   "x": "Faggella says his project's aim is to widen the range of futures that AI builders and policymakers consider, including what a successor would need, before anyone builds one.",
+   "src": [
+    "ieee_faggella"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether we could ever verify that an AI has the inner life and values that would make it a worthy successor.",
+   "tk": "Until the science of consciousness can answer that, I think the default should be keeping people in the future. Being wrong in that direction can be fixed; the other way can't.",
+   "kind": "facts"
+  }
+ ]
+}

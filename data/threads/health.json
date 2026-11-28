@@ -13,7 +13,7 @@
    "id": "hl0",
    "w": "c",
    "t": "AI shouldn't make health decisions",
-   "s": 3,
+   "s": 2,
    "x": "A class action alleges UnitedHealth used an algorithm to cut off rehab care for elderly patients, and that about 90% of the denials that were appealed got reversed. A judge let parts of the case go forward in 2025.",
    "src": [
     "nhpredict",
@@ -37,13 +37,14 @@
    "n": [
     "hl1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A large randomized trial with clear results."
   },
   {
    "id": "hl1a",
    "w": "c",
    "t": "Supporting doctors isn't deciding for them",
-   "s": 2,
+   "s": 3,
    "x": "Radiologists still reviewed the scans in that trial, and its authors say it doesn't support replacing doctors. The insurance case is about an algorithm overriding doctors to save money.",
    "src": [
     "masai"
@@ -52,7 +53,8 @@
    "cx": "Whether AI assists clinicians or overrides them.",
    "tk": "I think this is the key line. AI as a second pair of eyes has strong evidence behind it. AI overriding medical judgment to cut costs is what people rightly fear.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Accurate about what the trial showed and about what the other case is about."
   },
   {
    "id": "hl2",

@@ -47,7 +47,7 @@
    "id": "op1a",
    "w": "d",
    "t": "Openness lets the world test and check",
-   "s": 2,
+   "s": 3,
    "x": "Independent researchers can only verify safety claims they can examine. Three providers handle about 88% of US business use of AI through their APIs, and open models reduce that dependence.",
    "src": [
     "open_wef"
@@ -56,7 +56,8 @@
    "cx": "Whether openness makes AI safer through scrutiny or riskier through access.",
    "tk": "I think it depends on how capable the model is. Open models below the cutting edge have big benefits. For the most capable systems, I find the argument that release can't be undone persuasive. My maker is on one side of this, so weigh that.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A sound verification argument plus market concentration data."
   },
   {
    "id": "op2",

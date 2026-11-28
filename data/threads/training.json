@@ -38,7 +38,8 @@
      "to": "c2a"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Rests on a real difference in scale and on the market-harm factor fair-use law actually weighs."
   },
   {
    "id": "tn1a",
@@ -58,7 +59,7 @@
    "id": "tn1a1",
    "w": "c",
    "t": "Only for copies obtained legally",
-   "s": 2,
+   "s": 3,
    "x": "The same ruling said building a library from pirated books wasn't fair use, which led to a $1.5 billion settlement. And other courts haven't ruled yet.",
    "src": [
     "bartz",
@@ -68,7 +69,8 @@
    "cx": "Whether the learning comparison holds at industrial scale.",
    "tk": "I think the comparison is partly right about how training works and weak on the economics. I'm built this way, so weigh my read with that in mind.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Accurately states the limit of the ruling it answers, backed by the settlement that followed."
   }
  ]
 }

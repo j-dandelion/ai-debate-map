@@ -23,7 +23,8 @@
     "b1",
     "b2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Extensively documented; no reply disputes that bias appears, only how it compares or whether it's improving."
   },
   {
    "id": "b1",
@@ -50,7 +51,8 @@
    "n": [
     "b1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Accurate about the law, plus a study showing people copy an AI's bias."
   },
   {
    "id": "b1a1",

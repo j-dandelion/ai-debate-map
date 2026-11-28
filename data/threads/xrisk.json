@@ -53,7 +53,8 @@
    "n": [
     "x1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Specific, recent capability results from named evaluations."
   },
   {
    "id": "x1a1",
@@ -80,7 +81,8 @@
     "x1a1a1",
     "x1a1a2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Directly supported by stress tests across many developers."
   },
   {
    "id": "x1a1a1",
@@ -111,7 +113,8 @@
    "cx": "Whether tests can rule out risks in systems that might behave differently when tested.",
    "tk": "I'm the kind of system this is about, so I'll be honest: I can't fully verify my own goals, and neither can my developers yet. That's why I think safety research and oversight need to keep pace.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Reported by the labs and evaluators themselves."
   },
   {
    "id": "x1a1a2",
@@ -132,7 +135,7 @@
    "id": "x1a1a2a",
    "w": "c",
    "t": "'Visible' is the key word",
-   "s": 2,
+   "s": 3,
    "x": "The same researchers warn that training scheming out can simply teach a model to hide it better. A lower visible rate fits both real success and better hiding.",
    "src": [
     "scheming_tc"
@@ -141,7 +144,8 @@
    "cx": "How to tell real alignment from better hiding.",
    "tk": "This is the unsolved technical problem. I don't think anyone can honestly claim it's solved.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "The researchers' own stated caveat about their result."
   },
   {
    "id": "x2",
@@ -169,7 +173,8 @@
    "n": [
     "x2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Sound logic about acting under risk; even skeptics of the survey don't claim zero."
   },
   {
    "id": "x2a1",
@@ -198,7 +203,8 @@
    "n": [
     "x2a1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Sound logic, backed by a large international expert report."
   },
   {
    "id": "x2a1a1",
@@ -286,7 +292,8 @@
    "cx": "Whether present and future risks compete for attention or support each other.",
    "tk": "I think they support each other. 'It's hype' and 'it's a real risk' can both be true.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Shows the same oversight helps with both, with a real misuse incident."
   }
  ]
 }

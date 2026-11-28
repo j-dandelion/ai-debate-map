@@ -38,7 +38,8 @@
    "n": [
     "n1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Every example is a documented, everyday use; the rule it attacks is absolute, so one clear counterexample is enough."
   },
   {
    "id": "n1a",
@@ -56,7 +57,7 @@
    "id": "n1a1",
    "w": "d",
    "t": "Even generative AI has uses that are hard to call wrong",
-   "s": 2,
+   "s": 3,
    "x": "A blind person getting a photo described, a non-native speaker drafting a work email, a security team finding bugs before attackers do. 'Never' still has to say all of those are wrong.",
    "src": [
     "glasswing"
@@ -69,7 +70,8 @@
     {
      "to": "ac0"
     }
-   ]
+   ],
+   "why": "Concrete, hard-to-condemn uses that survive the move to 'generative AI only'; the reply shifts to a different argument rather than answering these."
   },
   {
    "id": "n1a1a",
@@ -95,7 +97,8 @@
     "n2a",
     "n2b"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A fair challenge: it asks for the specific harm that justifies 'never', and the replies each name only one candidate."
   },
   {
    "id": "n2a",
@@ -181,7 +184,7 @@
    "id": "n3a",
    "w": "c",
    "t": "It's a picket line, not a philosophy",
-   "s": 3,
+   "s": 2,
    "x": "In many creative communities, 'never use AI' works like a strike: it only has leverage if nobody crosses the line. 'Just a little, and thoughtfully' is what every strikebreaker says. The line is absolute because it's a group's bargaining position, not because each use was weighed and judged evil.",
    "dp": "This is probably the best answer to your puzzle about why people who accept nuance elsewhere draw a hard line here. Nuance is how individuals weigh their own choices. Bright lines are how groups coordinate. Unions, consumer boycotts and divestment campaigns all rely on them.",
    "src": [],
@@ -250,7 +253,8 @@
    "cx": "Whether holding a personal bright line gives you grounds to condemn people who don't hold it.",
    "tk": "This is where I land on the absolutist claim. As a personal commitment, it's respectable. As a rule for everyone, with users treated as wrongdoers, I don't think the arguments carry it.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Sound logic: separates a personal commitment, which needs little defense, from a universal rule, which needs much more."
   },
   {
    "id": "n5",
@@ -277,7 +281,8 @@
    "cx": "Whether to answer the strongest version of the hard line or the loudest one.",
    "tk": "Your read on the loud version is often accurate. But you'll test your own view better against the boycott version than against the fear.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A basic point of reasoning: where a belief comes from doesn't decide whether it's true. It cuts against both sides equally."
   }
  ]
 }

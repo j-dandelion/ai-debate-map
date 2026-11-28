@@ -1,0 +1,129 @@
+{
+ "id": "south",
+ "area": "ethics",
+ "open": "against",
+ "name": "\"AI is built on the Global South, for the Global North\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "gs0",
+   "w": "c",
+   "t": "AI is built on the Global South, for the Global North",
+   "x": "Poorer countries supply cheap labeling work and data, while the computing power, profits and decisions stay in a few rich countries. A 2025 Oxford study found only 32 countries host AI data centers, and US and Chinese companies run over 90% of them.",
+   "src": [
+    "oxford_compute"
+   ],
+   "n": [
+    "gs1",
+    "gs2",
+    "gs3"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "xr": [
+    {
+     "to": "l0"
+    }
+   ]
+  },
+  {
+   "id": "gs1",
+   "w": "d",
+   "t": "It helps poorer countries leapfrog",
+   "x": "AI tools reach anyone with a phone. Microsoft's data shows people in the Global South use AI more for education and learning than people in the North, and cheap open models have helped it spread.",
+   "src": [
+    "ms_q2_2026",
+    "ms_h2_2025"
+   ],
+   "n": [
+    "gs1a"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "gs1a",
+   "w": "c",
+   "t": "The gap is widening, not closing",
+   "x": "By mid-2026, Microsoft measured AI use at 28.8% of working-age people in the Global North versus 16.2% in the South, and the gap has grown in each period it has reported.",
+   "src": [
+    "ms_q2_2026",
+    "ms_h2_2025"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 3,
+   "cx": "Whether the AI gap is a lag that closes, like mobile phones, or a divide that hardens.",
+   "tk": "Every new technology starts uneven. What worries me is the trend: so far this gap is growing, and the infrastructure behind it is concentrating too.",
+   "kind": "prediction",
+   "why": "The reply's own source (Microsoft's data) shows the gap growing in every period reported."
+  },
+  {
+   "id": "gs2",
+   "w": "d",
+   "t": "Countries can rent computing instead of building it",
+   "x": "Few countries make their own chips or airplanes either. Cloud access lets anyone use top models without building a data center.",
+   "src": [],
+   "n": [
+    "gs2a"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "gs2a",
+   "w": "c",
+   "t": "Renting means depending on someone else",
+   "x": "Africa and Latin America together have about 3% of global AI computing capacity, so their data is mostly processed abroad, under foreign companies and laws. A Kenyan startup building African-language models says it has to rent servers far away.",
+   "src": [
+    "brookings_divide",
+    "oxford_compute"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether depending on foreign-owned AI infrastructure is an acceptable trade for access.",
+   "tk": "Renting is a sensible start. But control over a resource everyone needs has turned into leverage before, as with oil, and the Oxford researchers make the same comparison.",
+   "kind": "values"
+  },
+  {
+   "id": "gs3",
+   "w": "c",
+   "t": "Indigenous data is taken without consent",
+   "x": "When OpenAI released its Whisper speech model with Māori among its languages, Māori groups objected that their language had been used without their say. A Māori ethicist compared data to land and natural resources.",
+   "src": [
+    "context_maori"
+   ],
+   "n": [
+    "gs3a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "xr": [
+    {
+     "to": "sm2"
+    }
+   ]
+  },
+  {
+   "id": "gs3a",
+   "w": "d",
+   "t": "Then build AI on the community's terms",
+   "x": "Te Hiku Media, a Māori broadcaster, built its own speech recognition for te reo Māori with about 92% accuracy, keeping the recordings under community control instead of handing them to big platforms. The answer to taken data is ownership, not refusing AI.",
+   "src": [
+    "nvidia_tehiku",
+    "mittr_tehiku"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether community-owned AI can hold up when big labs can scrape the same languages freely.",
+   "tk": "Te Hiku shows the alternative works at small scale. It only holds if laws or norms stop others from simply taking the same data.",
+   "kind": "values"
+  }
+ ]
+}

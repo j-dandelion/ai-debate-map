@@ -23,7 +23,8 @@
     "sf1",
     "sf2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Large mileage, a clear effect, and an independent check."
   },
   {
    "id": "sf1",
@@ -43,7 +44,7 @@
    "id": "sf1a",
    "w": "d",
    "t": "Independent checks agree",
-   "s": 2,
+   "s": 3,
    "x": "IIHS, which is funded by insurers, reached the same conclusion after cleaning up federal crash reports.",
    "src": [
     "waymo_iihs"
@@ -52,7 +53,8 @@
    "cx": "How much independent evidence is enough to trust AI with people's lives.",
    "tk": "The evidence for these specific systems in these cities is fairly strong. It doesn't automatically carry over to other places or other kinds of AI.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "An insurer-funded group, with no stake in Waymo, reached the same result."
   },
   {
    "id": "sf2",

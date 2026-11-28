@@ -50,7 +50,8 @@
    "cx": "Whether individual quality or overall variety matters more.",
    "tk": "That study captures the trade-off neatly, and I think the loss of variety deserves more attention than it gets.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Comes straight from the same study the other side cites."
   },
   {
    "id": "sm2",
@@ -99,7 +100,7 @@
    "id": "sm3a",
    "w": "d",
    "t": "Listeners mostly ignore it",
-   "s": 2,
+   "s": 3,
    "x": "Those AI tracks get only 1% to 3% of plays on Deezer, and up to 85% of their plays were found to be fake and removed from royalty payments.",
    "src": [
     "deezer_apr"
@@ -108,7 +109,8 @@
    "cx": "Whether the flood matters if audiences don't choose it.",
    "tk": "It's reassuring that audiences filter it out, but the flood still costs platforms, artists who share the royalty pool, and anyone searching for music.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Platform data that directly measures what listeners actually play."
   }
  ]
 }

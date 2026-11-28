@@ -33,7 +33,8 @@
    "n": [
     "ds1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A clear values argument plus evidence that people really are misled by silence."
   },
   {
    "id": "ds1a",
@@ -47,7 +48,8 @@
    "n": [
     "ds1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Large, repeated experiments with a consistent result."
   },
   {
    "id": "ds1a1",

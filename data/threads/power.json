@@ -22,7 +22,8 @@
     "k1",
     "k2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Specific, sourced spending and market figures."
   },
   {
    "id": "k1",
@@ -49,7 +50,8 @@
    "n": [
     "k1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Sourced on both the cost of building top models and the push against state laws."
   },
   {
    "id": "k1a1",

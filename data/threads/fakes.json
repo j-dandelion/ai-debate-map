@@ -23,7 +23,8 @@
     "d2",
     "d3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Each harm listed is well documented."
   },
   {
    "id": "d1",
@@ -38,7 +39,8 @@
    "n": [
     "d1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Backed by several post-election analyses."
   },
   {
    "id": "d1a",
@@ -53,7 +55,8 @@
    "n": [
     "d1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Specific, recent fraud figures that move the debate to where the measured harm is."
   },
   {
    "id": "d1a1",
@@ -78,7 +81,8 @@
    "cx": "How much responsibility toolmakers carry for misuse they can predict.",
    "tk": "I think toolmakers carry real responsibility here. 'Crime is old' is true, and it isn't much of a defense.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Sound logic about making harm cheaper; the reply it answers is weak."
   },
   {
    "id": "d2",
@@ -93,7 +97,8 @@
    "n": [
     "d2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Widely reported, at enormous scale, with official investigations."
   },
   {
    "id": "d2a",
@@ -117,12 +122,13 @@
    "n": [
     "d2a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Follows directly from how downloadable models work; the reply accepts it and moves to law."
   },
   {
    "id": "d2a1a",
    "w": "d",
-   "s": 2,
+   "s": 3,
    "t": "Then go after the abuse with law",
    "src": [
     "takeitdown"
@@ -132,7 +138,8 @@
    "tk": "Laws like this are the right direction, and they came fast. Enforcement against anonymous users of open models is the hard part, so the critic's worry doesn't go away.",
    "n": [],
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A real federal law that targets the abuse directly."
   },
   {
    "id": "d3",

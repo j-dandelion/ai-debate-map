@@ -1,0 +1,169 @@
+{
+ "id": "slop",
+ "area": "society",
+ "open": "against",
+ "name": "\"AI slop is ruining the internet\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "sp0",
+   "w": "c",
+   "t": "AI slop is ruining the internet",
+   "x": "Cheap AI-made articles, videos and images are flooding search results and feeds, burying work by people. Merriam-Webster named \"slop\" its 2025 word of the year.",
+   "src": [
+    "mw_slop"
+   ],
+   "n": [
+    "sp1",
+    "sp2",
+    "sp3"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "sp1",
+   "w": "d",
+   "t": "Most of it never gets seen",
+   "x": "About half of new English-language web articles are now mostly AI-written, but Graphite found 86% of articles that rank in Google Search were written by people. Search engines and readers mostly pass over the junk.",
+   "src": [
+    "graphite",
+    "graphite_2026"
+   ],
+   "n": [
+    "sp1a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "xr": [
+    {
+     "to": "sm3a"
+    }
+   ]
+  },
+  {
+   "id": "sp1a",
+   "w": "c",
+   "t": "Feeds push it at people anyway",
+   "x": "On a brand-new YouTube account, 104 of the first 500 Shorts were AI slop. Kapwing also found 278 trending channels that post nothing but slop, with 63 billion views between them. Recommendation feeds don't wait for you to search.",
+   "src": [
+    "kapwing"
+   ],
+   "n": [
+    "sp1a1"
+   ],
+   "checked": "2026-11",
+   "s": 3,
+   "dp": "Kapwing says children's feeds were hit especially hard. A follow-up Kapwing study in 2026 put the share on a new TikTok account near 60%, counting only clearly AI-made videos.",
+   "why": "A direct measurement of what feeds show new users. The reply is a pledge, not a result."
+  },
+  {
+   "id": "sp1a1",
+   "w": "d",
+   "t": "Platforms are starting to fight it",
+   "x": "YouTube's CEO used the word \"slop\" in his January 2026 annual letter and pledged to build on YouTube's spam and clickbait detection to fight it.",
+   "src": [
+    "sej_slop"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 1,
+   "cx": "Whether platforms will crack down on content that earns them views.",
+   "tk": "I'd wait for results before trusting the pledge. Slop is cheap engagement, and platforms profit from engagement whoever made it.",
+   "kind": "prediction"
+  },
+  {
+   "id": "sp2",
+   "w": "c",
+   "t": "AI answers starve the sites they learn from",
+   "x": "In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
+   "src": [
+    "pew_aio",
+    "wiki_traffic"
+   ],
+   "n": [
+    "sp2a"
+   ],
+   "checked": "2026-11",
+   "s": 3,
+   "why": "Pew's measurement of real browsing plus Wikipedia's own figures; the reply changes the question to whether it matters."
+  },
+  {
+   "id": "sp2a",
+   "w": "d",
+   "t": "People get answers faster, and that's the point",
+   "x": "Search exists to answer questions. If a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
+   "src": [],
+   "n": [
+    "sp2a1"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "sp2a1",
+   "w": "c",
+   "t": "If the sources wither, the answers get worse",
+   "x": "AI answers depend on sites people write. A 2024 study in Nature found that models trained again and again on AI-made text degrade, losing rare details first.",
+   "src": [
+    "shumailov"
+   ],
+   "n": [
+    "sp2a1a"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "sp2a1a",
+   "w": "d",
+   "t": "Collapse comes from replacing human data, not adding to it",
+   "x": "Follow-up work found the decline doesn't happen when AI-made data is added alongside the original human data instead of replacing it. The real question is whether new human writing keeps getting made and paid for.",
+   "src": [
+    "gerstgrasser",
+    "strong_collapse"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "dp": "Not everyone agrees. A later paper argues some decline persists whenever AI-made data stays a fixed share of training data, so this isn't fully settled.",
+   "cx": "Whether people and institutions will keep producing the original work that AI answers depend on.",
+   "tk": "The collapse scenario is overstated, but the money problem underneath it is real. If AI answers keep diverting readers, someone has to pay for the sources, through licensing deals or something else.",
+   "kind": "prediction"
+  },
+  {
+   "id": "sp3",
+   "w": "d",
+   "t": "Junk content is nothing new",
+   "x": "The web was full of low-quality \"content farm\" articles long before AI. Google's 2011 Panda update was built to push them down and affected almost 12% of searches.",
+   "src": [
+    "fortune_panda"
+   ],
+   "n": [
+    "sp3a"
+   ],
+   "checked": "2026-11",
+   "s": 2
+  },
+  {
+   "id": "sp3a",
+   "w": "c",
+   "t": "Now it costs almost nothing to make",
+   "x": "Content farms had to pay writers. Within a year of ChatGPT's launch, mostly AI-written articles were about 36% of new web articles, and around half since 2025.",
+   "src": [
+    "graphite_2026"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 3,
+   "cx": "Whether filters and readers can keep up when junk is nearly free to make.",
+   "tk": "This is the strongest version of the complaint. Spam is old, but its price collapsing is new, and filtering it is an arms race platforms don't always want to win.",
+   "kind": "prediction",
+   "why": "The production figures directly answer the 'nothing new' claim."
+  }
+ ]
+}

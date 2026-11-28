@@ -39,7 +39,8 @@
     "e1a",
     "e1b"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Company-measured but specific and recent figures, framed per use. Its strongest reply changes the question rather than disputing the number."
   },
   {
    "id": "e1a",
@@ -100,7 +101,8 @@
    "n": [
     "e1b1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Correctly moves to the level where the evidence of harm is: grid strain, new gas plants and power bills."
   },
   {
    "id": "e1b1",
@@ -115,7 +117,8 @@
    "cx": "Whether a harm that regulation can fix is a reason to oppose the technology itself.",
    "tk": "This seems like the honest resolution to me. The critic is right about the build-out and wrong to conclude 'never use AI.' Pricing and siting rules are where the leverage is.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "A concrete policy path with a real regulatory action behind it."
   },
   {
    "id": "e2",

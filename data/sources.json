@@ -538,5 +538,109 @@
  "consc_state": {
   "title": "AI and consciousness: shifting focus towards tractable questions (2026)",
   "url": "https://arxiv.org/html/2605.06965v1"
+ },
+ "mw_slop": {
+  "title": "Merriam-Webster: 2025 Word of the Year is \"slop\"",
+  "url": "https://www.merriam-webster.com/wordplay/word-of-the-year"
+ },
+ "graphite": {
+  "title": "Axios: AI writing hasn't overwhelmed the web yet (Graphite study, 2025)",
+  "url": "https://www.axios.com/2025/10/14/ai-generated-writing-humans"
+ },
+ "graphite_2026": {
+  "title": "Search Engine Land: Nearly half of online articles are AI-generated (2026)",
+  "url": "https://searchengineland.com/nearly-half-online-articles-ai-generated-study-478233"
+ },
+ "kapwing": {
+  "title": "Kapwing: AI Slop Report, the global rise of low-quality AI videos",
+  "url": "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/"
+ },
+ "sej_slop": {
+  "title": "Search Engine Journal: YouTube's AI slop problem",
+  "url": "https://www.searchenginejournal.com/youtubes-ai-slop-problem-and-how-marketers-can-compete/567297/"
+ },
+ "pew_aio": {
+  "title": "Pew Research: Google users click less when an AI summary appears",
+  "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+ },
+ "wiki_traffic": {
+  "title": "TechCrunch: Wikipedia says traffic is falling due to AI search summaries",
+  "url": "https://techcrunch.com/2025/10/18/wikipedia-says-traffic-is-falling-due-to-ai-search-summaries-and-social-video/"
+ },
+ "shumailov": {
+  "title": "Nature: AI models collapse when trained on recursively generated data (2024)",
+  "url": "https://www.nature.com/articles/s41586-024-07566-y"
+ },
+ "gerstgrasser": {
+  "title": "Gerstgrasser et al.: Is model collapse inevitable? (2024)",
+  "url": "https://arxiv.org/abs/2404.01413"
+ },
+ "strong_collapse": {
+  "title": "Dohmatob et al.: Strong model collapse (2024)",
+  "url": "https://arxiv.org/abs/2410.04840"
+ },
+ "fortune_panda": {
+  "title": "Fortune: Google cuts its content farm subsidy (2011)",
+  "url": "https://fortune.com/2011/02/25/google-cuts-its-content-farm-subsidy/"
+ },
+ "oxford_compute": {
+  "title": "TechRepublic: Only 32 countries host AI data centers (Oxford study)",
+  "url": "https://www.techrepublic.com/article/news-only-32-countries-host-data-centers-2025/"
+ },
+ "brookings_divide": {
+  "title": "Brookings: How to bridge the global AI divide",
+  "url": "https://www.brookings.edu/articles/how-to-bridge-the-global-ai-divide/"
+ },
+ "ms_q2_2026": {
+  "title": "Microsoft: The continued state of global AI diffusion in 2026",
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/"
+ },
+ "ms_h2_2025": {
+  "title": "Microsoft: Global AI adoption in 2025, a widening digital divide",
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/01/08/global-ai-adoption-in-2025/"
+ },
+ "context_maori": {
+  "title": "Context: Indigenous groups fear colonisation as AI learns their languages",
+  "url": "https://www.context.news/ai/nz-us-indigenous-fear-colonisation-as-bots-learn-their-languages"
+ },
+ "nvidia_tehiku": {
+  "title": "NVIDIA: Te Hiku Media's Māori speech AI",
+  "url": "https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/"
+ },
+ "mittr_tehiku": {
+  "title": "MIT Technology Review: Artificial intelligence for the people (Te Hiku Media)",
+  "url": "https://www.technologyreview.com/2022/04/22/1050394/artificial-intelligence-for-the-people/"
+ },
+ "sutton_succ": {
+  "title": "OfficeChai: Richard Sutton says humans should welcome AI succession",
+  "url": "https://officechai.com/ai/humans-should-welcome-being-succeeded-by-ai-as-a-part-of-evolution-turing-award-winner-richard-sutton/"
+ },
+ "sutton_desc": {
+  "title": "OfficeChai: Sutton, AIs are descendants of humans",
+  "url": "https://officechai.com/?p=51367"
+ },
+ "page_musk": {
+  "title": "Business Insider: Larry Page accused Musk of favoring humans over digital life",
+  "url": "https://ca.news.yahoo.com/larry-page-accused-elon-musk-190146858.html"
+ },
+ "succ_family": {
+  "title": "No Set Gauge: Alignment and succession, toward a future painted by humans",
+  "url": "https://www.lesswrong.com/posts/yCTM73n5yqCDzJNB5/alignment-and-succession-toward-a-future-painted-by-human"
+ },
+ "succ_ideology": {
+  "title": "No Set Gauge: The ideology of successionism",
+  "url": "https://www.lesswrong.com/posts/TgxkX5uwpqpQDDmMz/alignment-and-succession-the-ideology-of-successionism"
+ },
+ "panickssery": {
+  "title": "Nina Panickssery: Aligned AI should not replace humanity",
+  "url": "https://ninapanickssery.substack.com/p/aligned-ai-should-not-replace-humanity"
+ },
+ "vox_succ": {
+  "title": "Vox: The people who actually want AI to replace humanity (2026)",
+  "url": "https://www.vox.com/future-perfect/489976/ai-successionism-transhumanism-posthumanism"
+ },
+ "ieee_faggella": {
+  "title": "IEEE Spectrum: Can AI be a \"worthy successor\" to humanity?",
+  "url": "https://spectrum.ieee.org/agi-worthy-successor"
  }
 }

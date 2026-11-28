@@ -23,7 +23,8 @@
     "sv1",
     "sv2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Documented wrongful arrests; the replies change the subject rather than disputing them."
   },
   {
    "id": "sv1",
@@ -56,7 +57,7 @@
    "id": "sv2",
    "w": "d",
    "t": "Fix how police use it, not the tool",
-   "s": 2,
+   "s": 3,
    "x": "The wrongful arrests happened because police treated a match as proof. Detroit's settlement banned arrests based only on a facial-recognition lead plus a photo lineup.",
    "src": [
     "frt_detroit"
@@ -64,7 +65,8 @@
    "n": [
     "sv2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "why": "Locates the documented failure in a specific police practice, with a real policy fix."
   },
   {
    "id": "sv2a",
