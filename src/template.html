@@ -243,9 +243,10 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .akey .bar{display:inline-block;width:22px;height:4px;border-radius:2px;background:var(--subtle)}
 .atlas{position:relative}
 .atlas svg{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:1}
-.atlas svg path{fill:none;stroke:var(--wire);stroke-width:1.4;opacity:.45;transition:stroke .15s,opacity .15s}
+.atlas svg path{fill:none;stroke:var(--wire);stroke-width:1.4;opacity:0;transition:stroke .15s,opacity .15s}
 .atlas.hov svg path{opacity:.12}
 .atlas.hov svg path.lit{opacity:1;stroke:var(--text);stroke-width:2.2}
+@media (hover:none){.atlas svg path{opacity:.45}.atlas.hov svg path{opacity:.12}.atlas.hov svg path.lit{opacity:1}}
 .agrid{columns:250px;column-gap:14px}
 .acard{break-inside:avoid;margin:0 0 14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 12px 8px}
 .acard h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:0 0 8px;font-weight:600}
@@ -398,7 +399,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
 <section class="band" id="overview" aria-labelledby="ah">
  <div class="wrap">
   <h2 id="ah" class="h2">The whole conversation</h2>
-  <p class="verdict">Every debate on the map, grouped by topic. Color shows which way it opens. Lines show where an argument in one debate continues in another. Point at a debate to see its links, and click to open it.</p>
+  <p class="verdict">Every debate on the map, grouped by topic. Color shows which way it opens. Lines show where an argument in one debate continues in another. Point at a debate to reveal its links, and click to open it.</p>
   <div class="akey"><span><i class="sw c"></i>Starts against AI</span><span><i class="sw d"></i>Starts for AI</span><span><i class="sw q"></i>Starts with a question</span><span><i class="bar"></i>Longer bar: more moves</span></div>
   <div class="atlas" id="atlas"><svg id="alines" aria-hidden="true"></svg><div class="agrid" id="agrid"></div></div>
  </div>
