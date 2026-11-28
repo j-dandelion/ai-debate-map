@@ -25,7 +25,17 @@
     "n5",
     "n6"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "o0",
+     "note": "Whether every use makes you complicit."
+    },
+    {
+     "to": "ne0",
+     "note": "The opposite hard line."
+    }
+   ]
   },
   {
    "id": "n1",
@@ -69,7 +79,8 @@
    "checked": "2026-11",
    "xr": [
     {
-     "to": "ac0"
+     "to": "ac0",
+     "note": "Uses, like accessibility, that are hard to condemn."
     }
    ],
    "why": "Concrete, hard-to-condemn uses that survive the move to 'generative AI only'; the reply shifts to a different argument rather than answering these."
@@ -113,7 +124,13 @@
    "n": [
     "n2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "c0",
+     "note": "The theft claim itself."
+    }
+   ]
   },
   {
    "id": "n2a1",
@@ -154,7 +171,13 @@
    "n": [
     "n2b1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "x0",
+     "note": "The catastrophic-risk argument itself."
+    }
+   ]
   },
   {
    "id": "n2b1",
@@ -269,7 +292,13 @@
    "n": [
     "n5a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "m0",
+     "note": "Whether the hard line is mostly emotion."
+    }
+   ]
   },
   {
    "id": "n5a",

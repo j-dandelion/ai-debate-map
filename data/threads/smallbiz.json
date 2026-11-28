@@ -63,7 +63,17 @@
    "n": [
     "sb2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "k0",
+     "note": "Platforms holding the gains."
+    },
+    {
+     "to": "ab2b1",
+     "note": "Cheap tools, concentrated ownership."
+    }
+   ]
   },
   {
    "id": "sb2a",
@@ -75,7 +85,8 @@
    "n": [],
    "xr": [
     {
-     "to": "op0"
+     "to": "op0",
+     "note": "Whether open models loosen the platforms' grip."
     }
    ],
    "cx": "Whether open models keep AI from becoming a landlord's market.",

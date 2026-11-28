@@ -23,7 +23,13 @@
     "ac2"
    ],
    "checked": "2026-11",
-   "why": "Well documented by blind users themselves."
+   "why": "Well documented by blind users themselves.",
+   "xr": [
+    {
+     "to": "bn3",
+     "note": "The wider case for expert help for people who never had it."
+    }
+   ]
   },
   {
    "id": "ac1",
@@ -64,12 +70,13 @@
    "n": [
     "ac2a"
    ],
+   "checked": "2026-11",
    "xr": [
     {
-     "to": "hl1a"
+     "to": "fa4",
+     "note": "Whether care can be handled by a machine or needs a person."
     }
-   ],
-   "checked": "2026-11"
+   ]
   },
   {
    "id": "ac2a",

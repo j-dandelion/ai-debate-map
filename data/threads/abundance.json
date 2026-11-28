@@ -67,7 +67,8 @@
    ],
    "xr": [
     {
-     "to": "j2a"
+     "to": "j2a",
+     "note": "Who owns the gains from AI, argued from the worker's side."
     },
     {
      "to": "wr1",
@@ -106,7 +107,8 @@
    "s": 2,
    "xr": [
     {
-     "to": "k1"
+     "to": "k1",
+     "note": "Whether competition and open models stop power from concentrating."
     }
    ],
    "dp": "This is the case many strongly pro-AI people make: post-scarcity doesn't just make everyone richer, it dissolves the advantages that concentrated power depends on, the way printing broke the monopoly on books."

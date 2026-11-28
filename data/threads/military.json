@@ -67,7 +67,13 @@
    "n": [
     "ml2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rc0",
+     "note": "The 'we can't afford to wait' argument, applied to states."
+    }
+   ]
   },
   {
    "id": "ml2a",
@@ -82,7 +88,13 @@
    "cx": "Whether international rules can hold in wartime.",
    "tk": "I find both positions sympathetic. A country defending itself has real urgency, and so does the case for rules before fully autonomous killing becomes normal.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "x3a1",
+     "note": "Whether countries can coordinate on limits."
+    }
+   ]
   }
  ]
 }

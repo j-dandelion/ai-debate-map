@@ -78,7 +78,13 @@
    "n": [
     "s2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "tu1",
+     "note": "Whether tutoring designed for learning changes this."
+    }
+   ]
   },
   {
    "id": "s2a",

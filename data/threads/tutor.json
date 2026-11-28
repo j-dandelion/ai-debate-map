@@ -20,7 +20,13 @@
     "tu1",
     "tu2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "kd0",
+     "note": "Whether children should use AI tutors."
+    }
+   ]
   },
   {
    "id": "tu1",
@@ -34,7 +40,13 @@
    "n": [
     "tu1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "s2",
+     "note": "Whether students use AI to skip the work."
+    }
+   ]
   },
   {
    "id": "tu1a",
@@ -61,7 +73,13 @@
    "n": [
     "tu2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "s1a",
+     "note": "Whether struggle is needed for learning."
+    }
+   ]
   },
   {
    "id": "tu2a",

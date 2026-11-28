@@ -164,7 +164,13 @@
    ],
    "checked": "2026-11",
    "s": 2,
-   "by": "AI researchers; supporters of automated science"
+   "by": "AI researchers; supporters of automated science",
+   "xr": [
+    {
+     "to": "ri2a",
+     "note": "Whether AI can run whole research loops."
+    }
+   ]
   },
   {
    "id": "mr4a",
@@ -180,7 +186,13 @@
    "s": 2,
    "cx": "Whether AI research results will reach beyond fields where a computer can check the answer.",
    "tk": "The track record is strongest where a computer can verify the answer. That's a big territory but not all of science, and how much further it reaches is the open question.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "xr": [
+    {
+     "to": "wl1a1",
+     "note": "Whether scoreable wins predict real-world progress."
+    }
+   ]
   }
  ]
 }

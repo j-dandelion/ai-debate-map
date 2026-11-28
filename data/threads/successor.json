@@ -24,7 +24,13 @@
    ],
    "checked": "2026-11",
    "s": 1,
-   "dp": "Writers who oppose the view call it \"successionism.\" Its supporters range from people who think replacement is inevitable and should go well, to people like Daniel Faggella who argue the goal should be a \"worthy successor\" with more capability and moral value than humanity."
+   "dp": "Writers who oppose the view call it \"successionism.\" Its supporters range from people who think replacement is inevitable and should go well, to people like Daniel Faggella who argue the goal should be a \"worthy successor\" with more capability and moral value than humanity.",
+   "xr": [
+    {
+     "to": "x0",
+     "note": "The extinction risk this view accepts."
+    }
+   ]
   },
   {
    "id": "su1",
@@ -131,7 +137,8 @@
    "s": 2,
    "xr": [
     {
-     "to": "cn0"
+     "to": "cn0",
+     "note": "What would make an AI a being that matters."
     }
    ]
   },

@@ -152,7 +152,13 @@
    "n": [
     "m2b1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "o2",
+     "note": "Whether one person's use changes anything."
+    }
+   ]
   },
   {
    "id": "m2b1",

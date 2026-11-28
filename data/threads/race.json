@@ -36,7 +36,8 @@
    ],
    "xr": [
     {
-     "to": "x3a"
+     "to": "x3a",
+     "note": "Racing as an arms-race dynamic."
     },
     {
      "to": "ri3",
@@ -84,7 +85,13 @@
    "n": [
     "rc2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "sv0",
+     "note": "How states use AI on their own people."
+    }
+   ]
   },
   {
    "id": "rc2a",

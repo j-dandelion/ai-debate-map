@@ -42,7 +42,13 @@
     "x1a"
    ],
    "checked": "2026-11",
-   "by": "People skeptical of AI hype, who are usually critics of AI in other debates"
+   "by": "People skeptical of AI hype, who are usually critics of AI in other debates",
+   "xr": [
+    {
+     "to": "au0",
+     "note": "The 'just autocomplete' argument itself."
+    }
+   ]
   },
   {
    "id": "x1a",
@@ -60,7 +66,8 @@
    "by": "People worried about extinction risk, who usually think AI is far more capable than its critics say",
    "xr": [
     {
-     "to": "au0"
+     "to": "au0",
+     "note": "Whether 'just autocomplete' still fits."
     }
    ],
    "cx": "How capable today's AI really is, and how fast that is changing.",
@@ -266,7 +273,13 @@
     "x3a"
    ],
    "checked": "2026-11",
-   "by": "AI optimists and national-security voices"
+   "by": "AI optimists and national-security voices",
+   "xr": [
+    {
+     "to": "rc0",
+     "note": "The race argument itself."
+    }
+   ]
   },
   {
    "id": "x3a",
@@ -309,7 +322,13 @@
     "x4a"
    ],
    "checked": "2026-11",
-   "by": "AI-ethics researchers and hype skeptics, who are usually critics of AI in other debates"
+   "by": "AI-ethics researchers and hype skeptics, who are usually critics of AI in other debates",
+   "xr": [
+    {
+     "to": "hp2",
+     "note": "Whether present and future risks compete."
+    }
+   ]
   },
   {
    "id": "x4a",

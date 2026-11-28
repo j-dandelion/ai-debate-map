@@ -75,7 +75,13 @@
    "cx": "Whether chatbots cause delusions or amplify ones that were coming anyway, and how much that difference should matter.",
    "tk": "The amplifying case is already well supported, and it's enough to justify safeguards, even while the question of cause stays open. Chatbot makers are part of what's being judged here.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rs1",
+     "note": "Whether makers are responsible when chatbots do harm."
+    }
+   ]
   },
   {
    "id": "ps2",
@@ -113,7 +119,13 @@
    "cx": "Whether companies will put safety ahead of engagement without outside rules or independent testing.",
    "tk": "Independent testing of how chatbots handle people in crisis is the clearest fix, because it doesn't depend on trusting any company's own numbers.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "hy2a",
+     "note": "Fixes that companies grade themselves."
+    }
+   ]
   },
   {
    "id": "ps3",

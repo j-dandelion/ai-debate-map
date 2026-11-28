@@ -23,7 +23,13 @@
     "j2",
     "j3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "cr0",
+     "note": "The personal version of the jobs question."
+    }
+   ]
   },
   {
    "id": "j1",
@@ -83,7 +89,13 @@
     "j1a1a1"
    ],
    "checked": "2026-11",
-   "why": "A large payroll dataset showing a specific, growing effect in the group most exposed to AI."
+   "why": "A large payroll dataset showing a specific, growing effect in the group most exposed to AI.",
+   "xr": [
+    {
+     "to": "a1a1a",
+     "note": "The same problem for young artists."
+    }
+   ]
   },
   {
    "id": "j1a1a1",
@@ -211,7 +223,13 @@
    "cx": "Whether companies will choose to assist workers without being pushed.",
    "tk": "This is the heart of the jobs debate, and it's a choice, not a law of nature. I'd judge companies by which way they steer it.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "cr2",
+     "note": "Which jobs bundle tasks AI can take."
+    }
+   ]
   }
  ]
 }

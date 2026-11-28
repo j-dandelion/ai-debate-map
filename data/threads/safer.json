@@ -24,7 +24,13 @@
     "sf2"
    ],
    "checked": "2026-11",
-   "why": "Large mileage, a clear effect, and an independent check."
+   "why": "Large mileage, a clear effect, and an independent check.",
+   "xr": [
+    {
+     "to": "bn4",
+     "note": "The wider safety benefits."
+    }
+   ]
   },
   {
    "id": "sf1",
@@ -38,7 +44,13 @@
    "n": [
     "sf1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "hy2a",
+     "note": "Self-grading versus outside oversight."
+    }
+   ]
   },
   {
    "id": "sf1a",
@@ -68,7 +80,8 @@
    ],
    "xr": [
     {
-     "to": "rs0"
+     "to": "rs0",
+     "note": "Who is responsible when AI fails in odd ways."
     }
    ],
    "checked": "2026-11"

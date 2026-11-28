@@ -23,7 +23,13 @@
     "pd2"
    ],
    "checked": "2026-11",
-   "why": "A large, well-designed field study with a measured effect."
+   "why": "A large, well-designed field study with a measured effect.",
+   "xr": [
+    {
+     "to": "j2",
+     "note": "Whether productivity gains make everyone richer."
+    }
+   ]
   },
   {
    "id": "pd1",
@@ -40,7 +46,8 @@
    ],
    "xr": [
     {
-     "to": "m4a1"
+     "to": "m4a1",
+     "note": "Whether users overrate the gains they feel."
     }
    ],
    "checked": "2026-11"
@@ -70,7 +77,13 @@
    "n": [
     "pd2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "bb1",
+     "note": "What weak returns would mean for the spending."
+    }
+   ]
   },
   {
    "id": "pd2a",
@@ -83,7 +96,13 @@
    "cx": "Whether slow results at companies mean the gains are small or just delayed.",
    "tk": "Probably delayed for some companies and small for others. I'd be skeptical of anyone who's sure which is which.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "bn5a",
+     "note": "Why big technologies start slow."
+    }
+   ]
   }
  ]
 }

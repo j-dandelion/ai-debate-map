@@ -83,7 +83,13 @@
    "n": [
     "h2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "sp0",
+     "note": "The 'hollow content' argument itself."
+    }
+   ]
   },
   {
    "id": "h2a",

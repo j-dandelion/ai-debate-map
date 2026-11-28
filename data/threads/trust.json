@@ -51,7 +51,13 @@
    "cx": "Whether people will actually check in practice.",
    "tk": "This is where the most care is needed, because models make mistakes that sound right. Use AI for things that are easy to check, and check whatever matters.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "s0",
+     "note": "People not checking, and what that does to their thinking."
+    }
+   ]
   },
   {
    "id": "tr2",

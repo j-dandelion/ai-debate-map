@@ -155,7 +155,13 @@
    "n": [
     "wr2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "j3",
+     "note": "Whether AI helps workers more than it replaces them."
+    }
+   ]
   },
   {
    "id": "wr2a",

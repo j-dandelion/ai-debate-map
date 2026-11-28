@@ -24,7 +24,13 @@
     "p1",
     "p2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "sv0",
+     "note": "Data collected about you can feed surveillance."
+    }
+   ]
   },
   {
    "id": "p1",
@@ -79,7 +85,13 @@
    "n": [
     "p2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "hl2",
+     "note": "People share health and mental-health details with chatbots."
+    }
+   ]
   },
   {
    "id": "p2a1",

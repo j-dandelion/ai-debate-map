@@ -20,7 +20,17 @@
     "hp1",
     "hp2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ag2",
+     "note": "Whether labs' public claims are shaped by their incentives."
+    },
+    {
+     "to": "x0",
+     "note": "The risk claim at issue."
+    }
+   ]
   },
   {
    "id": "hp1",
@@ -36,13 +46,7 @@
     "hp1a"
    ],
    "checked": "2026-11",
-   "why": "Specific, checkable facts about who is worried and what they gain.",
-   "xr": [
-    {
-     "to": "ri1a",
-     "note": "A case where the numbers come from the labs themselves."
-    }
-   ]
+   "why": "Specific, checkable facts about who is worried and what they gain."
   },
   {
    "id": "hp1a",
@@ -54,15 +58,16 @@
     "capture_birhane"
    ],
    "n": [],
-   "xr": [
-    {
-     "to": "k1a"
-    }
-   ],
    "cx": "Whether to judge a risk claim by who benefits from it or by its evidence.",
    "tk": "Judge the evidence, and watch the policy. A real risk can still be used to push self-serving rules.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "cp0",
+     "note": "Whether safety rules end up protecting big companies."
+    }
+   ]
   },
   {
    "id": "hp2",
@@ -78,7 +83,8 @@
    ],
    "xr": [
     {
-     "to": "x4a"
+     "to": "x4a",
+     "note": "Whether present and future risks compete for attention."
     }
    ],
    "checked": "2026-11"

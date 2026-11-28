@@ -26,7 +26,8 @@
    "s": 2,
    "xr": [
     {
-     "to": "l0"
+     "to": "l0",
+     "note": "Who does the data work behind AI, and how they are treated."
     }
    ]
   },
@@ -111,7 +112,8 @@
    "s": 2,
    "xr": [
     {
-     "to": "sm2"
+     "to": "sm2",
+     "note": "Whose languages and cultures get left out."
     }
    ]
   },

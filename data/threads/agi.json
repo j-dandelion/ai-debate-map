@@ -29,6 +29,10 @@
     {
      "to": "ri0",
      "note": "If AI starts doing AI research, timelines could shorten."
+    },
+    {
+     "to": "wl0",
+     "note": "Whether progress is slowing."
     }
    ]
   },
@@ -94,6 +98,10 @@
     {
      "to": "ri1a1",
      "note": "An outside assessment of speedup inside one lab."
+    },
+    {
+     "to": "x1a",
+     "note": "Fast progress and what it means for risk."
     }
    ]
   }

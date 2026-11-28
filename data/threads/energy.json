@@ -117,7 +117,13 @@
     "e1b1"
    ],
    "checked": "2026-11",
-   "why": "Correctly moves to the level where the evidence of harm is: grid strain, new gas plants and power bills."
+   "why": "Correctly moves to the level where the evidence of harm is: grid strain, new gas plants and power bills.",
+   "xr": [
+    {
+     "to": "bb3c",
+     "note": "Protections for ordinary electricity customers."
+    }
+   ]
   },
   {
    "id": "e1b1",
@@ -145,7 +151,13 @@
    "n": [
     "e2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "bn1",
+     "note": "The case that AI will speed up science."
+    }
+   ]
   },
   {
    "id": "e2a",

@@ -65,7 +65,8 @@
    ],
    "xr": [
     {
-     "to": "c0"
+     "to": "c0",
+     "note": "The training-data question behind this reply."
     }
    ],
    "checked": "2026-11",

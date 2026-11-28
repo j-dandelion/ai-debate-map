@@ -23,7 +23,13 @@
     "hy1",
     "hy2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "hp0",
+     "note": "Whether safety talk is marketing."
+    }
+   ]
   },
   {
    "id": "hy1",
@@ -35,7 +41,13 @@
    "n": [
     "hy1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rc0",
+     "note": "The same 'better us than them' argument in the race debate."
+    }
+   ]
   },
   {
    "id": "hy1a",
@@ -47,7 +59,8 @@
    "n": [],
    "xr": [
     {
-     "to": "x3a"
+     "to": "x3a",
+     "note": "Where 'if we don't, someone worse will' reasoning leads."
     }
    ],
    "cx": "Whether a lab can race and be responsible at the same time.",
@@ -82,7 +95,13 @@
    "cx": "Whether voluntary transparency is enough.",
    "tk": "Voluntary disclosure is better than none, and much worse than required, independent testing.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ri1a",
+     "note": "The same problem with lab figures."
+    }
+   ]
   }
  ]
 }

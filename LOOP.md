@@ -93,3 +93,9 @@ Commit messages say what changed and why, then end with the attribution lines th
 - Tests fail and you can't fix them inside the unit.
 - A change would contradict something the owner explicitly asked for earlier (see `docs/loop-log.md`, "Owner decisions").
 - Two units in a row are rejected by the reviewer. That usually means the approach is off.
+
+## Cross-debate links (`xr`)
+- A link goes from the specific move whose argument is argued out elsewhere, to the move or debate that argues it. The map draws a line between two debates when any move links them, so each link must earn that line.
+- Every link needs a `note` (one plain sentence saying what the reader will find there). `check.js` errors without one and warns when a debate has no links.
+- Add the reverse link when the other debate's move also depends on this one. Don't link debates only because they share a topic or a source.
+- The 2026-11-28 audit re-pointed four weak links, wrote notes for the rest and added 83 more (63 to 114 debate pairs); see docs/loop-log.md.

@@ -20,7 +20,13 @@
     "ok2",
     "ok3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "et0",
+     "note": "What would make an AI product ethical enough to use."
+    }
+   ]
   },
   {
    "id": "ok1",
@@ -36,7 +42,8 @@
    ],
    "xr": [
     {
-     "to": "s1a"
+     "to": "s1a",
+     "note": "Whether writing and reasoning are skills worth protecting."
     }
    ],
    "checked": "2026-11"
@@ -78,7 +85,8 @@
    "n": [],
    "xr": [
     {
-     "to": "ds0"
+     "to": "ds0",
+     "note": "Whether to say when you used AI."
     }
    ],
    "cx": "When using AI at work becomes misrepresenting your work.",
@@ -98,7 +106,8 @@
    ],
    "xr": [
     {
-     "to": "ar0"
+     "to": "ar0",
+     "note": "Whether AI-assisted art is real art."
     }
    ],
    "checked": "2026-11"

@@ -40,3 +40,9 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **New content, pending review:** `rsi` (recursive self-improvement, 13 moves), `mathai` (AI doing real research, 9 moves), a training-data branch in `copy` (c4, c4a, c4b), and an in-depth section for the consciousness opening. Cross-links added from `wall`, `agi`, `xrisk`, `slowing`, `race`, `hype`, `benefits`.
 - **Note:** the training-data study the owner remembered was not found. The closest verified results are in the `copy` branch and in research/notes/rsi_math.md.
 - **Shipped 2026-11-28 (03a173c):** independent review applied (43 fixes). `wall` now has moves on AI helping build AI (wl3, wl3a, wl3a1) and AI producing new math (wl4, wl4a), linked to `rsi` and `mathai`. The copyright branch runs defender, critic, defender (c4, c4b, c4a). Remaining items are in research/notes/rsi_math.md.
+
+## 2026-11-28: cross-debate link audit
+- **Why:** lines in "The whole conversation" came from hand-typed `xr` links only: 6 debates had none, 51 of 63 pairs rested on one link, 54 ran one way, and 37 of 81 links had no note.
+- **Done:** all 81 links reviewed. Four re-pointed (accessibility care, hype incentives, hype regulation, "costs land on others"). Every link now has a note, shown in the "Related debate" box. 83 new links added (including all six unlinked debates: bias, bubble, military, privacy, surveil, tutor). Now 114 debate pairs (28 two-way).
+- **Checker:** `check.js` errors on a link without a note and warns on a debate with no links; it also prints the two-way count.
+- **Not done:** no independent review of the new links yet; atlas hover shows no notes; thickness does not reflect link count. Quarterly: re-read the list for links that no longer hold.

@@ -20,7 +20,13 @@
     "o1",
     "o2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "n0",
+     "note": "The 'never' position behind this claim."
+    }
+   ]
   },
   {
    "id": "o1",

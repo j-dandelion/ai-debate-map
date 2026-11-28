@@ -27,7 +27,13 @@
     "ne2",
     "ne3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "n0",
+     "note": "The opposite hard line."
+    }
+   ]
   },
   {
    "id": "ne1",
@@ -77,7 +83,8 @@
    "x": "'Not catastrophic' isn't the same as 'no concerns.' Everyday use still raises everyday questions: whose work trained the tool, where your data goes, whether to tell people you used it.",
    "xr": [
     {
-     "to": "o0"
+     "to": "o0",
+     "note": "Whether ordinary use makes you complicit."
     }
    ],
    "src": [
@@ -179,12 +186,13 @@
    "n": [
     "ne3a"
    ],
+   "checked": "2026-11",
    "xr": [
     {
-     "to": "pv0"
+     "to": "l0",
+     "note": "A case where the costs land on workers elsewhere."
     }
-   ],
-   "checked": "2026-11"
+   ]
   },
   {
    "id": "ne3a",

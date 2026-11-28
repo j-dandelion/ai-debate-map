@@ -18,7 +18,7 @@ for (const t of THREADS) {
 for (const n of NODES) {
   for (const c of n.n) { if (!by[c]) err.push(`missing child ${c} of ${n.id}`); if (par[c]) err.push("two parents: " + c); par[c] = n.id; }
   for (const s of n.src || []) if (!SRC[s]) err.push(`unknown source ${s} in ${n.id}`);
-  for (const x of n.xr || []) if (!by[x.to]) err.push(`cross-link from ${n.id} to missing ${x.to}`);
+  for (const x of n.xr || []) { if (!by[x.to]) err.push(`cross-link from ${n.id} to missing ${x.to}`); else if (!x.note) err.push(`cross-link from ${n.id} to ${x.to} has no note`); }
   if (!["c", "d", "q"].includes(n.w)) err.push("bad side " + n.id);
   if (n.w === "q" && par[n.id]) err.push("question node must be a thread opening: " + n.id);
   if (n.w !== "q" && ![1, 2, 3].includes(n.s)) err.push("bad strength " + n.id);
@@ -47,6 +47,14 @@ for (const t of THREADS) {
   console.log(pad(t.id, 14) + pad(t.open, 9) + pad(ids.length, 7) + pad(`${sc}/${sd}`, 12) + `${lc}/${ld}`);
   if (ends.length >= 3 && Math.max(lc, ld) / ends.length > 0.75 && !t.balance)
     warn.push(`${t.id}: one side has the last word in ${Math.max(lc, ld)} of ${ends.length} branches; add a reply or a "balance" note explaining why`);
+}
+{ // cross-debate links: every debate should connect to at least one other, and a link should be argued from both sides when it can be
+  const deg = {}, dir = new Set();
+  for (const n of NODES) for (const x of n.xr || []) { const a = home[n.id], b = home[x.to]; if (a === b) continue; dir.add(a + ">" + b); deg[a] = (deg[a] || 0) + 1; deg[b] = (deg[b] || 0) + 1; }
+  const pairs = new Set([...dir].map(k => k.split(">").sort().join("|")));
+  const oneWay = [...pairs].filter(k => { const [a, b] = k.split("|"); return !(dir.has(a + ">" + b) && dir.has(b + ">" + a)); }).length;
+  for (const t of THREADS) if (!deg[t.id]) warn.push(`${t.id}: no links to other debates`);
+  console.log(`\ncross-debate links: ${pairs.size} (${pairs.size - oneWay} two-way, ${oneWay} one-way)`);
 }
 const ends = NODES.filter(n => !n.n.length);
 const ops = OPEN.map(o => THREADS.filter(t => t.open === o).length);

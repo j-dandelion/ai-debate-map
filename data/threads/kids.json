@@ -21,7 +21,13 @@
     "kd1",
     "kd2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "tu0",
+     "note": "The learning case for AI."
+    }
+   ]
   },
   {
    "id": "kd1",
@@ -38,7 +44,8 @@
    ],
    "xr": [
     {
-     "to": "h1a"
+     "to": "h1a",
+     "note": "Companion products designed to keep users hooked."
     }
    ],
    "checked": "2026-11",
@@ -82,7 +89,13 @@
    "cx": "At what age and stage AI helps more than it hurts.",
    "tk": "I'd lean toward basics first and guided use later, with parents and teachers actually knowing what kids are using.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "s0",
+     "note": "What happens to basic skills when AI does the work."
+    }
+   ]
   }
  ]
 }

@@ -24,7 +24,13 @@
     "sv2"
    ],
    "checked": "2026-11",
-   "why": "Documented wrongful arrests; the replies change the subject rather than disputing them."
+   "why": "Documented wrongful arrests; the replies change the subject rather than disputing them.",
+   "xr": [
+    {
+     "to": "p0",
+     "note": "The data collection that makes surveillance possible."
+    }
+   ]
   },
   {
    "id": "sv1",
@@ -51,7 +57,13 @@
    "cx": "How much privacy in public to give up to catch suspects.",
    "tk": "I lean toward strict limits: warrants, audits, and no arrests based on a match alone. Detroit adopted a rule like that after a settlement.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "b0",
+     "note": "Whether the tools work equally well for everyone."
+    }
+   ]
   },
   {
    "id": "sv2",

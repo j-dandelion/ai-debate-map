@@ -30,6 +30,10 @@
     {
      "to": "mr0",
      "note": "AI is now credited with solving open math problems. How much of that is real?"
+    },
+    {
+     "to": "ag0",
+     "note": "Whether human-level AI is close."
     }
    ]
   },
@@ -76,7 +80,13 @@
    "cx": "Whether benchmark trends predict usefulness in the real world.",
    "tk": "I think the measured trend is real and fast, and turning it into everyday value is slower and more uneven. Each camp is watching a different set of numbers.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "pd2",
+     "note": "Whether benchmark gains show up in company results."
+    }
+   ]
   },
   {
    "id": "wl2",

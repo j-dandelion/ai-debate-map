@@ -26,7 +26,13 @@
     "bb3"
    ],
    "checked": "2026-11",
-   "dp": "A bubble is when prices run far ahead of the value underneath them. It matters beyond investors because a bust doesn't just erase paper gains: spending stops suddenly, jobs tied to the build-out vanish, savings fall, and bad loans spread the damage. The broader the exposure, the more people who never made the bet share the loss."
+   "dp": "A bubble is when prices run far ahead of the value underneath them. It matters beyond investors because a bust doesn't just erase paper gains: spending stops suddenly, jobs tied to the build-out vanish, savings fall, and bad loans spread the damage. The broader the exposure, the more people who never made the bet share the loss.",
+   "xr": [
+    {
+     "to": "wl0",
+     "note": "Whether progress keeps justifying the spending."
+    }
+   ]
   },
   {
    "id": "bb1",
@@ -43,7 +49,13 @@
     "bb1a"
    ],
    "checked": "2026-11",
-   "why": "Several independent indicators point the same way. The MIT pilot figure has been criticized for its method, but the gap between spending and revenue doesn't depend on it."
+   "why": "Several independent indicators point the same way. The MIT pilot figure has been criticized for its method, but the gap between spending and revenue doesn't depend on it.",
+   "xr": [
+    {
+     "to": "pd2",
+     "note": "Whether companies are earning returns on their AI spending."
+    }
+   ]
   },
   {
    "id": "bb1a",
@@ -99,7 +111,13 @@
    "cx": "How fragile demand is when it rests on a few customers.",
    "tk": "This is the risk I'd watch. It doesn't mean a crash is coming, but demand concentrated in a few customers makes one more likely.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "k0",
+     "note": "Whether a few buyers and sellers hold up the demand."
+    }
+   ]
   },
   {
    "checked": "2026-11",
@@ -223,6 +241,12 @@
    ],
    "n": [
     "bb3c1"
+   ],
+   "xr": [
+    {
+     "to": "e1b1",
+     "note": "Who pays for data centers' grid costs."
+    }
    ]
   },
   {

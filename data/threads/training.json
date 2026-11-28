@@ -35,7 +35,8 @@
    ],
    "xr": [
     {
-     "to": "c2a"
+     "to": "c2a",
+     "note": "The scale-and-replacement argument, in the copyright debate."
     }
    ],
    "checked": "2026-11",
@@ -70,7 +71,13 @@
    "tk": "The comparison is partly right about how training works and weak on the economics.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Accurately states the limit of the ruling it answers, backed by the settlement that followed."
+   "why": "Accurately states the limit of the ruling it answers, backed by the settlement that followed.",
+   "xr": [
+    {
+     "to": "c1a",
+     "note": "The pirated-copies ruling."
+    }
+   ]
   }
  ]
 }

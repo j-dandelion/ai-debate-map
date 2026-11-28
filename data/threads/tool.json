@@ -20,7 +20,13 @@
     "tl1",
     "tl2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rs0",
+     "note": "Who is responsible for how a tool is used."
+    }
+   ]
   },
   {
    "id": "tl1",
@@ -37,7 +43,8 @@
    ],
    "xr": [
     {
-     "to": "d2a1"
+     "to": "d2a1",
+     "note": "How design and open access shape misuse."
     }
    ],
    "checked": "2026-11"

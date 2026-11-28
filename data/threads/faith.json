@@ -27,7 +27,13 @@
     "fa2",
     "fa1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "j0",
+     "note": "The jobs argument underneath."
+    }
+   ]
   },
   {
    "id": "fa3",
@@ -57,7 +63,13 @@
    ],
    "checked": "2026-11",
    "s": 3,
-   "why": "A large, consistent body of research, including a study of 3.3 million Americans, directly measures the gap between income loss and wellbeing loss."
+   "why": "A large, consistent body of research, including a study of 3.3 million Americans, directly measures the gap between income loss and wellbeing loss.",
+   "xr": [
+    {
+     "to": "j1a2",
+     "note": "Whether job loss is a policy problem."
+    }
+   ]
   },
   {
    "id": "fa3a1",
@@ -86,7 +98,13 @@
    "s": 2,
    "cx": "Whether what people get from work, like purpose, structure and being needed, can be found outside paid jobs at scale.",
    "tk": "The evidence so far says money matters but isn't the whole story. If AI shrinks paid work, building new sources of structure and purpose is a real problem to solve, not a detail.",
-   "kind": "facts"
+   "kind": "facts",
+   "xr": [
+    {
+     "to": "wr4",
+     "note": "Whether sharing the gains is enough."
+    }
+   ]
   },
   {
    "id": "fa4",
@@ -100,7 +118,13 @@
     "fa4a"
    ],
    "checked": "2026-11",
-   "s": 2
+   "s": 2,
+   "xr": [
+    {
+     "to": "hl0",
+     "note": "Whether AI should be making health decisions."
+    }
+   ]
   },
   {
    "id": "fa4a",
@@ -134,7 +158,8 @@
    "s": 2,
    "xr": [
     {
-     "to": "s0"
+     "to": "s0",
+     "note": "Whether skills weaken when machines do the work."
     }
    ]
   },
@@ -175,7 +200,8 @@
    "n": [],
    "xr": [
     {
-     "to": "ab2"
+     "to": "ab2",
+     "note": "Who shares in the gains."
     }
    ],
    "cx": "Whether automation frees people or discards them.",

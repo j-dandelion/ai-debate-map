@@ -24,7 +24,13 @@
     "d3"
    ],
    "checked": "2026-11",
-   "why": "Each harm listed is well documented."
+   "why": "Each harm listed is well documented.",
+   "xr": [
+    {
+     "to": "sp0",
+     "note": "Low-quality and fake content flooding feeds."
+    }
+   ]
   },
   {
    "id": "d1",
@@ -110,7 +116,13 @@
    "n": [
     "d2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rs1",
+     "note": "Whether makers are responsible for misuse."
+    }
+   ]
   },
   {
    "id": "d2a1",

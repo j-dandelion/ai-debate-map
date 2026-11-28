@@ -23,7 +23,13 @@
     "hl1",
     "hl2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "tr0",
+     "note": "Whether AI health answers can be trusted."
+    }
+   ]
   },
   {
    "id": "hl1",

@@ -23,7 +23,13 @@
     "sp3"
    ],
    "checked": "2026-11",
-   "s": 2
+   "s": 2,
+   "xr": [
+    {
+     "to": "d0",
+     "note": "The harmful end of AI-made content."
+    }
+   ]
   },
   {
    "id": "sp1",
@@ -41,7 +47,8 @@
    "s": 2,
    "xr": [
     {
-     "to": "sm3a"
+     "to": "sm3a",
+     "note": "Whether low-quality output crowds out human work or goes unseen."
     }
    ]
   },
@@ -90,7 +97,13 @@
    ],
    "checked": "2026-11",
    "s": 3,
-   "why": "Pew's measurement of real browsing plus Wikipedia's own figures; the reply changes the question to whether it matters."
+   "why": "Pew's measurement of real browsing plus Wikipedia's own figures; the reply changes the question to whether it matters.",
+   "xr": [
+    {
+     "to": "c2a",
+     "note": "AI answers replacing the creators they learn from."
+    }
+   ]
   },
   {
    "id": "sp2a",
