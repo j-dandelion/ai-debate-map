@@ -596,7 +596,7 @@ function renderSheet(){
  if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
  if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
  h+=srcList(n.src);
- if(n.xr)h+=`<div class="xr">${n.xr.map(x=>`<button data-xr="${x.to}"><small>This continues in another debate</small>${esc(nm(THR[x.to]))}: ${esc(BY[x.to].t)}</button>`).join("")}</div>`;
+ if(n.xr)h+=`<div class="xr">${n.xr.map(x=>`<button data-xr="${x.to}"><small>This continues in another debate</small>${esc(nm(THR[x.to]))===esc(BY[x.to].t)?esc(nm(THR[x.to])):esc(nm(THR[x.to]))+": "+esc(BY[x.to].t)}</button>`).join("")}</div>`;
  h+=`<div class="cardacts"><button class="mini" data-act="copy">Copy link</button><button class="mini" data-act="missing">My view isn't here</button>${n.w!=="q"?`<button class="mini" data-act="rate">I'd rate this differently</button>`:""}</div>`;
  if(n.n.length){
   h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}${visited.has(c)?" · read":""}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
