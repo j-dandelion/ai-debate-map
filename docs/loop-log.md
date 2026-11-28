@@ -23,3 +23,10 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Owner decision:** the benefits case gets its own debate instead of living only as a reply about complicity.
 - **Metrics after:** 433 moves, 55 debates; 22 moves with in-depth bodies (20 of 195 openings and first replies).
 - **Open from review:** optimists have the last word in 4 of 6 benefits branches (acceptable while ratings stay balanced; revisit when deepening). Recheck Glasswing and the FDA status in Q1 2027.
+
+## 2026-11-28: second stretch (owner request, one hour)
+
+- **Shipped:** ef5cb8f psychosis debate (new, 8 moves; reviewer fixes in 6e59f54, including the Aarhus usage gap, the sycophancy ranking source, and dropping claims the sources don't support); 9fe1ee4 tractor move in `never`; 90a542d noethics depth (all 9 moves).
+- **Benefits depth:** bodies for 8 moves, plus a new `bn5a1` reply on the "next electricity" history. Committed in 9b4f5fa by mistake, alongside the mobile change. A re-review is in progress; any fixes ship as a follow-up commit.
+- **Mobile:** 9b4f5fa. Hero and starting cards are more compact. Every navigation path (doors, atlas pills, messy buttons, stress items, perspectives, menu, search, in-sheet replies) now brings the map into view below the top bar. Checked at 390px: `errors []`, axe `total 0`.
+- **Process note:** `git add -A` swept an unrelated, unreviewed change into a commit. Stage by path from now on, and run the review before committing a unit.
