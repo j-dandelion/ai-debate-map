@@ -21,7 +21,8 @@
    "n": [
     "c1",
     "c2",
-    "c3"
+    "c3",
+    "c4"
    ],
    "checked": "2026-11",
    "why": "The core facts (training without permission, dozens of lawsuits) are not in dispute."
@@ -183,6 +184,55 @@
    "tk": "Licensing is the right direction. Until it reaches individual creators, the consent critique keeps most of its force.",
    "kind": "values",
    "checked": "2026-11"
+  },
+  {
+   "id": "c4",
+   "w": "d",
+   "s": 2,
+   "t": "Models can be built without the disputed material",
+   "x": "Researchers trained 7-billion-parameter models only on public-domain and openly licensed text, and they were competitive with older models trained on unlicensed text. That suggests the disputed works matter less to what these models can do than critics assume.",
+   "src": [
+    "common_pile"
+   ],
+   "n": [
+    "c4b"
+   ],
+   "by": "AI developers and open-data researchers",
+   "checked": "2026-11"
+  },
+  {
+   "id": "c4a",
+   "w": "d",
+   "s": 2,
+   "t": "Matching older models isn't matching today's",
+   "x": "The openly licensed models matched budget-matched models from 2023 and 2024, such as Llama 1 and 2 at 7 billion parameters. The authors use Qwen3, trained on 18 to 36 times more data, as their reference point for the current best, and say recent models tend to outperform theirs. A 2023 study found models trained only on a much smaller low-risk text collection did significantly worse, a gap the Common Pile was built to address.",
+   "src": [
+    "common_pile",
+    "silo"
+   ],
+   "n": [],
+   "cx": "Whether the best AI can be built without taking work that creators haven't agreed to share, or only a weaker version can.",
+   "tk": "The result is real but narrow. It shows the unlicensed data wasn't strictly necessary for decent models; it doesn't yet show the same for the frontier. Even if the frontier did need it, whether 'necessary' justifies taking work is a separate question about values.",
+   "kind": "facts",
+   "checked": "2026-11",
+   "by": "AI developers"
+  },
+  {
+   "id": "c4b",
+   "w": "c",
+   "s": 2,
+   "t": "If it wasn't needed, taking it was a choice",
+   "x": "If openly licensed text is enough for decent models, taking disputed works was a choice, not a necessity. Anthropic downloaded millions of books from pirate sites and settled for $1.5 billion over roughly 482,000 of them. The court record also shows it later bought and scanned print books, so lawful sources were available.",
+   "src": [
+    "bartz",
+    "bartz_order",
+    "common_pile"
+   ],
+   "n": [
+    "c4a"
+   ],
+   "checked": "2026-11",
+   "by": "Authors, publishers and creators' advocates"
   }
  ]
 }

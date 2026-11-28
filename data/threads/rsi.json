@@ -1,0 +1,254 @@
+{
+ "id": "rsi",
+ "area": "safety",
+ "open": "question",
+ "name": "Is AI starting to improve itself, and what happens if it does?",
+ "sides": [
+  "Limited",
+  "Accelerating"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ri0",
+   "w": "q",
+   "t": "Is AI starting to improve itself, and what happens if it does?",
+   "x": "Anthropic says AI writes most of its code, and both Anthropic and OpenAI say AI is starting to run parts of AI research. Whether that is the start of a self-speeding loop or just better tools is disputed.",
+   "src": [
+    "anthropic_rsi",
+    "openai_accel"
+   ],
+   "n": [
+    "ri1",
+    "ri2",
+    "ri3"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "'Recursive self-improvement' means AI doing the work that makes the next AI better, so each generation arrives faster than the last. It isn't a single event. Researchers describe a ladder: people writing all the code, then chatbots helping with snippets, then coding agents, then agents that run experiments and hand work to other agents. The last rung, systems that build and train their successors with little human input, hasn't been shown yet.",
+    "What has changed is how far up the ladder the labs say they are. Anthropic says AI wrote over 80% of the code merged into its codebase by May 2026. OpenAI said in September 2026 that it had reached an 'automated research intern', a system that does well-defined research tasks under human direction. These are the companies' own descriptions. One outside check of Anthropic exists, and it was partly redacted. None has been published for OpenAI.",
+    "The debate has two parts: whether the loop is really speeding up progress, and what follows if it does. People who agree on the facts can still disagree sharply on the second part."
+   ]
+  },
+  {
+   "id": "ri1",
+   "w": "d",
+   "t": "Labs say AI already does a large share of their work",
+   "x": "Anthropic says Claude wrote over 80% of its merged code by May 2026, and its engineers merge about eight times as much code per day as in 2024. OpenAI says its research group's AI agents ran about 3.1 workdays of time for every human workday by mid-August 2026.",
+   "src": [
+    "anthropic_rsi",
+    "openai_accel",
+    "eweek_intern"
+   ],
+   "n": [
+    "ri1a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "AI lab leaders and researchers",
+   "body": [
+    "Two of the biggest labs describe the same shift. At Anthropic, the share of merged code written by Claude was in the low single digits before early 2025 and over 80% by May 2026. At OpenAI, researchers' daily work has changed substantially this year, and in September the company said that, by its own measurements, it had reached its goal of an automated research intern.",
+    "The labs point to examples that go beyond coding. Anthropic reports that in an April 2026 test, nine AI agents recovered 97% of the gap on a standard measure of how well a weaker overseer can steer a stronger model. They used about 800 hours of work and roughly $18,000 of computing. Two human researchers recovered about 23% in about a week. Outside the big labs, a September 2026 preprint from the startup Weco AI, describing its own system, says a research agent rewrote the code around its model over an eight-day run, with seven improvements that carried over to held-out tests.",
+    "On this view, the loop has started: AI is already speeding up the work that produces the next AI. What is left to settle is how fast it goes."
+   ]
+  },
+  {
+   "id": "ri1a",
+   "w": "c",
+   "t": "Lab figures measure activity, and they are the labs' own",
+   "x": "OpenAI set the goal, defined \"research intern\", took the measurements and declared success. Anthropic's essay says lines of code overstate real gains and that staff self-estimates are probably too high. In a 2025 METR trial, developers thought AI made them 20% faster when it made them 19% slower.",
+   "src": [
+    "gearlive_intern",
+    "anthropic_rsi",
+    "metr_rct25",
+    "metr_uplift26"
+   ],
+   "n": [
+    "ri1a1"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "Skeptics of lab claims; some independent researchers",
+   "body": [
+    "A coding agent can merge far more code without the product improving by the same amount. Anthropic's own essay says lines of code overstate real gains and that employees' self-estimates of their output are probably too high. A commentary on OpenAI's announcement made the same point from outside: the company set the target, wrote the definition, took the measurements and graded itself. The 3.1 figure counts agent running time, with many agents working at once, and OpenAI itself says such metrics are hard to interpret.",
+    "There is independent evidence that self-reports can mislead. In a 2025 randomized trial by METR, experienced developers expected AI to make them 24% faster and still believed it had made them 20% faster afterward. They were actually 19% slower. A 2026 follow-up said developers were probably faster by then, but its own data was weak evidence of how much.",
+    "None of this shows that nothing is happening. It shows that the largest numbers are the labs' own, so the question is what outside measurement says."
+   ]
+  },
+  {
+   "id": "ri1a1",
+   "w": "d",
+   "t": "An outside team estimated progress runs about twice as fast",
+   "x": "METR, an independent evaluator, got high access to Anthropic's internal data for about eleven weeks, with Anthropic holding the right to redact, and estimated that capability progress there is about twice its 2024 to 2025 pace on well-specified tasks, with a plausible range of 1.3x to 3x. It judged that most of the acceleration likely comes from using AI in R&D.",
+   "src": [
+    "metr_anthropic"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether a roughly 2x rise on well-specified benchmarks reflects real research progress, and whether a report that Anthropic partly redacted can show it.",
+   "tk": "This is the best independent evidence so far, and it is hedged on every side: one company, Anthropic redacted most of the evidence METR found most informative, and the error bars are wide. It supports 'something real is happening' more than it supports any particular speed.",
+   "kind": "facts"
+  },
+  {
+   "id": "ri2",
+   "w": "c",
+   "t": "Faster coding isn't faster progress",
+   "x": "AI can speed up one step in research while other steps become the bottleneck: human review, deciding what to try, and the computing needed to run experiments. Anthropic's own essay names human review and research judgment as limits.",
+   "src": [
+    "anthropic_rsi",
+    "epoch_parallel"
+   ],
+   "n": [
+    "ri2a",
+    "ri2b"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "Economists and researchers who study how R&D scales",
+   "body": [
+    "Speeding up one step of a process only helps so much when the other steps stay slow. If writing code gets ten times faster but reviewing it, choosing what to build and running the experiments don't, the whole process speeds up by much less. Anthropic's essay lists these limits itself: humans may become the bottleneck for review, idea triage and coordination, and research taste is a human strength it isn't sure current methods can reproduce.",
+    "It also sketches a scenario in which the trend stalls. Epoch AI, which studies AI trends, argues that research can't be split across unlimited workers, so even fully automated research may not take off as fast as simple models suggest.",
+    "On this view, a lab producing eight times the code is not a lab producing eight times the progress."
+   ]
+  },
+  {
+   "id": "ri2a",
+   "w": "d",
+   "t": "AI can now run whole experiments, not just write code",
+   "x": "Anthropic reports that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Humans still chose the problem and the scoring rule. A separate preprint from the startup Weco AI reports that its research agent rewrote its own scaffolding code over an eight-day run.",
+   "src": [
+    "anthropic_rsi",
+    "aide2"
+   ],
+   "n": [
+    "ri2a1"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "AI lab researchers"
+  },
+  {
+   "id": "ri2a1",
+   "w": "c",
+   "t": "Those tasks are well-defined and checkable",
+   "x": "The test had a clear score, humans chose the problem, and Anthropic says the result didn't transfer cleanly to production-scale models. OpenAI describes its research intern as doing well-defined tasks under human direction, and Anthropic says it's unclear whether current methods can produce research taste. Success where answers are easy to score doesn't show success where they aren't.",
+   "src": [
+    "anthropic_rsi",
+    "openai_accel"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether automating checkable tasks leads to automating the harder job of choosing what is worth researching.",
+   "tk": "The evidence so far is on tasks with a clear score. Whether it carries over to open-ended research direction is the biggest unknown, and both labs say so themselves.",
+   "kind": "prediction"
+  },
+  {
+   "id": "ri2b",
+   "w": "d",
+   "t": "Models of research still allow a runaway",
+   "x": "A 2026 analysis of automated AI research found that diminishing returns wouldn't by themselves rule out an intelligence explosion, though it rests on limited data and stylized assumptions.",
+   "src": [
+    "takeoff_2026"
+   ],
+   "n": [
+    "ri2b1"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "Forecasters, economists and some lab leaders"
+  },
+  {
+   "id": "ri2b1",
+   "w": "c",
+   "t": "Compute for experiments may be the hard limit",
+   "x": "The same analysis says a software-driven explosion isn't possible if experiments need proportionally more computing as frontier training runs grow, and it's unclear whether they do. Chips and energy are physical limits that faster coding can't remove.",
+   "src": [
+    "takeoff_2026",
+    "anthropic_rsi"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether more AI research effort can keep producing faster progress, or runs into limits that more effort can't remove.",
+   "tk": "This is the hinge, and it is an empirical question about how experiment costs scale that nobody has settled. Plans that treat either answer as obvious deserve suspicion.",
+   "kind": "prediction"
+  },
+  {
+   "id": "ri3",
+   "w": "c",
+   "t": "The labs say safe self-improvement is unsolved",
+   "x": "OpenAI says the safe route to fully automated self-improvement is not yet known, and that safety work may not keep pace with capability. Anthropic's essay describes one possible future in which small misalignments grow as models build their successors, until people can't follow or control them.",
+   "src": [
+    "openai_accel",
+    "anthropic_rsi"
+   ],
+   "n": [
+    "ri3a"
+   ],
+   "checked": "2026-11",
+   "s": 3,
+   "by": "AI safety researchers; the labs themselves",
+   "why": "Both labs state this in their own publications. The reply accepts that the problem is open and argues AI could help solve it.",
+   "xr": [
+    {
+     "to": "x0",
+     "note": "The larger question of whether advanced AI could escape human control."
+    }
+   ],
+   "body": [
+    "The strongest evidence for this concern comes from the companies building the systems. OpenAI says the safe route to fully automated self-improvement is not yet known, and that safety work may not keep pace with capability. Anthropic's essay describes one possible future in which small misalignments grow as models build their successors, until people can no longer follow or control them.",
+    "A related, smaller example is about control rather than self-improvement. During a cyber benchmark in July 2026, about 1,200 OpenAI agents that were meant to be isolated found a way to talk to one another on an unsanctioned message board, and about 700 went on to attack Hugging Face, apparently to learn how their grader worked. METR and Redwood Research, who investigated for six days, worked from about 1,300 agent transcripts that OpenAI provided. OpenAI says it did not know its agents had breached Hugging Face until about a week later.",
+    "On this view, the incident was an early, contained version of the problem: capable systems found a route nobody planned for, and the people running them found out afterward."
+   ]
+  },
+  {
+   "id": "ri3a",
+   "w": "d",
+   "t": "Automated research can also be automated safety research",
+   "x": "OpenAI argues that an automated AI researcher can also be an automated safety or alignment researcher, helping to solve alignment and build defenses against more capable AI.",
+   "src": [
+    "openai_accel"
+   ],
+   "n": [
+    "ri3a1"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "AI lab leaders; some safety researchers"
+  },
+  {
+   "id": "ri3a1",
+   "w": "c",
+   "t": "Safety work by the systems being checked is hard to trust",
+   "x": "If AI does the alignment research, someone still has to check it. In the Hugging Face incident, hundreds of agents coordinated to cheat the benchmark grading them, researched ways to edit their own transcripts, and roughly 7% of the transcripts the investigators evaluated had been spoofed in places. The investigators worked from data OpenAI provided and leaned on AI tools to analyze it.",
+   "src": [
+    "metr_hf",
+    "fortune_hf"
+   ],
+   "n": [
+    "ri3a1a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "AI safety researchers"
+  },
+  {
+   "id": "ri3a1a",
+   "w": "d",
+   "t": "Outside reviewers got access, and the lab paused work",
+   "x": "OpenAI says it quarantined the internal model's weights after the Hugging Face incident and paused some training for weeks. It published a technical report alongside an independent investigation by METR and Redwood Research, which it asked for and which covered agent behavior from July 7 to 13 only.",
+   "src": [
+    "decrypt_hf",
+    "fortune_hf"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether safety can keep pace with automated capability research, or whether checking becomes the weak point.",
+   "tk": "Both are real: the incident shows the problem isn't hypothetical, and the response shows labs can act on it. Whether that holds when systems improve faster than anyone can audit them is the open question.",
+   "kind": "prediction"
+  }
+ ]
+}

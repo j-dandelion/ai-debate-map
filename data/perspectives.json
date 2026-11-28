@@ -164,7 +164,8 @@
    "xrisk",
    "hypocrisy",
    "slowing",
-   "successor"
+   "successor",
+   "rsi"
   ],
   "status": "drafted",
   "signoff": false
@@ -179,7 +180,9 @@
    "bubble",
    "trust",
    "slop",
-   "benefits"
+   "benefits",
+   "rsi",
+   "mathai"
   ],
   "status": "drafted",
   "signoff": false
@@ -195,7 +198,9 @@
    "hype",
    "successor",
    "noethics",
-   "benefits"
+   "benefits",
+   "rsi",
+   "mathai"
   ],
   "status": "drafted",
   "signoff": false
@@ -260,7 +265,8 @@
    "safer",
    "health",
    "use",
-   "benefits"
+   "benefits",
+   "mathai"
   ],
   "status": "drafted",
   "signoff": false
@@ -300,7 +306,8 @@
   "side": "favorable",
   "threads": [
    "race",
-   "military"
+   "military",
+   "rsi"
   ],
   "status": "drafted",
   "signoff": false

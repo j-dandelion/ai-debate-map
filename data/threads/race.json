@@ -37,6 +37,10 @@
    "xr": [
     {
      "to": "x3a"
+    },
+    {
+     "to": "ri3",
+     "note": "Racing to automate AI research raises the same safety question."
     }
    ],
    "checked": "2026-11"

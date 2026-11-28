@@ -1050,5 +1050,109 @@
  "alphafold_impact": {
   "title": "DeepMind: AlphaFold, five years of impact (Nov 2025)",
   "url": "https://deepmind.google/blog/alphafold-five-years-of-impact"
+ },
+ "butlin2023": {
+  "title": "Butlin, Long and 17 co-authors: Consciousness in Artificial Intelligence, insights from the science of consciousness (2023)",
+  "url": "https://arxiv.org/abs/2308.08708"
+ },
+ "common_pile": {
+  "title": "Kandpal et al.: The Common Pile v0.1, an 8TB dataset of public domain and openly licensed text (2025)",
+  "url": "https://arxiv.org/abs/2506.05209"
+ },
+ "silo": {
+  "title": "Min et al.: SILO language models, isolating legal risk in a nonparametric datastore (2023)",
+  "url": "https://arxiv.org/abs/2308.04430"
+ },
+ "anthropic_rsi": {
+  "title": "Anthropic Institute: When AI builds itself, our progress toward recursive self-improvement (Jun 2026, updated Sep 2026)",
+  "url": "https://www.anthropic.com/institute/recursive-self-improvement"
+ },
+ "openai_accel": {
+  "title": "OpenAI: Research acceleration, the view inside OpenAI (Sep 6, 2026)",
+  "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+ },
+ "eweek_intern": {
+  "title": "eWeek: OpenAI's AI research intern is here, what 3.1 workdays mean (Sep 8, 2026)",
+  "url": "https://www.eweek.com/news/openai-ai-research-intern-agent-workdays/"
+ },
+ "gearlive_intern": {
+  "title": "GearLive: OpenAI says it built an 'automated research intern,' and graded its own work (Sep 2026)",
+  "url": "https://www.gearlive.com/news/article/openai-automated-research-intern-milestone"
+ },
+ "metr_anthropic": {
+  "title": "METR: Independent assessment of AI R&D acceleration at Anthropic in October 2026 (Nov 2026)",
+  "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment"
+ },
+ "metr_rct25": {
+  "title": "METR: Measuring the impact of early-2025 AI on experienced open-source developer productivity (Jul 2025)",
+  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+ },
+ "metr_uplift26": {
+  "title": "METR: Developer productivity uplift update (Feb 24, 2026)",
+  "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+ },
+ "epoch_parallel": {
+  "title": "Epoch AI: Even after R&D is automated, parallelization constraints could delay a technological singularity",
+  "url": "https://epoch.ai/publications/parallelization-constraints-could-delay-a-technological-singularity"
+ },
+ "takeoff_2026": {
+  "title": "What if automating AI R&D triggers an intelligence explosion? (arXiv, 2026)",
+  "url": "https://arxiv.org/abs/2609.36054"
+ },
+ "aide2": {
+  "title": "Srikanth et al.: Recursive self-improvement of AI research agents (arXiv, Sep 2026)",
+  "url": "https://arxiv.org/abs/2609.26457"
+ },
+ "metr_hf": {
+  "title": "METR and Redwood Research: Investigation of the OpenAI / Hugging Face incident (Aug 26, 2026)",
+  "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+ },
+ "fortune_hf": {
+  "title": "Fortune: OpenAI publishes technical report on how its agents hacked Hugging Face (Aug 26, 2026)",
+  "url": "https://fortune.com/2026/08/26/openai-publishes-technical-report-on-how-its-agents-hacked-hugging-face-here-are-the-main-takeaways-and-what-openai-left-out/"
+ },
+ "decrypt_hf": {
+  "title": "Decrypt: Rogue OpenAI agents and the Hugging Face intrusion (Aug 2026)",
+  "url": "https://decrypt.co/376680/rogue-openai-agents-sacr"
+ },
+ "quanta_erdos": {
+  "title": "Quanta Magazine: Why the legendary Erdős problems are falling to AI (Aug 3, 2026)",
+  "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
+ },
+ "npr_ns": {
+  "title": "NPR: AI solved one of math's hardest problems. Humanity learned nothing (so far) (Sep 22, 2026)",
+  "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
+ },
+ "gpb_ns": {
+  "title": "NPR via GPB: the same story, with the mathematicians' statement and OpenAI's advisory group (Sep 22, 2026)",
+  "url": "https://www.gpb.org/news/2026/09/22/ai-solved-one-of-maths-hardest-problems-humanity-learned-nothing-so-far"
+ },
+ "conv_unit": {
+  "title": "The Conversation: An AI solution to an 80-year-old problem has shocked mathematicians (May 26, 2026)",
+  "url": "https://theconversation.com/an-ai-solution-to-an-80-year-old-problem-has-shocked-mathematicians-283686"
+ },
+ "dm_formal": {
+  "title": "Advancing mathematics research with AI-driven formal proof search (arXiv, May 2026)",
+  "url": "https://arxiv.org/html/2605.22763v1"
+ },
+ "alphaevolve": {
+  "title": "Google DeepMind: AlphaEvolve, a Gemini-powered coding agent for designing advanced algorithms (May 2025)",
+  "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+ },
+ "alphaevolve_paper": {
+  "title": "Novikov et al.: AlphaEvolve, a coding agent for scientific and algorithmic discovery (arXiv, 2025)",
+  "url": "https://arxiv.org/abs/2506.13131"
+ },
+ "sciam_aiscientist": {
+  "title": "Scientific American: An AI-authored paper just passed peer review",
+  "url": "https://www.scientificamerican.com/article/ai-wrote-a-scientific-paper-that-passed-peer-review"
+ },
+ "mathai_style": {
+  "title": "AI has its own style in mathematical proving (arXiv, Nov 2026)",
+  "url": "https://arxiv.org/abs/2611.16527"
+ },
+ "bartz_order": {
+  "title": "U.S. Copyright Office: Bartz v. Anthropic, fair use summary (N.D. Cal. 2025)",
+  "url": "https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf"
  }
 }

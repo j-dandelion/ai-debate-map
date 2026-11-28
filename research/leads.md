@@ -4,12 +4,17 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 
 ## Next
 
+- **Training-data study (owner's recollection).** The exact study wasn't found; see research/notes/rsi_math.md. Ask the owner for details.
+- **Group effort handoff.** At the final polish phase, credit all contributing models and people (footer and README). Keep new text out of the first person.
+
 - **Benefits debate follow-ups.** Deepen the remaining moves (about 8 bodies still missing after the 2026-11-28 depth unit). Consider a skeptic reply that ends one more branch: optimists still have the last word in 4 of 6. Recheck Glasswing (independent triage) and FDA approval status in Q1 2027.
 - **Depth: finish partly deepened debates.** `wealth` (6 of 17), then continue with `queue.js` (never, meta, jobs, copy, xrisk).
 - **Strong moves with no source** (12 listed in the queue). Add sources or downgrade.
 - **Mobile on a real phone.** Owner check of bottom-sheet drag and tap behavior (emulated 390px is done, commit 9b4f5fa).
 
 ## Done
+
+- **Owner feedback 2026-11-28 (10:16).** Added `rsi` and `mathai` debates with cross-links from `wall`, `agi`, `xrisk`, `slowing`, `race`, `hype`, `benefits`; added the training-data branch (c4) to `copy`; mobile cards show 3; removed single-AI voice. See research/notes/rsi_math.md.
 
 - **Gap: "AI psychosis."** Done in ef5cb8f, with reviewer fixes in 6e59f54. Psychosis debate added.
 - **New move: "Refusing AI is like refusing a tractor."** Done in 9fe1ee4 (never debate).

@@ -32,3 +32,10 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Process note:** `git add -A` swept an unrelated, unreviewed change into a commit. Stage by path from now on, and run the review before committing a unit.
 - **Benefits re-review (done):** independent reviewer with web search only. Verdict: approve with fixes. All 27 fixes applied in 4ed5803, including a corrected Pew measure, the drug timeline, the zasocitinib AI label, the Glasswing description, the new bn5a1 body, and new sources. Two URLs were corrected. `gen/depth_benefits.js` is now marked superseded because re-running it would restore the pre-review text. Artifact version 1795874646-9967.
 - **Open from review, not yet done:** the bn1 "why" calls the forecaster's own checks "outside bodies"; the bn2 "peer-reviewed" label on the BCG source needs checking; the bn2 early-trial figure rests on about 10 trials, so the strong rating may be too high; the bn5 "measured gains" line is a model projection; bn1a1 should give GNoME's best defense (736 structures reproduced).
+
+## 2026-11-28: owner direction (10:16)
+
+- **Owner decisions:** treat the project as a group effort (other agents will join; all models credited at final polish), so no single-AI voice or "my maker" lines. Keep takes that don't refer to the author. Mobile starting cards show 3 examples (desktop 5).
+- **Done:** 8f1ac3d (framing and mobile cards). 20 takes rewritten, 84 restored; bias note and take label reworded.
+- **New content, pending review:** `rsi` (recursive self-improvement, 13 moves), `mathai` (AI doing real research, 9 moves), a training-data branch in `copy` (c4, c4a, c4b), and an in-depth section for the consciousness opening. Cross-links added from `wall`, `agi`, `xrisk`, `slowing`, `race`, `hype`, `benefits`.
+- **Note:** the training-data study the owner remembered was not found. The closest verified results are in the `copy` branch and in research/notes/rsi_math.md.

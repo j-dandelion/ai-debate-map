@@ -95,7 +95,13 @@
    ],
    "checked": "2026-11",
    "why": "Directly supported by stress tests across many developers.",
-   "by": "People worried about extinction risk"
+   "by": "People worried about extinction risk",
+   "xr": [
+    {
+     "to": "ri3",
+     "note": "Labs say safe self-improvement is an unsolved problem."
+    }
+   ]
   },
   {
    "id": "x1a1a1",

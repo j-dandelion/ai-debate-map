@@ -24,7 +24,13 @@
     "ag1",
     "ag2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ri0",
+     "note": "If AI starts doing AI research, timelines could shorten."
+    }
+   ]
   },
   {
    "id": "ag1",
@@ -83,7 +89,13 @@
    "cx": "How much to discount predictions from people who profit from them.",
    "tk": "Discount the companies' timelines, but don't dismiss them. Independent measurements point the same way, if not at the same speed.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ri1a1",
+     "note": "An outside assessment of speedup inside one lab."
+    }
+   ]
   }
  ]
 }

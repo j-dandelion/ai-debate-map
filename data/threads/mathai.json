@@ -1,0 +1,186 @@
+{
+ "id": "mathai",
+ "area": "capabilities",
+ "open": "question",
+ "name": "Is AI now doing real research, or just looking impressive?",
+ "sides": [
+  "Doubtful",
+  "Convinced"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "mr0",
+   "w": "q",
+   "t": "Is AI now doing real research, or just looking impressive?",
+   "x": "Since late 2025, AI systems have been credited with solving open math problems, and labs say they are automating parts of other research. Is that real discovery, and what does it change?",
+   "src": [
+    "quanta_erdos",
+    "npr_ns"
+   ],
+   "n": [
+    "mr1",
+    "mr2",
+    "mr3",
+    "mr4"
+   ],
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "bn1",
+     "note": "The case that AI is already changing science."
+    }
+   ],
+   "body": [
+    "Mathematics is the cleanest test. A proof is either correct or it isn't, and the famous problems have long records of human failure, so a solved open problem is hard to fake. That is why the past year's results drew attention. In May 2026 an OpenAI model found arrangements of points that disprove Paul Erdős's 1946 unit distance conjecture. A DeepMind team reported solving open Erdős problems with computer-checked proofs. In September, OpenAI announced a 166-page proof addressing a version of the Navier-Stokes problem.",
+    "The same results come with caveats. Some 'solutions' turned out to be old literature, some proofs are hard for people to read, and the companies making the announcements are the ones whose products are being tested.",
+    "Beyond math, systems like AlphaEvolve search for better algorithms and have been used inside Google, and an AI-written paper received passing reviewer scores at a 2025 workshop that accepted about 70% of submissions. Math is easy to check; most science isn't, which is why the debate keeps coming back to verification."
+   ]
+  },
+  {
+   "id": "mr1",
+   "w": "d",
+   "t": "AI has solved real open math problems",
+   "x": "OpenAI announced in May 2026 that one of its models found point arrangements that disprove Erdős's 1946 unit distance conjecture. Mathematician Tim Gowers wrote that had a human submitted the paper to Annals of Mathematics, he would have recommended acceptance. DeepMind also reports that its agent solved 9 of 353 lesser-known open Erdős problems, with proofs checked by computer.",
+   "src": [
+    "quanta_erdos",
+    "conv_unit",
+    "dm_formal"
+   ],
+   "n": [
+    "mr1a"
+   ],
+   "checked": "2026-11",
+   "s": 3,
+   "by": "AI researchers and many mathematicians who have reviewed the results",
+   "why": "Mathematicians outside OpenAI, invited by OpenAI, checked the unit distance result, and the DeepMind proofs were machine-checked. The replies question how often this happens and how it is reported, not whether it happened.",
+   "body": [
+    "The unit distance result is the clearest case. Erdős asked in 1946 how many pairs among n points on a plane can be exactly one unit apart, and conjectured a limit on how fast that number can grow. An OpenAI model found arrangements that beat the limit, using an unexpected link to deep results in algebra. Gowers, a Fields medalist, wrote that if a human had submitted the paper to Annals of Mathematics he would have recommended acceptance, and Noga Alon wrote that AI tools may change mathematical research in a dramatic way. OpenAI chose the outside mathematicians who checked and commented on the proof.",
+    "It isn't only one lab. A DeepMind team reported an agent that autonomously solved 9 of 353 open Erdős problems at a reported cost of a few hundred dollars each, not counting the many failed attempts, with proofs written in Lean, a language a computer can check. Amateurs and students using public models also solved some problems earlier in the year.",
+    "On this view, the question of whether AI can produce real new mathematics has been answered. The debate is now about how often, at what cost and with what credit."
+   ]
+  },
+  {
+   "id": "mr1a",
+   "w": "c",
+   "t": "AI claims arrive faster than people can vet them",
+   "x": "One widely shared 'solution' to Erdős problem 333 had been proved by Erdős himself in 1977. DeepMind's January 2026 sweep of 700 'open' problems found four new solutions and old, forgotten solutions for nine more. Thomas Bloom, who runs the Erdős problems site, warns of 100- to 200-page AI-assisted papers that no human has read.",
+   "src": [
+    "quanta_erdos"
+   ],
+   "n": [
+    "mr1a1"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "Working mathematicians; people who maintain problem lists",
+   "body": [
+    "Many 'new' results turned out to be rediscoveries. Kevin Barreto, a student who used GPT-5.2 Pro on Erdős problems, posted a 'solution' to Problem 333 on Christmas Day 2025. Hours later another user pointed out that a 1977 paper by Erdős and Donald Newman already settled it. Barreto said he had fallen for this twice and asked other contributors to focus on literature searches. DeepMind's own sweep of 700 problems labeled 'open' found that for nine, old solutions already existed.",
+    "Checking is the other bottleneck. A contributor who got an AI solution to a problem said he lacks the background to verify it and relies on other mathematicians. Bloom warns that non-mathematicians are posting papers of 100 to 200 pages that no human has read or may ever read.",
+    "On this view, the genuine results are real but sit inside a larger pile of rediscoveries and unchecked claims."
+   ]
+  },
+  {
+   "id": "mr1a1",
+   "w": "d",
+   "t": "Computer-checked proofs fix the checking problem",
+   "x": "Some systems write proofs in Lean, software that checks every logical step, so correctness doesn't depend on trusting the AI or waiting for a human referee. Researchers still have to confirm that the formal statement says what they meant, and Lean can't tell whether a result is new.",
+   "src": [
+    "dm_formal"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether results that can be machine-checked are enough to count as discoveries, or whether people need to understand them too.",
+   "tk": "Checking and understanding are different bars: verification settles whether a proof is right, not whether anyone learns from it.",
+   "kind": "values"
+  },
+  {
+   "id": "mr2",
+   "w": "c",
+   "t": "A proof that teaches little isn't progress yet",
+   "x": "Mathematicians who have read OpenAI's 166-page Navier-Stokes manuscript believe it is technically correct but say it teaches them little so far, and one called it 'not written for humans.' NPR estimated the computing cost at $6 to $10 million.",
+   "src": [
+    "npr_ns",
+    "mathai_style"
+   ],
+   "n": [
+    "mr2a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "Mathematicians who work on the problems",
+   "body": [
+    "In September 2026 OpenAI announced a proof addressing a version of the Navier-Stokes problem, one of the Millennium Prize problems. Mathematicians told NPR they believe it is technically correct. They also said the dense, 166-page manuscript has been hard to read. Oxford's James Maynard said he had found it hard to learn anything human-readable from it, and Javier Gomez-Serrano of Brown said it could help the field only after serious rewriting.",
+    "Understanding matters in mathematics because a proof is how an idea travels. If only the answer arrives, the field has a result but not much new method. A November 2026 preprint comparing AI and human proofs of Euclid's theorems notes that early enthusiasm among mathematicians has given way to caution, with proofs that are hard to interpret among the concerns.",
+    "There is also a cost problem. NPR put the computing bill at $6 to $10 million, with around 10,000 AI agents working on it, which only a few organizations can afford."
+   ]
+  },
+  {
+   "id": "mr2a",
+   "w": "d",
+   "t": "The unit distance proof was improved and reused within weeks",
+   "x": "After OpenAI's unit distance result, human mathematicians substantially improved it within weeks and used related techniques within days to solve other problems. The construction brought in ideas from a distant branch of mathematics. This is a different case from the Navier-Stokes proof, which is still being digested.",
+   "src": [
+    "quanta_erdos"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether AI results get turned into human understanding fast enough to matter, or stay opaque.",
+   "tk": "The unit distance case suggests ideas can travel once people digest them. The Navier-Stokes case shows that depends on effort and access, and it is early.",
+   "kind": "prediction"
+  },
+  {
+   "id": "mr3",
+   "w": "c",
+   "t": "The Navier-Stokes announcement became a credit dispute",
+   "x": "Tristan Buckmaster, who had been working on Navier-Stokes, told NPR he believes OpenAI was tipped off to his team's approach; OpenAI says its investigation found his Codex prompts could not have influenced its system. Twenty-five Fields Medalists issued a statement decrying 'misaligned goals' between AI companies and mathematicians. OpenAI then announced an advisory group that will advise on reviewing and sharing results but not on how fast OpenAI pursues them.",
+   "src": [
+    "npr_ns",
+    "gpb_ns",
+    "quanta_erdos"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "Mathematicians; critics of how the labs announce results",
+   "cx": "Whether the way results are released changes how much weight they deserve, or only how fast they spread.",
+   "tk": "The mathematics can be checked however it was announced. The process questions are about credit, priority and trust, and they are real.",
+   "kind": "values"
+  },
+  {
+   "id": "mr4",
+   "w": "d",
+   "t": "AI tools are finding results in computing and machine learning too",
+   "x": "Google says its AlphaEvolve system found a scheduling trick that has recovered about 0.7% of Google's computing resources, and a faster way to multiply 4x4 complex matrices, the first improvement in that setting in 56 years. In 2025, an AI-written paper received passing reviewer scores at a conference workshop.",
+   "src": [
+    "alphaevolve",
+    "alphaevolve_paper",
+    "sciam_aiscientist"
+   ],
+   "n": [
+    "mr4a"
+   ],
+   "checked": "2026-11",
+   "s": 2,
+   "by": "AI researchers; supporters of automated science"
+  },
+  {
+   "id": "mr4a",
+   "w": "c",
+   "t": "It works where answers can be scored automatically",
+   "x": "DeepMind describes AlphaEvolve as most useful where progress can be clearly and systematically measured, like math and computer science. The AI-written paper that passed review was one of three submitted to a workshop that accepted about 70% of papers, humans picked the topic and the three papers, and it was withdrawn afterward. Most science has no automatic scorer.",
+   "src": [
+    "alphaevolve",
+    "sciam_aiscientist"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "s": 2,
+   "cx": "Whether AI research results will reach beyond fields where a computer can check the answer.",
+   "tk": "The track record is strongest where a computer can verify the answer. That's a big territory but not all of science, and how much further it reaches is the open question.",
+   "kind": "prediction"
+  }
+ ]
+}

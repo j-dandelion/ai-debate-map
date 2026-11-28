@@ -60,7 +60,13 @@
    "n": [
     "bn1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "mr0",
+     "note": "The newest results on AI doing math and research."
+    }
+   ]
   },
   {
    "id": "bn1a",

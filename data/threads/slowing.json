@@ -67,6 +67,10 @@
    "xr": [
     {
      "to": "x2a1a"
+    },
+    {
+     "to": "ri3",
+     "note": "The risks of automating AI research."
     }
    ],
    "checked": "2026-11"

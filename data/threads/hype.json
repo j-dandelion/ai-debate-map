@@ -36,7 +36,13 @@
     "hp1a"
    ],
    "checked": "2026-11",
-   "why": "Specific, checkable facts about who is worried and what they gain."
+   "why": "Specific, checkable facts about who is worried and what they gain.",
+   "xr": [
+    {
+     "to": "ri1a",
+     "note": "A case where the numbers come from the labs themselves."
+    }
+   ]
   },
   {
    "id": "hp1a",

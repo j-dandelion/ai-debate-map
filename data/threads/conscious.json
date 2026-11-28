@@ -14,13 +14,21 @@
    "w": "q",
    "t": "Could AI be conscious, and would it matter?",
    "x": "If an AI could have experiences, how we build and use it would become a moral question about the AI itself, not just about us.",
-   "dp": "AI systems themselves can't settle this by self-report: a model's statements about its own experience are generated text, which is why the question is hard.",
-   "src": [],
+   "src": [
+    "butlin2023",
+    "dcm",
+    "consc_state"
+   ],
    "n": [
     "cn1",
     "cn2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "Two questions get mixed together here. One is whether an AI could have experiences at all, whether there is 'something it is like' to be it. The other is whether that would matter morally. They come apart: someone can think today's systems almost certainly have no experiences and still think the second question deserves planning.",
+    "Scientists have no agreed theory of consciousness, so researchers test AI against several theories at once. A 2023 report by 19 researchers, including philosophers, neuroscientists and AI researchers, turned leading theories into a checklist of 'indicator properties.' It concluded that no current system looked like a strong candidate, but that nothing obvious in current technology stops people from building systems that meet the indicators, which would not by itself make them conscious. A 2026 analysis by Rethink Priorities found the evidence points against 2024 language models being conscious, though not decisively.",
+    "Asking an AI doesn't settle it. A model trained on human writing can talk fluently about feelings whether or not it has any, so researchers look at how systems work inside rather than at what they say. The risks also point in opposite directions, which is what the replies below turn on: crediting a chatbot with feelings can mislead people, while dismissing a system that can suffer could mean harm at a very large scale."
+   ]
   },
   {
    "id": "cn1",

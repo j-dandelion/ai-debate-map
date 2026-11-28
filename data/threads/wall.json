@@ -13,13 +13,25 @@
    "id": "wl0",
    "w": "q",
    "t": "Is AI progress hitting a wall?",
-   "x": "Since 2024, critics have argued that making models bigger is paying off less and less. Others point to measures that keep climbing.",
+   "x": "Since 2024, critics have argued that making models bigger is paying off less and less. Others point to measures that keep climbing, to AI starting to speed up AI research, and to new proofs of open math problems.",
    "src": [],
    "n": [
     "wl1",
-    "wl2"
+    "wl2",
+    "wl3",
+    "wl4"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ri0",
+     "note": "AI helping to build the next AI could change the pace of progress."
+    },
+    {
+     "to": "mr0",
+     "note": "AI is now credited with solving open math problems. How much of that is real?"
+    }
+   ]
   },
   {
    "id": "wl1",
@@ -89,6 +101,125 @@
    "cx": "Whether the last few years predict the next few.",
    "tk": "Nobody knows. I'd weight recent trends heavily without treating them as guaranteed, especially with this much money riding on them.",
    "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl3",
+   "w": "d",
+   "s": 2,
+   "t": "AI is now helping build the next AI",
+   "x": "Anthropic says AI writes most of its code, and both it and OpenAI say AI runs growing parts of their research. If the tools that make AI better are themselves AI, progress doesn't have to depend on bigger models alone.",
+   "by": "AI lab leaders and researchers; some forecasters",
+   "body": [
+    "The 'wall' argument is mostly about scaling: bigger models paying off less. A different route is for AI to speed up the work of making AI. Anthropic says Claude wrote over 80% of its merged code by May 2026. OpenAI says its research group's AI agents ran about 3.1 workdays of time for every human workday by mid-August 2026.",
+    "Anthropic reports that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours, versus 23% for two human researchers in about a week. Humans still chose the problem and how to score it. All of these figures come from the labs themselves, so they deserve the same scrutiny as any company's numbers.",
+    "If this holds, a slowdown in one technique would matter less, because the field would be getting faster at finding the next one. The full argument over whether that is happening is in the debate on AI improving itself."
+   ],
+   "src": [
+    "anthropic_rsi",
+    "openai_accel"
+   ],
+   "n": [
+    "wl3a"
+   ],
+   "xr": [
+    {
+     "to": "ri0",
+     "note": "The full debate on AI speeding up AI research."
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl3a",
+   "w": "c",
+   "s": 2,
+   "t": "Faster coding isn't faster progress",
+   "x": "Writing code is one step in research. Deciding what to try, reviewing results and getting enough computing power can become the limits. Anthropic's own essay names these limits and says progress could flatten.",
+   "src": [
+    "anthropic_rsi",
+    "epoch_parallel"
+   ],
+   "xr": [
+    {
+     "to": "ri2",
+     "note": "The debate on whether faster coding speeds up whole research loops."
+    }
+   ],
+   "checked": "2026-11",
+   "n": [
+    "wl3a1"
+   ]
+  },
+  {
+   "id": "wl4",
+   "w": "d",
+   "s": 2,
+   "t": "AI is now producing new math and proofs",
+   "x": "Since late 2025 AI systems have been credited with solving open math problems. OpenAI announced in May 2026 that one of its models found point arrangements that disprove a 1946 Erdős conjecture. These are results, not benchmark scores.",
+   "by": "AI researchers and many mathematicians who have reviewed the results",
+   "body": [
+    "Benchmarks can be gamed or maxed out. A solved open problem is harder to fake, because mathematicians can check the proof. OpenAI announced in May 2026 that one of its models found point arrangements that disprove Erdős's 1946 unit distance conjecture. Mathematician Tim Gowers wrote that, had a human submitted the paper to Annals of Mathematics, he would have recommended acceptance. DeepMind also reports that its agent solved 9 of 353 lesser-known open Erdős problems, with proofs checked by computer.",
+    "For people who say progress is stalling, this is a different kind of evidence. It isn't about a model scoring higher on a test. It is about a system producing something new that experts accept.",
+    "The reply is that some solutions turned out to be old results, and that the volume of AI-assisted papers is outrunning anyone's ability to check them."
+   ],
+   "src": [
+    "quanta_erdos",
+    "conv_unit",
+    "dm_formal"
+   ],
+   "n": [
+    "wl4a"
+   ],
+   "xr": [
+    {
+     "to": "mr0",
+     "note": "The full debate on AI doing real research."
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl4a",
+   "w": "c",
+   "s": 2,
+   "t": "A few headline results don't show a general trend",
+   "x": "One widely shared 'solution' to Erdős problem 333 had been proved by Erdős himself in 1977, and DeepMind's sweep of 700 'open' problems found only four new solutions. Math with checkable answers is the easiest place for AI to look good.",
+   "src": [
+    "quanta_erdos"
+   ],
+   "cx": "Whether results in math, where answers can be checked, predict progress in areas where they can't.",
+   "tk": "The math results are real and the strongest answer to 'progress has stalled' so far. What they show about fields without a clear right answer is still unproven.",
+   "kind": "prediction",
+   "xr": [
+    {
+     "to": "mr1a",
+     "note": "The debate over rediscoveries and checking."
+    }
+   ],
+   "checked": "2026-11",
+   "n": []
+  },
+  {
+   "id": "wl3a1",
+   "w": "d",
+   "s": 2,
+   "t": "AI can now run whole experiments, not just write code",
+   "x": "Anthropic reports that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Humans still chose the problem and the scoring rule, and Anthropic says the result didn't transfer cleanly to production-scale models.",
+   "by": "AI lab researchers",
+   "src": [
+    "anthropic_rsi"
+   ],
+   "n": [],
+   "cx": "Whether speeding up some research steps speeds up progress as a whole.",
+   "tk": "This is a prediction nobody can settle yet. The labs' figures show a lot of AI work happening, but not yet how much faster the field is moving. Independent measurement is the thing to watch.",
+   "kind": "prediction",
+   "xr": [
+    {
+     "to": "ri2a",
+     "note": "The debate on whether whole research loops are being automated."
+    }
+   ],
    "checked": "2026-11"
   }
  ]
