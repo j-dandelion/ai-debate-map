@@ -1,9 +1,11 @@
-# AI Ethics Argument Map
+# AI Debate Map
 
-An interactive flowchart of how arguments about the ethics of AI usually unfold. It starts from the hard-line claim "for ethical reasons, AI should never be used" and covers 15 topic threads. Each step offers the replies people commonly make, so you can follow a debate move by move down to the values disagreement underneath it.
+An interactive flowchart of the whole public conversation about AI: ethics, hype and capabilities, money, work, safety, policy, minds and everyday use. Each step offers the replies people commonly make, so you can follow a debate move by move down to the disagreement underneath it, whether that's about facts or values.
+
+The first version (v1) covers ethics: 16 threads that start from the hard-line claim "for ethical reasons, AI should never be used." The plan for the rest is in `ROADMAP.md`.
 
 Each move has:
-- a speaker (critic or defender of AI)
+- a side (more skeptical of AI, or more favorable to it)
 - a strength rating (weak, solid, strong) for how well it holds up against the evidence
 - an optional "go deeper" note
 - linked sources

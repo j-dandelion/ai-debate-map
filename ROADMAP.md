@@ -1,6 +1,27 @@
 # Roadmap
 
-The goal: a reader of almost any viewpoint should find their own way of thinking on the map, stated in a form they'd sign off on, and see honestly where it holds up and where it doesn't.
+The goal: map the whole conversation about AI, not just the ethics. A reader of almost any viewpoint should find their own way of thinking on the map, stated in a form they'd sign off on, and see honestly where it holds up and where it doesn't.
+
+## Scope: the whole conversation
+
+The map has two axes. **Topic** is what the debate is about. **Opening** is where the debate starts: against AI, for AI, or with a question (see Phase 2).
+
+| Area | Example debates |
+|---|---|
+| Ethics *(v1, built)* | Never use it? Stolen work, labor, bias, privacy, environment |
+| Capabilities and hype | "It's just autocomplete." Is progress hitting a wall? How near is AGI? Do benchmarks mean anything? |
+| Money | Is AI a bubble? Where are the productivity gains? Who captures the value? Will it be free or expensive? |
+| Work and careers | Will it take my job? Should I learn to code? Does it make people worse at their jobs? |
+| Everyday use | Is it worth paying for? Can I trust its answers? Should I use it for school, health or legal questions? |
+| Creativity and culture | Is AI art art? Will everything look the same? What happens to the internet? |
+| Safety and long-term risk | Doom vs. "it's hype." Timelines. Can it be controlled? |
+| Policy and power | Regulate now or later? Open vs. closed models. The US–China race. Big-tech concentration |
+| Minds and moral status | Does it understand anything? Could it be conscious? Would that matter? |
+| Society and relationships | Companions, kids, loneliness, education, trust in information |
+
+**Sides across all topics:** the two colors keep one meaning everywhere. Pink is the side more skeptical of AI, blue the side more favorable to it. Each thread names its own sides in plain words, for example "bear / bull" for the bubble debate, so that "critic vs. defender" isn't forced onto debates where it doesn't fit.
+
+**Kinds of end point:** besides values disagreements, many debates in the newer areas bottom out in a factual prediction, like "whether scaling keeps working." End points should be tagged as values, facts, or prediction, so readers know whether evidence could settle the question.
 
 ## Where v1 stands (Nov 2026)
 
@@ -24,7 +45,7 @@ The goal: a reader of almost any viewpoint should find their own way of thinking
 
 ## Phase 2: Openings from every direction
 
-Right now 15 of 16 threads open with an objection to AI, and the page is titled "The case against AI." That puts the burden of proof on critics and treats using AI as the default. The map should be about AI ethics debates in general, with no side setting the frame.
+Right now 15 of 16 threads open with an objection to AI, and the page is titled "The case against AI." That puts the burden of proof on critics and treats using AI as the default. The map should cover the whole conversation, with no side setting the frame.
 
 ### Three kinds of openings
 
@@ -53,8 +74,9 @@ Right now 15 of 16 threads open with an objection to AI, and the page is titled 
 
 - [ ] **Shared branches.** Many openings lead to the same sub-debates. For example, "Training is like human learning" and "AI is built on stolen work" both end up at fair use and market harm. Moves need to allow more than one parent, or a "continues in…" link, so the content isn't duplicated and doesn't drift apart. This is the biggest data-model change.
 - [ ] **Opening picker.** Replace the topic chips with three groups (against, for, questions), each listing its openings, and keep topic as a filter.
-- [ ] **Neutral framing.** Retitle the page (for example, "AI ethics, move by move") and rewrite the intro so neither side is cast as the one being answered.
+- [ ] **Neutral framing.** Retitle the page "AI Debate Map" and rewrite the intro so neither side is cast as the one being answered.
 - [ ] **Balance check.** `check.js` reports how many openings each side has and warns if one side has more than 60%.
+- [ ] **Data model for sides and end points.** Each thread gets its own side labels (for example "bear / bull"), and each end point gets a `kind`: values, facts or prediction.
 - [ ] **Labels for question openings.** For a question opening, the first replies are labeled by stance ("Leans yes," "Leans no," "It depends") rather than critic or defender.
 
 ## Phase 3: Represent more ways of thinking
