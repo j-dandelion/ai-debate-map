@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Debate Map</title>
+<link rel="artifact-thumbnail" href="thumb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -25,11 +26,26 @@ button,select,input,textarea{font:inherit;color:inherit}
 .wrap{max-width:1480px;margin:0 auto}
 header.band{padding-bottom:16px}
 h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
-.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 40px}
-.lede{margin:0;color:var(--muted);max-width:64ch}
-.lede b{color:var(--ink);font-weight:600}
-.coi{margin:0;font-size:14px;color:var(--muted);border-left:1px solid var(--line);padding-left:20px}
-.coi b{color:var(--ink)}
+.lede{margin:0 0 18px;color:var(--muted);max-width:64ch;font-size:18px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.door{border:1.5px solid;border-radius:16px;padding:16px 18px 14px;display:flex;flex-direction:column;gap:8px}
+.door.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 55%,transparent)}
+.door.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 55%,transparent)}
+.door.q{background:var(--qfill);border-color:color-mix(in srgb,var(--pale) 50%,transparent)}
+.door h2{margin:0;font-size:22px;font-weight:600;line-height:1.15}
+.door .dsub{margin:0;color:var(--muted);font-size:14px}
+.door .dn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.door .ex{display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.door .ex button{text-align:left;background:rgba(7,27,49,.45);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;font-size:14px;line-height:1.3;min-height:40px}
+.door .ex button:hover{border-color:var(--ink)}
+.door .dacts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.howto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 10px}
+.hstep{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.hstep b{color:var(--ink);font-weight:600}
+.hx{flex:none;display:inline-flex;gap:3px;align-items:center;min-width:34px;padding-top:4px}
+.linkbtn{background:none;border:0;padding:0;color:var(--sky);text-decoration:underline;cursor:pointer;font-size:inherit}
+.coi{font-size:14px;color:var(--muted);margin:0}
+.coi p{margin:6px 0 0;max-width:80ch}
 .stage{display:grid;grid-template-columns:270px minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
 nav.list{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:12px}
 nav.list label{display:block;font-size:13px;color:var(--muted);margin:8px 0 4px}
@@ -64,7 +80,11 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .tree{position:relative;overflow:auto}
 .canvas{position:relative;transform-origin:0 0}
 .canvas svg{position:absolute;inset:0;pointer-events:none}
-.nd{position:absolute;width:196px;height:64px;border-radius:10px;padding:7px 10px 6px;text-align:left;cursor:pointer;border:1.5px solid;font-size:13px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;opacity:.55}
+.nd{position:absolute;width:196px;height:64px;border-radius:10px;padding:7px 10px 6px;text-align:left;cursor:pointer;border:1.5px solid;font-size:13px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;opacity:.42;transition:opacity .15s}
+.dl{position:absolute;top:10px;width:196px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);opacity:.7}
+.dl.on{color:var(--ink);opacity:1}
+.keyhint{font-size:12px;color:var(--muted)}
+@media(hover:none){.keyhint{display:none}}
 .nd.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 55%,transparent)}
 .nd.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 55%,transparent)}
 .nd.q{background:var(--qfill);border-color:color-mix(in srgb,var(--pale) 60%,transparent)}
@@ -128,6 +148,13 @@ details p{color:var(--muted);margin:6px 0 0}
 .kind{display:inline-block;font-size:13px;border:1px solid var(--pale);border-radius:99px;padding:1px 10px;margin-bottom:8px}
 .kind+small{display:block;color:var(--muted);font-size:13px;margin:-4px 0 8px}
 .crux{font-size:20px;line-height:1.3;margin:0 0 14px}
+.recap{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.recap ol{margin:0 0 10px;padding-left:22px;font-size:14px}
+.recap li{margin:3px 0}
+.recap b{font-weight:700;margin-right:4px}
+.recap b.c{color:var(--pink)}.recap b.d{color:var(--sky)}.recap b.q{color:var(--pale)}
+details.why summary{color:#ffd36b}
+details.why p{color:var(--ink)}
 .take{background:var(--deep);border-radius:10px;padding:12px 14px}
 .take p{margin:0}
 .take small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
@@ -165,6 +192,45 @@ details p{color:var(--muted);margin:6px 0 0}
 .track i{display:block;height:100%;border-radius:2px}
 .track .c{background:var(--pink)}.track .d{background:var(--sky)}
 .row .n{text-align:right;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px}
+.akey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin:-8px 0 14px}
+.akey span{display:inline-flex;align-items:center;gap:6px}
+.akey .bar{display:inline-block;width:22px;height:4px;border-radius:2px;background:var(--muted)}
+.atlas{position:relative}
+.atlas svg{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:1}
+.atlas svg path{fill:none;stroke:rgba(143,211,255,.42);stroke-width:1.4;transition:stroke .15s,opacity .15s}
+.atlas.hov svg path{opacity:.12}
+.atlas.hov svg path.lit{opacity:1;stroke:var(--ink);stroke-width:2.2}
+.agrid{columns:250px;column-gap:14px}
+.acard{break-inside:avoid;margin:0 0 14px}
+.acard{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:12px 12px 8px}
+.acard h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:600}
+.apill{position:relative;z-index:2;display:block;width:100%;text-align:left;border:1.5px solid;border-radius:10px;padding:6px 10px 7px;margin:0 0 6px;font-size:13px;line-height:1.25;cursor:pointer;transition:opacity .15s}
+.apill.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 50%,transparent)}
+.apill.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 50%,transparent)}
+.apill.q{background:var(--qfill);border-color:color-mix(in srgb,var(--pale) 45%,transparent)}
+.apill .len{display:block;height:3px;border-radius:2px;margin-top:5px;background:currentColor;opacity:.45}
+.apill.c .len{color:var(--pink)}.apill.d .len{color:var(--sky)}.apill.q .len{color:var(--pale)}
+.apill small{color:var(--muted);font-size:12px;margin-left:4px;white-space:nowrap}
+.apill[aria-current=true]{box-shadow:0 0 0 2px var(--ink)}
+.atlas.hov .apill{opacity:.35}
+.atlas.hov .apill.lit{opacity:1}
+.mbar{display:none}
+@media(max-width:980px){
+ .mbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--deep);border-top:1px solid var(--line);padding:6px max(6px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left));gap:6px}
+ .mbar button{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;font-size:14px;cursor:pointer}
+ .mbar button:disabled{opacity:.4}
+ body{padding-bottom:72px}
+ .stage>section[aria-label="The argument so far"]{order:1}
+ .figbox{order:2}
+ .figbox:not(.open) .legend,.figbox:not(.open) .tree,.figbox:not(.open) .outline,.figbox:not(.open) #zin,.figbox:not(.open) #zout,.figbox:not(.open) #view{display:none}
+ .maptoggle{display:inline-flex}
+ .atlas svg{display:none}
+}
+@media(min-width:981px){.maptoggle{display:none}}
+.maptoggle{white-space:nowrap}
+@media(max-width:980px){.acts .dup{display:none}}
+@media(max-width:600px){.keyhint{display:none}.choice{grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}.choice small{grid-column:1/-1}}
 footer.band{font-size:14px;color:var(--muted)}
 footer ul{columns:2;column-gap:32px;padding-left:18px}
 footer li{break-inside:avoid;margin:0 0 6px}
@@ -183,7 +249,8 @@ footer li{break-inside:avoid;margin:0 0 6px}
 @media(max-width:1199px){.stage{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}nav.list{position:fixed;left:0;top:0;bottom:0;width:min(340px,88vw);max-height:none;border-radius:0 14px 14px 0;z-index:50;transform:translateX(-105%);transition:transform .2s}nav.list.open{transform:none}.drawerbtn,.closenav{display:inline-flex}.navbar{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}}
 @media(min-width:1200px){.navbar{display:none}}
 @media(max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}.figbox{position:relative;top:0}}
-@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.coi{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.cols,.cov{grid-template-columns:minmax(0,1fr)}footer ul{columns:1}.row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1/-1;grid-row:2}}
+@media(max-width:860px){.doors,.howto{grid-template-columns:minmax(0,1fr)}.door .ex button:nth-child(n+3){display:none}}
+@media(max-width:720px){.cols,.cov{grid-template-columns:minmax(0,1fr)}footer ul{columns:1}.row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1/-1;grid-row:2}}
 @media(prefers-reduced-motion:reduce){nav.list{transition:none}.choice:hover{transform:none}}
 </style>
 </head>
@@ -191,10 +258,14 @@ footer li{break-inside:avoid;margin:0 0 6px}
 <header class="band">
  <div class="wrap">
   <h1>AI Debate Map</h1>
-  <div class="top">
-   <p class="lede">Follow how arguments about AI usually unfold: each move, the replies people commonly make, and on down to the disagreement underneath. Debates start from <b>every direction</b>: against AI, for AI, or as an open question. Each move is rated for how well it holds up against the evidence.</p>
-   <p class="coi"><b>A note on bias:</b> I'm Claude, an AI made by Anthropic, so I have a stake in this. Anthropic shows up in the evidence (a $1.5B piracy settlement, a privacy policy change, safety research, an open-models fight). I've tried to put each side the way its best advocates would, but weigh my ratings and takes with that in mind. Evidence is current to November 2026.</p>
+  <p class="lede">Follow how arguments about AI usually unfold, from the first claim down to the disagreement underneath. Pick where to start.</p>
+  <div class="doors" id="doors"></div>
+  <div class="howto">
+   <div class="hstep"><span class="hx"><i class="sw c"></i><i class="sw d"></i></span><span><b>Two sides per debate.</b> Pink is the side more skeptical of AI, blue the side more favorable. Each debate names its own sides.</span></div>
+   <div class="hstep"><span class="hx"><span class="pips d"><i class="f"></i><i class="f"></i><i></i></span></span><span><b>Rated for strength.</b> Weak, solid or strong, by how well a move holds up against the evidence and the best reply. <button class="linkbtn" data-rubric="1">How ratings work</button></span></div>
+   <div class="hstep"><span class="hx"><i class="sw e"></i></span><span><b>Down to the core.</b> Every branch ends where the real disagreement is: about values, facts, or predictions.</span></div>
   </div>
+  <details class="coi"><summary>A note on bias: this map was written by an AI</summary><p>I'm Claude, an AI made by Anthropic, so I have a stake in this. Anthropic shows up in the evidence (a $1.5B piracy settlement, a privacy policy change, safety research, an open-models fight). I've tried to put each side the way its best advocates would, but weigh my ratings and takes with that in mind. Evidence is current to November 2026.</p></details>
  </div>
 </header>
 
@@ -216,7 +287,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
     <div class="navbtns"><button class="btn" id="rand">Random hard question</button></div>
    </nav>
    <section class="figbox" aria-label="Map of this debate">
-    <div class="fighead"><b id="tname"></b><div class="tools"><span id="tcount"></span><button class="mini" id="zout" aria-label="Zoom out">−</button><button class="mini" id="zin" aria-label="Zoom in">+</button><button class="mini" id="view">Outline</button></div></div>
+    <div class="fighead"><b id="tname"></b><div class="tools"><span class="keyhint">Arrow keys move</span><span id="tcount"></span><button class="mini" id="zout" aria-label="Zoom out">−</button><button class="mini" id="zin" aria-label="Zoom in">+</button><button class="mini" id="view">Outline</button><button class="mini maptoggle" id="maptoggle" aria-expanded="false">Show map</button></div></div>
     <div class="legend" id="legend"></div>
     <div class="tree" id="tree"><div class="canvas" id="canvas"></div></div>
     <div class="outline" id="outline" hidden></div>
@@ -225,6 +296,17 @@ footer li{break-inside:avoid;margin:0 0 6px}
   </div>
  </div>
 </main>
+
+<section class="band" aria-labelledby="ah">
+ <div class="wrap">
+  <h2 id="ah" class="h2">The whole conversation</h2>
+  <p class="verdict">Every debate on the map, grouped by topic. Color shows which way it opens. Lines show where an argument in one debate continues in another. Point at a debate to see its links, and click to open it.</p>
+  <div class="akey"><span><i class="sw c"></i>Starts against AI</span><span><i class="sw d"></i>Starts for AI</span><span><i class="sw q"></i>Starts with a question</span><span><i class="bar"></i>Longer bar: more moves</span></div>
+  <div class="atlas" id="atlas"><svg id="alines" aria-hidden="true"></svg><div class="agrid" id="agrid"></div></div>
+ </div>
+</section>
+
+<nav class="mbar" id="mbar" aria-label="Step through the debate"><button id="mb-back">Step back</button><button id="mb-other">Other reply</button><button id="mb-map">Map</button><button id="mb-list">Debates</button></nav>
 
 <section class="band sec" aria-labelledby="th">
  <div class="wrap">
@@ -303,11 +385,12 @@ $("#opennav").addEventListener("click",()=>{$("#nav").classList.add("open");$("#
 $("#closenav").addEventListener("click",closeNav);
 
 /* ---------- tree ---------- */
-const W=196,H=64,GX=46,GY=14,PAD=16;
-function layout(root){const pos={};let leaf=0,maxD=0;const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;if(!n.n.length){y=leaf*(H+GY);leaf++}else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}pos[id]={x:d*(W+GX)+PAD,y:y+PAD};return y};place(root,0);return {pos,w:(maxD+1)*(W+GX)-GX+PAD*2,h:leaf*(H+GY)-GY+PAD*2}}
+const W=196,H=64,GX=46,GY=14,PAD=16,LH=24;
+function layout(root){const pos={};let leaf=0,maxD=0;const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;if(!n.n.length){y=leaf*(H+GY);leaf++}else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}pos[id]={x:d*(W+GX)+PAD,y:y+PAD+LH};return y};place(root,0);return {pos,maxD,w:(maxD+1)*(W+GX)-GX+PAD*2,h:leaf*(H+GY)-GY+PAD*2+LH}}
 const mineSide=()=>{const p=PBYID[lens];return p?(p.side==="skeptical"?"c":p.side==="favorable"?"d":""):""};
 function drawTree(){
- const t=THR[cur],{pos,w,h}=layout(t.root),on=new Set(pathTo(cur)),ms=mineSide();
+ const t=THR[cur],{pos,w,h,maxD}=layout(t.root),on=new Set(pathTo(cur)),ms=mineSide(),curD=pathTo(cur).length-1;
+ let dl="";for(let d=0;d<=maxD;d++)dl+=`<span class="dl${d===curD?" on":""}" style="left:${d*(W+GX)+PAD}px">${d===0?"Opening":"Reply "+d}</span>`;
  $("#tname").textContent=t.name.replace(/^"|"$/g,"");
  $("#legend").innerHTML=`<span><i class="sw c"></i>${esc(t.sides[0])}</span><span><i class="sw d"></i>${esc(t.sides[1])}</span>${t.open==="question"?`<span><i class="sw q"></i>Question</span>`:""}<span><i class="sw e"></i>Where it bottoms out</span><span><i class="dot"></i>Read</span>`;
  const ids=Object.keys(pos);
@@ -317,7 +400,7 @@ function drawTree(){
  const boxes=ids.map(id=>{const n=BY[id],p=pos[id];const cls=["nd",n.w,n.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":"",ms&&n.w===ms?"mine":""].join(" ");
   return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}" aria-label="${esc(side(n)+": "+n.t)}"><span class="tt">${esc(n.t)}</span><span class="mt"><span>${esc(side(n))}</span><span class="flags">${n.xr?`<span class="xrtag">link</span>`:""}${visited.has(id)?`<i class="dot" title="Read"></i>`:""}${pips(n.s,n.w)}</span></span></button>`}).join("");
  const cv=$("#canvas");cv.style.width=w+"px";cv.style.height=h+"px";cv.style.transform=`scale(${zoom})`;
- cv.innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${lines}</svg>${boxes}`;
+ cv.innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${lines}</svg>${dl}${boxes}`;
  const tr=$("#tree");tr.style.height=Math.min(h*zoom+2,innerWidth<=980?Math.min(440,innerHeight*.6):Math.max(360,innerHeight*.68))+"px";
  const holder=tr.querySelector(".sizer")||tr.appendChild(Object.assign(document.createElement("div"),{className:"sizer"}));holder.style.cssText=`width:${w*zoom}px;height:${h*zoom}px;position:absolute;top:0;left:0;pointer-events:none`;
  cv.style.position="absolute";
@@ -327,7 +410,14 @@ function drawTree(){
  if(outline)drawOutline();
 }
 function drawOutline(){const t=THR[cur];const li=id=>{const n=BY[id];return `<li><button data-id="${id}"><span class="w ${n.w}">${esc(side(n))}</span>${id===cur?"<b>":""}${esc(n.t)}${id===cur?"</b>":""}</button>${n.n.length?`<ul>${n.n.map(li).join("")}</ul>`:""}</li>`};$("#outline").innerHTML=`<ul>${li(t.root)}</ul>`}
-$("#canvas").addEventListener("click",e=>{const b=e.target.closest(".nd");if(b)go(b.dataset.id)});
+$("#canvas").addEventListener("click",e=>{const b=e.target.closest(".nd");if(b)go(b.dataset.id,false,false,true)});
+addEventListener("keydown",e=>{
+ if(!e.target.closest||!e.target.closest("#tree,.path")||$("#modal").classList.contains("on"))return;
+ if(e.target.matches("input,textarea,select"))return;
+ const n=BY[cur],p=PAR[cur],sib=p?BY[p].n:[cur],i=sib.indexOf(cur);let to=null;
+ if(e.key==="ArrowLeft")to=p;else if(e.key==="ArrowRight")to=n.n[0];else if(e.key==="ArrowUp")to=sib[i-1];else if(e.key==="ArrowDown")to=sib[i+1];
+ if(to){e.preventDefault();go(to,false,false,true)}
+});
 $("#outline").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
 $("#zin").addEventListener("click",()=>{zoom=Math.min(1.4,+(zoom+.15).toFixed(2));drawTree()});
 $("#zout").addEventListener("click",()=>{zoom=Math.max(.5,+(zoom-.15).toFixed(2));drawTree()});
@@ -342,6 +432,7 @@ function card(id,last){
  if(!last)return `<div class="card old" data-id="${id}" role="button" tabindex="0" title="Go back to this move">${head}<h3>${esc(n.t)}</h3></div>`;
  let h=`<div class="card">${head}<h3>${esc(n.t)}</h3><p>${esc(n.x)}</p>`;
  if(months(n.checked)>6)h+=`<p class="stale">Evidence last checked ${esc(monthName(n.checked))}. It may be out of date.</p>`;
+ if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
  if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
  h+=srcList(n.src);
  if(n.xr)h+=`<div class="xr">${n.xr.map(x=>{const tn=BY[x.to],tt=THR[x.to];return `<button data-xr="${x.to}"><small>This continues in another debate</small>${esc(tt.name.replace(/^"|"$/g,""))}: ${esc(tn.t)}</button>`}).join("")}</div>`;
@@ -350,10 +441,11 @@ function card(id,last){
   h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
  }else{
   const kd=KIND[n.kind]||KIND.values;
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>My take, as an AI with a stake in this.</small></div></div>`;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>My take, as an AI with a stake in this.</small></div>
+  <div class="recap"><h4>Your path to here</h4><ol>${pathTo(id).map(p=>{const k=BY[p];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></div></div>`;
  }
  const sib=PAR[id]?BY[PAR[id]].n.filter(x=>x!==id):[];
- h+=`<div class="acts">${hist.length?`<button class="btn" data-back="1">Back to where you came from</button>`:""}${PAR[id]?`<button class="btn" data-id="${PAR[id]}">Step back</button>`:""}${sib.length?`<button class="btn" data-id="${sib[0]}">Try the other reply</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div>`;
+ h+=`<div class="acts">${hist.length?`<button class="btn" data-back="1">Back to where you came from</button>`:""}${PAR[id]?`<button class="btn dup" data-id="${PAR[id]}">Step back</button>`:""}${sib.length?`<button class="btn dup" data-id="${sib[0]}">Try the other reply</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div>`;
  if(THR[id].balance&&!n.n.length)h+=`<p class="note">${esc(THR[id].balance)}</p>`;
  return h;
 }
@@ -366,11 +458,12 @@ $("#path").addEventListener("click",e=>{
 });
 $("#path").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".card.old")){e.preventDefault();fromPath=true;go(e.target.dataset.id)}});
 
-function go(id,noHash,keepHist){
+function go(id,noHash,keepHist,focusTree){
  if(!BY[id])return;
- if(!keepHist&&THR[id]!==THR[cur]&&!hist.length){}
  cur=id;visited.add(id);store.set("visited",[...visited].slice(-800));
  renderNav();drawTree();drawPath();
+ markAtlas();updateBar();
+ if(focusTree){const b=document.querySelector(".nd.cur");if(b)b.focus({preventScroll:true})}
  if(!noHash&&(innerWidth>980||fromPath)){const c=document.querySelector(".card:not(.old)");if(c){const r=c.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)c.scrollIntoView({block:"start",behavior:reduce?"auto":"smooth"})}}
  fromPath=false;
  if(!noHash){try{history.replaceState(null,"","#"+id)}catch(e){}}
@@ -397,6 +490,13 @@ function act(kind){
  if(kind==="copy"){
   const done=()=>toast("Link copied");
   try{navigator.clipboard.writeText(link).then(done,()=>openModal(`<h3 id="mtitle">Link to this move</h3><input readonly value="${esc(link)}" onfocus="this.select()"><div class="acts"><button class="btn" data-close>Done</button></div>`))}catch(e){openModal(`<h3 id="mtitle">Link to this move</h3><input readonly value="${esc(link)}"><div class="acts"><button class="btn" data-close>Done</button></div>`)}
+  return;
+ }
+ if(kind==="recap"){
+  const t=THR[cur],kd=KIND[n.kind]||KIND.values;
+  const text=`${t.name.replace(/^"|"$/g,"")} (AI Debate Map)\n\n`+pathTo(cur).map((p,i)=>{const k=BY[p];return `${i+1}. ${side(k)}${k.w==="q"?"":" ("+WORD[k.s].toLowerCase()+")"}: ${k.t}\n   ${k.x}`}).join("\n")+`\n\nWhere it bottoms out (${kd[0].toLowerCase()}): ${n.cx}\n\n${link}`;
+  const show=()=>openModal(`<h3 id="mtitle">Your path as text</h3><p>Copy this into a discussion.</p><textarea readonly style="min-height:240px">${esc(text)}</textarea><div class="acts"><button class="btn" data-close>Done</button></div>`);
+  try{navigator.clipboard.writeText(text).then(()=>toast("Path copied as text"),show)}catch(e){show()}
   return;
  }
  if(kind==="missing"){
@@ -465,10 +565,64 @@ const keys=Object.keys(SRC).sort((a,b)=>SRC[a].title.localeCompare(SRC[b].title)
 $("#nsrc").textContent=keys.length;
 $("#allsrc").innerHTML=keys.map(k=>`<li><a href="${esc(SRC[k].url)}" target="_blank" rel="noopener">${esc(SRC[k].title)}</a></li>`).join("");
 
+/* ---------- start screen ---------- */
+const nm=t=>t.name.replace(/^"|"$/g,"");
+const toMain=()=>$("main").scrollIntoView({behavior:reduce?"auto":"smooth"});
+const openThread=id=>{hist=[];go(TBYID[id].root);toMain()};
+const DOORS=[["against","c","Starts against AI","Begin with a common objection to AI and see what holds up.",["never","jobs","xrisk"]],["for","d","Starts for AI","Begin with a common case for AI and see what holds up.",["meta","privilege","slowing"]],["question","q","Starts with a question","Begin with an open question and see how people answer it.",["okay","bubble","conscious"]]];
+$("#doors").innerHTML=DOORS.map(([o,w,title,sub,ex])=>`<div class="door ${w}"><span class="dn">${cnt(o)} debates</span><h2>${title}</h2><p class="dsub">${sub}</p><div class="ex">${ex.filter(i=>TBYID[i]).map(i=>`<button data-thread="${i}">${esc(nm(TBYID[i]))}</button>`).join("")}</div><div class="dacts"><button class="mini" data-door="${o}">Surprise me</button><button class="mini" data-browse="${o}">See all ${cnt(o)}</button></div></div>`).join("");
+$("#doors").addEventListener("click",e=>{
+ const t=e.target.closest("[data-thread]");if(t){openThread(t.dataset.thread);return}
+ const d=e.target.closest("[data-door]");if(d){const ts=THREADS.filter(x=>x.open===d.dataset.door);openThread(ts[Math.floor(Math.random()*ts.length)].id);return}
+ const b=e.target.closest("[data-browse]");if(b){area="";$("#area").value="";renderNav();const g=[...document.querySelectorAll("#groups .grp")].find(x=>x.querySelector("h3 span").textContent===OPEN[b.dataset.browse]);if(innerWidth<1200)$("#nav").classList.add("open");else toMain();if(g)setTimeout(()=>g.scrollIntoView({block:"start",behavior:reduce?"auto":"smooth"}),innerWidth<1200?220:400)}
+});
+document.addEventListener("click",e=>{if(e.target.closest("[data-rubric]"))openModal(`<h3 id="mtitle">How ratings work</h3>
+ <p>Each move is rated for how well it holds up, not for which side is right. A move is <b>strong</b> only if all three hold:</p>
+ <ol class="note"><li><b>Evidence:</b> it rests on sourced facts, or on reasoning that doesn't need facts.</li><li><b>Scope:</b> it claims no more than its evidence shows.</li><li><b>Survives:</b> no reply on the map answers it at full strength. A reply that changes the question doesn't count.</li></ol>
+ <p><b>Solid</b> means reasonable, with a real gap in one of those. <b>Weak</b> means common, but the evidence or logic doesn't hold.</p>
+ <p>Every strong move says why it's rated strong. The ratings are Claude's judgment and were audited against this rubric in November 2026. If you disagree, use "I'd rate this differently" on the move.</p>
+ <div class="acts"><button class="btn" data-close>Got it</button></div>`)});
+
+/* ---------- atlas ---------- */
+const LINKS=[];{const seen=new Set();NODES.forEach(n=>(n.xr||[]).forEach(x=>{const a=THR[n.id].id,b=THR[x.to].id;if(a===b)return;const k=[a,b].sort().join("|");if(!seen.has(k)){seen.add(k);LINKS.push([a,b])}}))}
+const NB={};LINKS.forEach(([a,b])=>{(NB[a]=NB[a]||new Set()).add(b);(NB[b]=NB[b]||new Set()).add(a)});
+const SIZE={};THREADS.forEach(t=>{let k=0;const w=id=>{k++;BY[id].n.forEach(w)};w(t.root);SIZE[t.id]=k});
+const maxSize=Math.max(...Object.values(SIZE));
+$("#agrid").innerHTML=AREAS.map(a=>{const ts=THREADS.filter(t=>t.area===a.id);if(!ts.length)return"";return `<div class="acard"><h3>${esc(a.name)}</h3>${ts.map(t=>`<button class="apill ${{against:"c",for:"d",question:"q"}[t.open]}" data-t="${t.id}">${esc(nm(t))}${NB[t.id]?`<small>· ${NB[t.id].size} link${NB[t.id].size>1?"s":""}</small>`:""}<span class="len" style="width:${Math.max(12,SIZE[t.id]/maxSize*100)}%"></span></button>`).join("")}</div>`}).join("");
+function drawAtlasLines(){
+ const svg=$("#alines"),box=$("#atlas").getBoundingClientRect();if(innerWidth<=980){svg.innerHTML="";return}
+ const P={};document.querySelectorAll(".apill").forEach(p=>{const r=p.getBoundingClientRect();P[p.dataset.t]={l:r.left-box.left,r:r.right-box.left,y:r.top-box.top+r.height/2,cx:r.left-box.left+r.width/2}});
+ svg.setAttribute("viewBox",`0 0 ${box.width} ${box.height}`);
+ svg.innerHTML=LINKS.map(([a,b])=>{let A=P[a],B=P[b];if(!A||!B)return"";if(A.cx>B.cx)[A,B,a,b]=[B,A,b,a];
+  let d;if(Math.abs(A.cx-B.cx)<40){const x=A.r+2,bow=Math.min(70,26+Math.abs(A.y-B.y)/6);d=`M${x} ${A.y}C${x+bow} ${A.y} ${x+bow} ${B.y} ${B.r+2} ${B.y}`}
+  else{const x1=A.r,x2=B.l,mx=(x1+x2)/2;d=`M${x1} ${A.y}C${mx} ${A.y} ${mx} ${B.y} ${x2} ${B.y}`}
+  return `<path data-a="${a}" data-b="${b}" d="${d}"/>`}).join("");
+}
+function lightAtlas(id){const at=$("#atlas");if(!id){at.classList.remove("hov");return}at.classList.add("hov");const nb=NB[id]||new Set();
+ document.querySelectorAll(".apill").forEach(p=>p.classList.toggle("lit",p.dataset.t===id||nb.has(p.dataset.t)));
+ document.querySelectorAll("#alines path").forEach(p=>p.classList.toggle("lit",p.dataset.a===id||p.dataset.b===id))}
+$("#agrid").addEventListener("mouseover",e=>{const p=e.target.closest(".apill");if(p)lightAtlas(p.dataset.t)});
+$("#agrid").addEventListener("mouseleave",()=>lightAtlas(null));
+$("#agrid").addEventListener("focusin",e=>{const p=e.target.closest(".apill");if(p)lightAtlas(p.dataset.t)});
+$("#agrid").addEventListener("focusout",()=>lightAtlas(null));
+$("#agrid").addEventListener("click",e=>{const p=e.target.closest(".apill");if(p)openThread(p.dataset.t)});
+function markAtlas(){const id=THR[cur].id;document.querySelectorAll(".apill").forEach(p=>p.setAttribute("aria-current",p.dataset.t===id))}
+
+/* ---------- phone bar ---------- */
+function updateBar(){const p=PAR[cur];$("#mb-back").disabled=!p;$("#mb-other").disabled=!p||BY[p].n.length<2}
+$("#mb-back").addEventListener("click",()=>{if(PAR[cur]){fromPath=true;go(PAR[cur])}});
+$("#mb-other").addEventListener("click",()=>{const p=PAR[cur];if(!p)return;const s=BY[p].n,i=s.indexOf(cur);fromPath=true;go(s[(i+1)%s.length])});
+const setMap=open=>{$(".figbox").classList.toggle("open",open);$("#maptoggle").textContent=open?"Hide map":"Show map";$("#maptoggle").setAttribute("aria-expanded",open);if(open)drawTree()};
+$("#maptoggle").addEventListener("click",()=>setMap(!$(".figbox").classList.contains("open")));
+$("#mb-map").addEventListener("click",()=>{setMap(true);$(".figbox").scrollIntoView({block:"start",behavior:reduce?"auto":"smooth"})});
+$("#mb-list").addEventListener("click",()=>{$("#nav").classList.add("open");$("#lens").focus()});
+
 const h0=(location.hash||"").slice(1);
 go(BY[h0]?h0:"n0",true);
 addEventListener("hashchange",()=>{const k=location.hash.slice(1);if(BY[k]&&k!==cur)go(k,true)});
-let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(drawTree,120)});
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{drawTree();drawAtlasLines()},120)});
+drawAtlasLines();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawAtlasLines);
+if(window.ResizeObserver)new ResizeObserver(()=>drawAtlasLines()).observe($("#agrid"));
 }
 </script>
 </body>

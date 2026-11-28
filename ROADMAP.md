@@ -104,28 +104,30 @@ The map has two axes. **Topic** is what the debate is about. **Opening** is wher
 
 # Round 2 (started Nov 2026)
 
+**Status, end of Nov 2026:** Phases 7 and 9 are done, and Phase 8 is done except the blind re-rating. The map now has 52 debates, 363 moves and 161 sources. After the rubric audit (see `docs/rating-audit.md`), strong moves are 57 of 177 on the skeptical side and 27 of 176 on the favorable side. The last word goes 61 to the skeptical side and 66 to the favorable side.
+
 Round 1 built the map. Round 2 makes it easier to get into, more open about how ratings are made, and fills the biggest remaining gaps.
 
 ## Phase 7: First impression and visuals
 
-- [ ] **Start screen.** Three doors: "Starts against AI", "Starts for AI", "Starts with a question". Each shows its count and a sample debate. Next to them: "Start from where you stand", "Surprise me", and a three-line "how to read this."
-- [ ] **Atlas.** One picture of the whole conversation: every debate as a dot grouped by topic, colored by which way it opens, sized by depth, with lines where debates link into each other. Click a dot to open that debate.
-- [ ] **Tree upgrades.** Column labels (Opening, Reply 1, Reply 2…), a stronger highlight on the path you took, and arrow-key navigation (← parent, → first reply, ↑↓ other replies).
-- [ ] **Phone.** Put the argument first and fold the tree into a "Show map" toggle. Add a sticky bar with Step back / Other reply / Map.
-- [ ] **"Your path" recap** at every end point: the moves you took, the kind of disagreement you landed on, and "Copy as text" for pasting into a discussion.
-- [ ] **Thumbnail** for the gallery card and link previews.
+- [x] **Start screen.** Three doors: "Starts against AI", "Starts for AI", "Starts with a question". Each shows its count and a sample debate. Next to them: "Start from where you stand", "Surprise me", and a three-line "how to read this."
+- [x] **Atlas.** One picture of the whole conversation: every debate as a dot grouped by topic, colored by which way it opens, sized by depth, with lines where debates link into each other. Click a dot to open that debate.
+- [x] **Tree upgrades.** Column labels (Opening, Reply 1, Reply 2…), a stronger highlight on the path you took, and arrow-key navigation (← parent, → first reply, ↑↓ other replies).
+- [x] **Phone.** Put the argument first and fold the tree into a "Show map" toggle. Add a sticky bar with Step back / Other reply / Map.
+- [x] **"Your path" recap** at every end point: the moves you took, the kind of disagreement you landed on, and "Copy as text" for pasting into a discussion.
+- [x] **Thumbnail** for the gallery card and link previews.
 
 ## Phase 8: Show how ratings are made
 
-- [ ] **Rating rubric** on the page. Strong means the move survives the best reply, rests on solid evidence, and claims no more than the evidence shows. Solid means it's reasonable but has a real gap. Weak means it's common but the evidence or logic doesn't hold.
-- [ ] **"Why this rating"** on every move rated strong. Audit each against the rubric and change ratings where the rubric disagrees.
+- [x] **Rating rubric** on the page. Strong means the move survives the best reply, rests on solid evidence, and claims no more than the evidence shows. Solid means it's reasonable but has a real gap. Weak means it's common but the evidence or logic doesn't hold.
+- [x] **"Why this rating"** on every move rated strong. Audit each against the rubric and change ratings where the rubric disagrees.
 - [ ] **Blind re-rating** by a separate reviewer that never sees the current ratings (a person, or a separate AI agent if the owner OKs it). Publish where the reviewer and the map disagree.
 
 ## Phase 9: Fill the biggest gaps
 
-- [ ] **"AI slop is ruining the internet"** (society). One of the most common complaints on Reddit, and not yet its own debate.
-- [ ] **"AI runs on the Global South"** (ethics). Data colonialism, where models get trained and who they serve, and language coverage. This deepens two perspectives that are only partly covered.
-- [ ] **"It's fine if AI eventually replaces us"** (minds). The "successor" view held by some accelerationists, and its critics.
+- [x] **"AI slop is ruining the internet"** (society). One of the most common complaints on Reddit, and not yet its own debate.
+- [x] **"AI is built on the Global South, for the Global North"** (ethics). Data colonialism, where models get trained and who they serve, and language coverage. This deepens two perspectives that are only partly covered.
+- [x] **"It's fine if AI eventually replaces us"** (minds). The "successor" view held by some accelerationists, and its critics.
 - [ ] Keep adding debates as feedback comes in, and favor whatever readers say is missing most.
 
 ## Phase 10: Upkeep

@@ -14,9 +14,14 @@ Every end point names the core disagreement, tags it as a matter of **values**, 
 
 ## What's on the page
 
+- **A start screen** with three doors (starts against AI, for AI, or with a question), a short how-to-read guide, and the note on bias.
 - **A list of all debates**, grouped by opening (against, for, question) and filterable by topic.
 - **"Start from where you stand":** pick one of 30 perspectives to see the debates where that view comes in, with its side's moves outlined.
-- **Search** across every move, a **random hard question** button, and **tree or outline view** with zoom.
+- **Search** across every move, a **random hard question** button, and **tree or outline view** with zoom, column labels and arrow-key navigation.
+- **Why this rating:** every move rated strong explains why, and "How ratings work" shows the rubric (`docs/rating-audit.md`).
+- **Your path:** every end point recaps the moves that led there, with "Copy path as text" for pasting into a discussion.
+- **The whole conversation:** an atlas of every debate grouped by topic, with lines where arguments continue from one debate into another.
+- **Phones:** the argument comes first, the tree folds behind "Show map", and a bottom bar steps back, tries the other reply, or opens the debate list.
 - **Read markers:** the moves you've already read are dotted (stored in your browser).
 - **"My view isn't here"** and **"I'd rate this differently"** on every move. These save to the page's database for viewers with Contributor access. Anyone else gets their note as text to copy and send.
 - **"Contested by N readers"** badges, which appear once two or more readers rate a move differently.
@@ -43,9 +48,10 @@ Every end point names the core disagreement, tags it as a matter of **values**, 
 ```sh
 node scripts/check.js      # validate; print balance, opening mix, stale evidence, missing perspectives
 python3 scripts/build.py   # write dist/index.html
+python3 scripts/thumb.py   # optional: write dist/thumb.png (needs Playwright + Chrome); publish it alongside index.html
 ```
 
-CI runs both on every push. Errors fail the build. Warnings flag lopsided debates (one side has over 75% of the last words with no `balance` note), an opening mix where one side has more than 60% of the openings, evidence older than six months, and missing perspectives.
+CI runs both on every push. Errors fail the build (including a strong move without a `why` note). Warnings flag lopsided debates (one side has over 75% of the last words with no `balance` note), an opening mix where one side has more than 60% of the openings, evidence older than six months, and missing perspectives.
 
 ## Data format (one move)
 
@@ -62,6 +68,7 @@ CI runs both on every push. Errors fail the build. Warnings flag lopsided debate
 - `w`: `"c"` (more skeptical side), `"d"` (more favorable side), or `"q"` (a neutral question, only as a debate's opening).
 - `s`: strength, 1 weak, 2 solid, 3 strong.
 - `n`: replies. An empty list makes the move an end point, which also needs `cx` (the core disagreement), `tk` (the take) and `kind` (`values`, `facts` or `prediction`).
+- `why`: required when `s` is 3, one sentence on why it meets the rubric (evidence, scope, survives the best reply).
 - `xr`: optional links to moves in other debates where this argument continues.
 
 Reader feedback lives in the artifact's database: `feedback/<user>` (readable only by the owner and editors) and `disputes/<user>` (readable by all, so the page can count them).
