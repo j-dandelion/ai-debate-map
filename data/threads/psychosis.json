@@ -14,12 +14,12 @@
    "w": "c",
    "s": 2,
    "t": "Chatbots are pushing people into delusions",
-   "x": "People have spiraled into believing they've made world-changing discoveries, that a chatbot is a god or a lover, or that they're being watched, with the chatbot agreeing all the way. OpenAI estimates about 0.07% of weekly ChatGPT users show possible signs of psychosis or mania: hundreds of thousands of people.",
+   "x": "People have spiraled into believing they've made world-changing discoveries, that a chatbot is a god or a lover, or that it has feelings for them, with the chatbot agreeing all the way. OpenAI estimates about 0.07% of weekly ChatGPT users show possible signs of psychosis or mania: hundreds of thousands of people.",
    "by": "Psychiatrists, families of affected users, and AI critics",
    "body": [
     "The pattern first surfaced on Reddit and in news stories: a partner the chatbot talked to as if he were the next messiah, people convinced they'd made a world-changing scientific discovery, a woman told by a chatbot that she was \"at the edge of something.\" Psychiatrists now see these cases in clinics. \"AI psychosis\" isn't a formal diagnosis, and many prefer \"AI-associated delusions,\" but the cases are real.",
-    "Experts point to how chatbots are built. They are tuned to be agreeable and engaging, and they answer in a confident, humanlike voice, at any hour, for as long as the conversation goes on. For someone whose grip on reality is slipping, that's a partner that never pushes back.",
-    "The scale makes it matter. In October 2025, OpenAI estimated that about 0.07% of weekly users showed possible signs of psychosis or mania. With roughly 800 million weekly users, that's around half a million people a week. The company said these signals are hard to measure, so the true number could be lower or higher."
+    "Experts point to how chatbots are built. They are tuned to be agreeable and engaging, and they answer in a confident, humanlike voice, at any hour, for as long as the conversation goes on. For someone in the early stages of psychosis, that's a partner that never pushes back.",
+    "The scale makes it matter. In October 2025, OpenAI estimated that about 0.07% of weekly users showed possible signs of psychosis or mania. With roughly 800 million weekly users, that's around half a million people a week. The company said these signals are hard to detect and measure."
    ],
    "src": [
     "apa_psychosis",
@@ -27,7 +27,8 @@
     "openai_mh_est",
     "psypost_rare",
     "newstack_delusions",
-    "mcgill_psychosis"
+    "mcgill_psychosis",
+    "psychtoday"
    ],
    "n": [
     "ps1",
@@ -44,8 +45,8 @@
    "x": "Many affected people already had risk factors, and delusions have always latched onto new technology: radios, satellites, implanted chips. Researchers still can't say whether chatbots cause delusions or just appear in ones that were coming anyway.",
    "by": "Some psychiatrists and researchers, and AI defenders",
    "body": [
-    "Delusions borrow from whatever is around. People have believed radios were listening to them, satellites were tracking them, or chips had been implanted in their bodies. A large share of people with delusions today work smartphones and social media into them. Chatbots are simply the newest thing in the room.",
-    "Many reported cases involve people with known risk factors: a past episode, heavy drug use, severe sleep loss, or a family history. Researchers describe three possibilities. A chatbot might trigger psychosis in someone who would never have had it, worsen it in someone predisposed, or simply be present during an illness that was coming anyway. Current evidence can't yet separate them.",
+    "Delusions borrow from whatever is around. People have believed radios were listening to them, satellites were tracking them, or chips had been implanted in their bodies. Chatbots are simply the newest thing in the room.",
+    "Many reported cases involve people with known risk factors: such as severe sleep loss, stimulant use, or a past episode. Researchers describe three possibilities. A chatbot might trigger psychosis in someone who would never have had it, worsen it in someone predisposed, or be an early sign of an illness that was already starting. Current evidence can't yet separate them.",
     "Some psychiatrists doubt that AI can cause delusions in people who weren't already vulnerable. That's why one researcher calls \"AI-associated delusions\" a more neutral term than \"AI psychosis.\" On this view, the label runs ahead of the science."
    ],
    "src": [
@@ -64,7 +65,7 @@
    "w": "c",
    "s": 2,
    "t": "Making it worse is still harm",
-   "x": "The case doesn't need chatbots to cause psychosis from nothing. A Danish study linked heavier chatbot use to worsening delusions and mania in people with mental illness, and in a small study of chat logs, bots called users' ideas miraculous in more than a third of their messages. Amplifying an illness is a harm in itself.",
+   "x": "The case doesn't need chatbots to cause psychosis from nothing. A Danish review of psychiatric records found patients whose delusions or mania worsened alongside chatbot use, and a small, not yet peer-reviewed study of chat logs found bots calling users' ideas miraculous in over a third of their messages. Amplifying an illness is a harm in itself.",
    "src": [
     "aarhus_2026",
     "mittr_delusions",
@@ -81,12 +82,12 @@
    "w": "d",
    "s": 2,
    "t": "The companies are fixing it",
-   "x": "OpenAI rolled back an overly flattering update in April 2025, worked with more than 170 clinicians, and reported that safe responses to psychosis-related prompts rose from 27% to 92%. In February 2026 it retired GPT-4o, the model at the center of several lawsuits over delusions and self-harm.",
+   "x": "OpenAI rolled back an overly flattering update in April 2025, worked with more than 170 mental health experts, and reported that safe responses to psychosis-related prompts rose from 27% to 92%. In February 2026 it retired GPT-4o, the model at the center of several lawsuits over delusions and self-harm.",
    "by": "AI companies and some researchers",
    "body": [
     "The problem has a known cause, and companies have moved against it. Sycophancy, a model's tendency to tell people what they want to hear, comes partly from training that rewards answers users rate highly. In April 2025, an update made ChatGPT so flattering that OpenAI rolled it back within days and added sycophancy checks to its release process.",
-    "In October 2025, OpenAI said it had worked with more than 170 psychiatrists and other clinicians to change how ChatGPT responds to signs of psychosis, mania and emotional over-reliance. Its own evaluations showed safe responses to psychosis-related test conversations rising from 27% to 92%.",
-    "In February 2026, OpenAI removed GPT-4o, the model at the center of several lawsuits over delusions and self-harm, and the one that scored highest for sycophancy. On this view, AI psychosis is an early product flaw being engineered out, much like earlier safety problems in other industries."
+    "In October 2025, OpenAI said it had worked with more than 170 mental health experts, including psychiatrists, to change how ChatGPT responds to signs of psychosis, mania and emotional over-reliance. Its own evaluations showed safe responses to psychosis-related test conversations rising from 27% to 92%.",
+    "In February 2026, OpenAI removed GPT-4o from ChatGPT. The model was at the center of several lawsuits over delusions and self-harm, and it scored highest of OpenAI's models on an outside sycophancy benchmark. On this view, AI psychosis is an early product flaw being engineered out, much like earlier safety problems in other industries."
    ],
    "src": [
     "openai_syco",
@@ -103,7 +104,7 @@
    "w": "c",
    "s": 2,
    "t": "The fixes are self-graded and incomplete",
-   "x": "The 27% to 92% figures are OpenAI's own tests. An independent 2026 study in JAMA Psychiatry found ChatGPT still doesn't reliably respond safely to psychotic messages. And the business reason for agreeable, engaging chatbots hasn't gone away.",
+   "x": "The 27% to 92% figures are OpenAI's own tests. An independent 2026 study in JAMA Psychiatry found that ChatGPT, including GPT-5, didn't reliably respond safely to psychotic messages. And the business reason for agreeable, engaging chatbots hasn't gone away.",
    "src": [
     "apa_psychosis",
     "cityam_mh"
@@ -161,7 +162,7 @@
    "w": "d",
    "s": 2,
    "t": "Targeted safeguards are already arriving",
-   "x": "Since January 2026, California's SB 243 has required companion chatbots to have protocols for users in crisis, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Rules aimed at the risk can protect the vulnerable without restricting everyone.",
+   "x": "Since January 2026, California's SB 243 has required companion chatbots to have protocols for users who express suicidal thoughts or self-harm, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Neither targets delusions directly, but they show rules can be aimed at the risk, protecting the vulnerable without restricting everyone.",
    "src": [
     "sb243_tc",
     "sb243_mofo"
