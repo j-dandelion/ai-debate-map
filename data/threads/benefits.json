@@ -71,15 +71,16 @@
    "src": [
     "gnome_critique",
     "gnome_404",
-    "alab_dispute"
+    "alab_dispute",
+    "alab_correction"
    ],
    "n": [
     "bn1a1"
    ],
    "checked": "2026-11",
    "body": [
-    "Big claims about AI in science sometimes collapse when outside experts look closely. In 2023, Google DeepMind announced that its GNoME tool had found 2.2 million new crystal structures, including about 380,000 stable ones, and described it as an order-of-magnitude expansion of known materials.",
-    "Two materials chemists at UC Santa Barbara sampled the list and reported that they hadn't found any strikingly novel compounds. Many entries looked like known structures with atoms swapped. A related claim, that a robotic lab had used AI to make dozens of new materials in a few weeks, was also disputed by chemists who found that many weren't new or weren't what was claimed.",
+    "Big claims about AI in science sometimes fail to hold up when outside experts look closely. In 2023, Google DeepMind announced that its GNoME tool had found 2.2 million new crystal structures, including about 380,000 stable ones, and described it as an order-of-magnitude expansion in stable materials known to humanity.",
+    "Two materials chemists at UC Santa Barbara sampled the list and reported that they hadn't found any strikingly novel compounds. Many entries looked like known structures with atoms swapped. A related claim, that a robotic lab had used AI to make dozens of new materials in a few weeks, was also disputed by chemists who found that many weren't new or weren't what was claimed. In January 2026 the authors corrected their wording, so that 'novel' meant new to their prediction platform, not necessarily new to science.",
     "None of this means AI can't help science. It means headline numbers from companies deserve the same scrutiny as any other result, and that 'AI discovered X' should be read as a claim to check, not a fact."
    ]
   },
@@ -90,7 +91,9 @@
    "t": "The wins that did hold up are still real",
    "x": "Overclaiming by some projects doesn't undo AlphaFold or the weather models, which are tested against reality all the time. Science sorting real results from hype is the system working.",
    "src": [
-    "aifs_update"
+    "aifs_update",
+    "ecmwf_aifs",
+    "alphafold_impact"
    ],
    "n": [],
    "cx": "How much of AI's scientific promise will survive independent checking.",
@@ -99,7 +102,7 @@
    "checked": "2026-11",
    "body": [
     "Science is built to sort real results from overclaims, and that process is working here. GNoME's numbers were questioned within months, in a peer-reviewed journal, by experts in the field.",
-    "The results this debate's case rests on have passed much tougher tests. AlphaFold's predictions have been checked against laboratory structures for years and are used by researchers worldwide. AI weather models are scored against real weather every day, and Europe's main forecasting center made one operational only after it matched or beat the traditional model.",
+    "The results this debate's case rests on have passed much tougher tests. AlphaFold's predictions have been checked against laboratory structures for years and are used by researchers worldwide. AI weather models are scored against real weather every day, and Europe's main forecasting center put one into daily use after months of trials, and that model now beats the traditional one on most surface and upper-air measures.",
     "An overstated press release about one tool doesn't undo the tools that work. If anything, the scrutiny is a sign that the real successes have earned their place. A field that publicly corrects its overclaims is one whose remaining claims are easier to trust."
    ]
   },
@@ -142,7 +145,9 @@
    "x": "As of October 2026, no drug discovered by AI had full FDA approval. In mid-stage trials, AI-discovered drugs succeed about 40% of the time, about the same as everyone else's. Passing early safety tests isn't the same as working.",
    "src": [
     "intuition_fda",
-    "bcg_drugs"
+    "bcg_drugs",
+    "biospace",
+    "nature_editorial"
    ],
    "n": [
     "bn2a1"
@@ -150,7 +155,7 @@
    "checked": "2026-11",
    "body": [
     "For all the promise, no drug discovered by AI had full FDA approval as of October 2026. That matters because most drugs fail in later trials, where the question is no longer whether a drug is safe but whether it works.",
-    "The same analysis that found AI-discovered drugs passing early safety trials 80% to 90% of the time found them succeeding about 40% of the time in mid-stage trials, roughly the industry's historical rate. Early trials mostly test whether a molecule is safe and behaves as expected in the body, which AI may be good at predicting. Whether it hits the disease hard enough to help patients is a different, harder question.",
+    "The same analysis that found AI-discovered drugs passing early safety trials 80% to 90% of the time found them succeeding about 40% of the time in mid-stage trials, roughly the industry's historical rate. A 2026 PitchBook estimate puts the current average for that stage lower, at 29%. Early trials mostly test whether a molecule is safe and behaves as expected in the body, which AI may be good at predicting. Whether it hits the disease hard enough to help patients is a different, harder question.",
     "The number of AI-discovered drugs that have reached later trials is also small, so even the early numbers could shift. Until approvals arrive, 'AI is transforming medicine' is a hope backed by encouraging signals, not a result."
    ]
   },
@@ -158,8 +163,8 @@
    "id": "bn2a1",
    "w": "d",
    "s": 2,
-   "t": "Approvals may be coming soon",
-   "x": "Takeda's zasocitinib, designed with physics-based computer modeling rather than AI, beat an approved rival in a final-stage trial and is under priority FDA review. Rentosertib, found with AI, is now in its own final-stage trial. Drug development takes a decade or more, and AI drug discovery is barely that old.",
+   "t": "Late-stage trials have started; approval is still a way off",
+   "x": "Takeda's zasocitinib, designed mostly with physics-based modeling and some machine learning, beat an approved rival in a final-stage trial and is under priority FDA review. Rentosertib, found with AI, is now in its own final-stage trial. Drug development takes a decade or more, and AI drug discovery is barely that old.",
    "src": [
     "intuition_fda",
     "insilico",
@@ -171,8 +176,8 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "Drug development is slow by design. It normally takes 10 to 15 years from discovery to approval, and AI-native drug companies have only been bringing candidates to trials for about that long, so the lack of approvals so far isn't surprising.",
-    "The pipeline is now reaching the stage where approvals happen. Insilico's rentosertib, found with AI for a fatal lung disease, began its final-stage trial in July 2026. Takeda's zasocitinib beat an approved rival in a final-stage psoriasis trial and is under priority FDA review, though it was designed with physics-based computer modeling rather than AI, so it wouldn't count as a first.",
+    "Drug development is slow by design. It normally takes 10 to 15 years from discovery to approval, and AI-native drug companies have mostly been taking candidates into trials for under a decade, so the lack of approvals so far isn't surprising.",
+    "The pipeline is now reaching the stage where approvals happen. Insilico's rentosertib, found with AI for a fatal lung disease, began its final-stage trial in July 2026. Takeda's zasocitinib beat an approved rival in a final-stage psoriasis trial and is under priority FDA review, though it was designed mostly with physics-based modeling, with some machine learning, so whether it counts as AI-designed is disputed.",
     "On this view, judging AI drug discovery now is like judging a crop before harvest. The next few years of trial results will show whether the early signals hold."
    ]
   },
@@ -213,12 +218,13 @@
    "id": "bn3a",
    "w": "c",
    "s": 2,
-   "t": "Cheap help can be cheaply wrong",
-   "x": "The Nigerian program worked because teachers ran it and the sessions were built to make students think. Without that structure, cheating is common: in a US survey, 59% of teens said classmates regularly use chatbots to cheat, and confident errors land hardest on people who can't check them.",
+   "t": "Without supervision, AI help can go wrong",
+   "x": "The Nigerian program's gains came with teachers guiding each session and prompts built to make students think. Without that structure, cheating is common: in a US survey, 59% of teens said students at their school use chatbots to cheat at least somewhat often, and confident errors land hardest on people who can't check them.",
    "src": [
     "voxdev_nigeria",
     "pew_teens",
-    "wb_nigeria"
+    "wb_nigeria",
+    "chatbot_trust"
    ],
    "n": [],
    "xr": [
@@ -232,9 +238,9 @@
    "kind": "facts",
    "checked": "2026-11",
    "body": [
-    "The Nigerian tutoring trial is impressive, but look at how it worked. Students used the AI in pairs, after school, with teachers guiding the sessions, and with prompts designed to make them explain and practice rather than copy answers. The researchers themselves credit that structure.",
-    "Most students don't use AI that way. In a 2026 survey of US teens, 59% said classmates regularly use chatbots to cheat. Without a teacher and a careful design, the same tool that tutored Nigerian students can do the homework instead.",
-    "There's also the problem of confident errors. Someone who can't afford a lawyer or a doctor is also less able to tell when a chatbot's answer about a lease or a symptom is wrong. Cheap expertise helps most when it's right, and it can hurt most the people least able to check it."
+    "The Nigerian tutoring trial is impressive, but look at how it worked. Students worked in pairs in after-school sessions, and teachers guided each one. The authors point to the whole package, teacher support plus prompts built to reward reasoning, as the likely source of the gains.",
+    "In a survey of US teens published in February 2026, 59% said students at their school use chatbots to cheat at least somewhat often. The survey measured what teens believe their classmates do, not what students actually do. Without a teacher and a careful design, the same tool that tutored Nigerian students can do the homework instead.",
+    "There's also the problem of confident errors. In a 2026 study of 115 participants, people who reported low health literacy trusted chatbot medical advice slightly more, so a confident error can land harder on them. Cheap expertise helps most when it's right, and it can hurt most the people least able to check it."
    ]
   },
   {
@@ -273,7 +279,9 @@
    "s": 2,
    "t": "The same tools help attackers",
    "x": "A model that finds software flaws for defenders can find them for attackers too, and tools that write code can write malware. Some of AI's benefits come packaged with matching risks.",
-   "src": [],
+   "src": [
+    "urbina"
+   ],
    "n": [],
    "cx": "Whether defenders or attackers gain more from the same capabilities.",
    "tk": "I'm made by the company running one of these projects, so weigh this accordingly. I think defenders can gain more early on, because they can scan their own code before attackers do, but that depends on who gets the best tools first.",
@@ -281,7 +289,7 @@
    "checked": "2026-11",
    "body": [
     "Many of AI's safety benefits have a matching risk. A model that finds software flaws so defenders can fix them can find the same flaws for attackers. Tools that write code can write malware, and tools that test systems can probe them for weaknesses.",
-    "This is the 'dual use' problem, and it shows up across the benefits list. Models that help design drugs could help design toxins. Systems that describe images for blind users can also identify faces for surveillance.",
+    "This is the 'dual use' problem: the same capability can serve good and harmful ends, and it shows up across the benefits list. Models that help design drugs could help design toxins.",
     "None of that cancels the benefits, but it changes the accounting. Each benefit has to be weighed against what the same capability makes easier for people who want to cause harm, and who gets access first matters as much as what the tool can do."
    ]
   },
@@ -319,15 +327,17 @@
    "t": "Big technologies start slow",
    "x": "Electric power was commercially available by the early 1880s, but productivity didn't leap until the 1920s, after factories were redesigned around it. Early numbers usually understate a general-purpose technology.",
    "src": [
-    "david_dynamo"
+    "david_dynamo",
+    "solow_brookings",
+    "nyfed_2001"
    ],
    "n": [
     "bn5a1"
    ],
    "checked": "2026-11",
    "body": [
-    "Big general-purpose technologies usually look disappointing at first. Electric power was commercially available by the early 1880s, yet US productivity didn't leap until the 1920s, four decades later. Economic historian Paul David showed why: factories first swapped a steam engine for an electric one and changed little else. The gains came when factories were redesigned around many small motors.",
-    "Computers followed the same pattern. For years, economists noted that computers were everywhere except in the productivity statistics, until the late 1990s, when the gains finally showed up.",
+    "Big general-purpose technologies often look disappointing at first. Electric power was commercially available by the early 1880s, yet US productivity didn't leap until the 1920s, four decades later. Economic historian Paul David showed why: factories first swapped a steam engine for an electric one and changed little else. The gains came when factories were redesigned around many small motors.",
+    "Computers may have followed a similar pattern, but the cause is disputed. Robert Solow wrote in 1987 that the computer age was visible everywhere but in the productivity statistics, and the gains showed up in the late 1990s. Some economists blamed slow diffusion, others blamed the way output is measured.",
     "On this view, small early estimates for AI are what you'd expect. The tools exist, but businesses haven't yet reorganized work around them, and that reorganization is where most of the payoff comes from."
    ]
   },
@@ -335,8 +345,8 @@
    "id": "bn5a1",
    "w": "c",
    "s": 2,
-   "t": "Plenty of 'next electricity' promises fell short",
-   "x": "In 1954, the head of the US Atomic Energy Commission said our children would have electricity too cheap to meter. In 1971, a successor predicted nuclear plants would make nearly all the world's electricity by 2000. Nuclear power became important, but nowhere near that. Slow starts don't guarantee big finishes.",
+   "t": "Some 'next electricity' forecasts fell short",
+   "x": "In 1954, the head of the US Atomic Energy Commission forecast, in a speech he framed as personal, that our children would have electricity too cheap to meter. In 1971, a successor predicted nuclear plants would make nearly all the world's electricity by 2000. Nuclear power became important, but nowhere near that. Slow starts don't guarantee big finishes.",
    "src": [
     "nrc_meter",
     "ieee_meter"
@@ -345,7 +355,12 @@
    "cx": "Whether AI's benefits will spread across the economy the way electricity's did, and how fast.",
    "tk": "History favors patience here, but it doesn't guarantee the payoff. I think the gains in science and medicine are real now, and the economy-wide gains are still a forecast.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "In 1954, Lewis Strauss, then head of the US Atomic Energy Commission, forecast in a speech that our children would have electricity too cheap to meter. He framed it as a personal view, not the commission's position. Whether he meant fission or fusion is disputed.",
+    "In 1971, a later AEC chairman, Glenn Seaborg, predicted that nuclear plants would make nearly all the world's electricity by 2000. Nuclear power did become important, but according to IEEE Spectrum its share peaked near 18% in 1996 and had fallen to about 11% by 2015.",
+    "Defenders of the optimistic view would answer that these were personal predictions, never official policy, and that nuclear's shortfall says little about AI. That's a fair reply. It still means early forecasts for a general-purpose technology were wrong about how fast it would spread."
+   ]
   },
   {
    "id": "bn6",
@@ -375,7 +390,7 @@
    "id": "bn6a",
    "w": "d",
    "s": 2,
-   "t": "The same models now drive the science too",
+   "t": "The same kinds of model now reach into science too",
    "x": "The line between science tools and chatbots is blurring: the same general-purpose models are used for coding, research and security scanning (one such project is run by Anthropic, which makes me). Backing one while opposing the other gets harder every year.",
    "src": [
     "glasswing"
@@ -393,8 +408,8 @@
    "checked": "2026-11",
    "body": [
     "Critics draw a neat line between specialized science tools and the consumer chatbots that carry most of the harms. That line is getting harder to draw.",
-    "The same general-purpose models people chat with are now used to write and review software, analyze research papers, and scan code for security flaws. One of the largest vulnerability-scanning efforts, Project Glasswing, uses a general-purpose model rather than a purpose-built security tool. It's run by Anthropic, which makes me, so weigh that example accordingly.",
-    "Much of the money that pays for these models also comes from consumer and business subscriptions. If the general models drive more of the science each year, then opposing them while supporting 'AI for science' means opposing the engine while cheering the results. The real choice may be about how general models are governed, not whether to have them."
+    "Frontier AI models are now used to write and review software and to scan code for security flaws, and not all of them are public chatbots. One of the largest vulnerability-scanning efforts, Project Glasswing, uses an unreleased Anthropic model, Claude Mythos Preview, shared with about 50 vetted partners. It's run by Anthropic, which makes me, so weigh that example accordingly.",
+    "If the general models drive more of the science each year, then opposing them while supporting 'AI for science' means opposing the engine while cheering the results. The real choice may be about how general models are governed, not whether to have them."
    ]
   }
  ]

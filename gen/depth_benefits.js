@@ -1,3 +1,4 @@
+// SUPERSEDED: the reviewed text lives in data/threads/benefits.json and data/sources.json. Do not re-run this script; it would restore the pre-review bodies.
 // Depth: finish the benefits debate, and give skeptics the last word on the "start slow" branch (reviewer note).
 const fs = require("fs");
 const R = __dirname + "/../data/";

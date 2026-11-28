@@ -1013,10 +1013,42 @@
  },
  "nrc_meter": {
   "title": "US Nuclear Regulatory Commission: \"Too cheap to meter\", a history of the phrase",
-  "url": "https://www.nrc.gov/reading-rm/basic-ref/students/history-101/too-cheap-to-meter.html"
+  "url": "https://www.nrc.gov/education-regulatory-research/history-101/too-cheap-to-meter-a-history-of-the-phrase"
  },
  "ieee_meter": {
   "title": "IEEE Spectrum: \"Too cheap to meter\" nuclear power revisited",
-  "url": "https://spectrum.ieee.org/energy/nuclear/too-cheap-to-meter-nuclear-power-revisited"
+  "url": "https://spectrum.ieee.org/too-cheap-to-meter-nuclear-power-revisited"
+ },
+ "nature_editorial": {
+  "title": "Nature editorial on AI drug discovery and late-stage failure (Oct 2023)",
+  "url": "https://www.nature.com/articles/d41586-023-03172-6"
+ },
+ "biospace": {
+  "title": "BioSpace: AI-enabled clinical success rates, PitchBook estimates (Jan 2026)",
+  "url": "https://www.biospace.com/drug-development/ai-enabled-clinical-improvements-confirm-biotech-hype-as-success-rates-rise"
+ },
+ "alab_correction": {
+  "title": "C&EN: Nature robot chemist paper corrected (Jan 2026)",
+  "url": "https://cen.acs.org/research-integrity/Nature-robot-chemist-paper-corrected/104/web/2026/01"
+ },
+ "chatbot_trust": {
+  "title": "Denecke and Gabarron: 'But it sounded confident' (Frontiers in AI, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13462413"
+ },
+ "urbina": {
+  "title": "Urbina et al.: dual use of AI-powered drug discovery (Nature Machine Intelligence, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9544280"
+ },
+ "solow_brookings": {
+  "title": "Triplett, Brookings: the Solow productivity paradox (1999)",
+  "url": "https://www.brookings.edu/articles/the-solow-productivity-paradox-what-do-computers-do-to-productivity"
+ },
+ "nyfed_2001": {
+  "title": "Stiroh, NY Fed staff report 115: information technology and the productivity revival",
+  "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr115.html"
+ },
+ "alphafold_impact": {
+  "title": "DeepMind: AlphaFold, five years of impact (Nov 2025)",
+  "url": "https://deepmind.google/blog/alphafold-five-years-of-impact"
  }
 }
