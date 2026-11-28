@@ -4,6 +4,7 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 
 ## Next
 
+- **Benefits debate follow-ups.** Deepen the remaining 8 moves. Consider a skeptic reply that ends one more branch: optimists currently have the last word in 4 of 6. Recheck Glasswing (independent triage) and FDA approval status in Q1 2027.
 - **Depth: finish partly deepened debates.** `noethics` (4 of 9) and `wealth` (6 of 17), then continue with `queue.js` (never, meta, jobs, copy, xrisk).
 - **Gap: "AI psychosis."** A Lemmy post lists it among the top three anti-AI arguments, after copyright and the environment. The map has no move on chatbots feeding delusions or on emotional dependence. It probably belongs in `connect` (relationships) or `health`. Research: documented cases, lawsuits, what the companies have changed, and how common it is. (Found 2026-11-28 via search.)
 - **New move: "Refusing AI is like refusing a tractor."** The phrase was circulating on X and Reddit in June 2026 (startupfortune.com, Jun 16, 2026). That article's own counter: a farmer who buys a tractor owns the gain, but a writer whose client switches to AI drafts doesn't. It fits `never` or `meta` as a pro-AI move with that reply.

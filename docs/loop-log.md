@@ -15,3 +15,11 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - Built the loop: `LOOP.md`, `scripts/queue.js`, `loop/review.md`, `tests/interact.py`, `tests/axe.py`, and `research/`.
 - Starting metrics: 418 moves, 54 debates, 15 moves with in-depth bodies; strong moves 65 skeptical and 30 favorable; last word 71 skeptical and 77 favorable; 0 stale.
 - First listening pass: leads recorded in `research/leads.md` and `research/listening.md`.
+
+## 2026-11-28: first unit (owner request)
+
+- **Shipped:** a1a3108, a new debate "AI could be one of the most beneficial technologies ever" (15 moves). The complicity debate's o1 was retitled and now links to it, and the stress-test card points to it. Artifact version 1795872414-52ab.
+- **Review:** subagent, approved with 8 fixes, all applied. The main catches: Glasswing's 10,000 figure covers partner software and is self-assessed; the Nigeria English effect is 0.23 SD, not 0.3; zasocitinib came from physics-based modeling, not AI.
+- **Owner decision:** the benefits case gets its own debate instead of living only as a reply about complicity.
+- **Metrics after:** 433 moves, 56 debates; 23 moves with in-depth bodies.
+- **Open from review:** optimists have the last word in 4 of 6 benefits branches (acceptable while ratings stay balanced; revisit when deepening). Recheck Glasswing and the FDA status in Q1 2027.
