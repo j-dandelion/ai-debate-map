@@ -56,26 +56,61 @@
   {
    "id": "tr2",
    "w": "d",
-   "t": "It's improving, and it cites sources now",
+   "t": "It's getting better at checking itself",
    "s": 2,
-   "x": "Newer systems search the web and link to their sources, which makes errors easier to catch, and invented answers have become less common on many tests.",
-   "src": [],
+   "x": "Newer systems search the web, link their sources and reason before answering. Invented answers have become less common on many tests, and some models now say 'I don't know' instead of guessing.",
+   "src": [
+    "openai_halluc"
+   ],
    "n": [
     "tr2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "by": "AI companies and many regular users"
   },
   {
    "id": "tr2a",
    "w": "c",
    "t": "Links can be wrong too",
    "s": 2,
-   "x": "Models sometimes cite real pages that don't say what they claim. A link creates false confidence if nobody opens it.",
-   "src": [],
+   "x": "Models sometimes cite real pages that don't say what they claim. In a 2025 test of eight AI search tools, more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation. A link creates false confidence if nobody opens it.",
+   "src": [
+    "tow_cite"
+   ],
+   "n": [
+    "tr2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tr2a1",
+   "w": "d",
+   "s": 2,
+   "t": "The fix is known: reward 'I don't know'",
+   "x": "OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. On one hard quiz, a model trained to hold back declined 52% of questions instead of guessing; an older one declined 1%. Checking is being trained in, not just bolted on.",
+   "by": "AI companies and researchers working on reliability",
+   "src": [
+    "openai_halluc"
+   ],
+   "n": [
+    "tr2a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tr2a1a",
+   "w": "c",
+   "s": 2,
+   "t": "Better on tests, still wrong in the wild",
+   "x": "On a 2026 benchmark of hard real-world questions, the best setup tested, Claude Opus 4.5 with web search, still got about 30% wrong, and about 60% without search. Court filings with invented citations kept rising into 2026.",
+   "src": [
+    "halluhard",
+    "halluc_uic"
+   ],
    "n": [],
-   "cx": "Whether citations make AI trustworthy or just make it look trustworthy.",
-   "tk": "Citations help if you use them. A source you haven't opened is decoration.",
-   "kind": "facts",
+   "cx": "Whether AI is moving toward reliably checking what it says before it says it.",
+   "tk": "I'm one of the systems in question, so weigh this accordingly. I think checking is improving for facts that can be looked up, and much less for judgment calls with nothing to check against. Until that changes, verify what matters.",
+   "kind": "prediction",
    "checked": "2026-11"
   }
  ]

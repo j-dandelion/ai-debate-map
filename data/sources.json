@@ -790,5 +790,97 @@
  "markup_mycity": {
   "title": "The Markup: NYC's AI chatbot tells businesses to break the law (2024)",
   "url": "https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law"
+ },
+ "labor_share": {
+  "title": "Fortune: US workers take home the smallest share of income since 1947 (Oct 2026)",
+  "url": "https://fortune.com/article/why-did-us-workers-just-take-home-smallest-share-of-capital-since-1947-lowest-ever-recorded/"
+ },
+ "axios_capital": {
+  "title": "Axios: The AI boom belongs to capital, not workers (Feb 2026)",
+  "url": "https://www.axios.com/2026/02/11/ai-boom-labor-market-jobs"
+ },
+ "fed_top10": {
+  "title": "Yahoo Finance: Federal Reserve data on wealth concentration (top 10% hold 87% of stocks)",
+  "url": "https://finance.yahoo.com/economy/articles/federal-reveals-troubling-reality-wealthy-090300016.html"
+ },
+ "fed_dfa_mid": {
+  "title": "Federal Reserve DFA via FRED: Share of stocks held by the 50th to 90th wealth percentiles",
+  "url": "https://fred.stlouisfed.org/data/WFRBSN40176"
+ },
+ "gallup_stock": {
+  "title": "Gallup: What percentage of Americans own stock? (2025)",
+  "url": "https://news.gallup.com/poll/266807/percentage-americans-owns-stock.aspx"
+ },
+ "acem_restrepo": {
+  "title": "Acemoglu and Restrepo: Tasks, Automation, and the Rise in US Wage Inequality (Econometrica 2022)",
+  "url": "https://www.nber.org/papers/w28920"
+ },
+ "bcg_jagged": {
+  "title": "Harvard D^3: Navigating the jagged technological frontier (BCG consultant experiment)",
+  "url": "https://d3.harvard.edu/?p=29980"
+ },
+ "otis_kenya": {
+  "title": "Berkeley Haas: Gen AI experiment shows mixed results for small businesses in Kenya",
+  "url": "https://newsroom.haas.berkeley.edu/research/gen-ai-experiment-shows-mixed-results-in-helping-small-businesses-grow/"
+ },
+ "crs_aitax": {
+  "title": "Congressional Research Service: Taxing AI, Alternative Approaches (Nov 2026)",
+  "url": "https://www.everycrsreport.com/reports/R49520.html"
+ },
+ "sanders_swf": {
+  "title": "The Next Web: Sanders bill would put half of big AI labs' stock in a public fund (Jun 2026)",
+  "url": "https://thenextweb.com/news/bernie-sanders-ai-wealth-fund-bill-50-percent-stake"
+ },
+ "s4825": {
+  "title": "Congress.gov text: S. 4825, American A.I. Sovereign Wealth Fund Act",
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4825is/html/BILLS-119s4825is.htm"
+ },
+ "rollcall_swf": {
+  "title": "Roll Call: Sovereign wealth fund tax on AI companies unveiled by Sanders (Jun 2026)",
+  "url": "https://rollcall.com/2026/06/18/sovereign-wealth-fund-tax-on-ai-companies-unveiled-by-sanders/"
+ },
+ "vance_stake": {
+  "title": "Tom's Hardware: Sanders' AI fund bill, and Vance on giving Americans a stake in AI companies",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bernie-sanders-files-bill-proposing-50-percent-public-ownership-of-us-ai-firms-and-giving-out-usd1-000-dividends-vp-vance-says-trump-supports-giving-the-american-people-a-stake-in-ai-companies-prefers-pre-distribution-over-giving-away-cash"
+ },
+ "casar_tax": {
+  "title": "Fortune: House bill would tax AI tokens and rise with unemployment (Sep 2026)",
+  "url": "https://www.fortune.com/2026/09/01/bill-tax-ai-tokens-fund-jobs-technology-unemployment/"
+ },
+ "openai_found": {
+  "title": "OpenAI: Our structure (Foundation holds a 26% stake)",
+  "url": "https://openai.com/our-structure/"
+ },
+ "eweek_cap": {
+  "title": "eWeek: OpenAI restructures, removing the capped-profit model (Oct 2025)",
+  "url": "https://www.eweek.com/news/openai-restructure-for-profit/"
+ },
+ "tax_define": {
+  "title": "Bloomberg Tax: Nations are angling to tax AI. Defining how is elusive (May 2026)",
+  "url": "https://news.bgov.com/daily-tax-report-international/nations-are-angling-for-ways-to-tax-ai-defining-how-is-elusive"
+ },
+ "cato_aitax": {
+  "title": "Cato Institute: The AI tax movement is built on a myth (Jul 2026)",
+  "url": "https://www.cato.org/commentary/ai-tax-movement-built-myth"
+ },
+ "tr_aitax": {
+  "title": "Thomson Reuters: Experts unpack proliferating AI tax proposals (2026)",
+  "url": "https://tax.thomsonreuters.com/news/experts-unpack-proliferating-ai-tax-proposals/"
+ },
+ "imf_ai": {
+  "title": "IMF: AI will transform the global economy. Let's make sure it benefits humanity (Jan 2024)",
+  "url": "https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity"
+ },
+ "tow_cite": {
+  "title": "Columbia Journalism Review (Tow Center): AI search has a citation problem (Mar 2025)",
+  "url": "https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php"
+ },
+ "openai_halluc": {
+  "title": "OpenAI: Why language models hallucinate (Sep 2025)",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ "halluhard": {
+  "title": "The Decoder: New benchmark shows AI models still hallucinate far too often (2026)",
+  "url": "https://the-decoder.com/new-benchmark-shows-ai-models-still-hallucinate-far-too-often/"
  }
 }

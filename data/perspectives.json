@@ -39,7 +39,8 @@
    "career",
    "abundance",
    "south",
-   "faith"
+   "faith",
+   "wealth"
   ],
   "status": "drafted",
   "signoff": false
@@ -113,7 +114,8 @@
   "threads": [
    "labor",
    "sameness",
-   "south"
+   "south",
+   "wealth"
   ],
   "status": "drafted",
   "signoff": false
@@ -203,7 +205,8 @@
    "capture",
    "tool",
    "race",
-   "noethics"
+   "noethics",
+   "wealth"
   ],
   "status": "drafted",
   "signoff": false
@@ -338,7 +341,8 @@
    "hypocrisy",
    "power",
    "capture",
-   "noethics"
+   "noethics",
+   "wealth"
   ],
   "status": "drafted",
   "signoff": false
@@ -360,7 +364,8 @@
   "side": "neither",
   "threads": [
    "bubble",
-   "abundance"
+   "abundance",
+   "wealth"
   ],
   "status": "drafted",
   "signoff": false

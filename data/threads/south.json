@@ -60,7 +60,13 @@
    "cx": "Whether the AI gap is a lag that closes, like mobile phones, or a divide that hardens.",
    "tk": "Every new technology starts uneven. What worries me is the trend: so far this gap is growing, and the infrastructure behind it is concentrating too.",
    "kind": "prediction",
-   "why": "The reply's own source (Microsoft's data) shows the gap growing in every period reported."
+   "why": "The reply's own source (Microsoft's data) shows the gap growing in every period reported.",
+   "xr": [
+    {
+     "to": "wr5",
+     "note": "Related: the wealth debate"
+    }
+   ]
   },
   {
    "id": "gs2",

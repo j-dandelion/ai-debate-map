@@ -1,0 +1,361 @@
+{
+ "id": "wealth",
+ "area": "money",
+ "open": "question",
+ "name": "Will AI spread wealth around, or concentrate it?",
+ "sides": [
+  "Pessimist",
+  "Optimist"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "wr0",
+   "w": "q",
+   "t": "Will AI spread wealth around, or concentrate it?",
+   "x": "AI can make expert help cheap and lift some workers' output. It is also built and owned by a handful of companies, and workers' share of US income hit a record low in 2026. Who ends up richer depends on more than the technology.",
+   "dp": "Wealth can spread two ways. Markets can spread it, through cheaper goods, higher wages and wider ownership. Policy can spread it, through taxes, public funds and transfers. Most of this debate is about whether the first will happen on its own, and whether the second will happen at all.",
+   "body": [
+    "This question sits under several others on the map. The jobs debate asks whether people keep their work. The abundance debate asks whether there will be much more to go around. This one asks who owns the gains once they exist.",
+    "There are three main places to look. Inside the US, the question is whether AI's profits flow to wages or to shareholders. Between workers, it's whether AI narrows or widens the gap between skilled and unskilled. Between countries, it's whether poorer places catch up or fall further behind.",
+    "Each side can point to real evidence, and much of it isn't about AI at all. The labor share has been falling for decades, and stock ownership was concentrated long before ChatGPT. The open question is whether AI speeds those trends up, slows them down, or gives governments a reason to act."
+   ],
+   "src": [
+    "labor_share"
+   ],
+   "n": [
+    "wr1",
+    "wr2",
+    "wr3",
+    "wr4",
+    "wr5"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr1",
+   "w": "c",
+   "s": 3,
+   "t": "The gains go to capital, and capital is concentrated",
+   "x": "Workers' share of US income fell to 52.8% in mid-2026, the lowest since records began in 1947. The richest 10% of households own about 87% of stocks, so when AI lifts company values, most of the gain lands with them.",
+   "by": "Labor economists, unions and progressive policymakers",
+   "why": "Both figures are official statistics, and the move only claims where gains are going now, not where they must go forever.",
+   "body": [
+    "AI is capital-heavy. Building it takes chips, data centers and power, paid for by a few very large companies, and running it takes far fewer workers than the work it replaces. When a company swaps payroll for software, the savings show up as profit, and profit goes to whoever owns the shares.",
+    "That is already the direction of travel. The share of US income going to workers' pay and benefits fell to 52.8% in the second quarter of 2026, the lowest since 1947, while corporate profits' share rose from about 7% in 1980 to nearly 12%. Ownership is lopsided too: Federal Reserve data show the top 10% of households hold about 87% of stocks.",
+    "Economists Daron Acemoglu and Pascual Restrepo estimate that automation explains 50% to 70% of the change in the US wage structure since 1980. Workers whose tasks were automated saw their wages fall behind or drop outright.",
+    "Most of the labor-share decline came before today's AI, so this move doesn't prove AI caused it. Its claim is narrower: AI arrives in an economy that already routes gains to owners, and nothing about the technology reverses that by itself."
+   ],
+   "src": [
+    "labor_share",
+    "axios_capital",
+    "fed_top10",
+    "acem_restrepo",
+    "capex_jobs"
+   ],
+   "n": [
+    "wr1a",
+    "wr1b"
+   ],
+   "xr": [
+    {
+     "to": "j2a",
+     "note": "The same point in the jobs debate"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr1a",
+   "w": "d",
+   "s": 2,
+   "t": "Most Americans own stock too",
+   "x": "62% of Americans own stock, mostly through retirement accounts and index funds, and those funds hold the biggest AI companies. When AI stocks rise, ordinary savings rise with them, not only billionaires'.",
+   "src": [
+    "gallup_stock"
+   ],
+   "n": [
+    "wr1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr1a1",
+   "w": "c",
+   "s": 3,
+   "t": "Owning some isn't owning much",
+   "x": "Ownership is broad but shallow. The bottom half of households hold only about 1% of stocks, and just 28% of people in households earning under $50,000 own any. A rally lifts most accounts and still widens the gap.",
+   "why": "It accepts the other side's fact and uses Federal Reserve and Gallup data to show the distribution doesn't change.",
+   "src": [
+    "fed_dfa_mid",
+    "fed_top10",
+    "gallup_stock"
+   ],
+   "n": [],
+   "cx": "Whether broad but shallow ownership counts as sharing the gains.",
+   "tk": "I think it mostly doesn't. A retirement account rising 10% is real money, but it's small next to what the top 10% gain from the same rally.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr1b",
+   "w": "d",
+   "s": 2,
+   "t": "We've heard this before, and wages rose",
+   "x": "Every wave of automation, from mechanical looms to computers, brought fears that machines would take the income. Over the long run, wages rose with productivity, and most work today is in jobs that didn't exist in 1940.",
+   "by": "Mainstream economists and technology optimists",
+   "src": [
+    "autor_net",
+    "autor_new"
+   ],
+   "n": [
+    "wr1b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr1b1",
+   "w": "c",
+   "s": 2,
+   "t": "The long run can take a lifetime",
+   "x": "During Britain's industrial revolution, wages lagged output for decades. Since 1980, automation has pushed down the relative wages of the workers it displaced. Historians find gains were shared where workers and voters forced it.",
+   "src": [
+    "acem_restrepo",
+    "power_progress"
+   ],
+   "n": [],
+   "xr": [
+    {
+     "to": "ab2",
+     "note": "Continues in the abundance debate"
+    }
+   ],
+   "cx": "Whether this time follows the long-run pattern, and how long the wait would be.",
+   "tk": "History backs both sides here: wages did eventually rise, and 'eventually' was long enough to cover whole working lives.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr2",
+   "w": "d",
+   "s": 2,
+   "t": "AI helps the least experienced workers most",
+   "x": "In a study of 5,000 customer-support agents, AI raised productivity 14% on average and 34% for the newest workers. In a trial with 758 consultants, the bottom half improved more than the top half. AI tends to narrow skill gaps.",
+   "by": "Economists who study AI at work, and AI companies",
+   "body": [
+    "Most past technologies favored the already skilled. Computers rewarded people who could program them, and factory machines replaced the people doing routine work. Some of the best early evidence suggests AI may work the other way.",
+    "In a study of more than 5,000 customer-support agents, access to an AI assistant raised issues resolved per hour by 14% on average and by 34% for the newest, least-skilled agents. The most experienced agents gained little. The tool seemed to pass on what the best workers knew.",
+    "A trial with 758 Boston Consulting Group consultants found the same shape. On tasks the AI handled well, consultants who started in the bottom half improved by 31% and those in the top half by 11%. Studies of professional writing found a similar narrowing.",
+    "If that pattern holds across the economy, AI could compress pay gaps that have been widening since 1980. Skills that once took years to build would be available to anyone with the tool."
+   ],
+   "src": [
+    "genai_work",
+    "bcg_jagged"
+   ],
+   "n": [
+    "wr2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr2a",
+   "w": "c",
+   "s": 2,
+   "t": "Leveling a job isn't leveling the economy",
+   "x": "If novices can do a veteran's work, employers may need fewer veterans or pay less for skill. And it doesn't always level: in a Kenyan trial, an AI business mentor helped strong entrepreneurs by about 15% while weaker ones did about 8% worse.",
+   "src": [
+    "otis_kenya",
+    "genai_work"
+   ],
+   "n": [],
+   "cx": "Whether narrowing skill gaps inside jobs raises pay for workers or just lowers what skill is worth.",
+   "tk": "Both kinds of study are solid. I'd bet on AI narrowing skill gaps within many jobs, and I'm much less sure that shows up in paychecks.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr3",
+   "w": "d",
+   "s": 2,
+   "t": "Cheap AI spreads the gains as lower prices",
+   "x": "The price of a given level of AI performance has fallen about 13 times a year, and free tiers put help worth hundreds in professional fees in anyone's hands. Gains that arrive as lower prices reach everyone, whoever owns the stock.",
+   "by": "Technology optimists and many economists who focus on consumer benefits",
+   "body": [
+    "Wealth isn't only money in the bank. It's also what money can buy. When something expensive becomes cheap, everyone who buys it gets richer in a real sense, whether or not they own a single share.",
+    "That has happened fast with AI. Epoch AI estimates the price of reaching a given level of performance has fallen about 13 times a year, and free versions of capable models are a phone away. A person who couldn't afford a lawyer to read a lease, a tutor for their kid or a consultant for their small business can now get a rough version of that help for nothing.",
+    "Open models that anyone can download trail the best closed ones by only a few months. That puts a ceiling on how much any one company can charge, because a cheaper substitute is never far behind.",
+    "On this view, focusing on who owns the stock misses where most of the value goes. Much of it may never show up as profit at all."
+   ],
+   "src": [
+    "epoch_price",
+    "epoch_open"
+   ],
+   "n": [
+    "wr3a"
+   ],
+   "xr": [
+    {
+     "to": "ab2b",
+     "note": "Related: the abundance debate"
+    },
+    {
+     "to": "j2a1",
+     "note": "Related: the jobs debate"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr3a",
+   "w": "c",
+   "s": 2,
+   "t": "Cheaper help isn't a bigger share",
+   "x": "Free tools are real value, but they don't pay rent or give anyone a say in how the gains are used. If AI cuts wages while it cuts prices, people can be better served and worse off at the same time.",
+   "src": [],
+   "n": [],
+   "cx": "Whether cheaper goods and services make up for a smaller share of income.",
+   "tk": "I think cheap AI is one of the most real benefits on this map, but it's a benefit, not a share. Calling it redistribution mixes up the two.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr4",
+   "w": "d",
+   "s": 2,
+   "t": "Governments can share the gains on purpose",
+   "x": "In 2026, Congress saw a token tax, a robot tax, data center taxes, and a bill to put half the stock of the biggest AI firms into a public fund paying every American about $1,000 a year. Alaska has paid oil dividends to residents for decades.",
+   "by": "Progressive lawmakers; some form of public stake also has support from AI companies and Trump administration officials",
+   "body": [
+    "If markets won't spread AI's gains on their own, governments can. The ideas are no longer hypothetical. In 2026, members of Congress introduced a tax on AI tokens that rises with unemployment, a 'robot' tax on AI-related layoffs, new taxes on data centers, and Senator Bernie Sanders' American A.I. Sovereign Wealth Fund Act.",
+    "Sanders' bill would take half the stock of the largest AI companies into a public fund, estimated at $7 trillion, and pay a 5% yearly dividend: more than $1,000 to every American. It borrows from existing models. Alaska's Permanent Fund pays residents a yearly dividend from oil revenue, and Norway's fund has turned oil into national savings.",
+    "Support isn't limited to the left. Vice President Vance has said the administration likes the idea of Americans owning a stake in AI companies, though not through cash payments. The bill's text notes that Anthropic, which makes me, has also proposed a sovereign wealth fund to spread AI-derived wealth, so take my presentation of that point with that in mind.",
+    "The point of this move is that redistribution is a choice, and the tools for it already exist."
+   ],
+   "src": [
+    "crs_aitax",
+    "casar_tax",
+    "sanders_swf",
+    "s4825",
+    "vance_stake"
+   ],
+   "n": [
+    "wr4a",
+    "wr4b"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr4a",
+   "w": "c",
+   "s": 2,
+   "t": "Proposals aren't policy",
+   "x": "None of the 2026 AI tax bills has passed, and the wealth fund bill is seen as unlikely to become law. Voluntary limits are fragile too: OpenAI dropped its cap on investor profits in 2025, though its nonprofit kept a stake now worth about $130 billion.",
+   "src": [
+    "rollcall_swf",
+    "crs_aitax",
+    "eweek_cap",
+    "openai_found"
+   ],
+   "n": [
+    "wr4a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr4a1",
+   "w": "d",
+   "s": 2,
+   "t": "Ideas become policy when pressure builds",
+   "x": "Social Security, the minimum wage and the weekend all started as proposals that couldn't pass. Interest in sharing AI's gains now crosses party lines, even though the two sides disagree about the form it should take.",
+   "src": [
+    "vance_stake",
+    "rollcall_swf"
+   ],
+   "n": [],
+   "cx": "Whether governments will choose to share AI's gains, and in what form.",
+   "tk": "This is a political choice, not a technical one, so I can't predict it. The technology doesn't decide who gets the money; laws do.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr4b",
+   "w": "c",
+   "s": 2,
+   "t": "Taxing AI is harder than it sounds",
+   "x": "What counts as one robot or one token? Payroll taxes bring in about $1.8 trillion a year against about $404 billion from corporate taxes, so replacing workers can shrink the tax base faster than AI profits refill it. Free-market critics add that AI taxes would slow the gains they're meant to share.",
+   "by": "Tax economists of several views, including free-market critics of AI taxes",
+   "src": [
+    "tax_define",
+    "cato_aitax"
+   ],
+   "n": [
+    "wr4b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr4b1",
+   "w": "d",
+   "s": 2,
+   "t": "Then tax capital, not robots",
+   "x": "Some economists, including authors at Brookings, suggest changing how capital is taxed in general, such as corporate profits and capital gains, instead of trying to define 'AI' in the tax code. That sidesteps the definition problem.",
+   "src": [
+    "tr_aitax"
+   ],
+   "n": [],
+   "cx": "Whether to tax AI specifically or capital in general, and whether either is politically possible.",
+   "tk": "I find 'tax capital broadly' more workable than token or robot taxes. It's also the harder sell, because it isn't really about AI.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr5",
+   "w": "c",
+   "s": 2,
+   "t": "Between countries, the gap is growing",
+   "x": "By mid-2026, Microsoft measured AI use at 28.8% of working-age people in the Global North and 16.2% in the South, and the gap has widened each period. The IMF expects AI to worsen inequality in most scenarios.",
+   "by": "Development economists and international bodies such as the IMF",
+   "body": [
+    "Inside one country, the question is workers versus owners. Across the world, it's rich countries versus poor ones, and the early numbers point toward a wider gap.",
+    "Microsoft's tracking of AI use found 28.8% of working-age people in the Global North using AI by mid-2026, against 16.2% in the Global South, and the gap has grown in each period it has reported. The companies, chips and data centers are concentrated in the US and China, so most of the profits flow there too.",
+    "The IMF's 2024 analysis found almost 40% of jobs worldwide exposed to AI, and about 60% in advanced economies. That sounds like rich countries take the hit, but the IMF concluded the opposite risk was larger: richer countries are better placed to capture AI's benefits, while many poorer ones lack the infrastructure and skilled workforces to use it. In most scenarios, it expects AI to worsen inequality overall.",
+    "If poorer countries mostly buy AI rather than build it, they pay for the gains instead of owning them."
+   ],
+   "src": [
+    "ms_q2_2026",
+    "imf_ai"
+   ],
+   "n": [
+    "wr5a"
+   ],
+   "xr": [
+    {
+     "to": "gs0",
+     "note": "Continues in the Global South debate"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wr5a",
+   "w": "d",
+   "s": 2,
+   "t": "Poorer countries can skip steps",
+   "x": "Mobile phones and mobile money spread across Africa faster than landlines and bank branches ever did. AI tutors and medical advice on a cheap phone could reach places with too few teachers and doctors.",
+   "src": [
+    "ms_q2_2026"
+   ],
+   "n": [],
+   "xr": [
+    {
+     "to": "gs1",
+     "note": "The same argument in the Global South debate"
+    }
+   ],
+   "cx": "Whether AI leapfrogs the way mobile phones did, or follows wealth the way computing power has.",
+   "tk": "The mobile-phone story is real, but phones were cheap to run. AI depends on data centers, power and chips concentrated in a few countries, which makes me less sure this one leapfrogs.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}
