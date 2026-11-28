@@ -20,7 +20,10 @@
    ],
    "n": [
     "rc1",
-    "rc2"
+    "rc2",
+    "rc3",
+    "rc4",
+    "rc5"
    ],
    "checked": "2026-11"
   },
@@ -71,7 +74,7 @@
    ],
    "n": [],
    "cx": "Whether competing and staying safe can be pursued together.",
-   "tk": "I think they can, but only with deliberate effort. Framing it as a race tends to make every safety step look like a gift to rivals.",
+   "tk": "They can, but only with deliberate effort. Framing it as a race tends to make every safety step look like a gift to rivals.",
    "kind": "prediction",
    "checked": "2026-11"
   },
@@ -102,8 +105,165 @@
    "src": [],
    "n": [],
    "cx": "Whether national leadership leads to better outcomes for people.",
-   "tk": "I share the preference for democracies leading, and I'd add that leading should mean leading on safety and rights too.",
+   "tk": "One reasonable position is that democracies should lead, and that leading should include safety and rights too.",
    "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc3",
+   "w": "c",
+   "s": 2,
+   "t": "The democracy-versus-dictatorship split is messier than the slogan",
+   "x": "The argument sets democratic governments against authoritarian ones. But the leading US models come from private companies, and the US government is itself adopting AI surveillance. The Brennan Center, a civil-liberties research group, reports that immigration agents use a face-recognition app on people they stop, and that a 2025 White House budget-office memo, otherwise similar to a 2024 one, cut some protections such as requiring agencies to measure and mitigate bias. A 2025 legal study argues that China's state is usually a non-controlling investor in its AI firms and that limits on data sharing apply in practice.",
+   "by": "Critics of the 'AI race' framing; civil-liberties groups; some scholars of Chinese governance",
+   "src": [
+    "brennan_dhs",
+    "cheng_lim"
+   ],
+   "n": [
+    "rc3a"
+   ],
+   "xr": [
+    {
+     "to": "sv2a",
+     "note": "Safeguards on AI surveillance can be removed when priorities change."
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc3a",
+   "w": "d",
+   "s": 2,
+   "t": "The differences are real: censorship rules, required cooperation and independent courts",
+   "x": "Beijing requires generative AI to follow \"core socialist values\", and the Financial Times reported in 2024 that regulators test models on politics and Xi Jinping, and that popular chatbots decline topics such as Tiananmen. Testimony to a US commission argues that China's National Intelligence Law obliges companies to cooperate with intelligence work with no independent court limiting state access, while US firms face warrants, court orders and independent judicial review and publish transparency reports. It notes that Jeremy Daum of China Law Translate reads that law more narrowly. A peer-reviewed study found that Chinese facial-recognition firms gain from government surveillance data through public-security contracts. In the US, the ACLU has sued over immigration-enforcement practices that include facial scans.",
+   "by": "US-China policy analysts; defenders of the race argument",
+   "src": [
+    "techcrunch_cn_genai",
+    "euronews_cac",
+    "cory_uscc",
+    "beraja_yang",
+    "techpolicy_dhs"
+   ],
+   "n": [
+    "rc3a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc3a1",
+   "w": "c",
+   "s": 2,
+   "t": "The gap in values doesn't settle whether speed is what protects them",
+   "x": "Grant that the systems differ. It still has to be shown that moving first is what keeps democratic values ahead. Mathew Burrows of the Stimson Center argues that the race will be decided by trusted deployment, with safety evaluation, transparent governance and worker protections, and says Western governments should resist simply copying China's model. On that view, trust and careful use matter more than speed.",
+   "by": "Some strategy analysts",
+   "src": [
+    "stimson_burrows"
+   ],
+   "n": [],
+   "cx": "Whether democratic values are better protected by being first or by how carefully AI is built and used.",
+   "tk": "Both sides can agree the political systems differ. They disagree about whether speed or careful deployment does more to protect democratic values.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc4",
+   "w": "c",
+   "s": 2,
+   "t": "'Winning' has no clear finish line",
+   "x": "The argument says falling behind means China sets the terms, but it never says what winning is: the best single model, the widest everyday use, or military advantage. Estimates of the lead also differ. After the September 2026 summit, Trump said the US leads by \"at least a year, maybe a year and a half\", while the case for racing says Chinese models are only months behind. These measure different things, and neither says what winning would mean. A lead of months may not hold.",
+   "by": "Strategy analysts who doubt the 'race' framing",
+   "src": [
+    "pbs_summit",
+    "csis_china"
+   ],
+   "n": [
+    "rc4a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc4a",
+   "w": "d",
+   "s": 2,
+   "t": "The frontier is where a lasting lead would come from",
+   "x": "JPMorgan's Center for Geopolitics said in May 2026 that the US remains ahead in frontier models and advanced compute. It describes the US bet as turning that lead into a lasting advantage, and China's as betting on adoption instead. Some supporters add that if AI starts to speed up AI research, an early lead could widen; the self-improvement debate covers whether that is happening.",
+   "by": "Analysts who see the frontier as decisive",
+   "src": [
+    "jpm_cfg",
+    "takeoff_2026"
+   ],
+   "n": [
+    "rc4a1"
+   ],
+   "xr": [
+    {
+     "to": "ri0",
+     "note": "Whether AI is speeding up AI research, which would decide if a lead widens."
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc4a1",
+   "w": "c",
+   "s": 2,
+   "t": "A lead in everyday use may matter more than a lead in models",
+   "x": "Some analysts, such as Stimson's Mathew Burrows, argue the lasting advantage comes from how widely AI is used, and that China may be years ahead on that. CSIS found the data mixed. A 2024 survey by the software firm SAS had 83% of Chinese organizations using generative AI against 65% of US ones, though the US was marginally ahead in full implementation, and Microsoft's estimate had 15.4% of working-age people in China using AI against 26.3% in the US. CSIS concluded that it is unclear China has an advantage in adoption.",
+   "by": "Analysts who stress adoption over frontier models; CSIS's own reading is mixed",
+   "src": [
+    "stimson_burrows",
+    "csis_hedged",
+    "jpm_cfg"
+   ],
+   "n": [],
+   "cx": "Whether the lasting advantage will come from the best model or from how widely AI is used.",
+   "tk": "The two ways of measuring a lead can point in opposite directions, and today's adoption data doesn't settle which one matters.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc5",
+   "w": "c",
+   "s": 2,
+   "t": "Racing and slowing down aren't the only choices",
+   "x": "The argument sets building faster against falling behind. But in September 2026 the two governments agreed to set up a channel for AI incidents and a dialogue on AI risks, and in 2024 Biden and Xi affirmed that humans, not AI, should decide on using nuclear weapons. Trump said the US would not slow its AI work. Such channels have precedent: a 1963 US-Soviet hotline was followed in 1987 by Nuclear Risk Reduction Centers, set up while the rivals kept competing.",
+   "by": "Arms-control and AI-policy analysts",
+   "src": [
+    "pbs_summit",
+    "brookings_uschina",
+    "warrocks_aihotline"
+   ],
+   "n": [
+    "rc5a"
+   ],
+   "xr": [
+    {
+     "to": "ml2a",
+     "note": "The case for a treaty on military AI."
+    },
+    {
+     "to": "x3a1",
+     "note": "Whether coordination between rivals is realistic."
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc5a",
+   "w": "d",
+   "s": 2,
+   "t": "Talks about incidents don't change what each side builds",
+   "x": "The September channel is for incident reporting and risk discussion, not limits on development. China's readout of the summit was one page and light on details, and no method for verification has been published. Brookings commentators say the dialogue should stay a modest exchange of technical practices rather than an arms-control deal. Trump said the US would rather not integrate while it leads.",
+   "by": "Some arms-control analysts; defenders of the race argument",
+   "src": [
+    "pbs_summit",
+    "brookings_uschina"
+   ],
+   "n": [],
+   "cx": "Whether a channel for incidents can grow into limits that each side can check.",
+   "tk": "The talks exist, and the nuclear hotline shows such channels can grow, but today's channel carries no limits on building AI and no announced way to check them.",
+   "kind": "prediction",
    "checked": "2026-11"
   }
  ]

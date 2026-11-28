@@ -1238,5 +1238,57 @@
  "utilitydive_khi": {
   "title": "Utility Dive: US data centers could quadruple water use by 2028 (2026)",
   "url": "https://www.utilitydive.com/news/us-data-centers-could-4x-water-use-by-2028-double-electricity-by-2030-khi/825774/"
+ },
+ "brennan_dhs": {
+  "title": "Brennan Center (civil-liberties research group): DHS's AI inventory reveals the limits of federal AI transparency law (Oct 2026)",
+  "url": "https://www.brennancenter.org/our-work/analysis-opinion/dhss-ai-inventory-reveals-limits-federal-ai-transparency-law"
+ },
+ "cheng_lim": {
+  "title": "ECGI: Cheng and Lim, state and private AI firms in China (2025)",
+  "url": "https://www.ecgi.global/sites/default/files/2025-09/ai-development-path.pdf"
+ },
+ "techcrunch_cn_genai": {
+  "title": "TechCrunch: China's provisional rules for generative AI (Jul 2023)",
+  "url": "https://techcrunch.com/2023/07/13/china-unveils-provisional-rules-for-generative-ai-services"
+ },
+ "euronews_cac": {
+  "title": "Euronews, citing the Financial Times: China tests AI models (Jul 2024)",
+  "url": "https://www.euronews.com/2024/07/18/communist-ai-china-using-censors-to-test-if-ai-models-embody-core-socialist-values-report"
+ },
+ "cory_uscc": {
+  "title": "Nigel Cory, testimony to the US-China Economic and Security Review Commission (Apr 2026)",
+  "url": "https://www.uscc.gov/sites/default/files/2026-04/Nigel_Cory_Testimony.pdf"
+ },
+ "techpolicy_dhs": {
+  "title": "Tech Policy Press: DHS AI surveillance arsenal grows (Feb 2026)",
+  "url": "https://techpolicy.press/dhs-ai-surveillance-arsenal-grows-as-agency-defies-courts"
+ },
+ "stimson_burrows": {
+  "title": "Stimson Center: America is running the wrong AI race (Jan 2026)",
+  "url": "https://stimson.org/2026/america-is-running-the-wrong-ai-race"
+ },
+ "pbs_summit": {
+  "title": "AP via PBS: US and China agree to set up an AI safety channel (Sep 2026)",
+  "url": "https://www.pbs.org/newshour/world/china-and-u-s-agree-to-establish-ai-safety-channel-and-continue-trade-and-military-talks"
+ },
+ "jpm_cfg": {
+  "title": "JPMorgan Chase Center for Geopolitics: Beyond the benchmarks (May 2026)",
+  "url": "https://www.jpmorganchase.com/center-for-geopolitics/insights/cfg-us-china-report"
+ },
+ "csis_hedged": {
+  "title": "CSIS: Hedged bets on the US-China AI race (Jan 2026)",
+  "url": "https://www.csis.org/blogs/charting-geoeconomics/hedged-bets-us-china-ai-race"
+ },
+ "brookings_uschina": {
+  "title": "Brookings: How the US and China can cooperate to reduce urgent AI risks (Jul 2026)",
+  "url": "https://brookings.edu/articles/how-the-us-and-china-can-cooperate-to-reduce-urgent-ai-risks"
+ },
+ "warrocks_aihotline": {
+  "title": "War on Rocks: Can Washington and China build confidence around AI and stability?",
+  "url": "https://warontherocks.com/can-washington-and-china-build-confidence-around-ai-and-stability/"
+ },
+ "beraja_yang": {
+  "title": "Beraja, Yang and Yuchtman: Data-intensive innovation and the state, evidence from AI firms in China (Review of Economic Studies, 2023)",
+  "url": "https://doi.org/10.1093/restud/rdac056"
  }
 }

@@ -309,7 +309,13 @@
    "tk": "Hard, not impossible. I'd rather people try than treat the race as a law of physics.",
    "kind": "prediction",
    "checked": "2026-11",
-   "by": "AI optimists and national-security voices"
+   "by": "AI optimists and national-security voices",
+   "xr": [
+    {
+     "to": "rc5",
+     "note": "The US-China AI channel, a first step and its limits."
+    }
+   ]
   },
   {
    "id": "x4",

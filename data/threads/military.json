@@ -93,6 +93,10 @@
     {
      "to": "x3a1",
      "note": "Whether countries can coordinate on limits."
+    },
+    {
+     "to": "rc5",
+     "note": "US-China talks on AI incidents and nuclear command decisions."
     }
    ]
   }
