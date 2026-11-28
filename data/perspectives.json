@@ -37,7 +37,8 @@
    "labor",
    "career",
    "abundance",
-   "south"
+   "south",
+   "faith"
   ],
   "status": "drafted",
   "signoff": false
@@ -97,7 +98,8 @@
   "side": "skeptical",
   "threads": [
    "accessibility",
-   "health"
+   "health",
+   "faith"
   ],
   "status": "drafted",
   "signoff": false
@@ -208,7 +210,8 @@
   "threads": [
    "open",
    "capture",
-   "smallbiz"
+   "smallbiz",
+   "abundance"
   ],
   "status": "drafted",
   "signoff": false
@@ -360,7 +363,8 @@
   "threads": [
    "career",
    "jobs",
-   "okay"
+   "okay",
+   "faith"
   ],
   "status": "drafted",
   "signoff": false

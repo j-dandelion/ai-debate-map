@@ -642,5 +642,57 @@
  "ieee_faggella": {
   "title": "IEEE Spectrum: Can AI be a \"worthy successor\" to humanity?",
   "url": "https://spectrum.ieee.org/agi-worthy-successor"
+ },
+ "gallup_2026": {
+  "title": "Gallup: Global employee engagement falls to lowest level since 2020 (2026)",
+  "url": "https://www.gallup.com/file/workplace/712607/SOGW_Global-Press-Release-2026-04.pdf"
+ },
+ "unemp_iza": {
+  "title": "IZA World of Labor: Unemployment and happiness",
+  "url": "https://wol.iza.org/articles/unemployment-and-happiness/long/"
+ },
+ "unemp_nber": {
+  "title": "NBER: New measures of the costs of unemployment (3.3 million Americans)",
+  "url": "https://www.nber.org/papers/w16829"
+ },
+ "finland_bi": {
+  "title": "Finnish Ministry of Social Affairs and Health: Results of the basic income experiment",
+  "url": "https://stm.fi/en/-/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi"
+ },
+ "orus": {
+  "title": "NBER: Effects of unconditional cash on employment (OpenResearch study, 2024)",
+  "url": "https://nber.org/system/files/working_papers/w32719/w32719.pdf"
+ },
+ "mittr_japan": {
+  "title": "MIT Technology Review: Inside Japan's long experiment in automating elder care",
+  "url": "https://www.technologyreview.com/2023/01/09/1065135/japan-automating-eldercare-robots"
+ },
+ "stanford_robots": {
+  "title": "Stanford: Robots ease elder care shortages without displacing workers",
+  "url": "https://fsi.stanford.edu/news/robots-ease-elder-care-shortages-without-displacing-workers-or-diminishing-care-quality-study"
+ },
+ "jama_scribe": {
+  "title": "JAMA Network Open: Ambient AI scribes and clinician burnout (2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/"
+ },
+ "lancet_deskill": {
+  "title": "Lancet Gastroenterology & Hepatology: Endoscopist deskilling after exposure to AI (2025)",
+  "url": "https://wrap.warwick.ac.uk/id/eprint/191005"
+ },
+ "epoch_price": {
+  "title": "Epoch AI: How fast is AI getting cheaper?",
+  "url": "https://epochai.substack.com/p/how-fast-is-ai-getting-cheaper"
+ },
+ "epoch_open": {
+  "title": "Epoch AI: Open-weight models trail the closed frontier by about four months",
+  "url": "https://epoch.ai/data-insights/open-closed-eci-gap"
+ },
+ "gundlach": {
+  "title": "Gundlach et al.: The price of progress, falling cost of AI inference (2025)",
+  "url": "https://arxiv.org/abs/2511.23455"
+ },
+ "power_progress": {
+  "title": "Acemoglu and Johnson: Power and Progress",
+  "url": "https://shapingwork.mit.edu/power-and-progress"
  }
 }

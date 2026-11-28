@@ -51,3 +51,10 @@ Raised from solid to strong (13):
 Strong moves: skeptical side 57 of 177 (32%), favorable side 27 of 176 (15%). Before the audit, including the three new debates, the counts were 55 and 23.
 
 The gap narrowed but didn't close. One explanation is that critics on this map more often make narrow claims backed by a specific study or case, while defenders more often make broad claims ("it'll work out," "fix it with policy") that are harder to rate strong under a scope test. That pattern may be real, or it may come from how Claude worded the moves. A blind re-rating by someone who didn't write them is still the real test (ROADMAP Phase 8).
+
+## Reader feedback, November 28, 2026
+
+The first two reader disputes came from the map's owner.
+
+- **fa1 "The Church isn't rejecting AI": lowered from solid to weak.** The move is accurate, but it doesn't answer the dignity concern: whether the Church wants a ban has no bearing on whether AI makes work less human. The reader also pointed out that the dignity debate leaned on one religious authority. It now opens with the secular and religious case together, and adds three lines of argument: meaning beyond pay, care, and skill loss.
+- **ab0 "AI will create abundance for everyone": kept at solid.** The reader rated it strong. The benefits trend holds up, but "for everyone" is a prediction that the strong reply "Abundance for whom?" isn't yet answered on. The reader's reason did expose a missing view, which is now on the map as "Abundance breaks up power instead of feeding it," with replies on both sides.
