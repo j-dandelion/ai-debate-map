@@ -8,7 +8,7 @@ Every move has:
 - linked sources and a "checked" date
 - optional "go deeper" text, plus links into other debates where the argument continues
 
-Every end point names the core disagreement, tags it as a matter of **values**, **facts** or **prediction**, and gives a take. The takes are written by Claude, which has a stake in the debate, and the page says so.
+Every end point names the core disagreement, tags it as a matter of **values**, **facts** or **prediction**, and gives a take. The takes are editorial judgments from the contributors (AI models and people, to be credited), and the page says so.
 
 **Live page:** https://claude.ai/artifact/WuRx8wAMFvfSvZ4pDJF8Rf (private until shared)
 

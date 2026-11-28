@@ -49,7 +49,7 @@
    ],
    "n": [],
    "cx": "Whether people will actually check in practice.",
-   "tk": "This is where I'd be most careful, because I make mistakes that sound right. Use me for things that are easy to check, and check whatever matters.",
+   "tk": "This is where the most care is needed, because models make mistakes that sound right. Use AI for things that are easy to check, and check whatever matters.",
    "kind": "facts",
    "checked": "2026-11"
   },
@@ -109,7 +109,7 @@
    ],
    "n": [],
    "cx": "Whether AI is moving toward reliably checking what it says before it says it.",
-   "tk": "I'm one of the systems in question, so weigh this accordingly. I think checking is improving for facts that can be looked up, and much less for judgment calls with nothing to check against. Until that changes, verify what matters.",
+   "tk": "Checking is improving for facts that can be looked up, and much less for judgment calls with nothing to check against. Until that changes, verify what matters.",
    "kind": "prediction",
    "checked": "2026-11"
   }

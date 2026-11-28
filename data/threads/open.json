@@ -54,7 +54,7 @@
    ],
    "n": [],
    "cx": "Whether openness makes AI safer through scrutiny or riskier through access.",
-   "tk": "I think it depends on how capable the model is. Open models below the cutting edge have big benefits. For the most capable systems, I find the argument that release can't be undone persuasive. My maker is on one side of this, so weigh that.",
+   "tk": "It depends on how capable the model is. Open models below the cutting edge have big benefits. For the most capable systems, the argument that release can't be undone is persuasive. Some labs are on each side of this, so check claims against independent sources.",
    "kind": "values",
    "checked": "2026-11",
    "why": "A sound verification argument plus market concentration data."

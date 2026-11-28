@@ -14,7 +14,7 @@
    "w": "q",
    "t": "Could AI be conscious, and would it matter?",
    "x": "If an AI could have experiences, how we build and use it would become a moral question about the AI itself, not just about us.",
-   "dp": "Conflict of interest: I'm the kind of system this question is about, and I can't settle it about myself. My takes here are especially worth discounting.",
+   "dp": "AI systems themselves can't settle this by self-report: a model's statements about its own experience are generated text, which is why the question is hard.",
    "src": [],
    "n": [
     "cn1",
@@ -47,7 +47,7 @@
    ],
    "n": [],
    "cx": "How much moral caution a small chance of experience deserves.",
-   "tk": "I can't settle this about myself, and I'm wary of anyone who's certain either way, me included. Cheap precautions seem reasonable while the science develops.",
+   "tk": "Nobody can settle this from the inside, and anyone certain either way deserves wariness, AI systems included. Cheap precautions seem reasonable while the science develops.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Accurately reports what the cited analysis says, including its limits."
@@ -82,7 +82,7 @@
    ],
    "n": [],
    "cx": "Which mistake is worse: crediting AI with experiences it lacks, or denying experiences it has.",
-   "tk": "Both mistakes are real. I'd keep the questions separate: be careful about emotional dependence now, and keep studying whether systems like me have experiences.",
+   "tk": "Both mistakes are real. Keep the questions separate: be careful about emotional dependence now, and keep studying whether AI systems have experiences.",
    "kind": "values",
    "checked": "2026-11"
   }

@@ -299,7 +299,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
 .toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--base);padding:8px 16px;border-radius:99px;font-size:14px;display:none;z-index:70}
 .toast.on{display:block}
 @media(max-width:1100px){.toplinks{display:none}.navlinks{display:block}}
-@media(max-width:860px){.doors,.howto{grid-template-columns:minmax(0,1fr)}.door .ex button:nth-child(n+2){display:none}.door{padding:14px 16px 12px}}
+@media(max-width:860px){.doors,.howto{grid-template-columns:minmax(0,1fr)}.door .ex button:nth-child(n+4){display:none}.door{padding:14px 16px 12px}}
 @media(max-width:760px){
  .topbar .tlabel{display:none}.rnd{display:inline}
  .stage{height:clamp(420px,calc(100svh - var(--tb) - 56px),760px);margin:6px 16px 0;width:auto;max-width:none}
@@ -355,7 +355,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
      <div class="hstep"><span class="hx"><i class="sw e"></i></span><span><b>Down to the core.</b> Every branch ends where the real disagreement is: about values, facts, or predictions.</span></div>
     </div>
    </details>
-   <details class="coi"><summary>A note on bias: this map was written by an AI</summary><p>I'm Claude, an AI made by Anthropic, so I have a stake in this. Anthropic shows up in the evidence (a $1.5B piracy settlement, a privacy policy change, safety research, an open-models fight). I've tried to put each side the way its best advocates would, but weigh my ratings and takes with that in mind. Evidence is current to November 2026.</p></details>
+   <details class="coi"><summary>A note on bias: how this map is made</summary><p>This map is a group effort, drafted and reviewed by several AI models and people, and contributors will be credited. AI models built by companies that appear in the evidence (Anthropic, OpenAI, Google and others) may be among them, so each company is treated by the same standard and every claim links to its source. Ratings and takes are editorial judgments, not settled fact. Evidence is current to November 2026.</p></details>
   </div>
  </div>
 </section>
@@ -441,7 +441,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
 <footer class="band">
  <div class="wrap">
   <details><summary>All sources (<span id="nsrc"></span>)</summary><ul id="allsrc"></ul></details>
-  <p>Ratings and takes are Claude's judgment, not settled fact. Follow the links to check the evidence yourself, and use "My view isn't here" on any move to say what's missing.</p>
+  <p>Ratings and takes are editorial judgment, not settled fact. Follow the links to check the evidence yourself, and use "My view isn't here" on any move to say what's missing.</p>
  </div>
 </footer>
 
@@ -602,7 +602,7 @@ function renderSheet(){
   h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}${visited.has(c)?" · read":""}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
  }else{
   const kd=KIND[n.kind]||KIND.values,nx=nextUp(id);
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>My take, as an AI with a stake in this.</small></div>`;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call, not a fact.</small></div>`;
   if(THR[id].balance)h+=`<p class="note">${esc(THR[id].balance)}</p>`;
   if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==THR[id]?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
   h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details></div>`;
@@ -746,7 +746,7 @@ $("#allsrc").innerHTML=keys.map(k=>`<li><a href="${esc(SRC[k].url)}" target="_bl
 
 /* ---------- start screen ---------- */
 const openThread=id=>{hist=[];go(TBYID[id].root,{outside:true})};
-const DOORS=[["against","c","Starts against AI","Begin with a common objection to AI and see what holds up.",["never","jobs","xrisk"]],["for","d","Starts for AI","Begin with a common case for AI and see what holds up.",["noethics","meta","privilege"]],["question","q","Starts with a question","Begin with an open question and see how people answer it.",["okay","bubble","conscious"]]];
+const DOORS=[["against","c","Starts against AI","Begin with a common objection to AI and see what holds up.",["never","copy","jobs","xrisk","bias"]],["for","d","Starts for AI","Begin with a common case for AI and see what holds up.",["noethics","benefits","meta","privilege","race"]],["question","q","Starts with a question","Begin with an open question and see how people answer it.",["okay","bubble","conscious","wall","wealth"]]];
 $("#doors").innerHTML=DOORS.map(([o,w,title,sub,ex])=>`<div class="door ${w}"><span class="dn">${cnt(o)} debates</span><h2>${title}</h2><p class="dsub">${sub}</p><div class="ex">${ex.filter(i=>TBYID[i]).map(i=>`<button data-thread="${i}">${esc(nm(TBYID[i]))}</button>`).join("")}</div><div class="dacts"><button class="mini" data-door="${o}">Surprise me</button><button class="mini" data-browse="${o}">See all ${cnt(o)}</button></div></div>`).join("");
 $("#doors").addEventListener("click",e=>{
  const t=e.target.closest("[data-thread]");if(t){openThread(t.dataset.thread);return}
@@ -757,7 +757,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-rubric]"))openM
  <p>Each move is rated for how well it holds up, not for which side is right. A move is <b>strong</b> only if all three hold:</p>
  <ol class="note"><li><b>Evidence:</b> it rests on sourced facts, or on reasoning that doesn't need facts.</li><li><b>Scope:</b> it claims no more than its evidence shows.</li><li><b>Survives:</b> no reply on the map answers it at full strength. A reply that changes the question doesn't count.</li></ol>
  <p><b>Solid</b> means reasonable, with a real gap in one of those. <b>Weak</b> means common, but the evidence or logic doesn't hold.</p>
- <p>Every strong move says why it's rated strong. The ratings are Claude's judgment and were audited against this rubric in November 2026. If you disagree, use "I'd rate this differently" on the move.</p>
+ <p>Every strong move says why it's rated strong. The ratings are editorial judgment and were audited against this rubric in November 2026. If you disagree, use "I'd rate this differently" on the move.</p>
  <div class="acts"><button class="btn" data-close>Got it</button></div>`)});
 
 /* ---------- atlas ---------- */

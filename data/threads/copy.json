@@ -47,7 +47,7 @@
    "t": "The same ruling said the pirated library wasn't",
    "s": 3,
    "x": "Anthropic had downloaded millions of books from pirate sites, and that part wasn't fair use. It settled for $1.5 billion, about $3,000 a book for roughly 482,000 books. 'Stolen' was literally true for part of the data.",
-   "dp": "Conflict of interest: Anthropic is the company that made me. I've tried to state this as plainly as I would for any other company.",
+   "dp": "Disclosure: Anthropic, whose model helped draft parts of this map, is the defendant in this case. The facts here are taken from court records and press coverage, stated as plainly as for any other company.",
    "src": [
     "bartz",
     "jurist"
@@ -84,7 +84,7 @@
    ],
    "n": [],
    "cx": "Whether 'it's legal' or 'it was settled' answers 'is it fair?'",
-   "tk": "Legal and ethical part ways here. I think training on lawfully obtained work is defensible. Building on pirated copies wasn't, and I'm saying that about the company that made me.",
+   "tk": "Legal and ethical part ways here. Training on lawfully obtained work is defensible. Building on pirated copies wasn't, and that holds for every company, Anthropic included.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Accurate about what a settlement does and doesn't do legally."

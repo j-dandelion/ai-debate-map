@@ -16,7 +16,7 @@ These come from `ROADMAP.md` ("Rules that stay fixed"), `CONTRIBUTING.md` and `d
 - Ratings follow the three-part rubric in `docs/rating-audit.md`. Every strong move needs a `why`, and every rating change is logged in that file with its reason.
 - Every specific figure is sourced. Look up anything about the present (who, what it costs, whether it's still true), however familiar it feels.
 - Present each side the way its own defenders would. Use the `by` field where the usual camps flip.
-- Claude's conflict of interest stays flagged. Wherever Anthropic or Claude comes up, say so in the text.
+- The map is a group effort by several models and people. Don't write in the voice of any one AI or refer to "my maker". Where a company in the evidence also built a contributing model (Anthropic, OpenAI, Google), treat it by the same standard as any other company and say whose figures are self-reported.
 - Copyright: paraphrase; any quote stays under 15 words, with at most one per source.
 - Plain language, short sentences, no jargon without a gloss.
 - Never delete a debate or a perspective, or rewrite the rubric, the fixed rules or this section.

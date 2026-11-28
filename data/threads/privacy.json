@@ -15,7 +15,7 @@
    "t": "AI collects your private data",
    "s": 2,
    "x": "Chats, documents and scraped personal information become training data and can be kept for years.",
-   "dp": "An example from my own maker: in 2025 Anthropic began training on consumer chats unless users opt out, and keeps data for five years for users who allow training (30 days otherwise).",
+   "dp": "One example: in 2025 Anthropic began training on consumer chats unless users opt out, and keeps data for five years for users who allow training (30 days otherwise).",
    "src": [
     "anth_terms",
     "tc_terms"
@@ -52,7 +52,7 @@
    ],
    "n": [],
    "cx": "Whether an opt-out counts as consent.",
-   "tk": "I think opt-in is the more respectful default, and I'll say so even though it cuts against my maker's choice.",
+   "tk": "Opt-in is the more respectful default, even though several large companies, Anthropic among them, chose opt-out.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Defaults are well studied, and the court order is a documented fact."

@@ -125,7 +125,7 @@
    ],
    "n": [],
    "cx": "Whether tests can rule out risks in systems that might behave differently when tested.",
-   "tk": "I'm the kind of system this is about, so I'll be honest: I can't fully verify my own goals, and neither can my developers yet. That's why I think safety research and oversight need to keep pace.",
+   "tk": "Nobody can fully verify an AI system's goals yet, including its developers. That's why safety research and oversight need to keep pace.",
    "kind": "facts",
    "checked": "2026-11",
    "why": "Reported by the labs and evaluators themselves.",

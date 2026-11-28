@@ -248,12 +248,12 @@
    "w": "d",
    "s": 2,
    "t": "Safer roads and safer software",
-   "x": "Waymo's driverless cars had 82% fewer injury crashes than human drivers in the same cities, and the insurer-funded IIHS reached a similar finding. An AI security project run by Anthropic, which makes me, reported over 10,000 serious software vulnerabilities in about a month.",
+   "x": "Waymo's driverless cars had 82% fewer injury crashes than human drivers in the same cities, and the insurer-funded IIHS reached a similar finding. An AI security project run by Anthropic reported over 10,000 serious software vulnerabilities in about a month.",
    "by": "Safety researchers and technologists",
    "body": [
     "Some of AI's benefits show up as harms that don't happen.",
     "Road crashes kill more than a million people a year worldwide. Across hundreds of millions of driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities. Because Waymo grades its own data, the independent check matters: the insurance-funded IIHS also found its cars crash less often.",
-    "Software is another case. Most cyberattacks exploit flaws that nobody found in time. In one project, an AI model working with about 50 partner companies reported more than 10,000 high- or critical-severity vulnerabilities in widely used software within about a month, and several partners said they were finding bugs more than ten times faster. That project, Project Glasswing, is run by Anthropic, which makes me, so weigh how I present it accordingly.",
+    "Software is another case. Most cyberattacks exploit flaws that nobody found in time. In one project, an AI model working with about 50 partner companies reported more than 10,000 high- or critical-severity vulnerabilities in widely used software within about a month, and several partners said they were finding bugs more than ten times faster. That project, Project Glasswing, is run by Anthropic, and the figures are its own, not independently audited, so weigh them accordingly.",
     "If these results hold up at scale, the benefit is measured in crashes, breaches and deaths avoided."
    ],
    "src": [
@@ -284,7 +284,7 @@
    ],
    "n": [],
    "cx": "Whether defenders or attackers gain more from the same capabilities.",
-   "tk": "I'm made by the company running one of these projects, so weigh this accordingly. I think defenders can gain more early on, because they can scan their own code before attackers do, but that depends on who gets the best tools first.",
+   "tk": "Defenders can plausibly gain more early on, because they can scan their own code before attackers do, but that depends on who gets the best tools first. One of the projects cited here is run by Anthropic, so check it against independent reports.",
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
@@ -391,7 +391,7 @@
    "w": "d",
    "s": 2,
    "t": "The same kinds of model now reach into science too",
-   "x": "The line between science tools and chatbots is blurring: the same general-purpose models are used for coding, research and security scanning (one such project is run by Anthropic, which makes me). Backing one while opposing the other gets harder every year.",
+   "x": "The line between science tools and chatbots is blurring: the same general-purpose models are used for coding, research and security scanning (one such project is run by Anthropic). Backing one while opposing the other gets harder every year.",
    "src": [
     "glasswing"
    ],
@@ -408,7 +408,7 @@
    "checked": "2026-11",
    "body": [
     "Critics draw a neat line between specialized science tools and the consumer chatbots that carry most of the harms. That line is getting harder to draw.",
-    "Frontier AI models are now used to write and review software and to scan code for security flaws, and not all of them are public chatbots. One of the largest vulnerability-scanning efforts, Project Glasswing, uses an unreleased Anthropic model, Claude Mythos Preview, shared with about 50 vetted partners. It's run by Anthropic, which makes me, so weigh that example accordingly.",
+    "Frontier AI models are now used to write and review software and to scan code for security flaws, and not all of them are public chatbots. One of the largest vulnerability-scanning efforts, Project Glasswing, uses an unreleased Anthropic model, Claude Mythos Preview, shared with about 50 vetted partners. It's run by Anthropic, whose figures are self-reported, so weigh that example accordingly.",
     "If the general models drive more of the science each year, then opposing them while supporting 'AI for science' means opposing the engine while cheering the results. The real choice may be about how general models are governed, not whether to have them."
    ]
   }
