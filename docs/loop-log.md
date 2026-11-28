@@ -21,5 +21,5 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Shipped:** a1a3108, a new debate "AI could be one of the most beneficial technologies ever" (15 moves). The complicity debate's o1 was retitled and now links to it, and the stress-test card points to it. Artifact version 1795872414-52ab.
 - **Review:** subagent, approved with 8 fixes, all applied. The main catches: Glasswing's 10,000 figure covers partner software and is self-assessed; the Nigeria English effect is 0.23 SD, not 0.3; zasocitinib came from physics-based modeling, not AI.
 - **Owner decision:** the benefits case gets its own debate instead of living only as a reply about complicity.
-- **Metrics after:** 433 moves, 56 debates; 23 moves with in-depth bodies.
+- **Metrics after:** 433 moves, 55 debates; 22 moves with in-depth bodies (20 of 195 openings and first replies).
 - **Open from review:** optimists have the last word in 4 of 6 benefits branches (acceptable while ratings stay balanced; revisit when deepening). Recheck Glasswing and the FDA status in Q1 2027.
