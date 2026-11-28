@@ -148,3 +148,19 @@ See `docs/plan-round3.md` for the plan, the review and the layout options.
 - [x] Accessibility audit: 0 axe-core violations
 - [ ] Owner review of the new layout on a real phone (touch drag on the sheet and pinch behavior)
 
+# Ongoing: depth (started Nov 28, 2026)
+
+Every move gets an in-depth body (see CONTRIBUTING, "Writing the in-depth body"). `check.js` prints coverage on every run.
+
+Priority order:
+1. **Openings and first replies** of every debate. These are the most-read moves, about 200 in all.
+2. **Moves rated strong.** Their ratings should be checkable from the body alone.
+3. **Everything else,** one whole debate at a time, starting with the most-visited.
+
+Work in batches of one to three debates per session, re-checking evidence as each move is deepened, and rate-check each move again once its body is written. A fuller body sometimes shows that a move is stronger or weaker than its summary suggested.
+
+- [x] Model debate: "Refusing AI is a privilege" (all moves)
+- [ ] Openings and first replies, across all debates
+- [ ] Strong-rated moves
+- [ ] Remaining moves, debate by debate
+

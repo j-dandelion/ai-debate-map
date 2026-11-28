@@ -28,6 +28,7 @@ for (const n of NODES) {
   if (end && !KINDS.includes(n.kind)) err.push("end point missing kind: " + n.id);
   if (!end && (n.cx || n.tk || n.kind)) err.push("non-end has cx/tk/kind: " + n.id);
   if (n.by !== undefined && (typeof n.by !== "string" || !n.by.trim())) err.push("'by' must be a non-empty string: " + n.id);
+  if (n.body !== undefined && (!Array.isArray(n.body) || !n.body.length || n.body.some(x => typeof x !== "string" || !x.trim()))) err.push("'body' must be a non-empty list of paragraphs: " + n.id);
   if (n.s === 3 && !n.why) err.push("strong move needs a 'why' note: " + n.id);
   if (n.s !== 3 && n.why) err.push("'why' is only for strong moves: " + n.id);
   if (!home[n.id]) err.push("not in any thread: " + n.id);
@@ -53,6 +54,13 @@ console.log(`\n${NODES.length} moves, ${THREADS.length} threads, ${ends.length} 
 console.log(`openings: against ${ops[0]}, for ${ops[1]}, question ${ops[2]}`);
 console.log(`strong: c ${NODES.filter(n => n.w === "c" && n.s === 3).length}/${NODES.filter(n => n.w === "c").length}, d ${NODES.filter(n => n.w === "d" && n.s === 3).length}/${NODES.filter(n => n.w === "d").length}`);
 console.log(`last word: c ${ends.filter(n => n.w === "c").length}, d ${ends.filter(n => n.w === "d").length}`);
+const deep = NODES.filter(n => n.body), words = n => (n.body || []).join(" ").split(/\s+/).length;
+const firstTwo = NODES.filter(n => !par[n.id] || !par[par[n.id]]);
+console.log(`depth: ${deep.length}/${NODES.length} moves have an in-depth body (${Math.round(deep.length / NODES.length * 100)}%); openings and first replies: ${firstTwo.filter(n => n.body).length}/${firstTwo.length}`);
+const thin = deep.filter(n => words(n) < 80);
+if (thin.length) warn.push(`${thin.length} in-depth bodies are under 80 words: ${thin.map(n => n.id).join(", ")}`);
+const full = THREADS.filter(t => Object.keys(home).filter(i => home[i] === t.id).every(i => by[i].body)).map(t => t.id);
+if (full.length) console.log(`fully deepened debates: ${full.join(", ")}`);
 const sided = ops[0] + ops[1];
 if (sided && Math.max(ops[0], ops[1]) / sided > 0.6) warn.push(`openings lean one way: ${ops[0]} against vs ${ops[1]} for (limit 60%)`);
 const now = new Date(), stale = NODES.filter(n => { const [y, m] = (n.checked || "0-0").split("-").map(Number); return (now.getFullYear() - y) * 12 + now.getMonth() + 1 - m > 6; });

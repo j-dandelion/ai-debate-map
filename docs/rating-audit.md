@@ -68,3 +68,7 @@ A reader pointed out that "It's science fiction, and today's AI is autocomplete"
 - New branch from the most common real-world form of the objection, "There's no realistic path from smart AI to killing everyone", with replies on gradual disempowerment, cyber and bio routes, and misuse versus autonomy.
 - x5b1 "Those are people misusing AI, not AI taking over" is rated strong (see its why-note).
 - Reader follow-up: "AI isn't one actor" added as a reply to the gradual-disempowerment move. That move was retitled "Humans could lose control without any AI taking over", because the old title implied handing power to a single AI, which the paper doesn't claim. The answering move "The worry doesn't need AI to act as one" is rated strong, since it states the paper's own assumption.
+
+## Depth pass, November 28, 2026
+
+- pv0 "Refusing AI is a privilege": raised from solid back to strong. The audit had lowered it because its summary used the rise in self-represented filings as if AI caused it. The new in-depth body states that the data can't show cause, and it rests on four independent lines of evidence. Writing full bodies can change a rating in either direction, so each one gets a fresh rating check.

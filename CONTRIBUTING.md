@@ -22,6 +22,17 @@ Create `data/threads/<id>.json`:
 - Keep the opening mix balanced. The checker warns if either `against` or `for` passes 60% of the debates that open with a side.
 - Link to existing sub-debates with `xr` instead of copying them.
 
+## Writing the in-depth body
+
+Every move gets a short summary (`x`, 1–3 sentences) and, over time, an in-depth `body`: a list of 2–4 paragraphs, roughly 120–300 words in total, shown under the summary as "In depth". A good body:
+
+- **States the argument in its strongest form.** Write it the way its best advocates would.
+- **Gives several concrete examples, not one.** "Refusing AI is a privilege" covers law, tutoring, accessibility and language, not just lawyers.
+- **Brings the key evidence with figures and dates.** Every figure needs a source in `src`.
+- **Ends by saying what the move does and doesn't claim,** so the reply that follows can engage with the real claim.
+
+When a body exists, it replaces the old `dp` ("Go deeper") text. Fold anything useful from `dp` into the body.
+
 ## Saying who argues a move
 
 Add an optional `"by"` to a move to say which camp usually makes it, for example `"by": "People skeptical of AI hype, who are usually critics of AI in other debates"`. The page shows it as "Usually argued by …". Use it wherever the usual alignment flips. In the extinction debate, for example, the worried side believes AI is very capable, and some AI critics are on the unworried side. Name camps, not individuals, unless a person's position is public and well documented.

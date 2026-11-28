@@ -161,6 +161,10 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .card h3{margin:4px 0 6px;font-size:21px;line-height:1.2;font-weight:600}
 .card p{margin:0 0 8px}
 .stale{font-size:13px;color:var(--gold)}
+.card .lead{font-size:17px;line-height:1.5}
+details.depth{margin:4px 0 10px;border-left:2px solid var(--hl-high);padding-left:12px}
+details.depth summary{color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+details.depth p{color:var(--text);font-size:15px;line-height:1.6;margin:8px 0 0}
 .card .by{font-size:13px;color:var(--soft);margin:-2px 0 8px;font-style:italic}
 details.why summary{color:var(--gold)}
 details.why p{color:var(--text)}
@@ -555,7 +559,8 @@ function renderSheet(){
  $("#ccur").innerHTML=`<b class="who"><span class="${n.w}">${esc(side(n))}</span></b><span>${esc(n.t)}</span>`;
  const earlier=path.slice(0,-1),shown=earlier.length>4?earlier.slice(-3):earlier;
  $("#trail").innerHTML=(earlier.length>shown.length?`<button data-id="${earlier[0]}"><span class="tw q">…</span><span>${earlier.length-shown.length} earlier moves, back to the opening</span></button>`:"")+shown.map(x=>{const k=BY[x];return `<button data-id="${x}" title="Go back to this move"><span class="tw ${k.w}">${esc(side(k))}</span><span>${esc(k.t)}</span></button>`}).join("");
- let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3>${n.by?`<p class="by">Usually argued by ${esc(n.by.charAt(0).toLowerCase()+n.by.slice(1))}</p>`:""}<p>${esc(n.x)}</p>`;
+ let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3>${n.by?`<p class="by">Usually argued by ${esc(n.by.charAt(0).toLowerCase()+n.by.slice(1))}</p>`:""}<p class="lead">${esc(n.x)}</p>`;
+ if(n.body&&n.body.length)h+=`<details class="depth"${isPhone()?"":" open"}><summary>In depth</summary>${n.body.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`;
  if(months(n.checked)>6)h+=`<p class="stale">Evidence last checked ${esc(monthName(n.checked))}. It may be out of date.</p>`;
  if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
  if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
@@ -612,9 +617,9 @@ const q=$("#q"),res=$("#res");
 q.placeholder=`Search ${NODES.length} moves`;
 const rx=v=>new RegExp(v.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
 const mark=(s,v)=>esc(s).replace(rx(esc(v)),m=>`<mark>${m}</mark>`);
-function snippet(n,v){const f=[n.x,n.dp,n.cx,n.tk].find(s=>s&&s.toLowerCase().includes(v));if(!f||n.t.toLowerCase().includes(v))return"";const i=f.toLowerCase().indexOf(v),a=Math.max(0,i-40);return (a?"…":"")+f.slice(a,i+v.length+60)+(i+v.length+60<f.length?"…":"")}
+function snippet(n,v){const f=[n.x,n.dp,...(n.body||[]),n.cx,n.tk].find(s=>s&&s.toLowerCase().includes(v));if(!f||n.t.toLowerCase().includes(v))return"";const i=f.toLowerCase().indexOf(v),a=Math.max(0,i-40);return (a?"…":"")+f.slice(a,i+v.length+60)+(i+v.length+60<f.length?"…":"")}
 q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();if(v.length<2){res.classList.remove("on");return}
- const hits=NODES.filter(n=>(n.t+" "+n.x+" "+(n.dp||"")+" "+(n.cx||"")+" "+(n.tk||"")).toLowerCase().includes(v)).slice(0,25);
+ const hits=NODES.filter(n=>(n.t+" "+n.x+" "+(n.dp||"")+" "+(n.body||[]).join(" ")+" "+(n.cx||"")+" "+(n.tk||"")).toLowerCase().includes(v)).slice(0,25);
  res.innerHTML=hits.length?hits.map(n=>{const sn=snippet(n,v);return `<button data-id="${n.id}">${mark(n.t,v)}${sn?`<em>${mark(sn,v)}</em>`:""}<small>${esc(nm(THR[n.id]))}, ${esc(side(n).toLowerCase())}</small></button>`}).join(""):`<p>No moves mention “${esc(q.value)}”.</p>`;res.classList.add("on")});
 res.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;hist=[];go(b.dataset.id,{outside:true});res.classList.remove("on");q.value="";closeNav()});
 q.addEventListener("keydown",e=>{if(e.key==="Escape"){res.classList.remove("on");e.stopPropagation()}if(e.key==="ArrowDown"){const f=res.querySelector("button");if(f){e.preventDefault();f.focus()}}if(e.key==="Enter"){const f=res.querySelector("button");if(f)f.click()}});

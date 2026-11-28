@@ -13,16 +13,27 @@
    "id": "pv0",
    "w": "d",
    "t": "Refusing AI is a privilege",
-   "s": 2,
-   "x": "People who can afford lawyers, tutors and designers lose little by refusing AI. For people who can't, it's often the only help available. As AI spread, the share of US federal lawsuits filed without a lawyer rose from 11% to about 17%.",
+   "s": 3,
+   "x": "People who can afford lawyers, tutors, editors and specialists lose little by refusing AI. For people who can't, it's often the only help available.",
    "src": [
-    "prose_mittr"
+    "prose_mittr",
+    "lsc_gap",
+    "nigeria_tutor",
+    "bemyai",
+    "detectors"
    ],
    "n": [
     "pv1",
     "pv2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The argument isn't that AI is good for everyone. It's that the cost of refusing it falls unevenly. Someone with a family lawyer, a tutor for their kids, a professional editor or a doctor they can email loses almost nothing by swearing off AI. Someone without those things gives up the only expert-like help they can get, at any hour, for free or close to it.",
+    "Law is the clearest case. Low-income Americans get no legal help, or not enough, for 92% of the civil legal problems that seriously affect them, such as evictions, custody fights and debt collection, and about half doubt they could find a lawyer they could afford. Over the same years that AI tools spread, the share of US federal lawsuits filed by people without a lawyer rose from about 11% to 17%. That data can't show how much of the rise AI caused, but it shows who is turning to whatever help they can get.",
+    "The pattern repeats elsewhere. In a World Bank trial in Nigeria, six weeks of after-school tutoring with GPT-4 produced learning gains equal to 1.5 to 2 years of ordinary schooling, in a country where private tutors are out of reach for most families. Blind and low-vision people use AI to read mail and describe their surroundings without waiting for a volunteer. People writing in their second language use it to sound fluent, and they're also the people AI-detection tools most often wrongly accuse of cheating.",
+    "This move doesn't show that AI help is good help; that's the next question in this debate. It shows that a blanket 'never use AI' rule costs the least for the people who need help the least."
+   ],
+   "why": "Four independent lines of evidence (legal aid gaps, a randomized tutoring trial, accessibility use, and detector bias) show the cost of refusing AI falls on people without alternatives. It explicitly leaves the quality question to the next move and doesn't treat the filing data as proof of cause."
   },
   {
    "id": "pv1",
@@ -32,12 +43,20 @@
    "x": "AI legal help hasn't improved self-represented people's chances of winning, and invented AI citations have led to sanctions in hundreds of court cases. Bad advice can be worse than none.",
    "src": [
     "prose_mittr",
-    "halluc_bl"
+    "halluc_bl",
+    "stanford_legal",
+    "markup_mycity"
    ],
    "n": [
     "pv1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The privilege argument assumes the help actually helps. In high-stakes areas like law and medicine, wrong advice delivered confidently can leave someone worse off than knowing they didn't know, because they act on it.",
+    "Even tools built for lawyers get things wrong. Stanford researchers found that leading AI legal research tools gave incorrect or misleading answers between 17% and 33% of the time, and general-purpose chatbots did far worse on legal questions. Courts have sanctioned filers in hundreds of cases over citations the AI invented, and people without lawyers are the least able to catch those errors before a judge does.",
+    "Official tools have failed too. In 2024, New York City's MyCity chatbot, launched to help business owners navigate city rules, told them they could take workers' tips and refuse tenants with housing vouchers, both illegal. And so far, AI help hasn't measurably improved self-represented people's chances of winning in court.",
+    "The claim isn't that AI never helps. It's that 'better than nothing' only holds when people can tell when the help is wrong, and the people with the fewest alternatives are usually the least equipped to check."
+   ]
   },
   {
    "id": "pv1a",
@@ -46,13 +65,19 @@
    "s": 2,
    "x": "For most people, the alternative isn't a lawyer; it's facing the system alone. Judges report better-written filings from people without lawyers. Better isn't perfect.",
    "src": [
-    "prose_mittr"
+    "prose_mittr",
+    "lsc_gap"
    ],
    "n": [],
    "cx": "Whether imperfect help is better than none.",
    "tk": "I think usually yes, with clear warnings to check the facts. This is one of the strongest pro-AI arguments, and critics rarely answer it.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The right comparison isn't AI versus a lawyer. For most low-income people facing an eviction or a debt lawsuit, it's AI versus filling out the forms alone, since they get no legal help, or not enough, for the vast majority of serious problems.",
+    "Judges report clearer, better-organized filings from people without lawyers who use AI, which helps courts as well as the people in front of them. AI errors are real, but so are the mistakes people make on their own, like missing a deadline or not knowing a defense exists. Those mistakes rarely make headlines because nobody tracks them.",
+    "The fix for bad answers is checking, not abstaining: tools that link to their sources, courts that publish plain-language guides, and clear warnings to verify every citation. Better isn't perfect, but for someone with no other help it is still better."
+   ]
   },
   {
    "id": "pv2",
@@ -60,11 +85,18 @@
    "t": "Then fund real help",
    "s": 2,
    "x": "The answer to unaffordable lawyers is legal aid, not a chatbot that's sometimes wrong. Offering AI instead can become an excuse to cut human services.",
-   "src": [],
+   "src": [
+    "markup_mycity"
+   ],
    "n": [
     "pv2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "If the problem is that poor people can't get lawyers, the direct fix is paying for lawyers: legal aid, right-to-counsel rules for evictions, and properly staffed public services.",
+    "The worry is substitution. Once a cheap chatbot exists, budget-cutters can point to it as good enough, and the people who most need a human get a bot instead. New York City's MyCity chatbot was pitched as a friendlier way to deal with the government. When it was caught giving illegal advice, the city kept it online and added disclaimers.",
+    "The claim is that AI shouldn't become the excuse for not funding human help, especially for problems where a wrong answer can cost someone their home or custody of their children."
+   ]
   },
   {
    "id": "pv2a",
@@ -72,12 +104,19 @@
    "t": "Both, and AI is here now",
    "s": 2,
    "x": "Legal aid has been underfunded for decades. People need help today, and AI can stretch the services that exist.",
-   "src": [],
+   "src": [
+    "lsc_aid"
+   ],
    "n": [],
    "cx": "Whether AI help replaces human services or adds to them.",
    "tk": "I'd push for both, and watch for AI being used to justify cuts. That's a real risk, but not a reason to keep the tool from people.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "Legal aid has been underfunded for decades. Of the problems low-income Americans bring to LSC-funded legal aid programs, 63% to 70% get no help or not enough, and nearly a million people seeking help are turned away for lack of resources. Waiting for full funding means millions facing courts alone in the meantime.",
+    "AI can also stretch the help that does exist: drafting routine documents, translating, and helping legal aid offices sort cases so lawyers spend their time where it matters most.",
+    "The claim is 'both,' not 'instead.' The risk of AI being used to justify cuts is real and worth fighting, but it isn't a reason to keep the tool away from people who need help now."
+   ]
   }
  ]
 }
