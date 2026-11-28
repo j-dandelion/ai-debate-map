@@ -342,13 +342,14 @@
    "id": "x5a",
    "w": "c",
    "s": 2,
-   "t": "It wouldn't need a takeover, just a slow handover",
-   "x": "A 2025 paper argues the bigger risk is gradual. As AI gets cheaper and better at work, decisions and even culture, people and institutions hand over control one reasonable step at a time, with no single moment of seizure for anyone to resist.",
+   "t": "Humans could lose control without any AI taking over",
+   "x": "A 2025 paper argues the bigger risk is gradual and needs no single AI or plan. As AI gets cheaper and better at work, decisions and even culture, people and institutions hand over control one reasonable step at a time, with no moment of seizure for anyone to resist.",
    "by": "People worried about extinction risk",
    "src": [
     "gradual"
    ],
    "n": [
+    "x5a2",
     "x5a1"
    ]
   },
@@ -401,6 +402,36 @@
    "kind": "facts",
    "tk": "Both can be true. Misuse is the nearer and better-evidenced risk. The 'acting on its own' risk rests on the stress-test findings in this debate, which I take seriously but which aren't settled.",
    "why": "The cyber and bio evidence it answers is about people misusing AI, which is a different claim from AI acting on its own. It names that gap without denying the risk."
+  },
+  {
+   "id": "x5a2",
+   "w": "d",
+   "s": 2,
+   "t": "AI isn't one actor",
+   "x": "Handing tasks to many different systems, run by different companies with different goals, doesn't add up to one AI that could take over. Competing systems and their owners check each other, the way competing companies and governments do.",
+   "by": "AI optimists and people who expect a world of many competing AI systems",
+   "src": [],
+   "n": [
+    "x5a2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x5a2a",
+   "w": "c",
+   "s": 3,
+   "t": "The worry doesn't need AI to act as one",
+   "x": "The gradual-disempowerment argument explicitly assumes no coordinated power-seeking. Its concern is that as economies, states and culture run on AI instead of human work and votes, people lose the leverage that kept those systems serving them, whichever company's AI comes out ahead.",
+   "by": "People worried about extinction risk",
+   "src": [
+    "gradual"
+   ],
+   "n": [],
+   "checked": "2026-11",
+   "why": "It accurately states the paper's own assumption, so it answers the 'AI isn't one actor' reply without overreaching.",
+   "cx": "Whether many competing AI systems, and the companies and states that run them, keep serving people once people are no longer needed to do the work.",
+   "kind": "prediction",
+   "tk": "The 'not one actor' point lands hard against the movie version of AI takeover. It doesn't touch the gradual version, which never needed AI to be unified. The real open question is whether competition among AI-run companies and states keeps serving people the way market competition mostly has, once their labor and votes matter less."
   }
  ]
 }
