@@ -22,7 +22,42 @@ The goal: a reader of almost any viewpoint should find their own way of thinking
   - `who`: a short description of who actually says this, e.g. "illustrators on Bluesky" or "e/acc founders"
 - [ ] **Allow cross-links.** An end point can say "this continues in the Copyright thread" instead of duplicating it.
 
-## Phase 2: Represent more ways of thinking
+## Phase 2: Openings from every direction
+
+Right now 15 of 16 threads open with an objection to AI, and the page is titled "The case against AI." That puts the burden of proof on critics and treats using AI as the default. The map should be about AI ethics debates in general, with no side setting the frame.
+
+### Three kinds of openings
+
+**Starts against AI** (the current threads), e.g. "AI should never be used," "AI is built on stolen work"
+
+**Starts for AI**: the critic answers these. They need the same steelmanning and the same honest ratings:
+- "AI is just a tool. What matters is how people use it."
+- "Slowing AI down costs lives" (lost medical and scientific progress)
+- "Refusing AI is a privilege" (it helps most the people who can't afford lawyers, tutors or designers)
+- "We have to build it before authoritarian countries do"
+- "Training on public work is no different from a human learning"
+- "AI-assisted art is real art"
+- "AI is already safer than people at some jobs" (driving, reading scans)
+- "AI will create abundance and make everyone richer"
+- "Regulation now would lock in the big companies"
+
+**Starts with a question**: no side opens, and the first replies come from both directions:
+- "Is it okay for me to use AI for school / work / my art?"
+- "Should I tell people when I've used AI?"
+- "Who's responsible when AI causes harm: the user, the company, or no one?"
+- "Should kids use AI?"
+- "Is AI conscious, and would it matter?"
+- "What would make an AI product ethical enough to use?" (this turns the critics' demands into a checklist)
+
+### What has to change
+
+- [ ] **Shared branches.** Many openings lead to the same sub-debates. For example, "Training is like human learning" and "AI is built on stolen work" both end up at fair use and market harm. Moves need to allow more than one parent, or a "continues in…" link, so the content isn't duplicated and doesn't drift apart. This is the biggest data-model change.
+- [ ] **Opening picker.** Replace the topic chips with three groups (against, for, questions), each listing its openings, and keep topic as a filter.
+- [ ] **Neutral framing.** Retitle the page (for example, "AI ethics, move by move") and rewrite the intro so neither side is cast as the one being answered.
+- [ ] **Balance check.** `check.js` reports how many openings each side has and warns if one side has more than 60%.
+- [ ] **Labels for question openings.** For a question opening, the first replies are labeled by stance ("Leans yes," "Leans no," "It depends") rather than critic or defender.
+
+## Phase 3: Represent more ways of thinking
 
 The fix for "my view isn't here" has three parts: an inventory of whose views are covered, new threads for the gaps, and a "lens" feature so readers can find their own starting point.
 
@@ -79,7 +114,7 @@ Keep a grid of perspectives against threads, marking each cell as covered, partl
 - Each lens opens the thread where that view usually starts, and highlights the moves people with that view typically make.
 - A "steelman sign-off" standard: a new perspective isn't marked covered until someone who holds it, or their own published writing, confirms the wording is fair.
 
-## Phase 3: Collect feedback
+## Phase 4: Collect feedback
 
 - [ ] **"My view isn't here" button** on every move and end point. It opens a short form: what's missing, where it belongs, and a source if possible.
 - **Where submissions go:**
@@ -87,7 +122,7 @@ Keep a grid of perspectives against threads, marking each cell as covered, partl
   - When submissions arrive, sort them into: new move, new thread, wording fix, rating dispute, or evidence update. The issue templates in `.github/ISSUE_TEMPLATE` match these categories.
 - [ ] **Show contested ratings.** A rating that many readers dispute could display "contested" next to it, with a link to the dispute.
 
-## Phase 4: Keep the evidence current
+## Phase 5: Keep the evidence current
 
 - [ ] **Quarterly evidence sweep.** Re-check every move whose `checked` date is more than six months old. Prioritize jobs data, copyright cases, energy figures and the AI-safety research.
 - [ ] **Open items to watch:**
@@ -99,7 +134,7 @@ Keep a grid of perspectives against threads, marking each cell as covered, partl
   - Outcomes of the companion-chatbot lawsuits
 - [ ] **Flag stale moves** on the page with a small "evidence from 2025" note.
 
-## Phase 5: Reading experience
+## Phase 6: Reading experience
 
 - [ ] Mark which branches a reader has already explored, using local storage
 - [ ] A "random hard question" button
@@ -109,6 +144,7 @@ Keep a grid of perspectives against threads, marking each cell as covered, partl
 
 ## Rules that stay fixed
 
+- No side sets the frame. Openings come from every direction.
 - Steelman both sides. If a move wouldn't be recognized by people who hold that view, rewrite it.
 - Ratings are about evidence and reasoning, not about which side is right.
 - Every factual claim gets a source, and figures carry their date.
