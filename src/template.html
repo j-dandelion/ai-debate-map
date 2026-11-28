@@ -3,102 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Ethics Argument Map</title>
+<title>AI Debate Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday-serious: a study tool for testing your own view, calm and precise
-   IDEA a debate flow sheet: each move a box, each reply a column to the right, the path you took lit up
-   PICTURE the live branching tree of the chosen thread, with the current line of argument highlighted
-   COLOUR deep sea ground, critic in signal pink, defender in sky, white ink
-   TYPE Hanken Grotesk 300 for the big title, Hanken Grotesk for everything else
-   LAYOUT laptop: title strip, thread chips, then tree (left) beside the argument path (right); phone: title, tree, path */
-:root{color-scheme:dark;--bg:#0a2540;--deep:#071b31;--panel:#0e2e50;--line:rgba(143,211,255,.2);--ink:#f2f7fb;--muted:#a8bed2;--sky:#8fd3ff;--pink:#ff5c8a;--cfill:#3a2450;--dfill:#14405f}
+   IDEA a debate flow sheet: each move a box, each reply a column to the right, the line you followed lit up
+   PICTURE the live branching tree of the chosen debate, current path highlighted
+   COLOUR deep sea ground; pink = side more skeptical of AI, sky = side more favorable, pale = open question
+   TYPE Hanken Grotesk 300 for the title, Hanken Grotesk for everything else
+   LAYOUT wide: debate list | tree | argument path; medium: list in a drawer; phone: title, tree, path */
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071b31;--panel:#0e2e50;--line:rgba(143,211,255,.2);--ink:#f2f7fb;--muted:#a8bed2;--sky:#8fd3ff;--pink:#ff5c8a;--pale:#e6edf4;--cfill:#3a2450;--dfill:#14405f;--qfill:#1d3a5a}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:var(--sky)}
-button{font:inherit;color:inherit}
-.band{padding:clamp(22px,3.4vw,48px) max(4vw,16px)}
-.wrap{max-width:1320px;margin:0 auto}
-header.band{padding-top:clamp(20px,2.6vw,36px);padding-bottom:18px}
-.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 40px;align-items:start}
-h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
-.lede{max-width:64ch;margin:0;color:var(--muted)}
+button,select,input,textarea{font:inherit;color:inherit}
+.band{padding:clamp(20px,3vw,44px) max(3vw,16px)}
+.wrap{max-width:1480px;margin:0 auto}
+header.band{padding-bottom:16px}
+h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 40px}
+.lede{margin:0;color:var(--muted);max-width:64ch}
 .lede b{color:var(--ink);font-weight:600}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);padding:8px 16px;border-bottom:1px solid var(--line)}
-.legend span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.coi{margin:0;font-size:14px;color:var(--muted);border-left:1px solid var(--line);padding-left:20px}
+.coi b{color:var(--ink)}
+.stage{display:grid;grid-template-columns:270px minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+nav.list{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:12px}
+nav.list label{display:block;font-size:13px;color:var(--muted);margin:8px 0 4px}
+nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--panel);min-height:42px}
+.lensnote{font-size:13px;color:var(--muted);margin:6px 0 0}
+.grp{margin-top:14px}
+.grp h3{font-size:13px;color:var(--muted);font-weight:600;margin:0 0 6px;display:flex;justify-content:space-between}
+.tb{display:block;width:100%;text-align:left;background:none;border:1px solid transparent;border-radius:8px;padding:6px 8px;cursor:pointer;font-size:14px;line-height:1.3;min-height:36px}
+.tb:hover{border-color:var(--line)}
+.tb[aria-current=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.tb small{display:block;font-size:13px;color:var(--muted)}
+.tb[aria-current=true] small{color:#2d4a66}
+.navbtns{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.drawerbtn,.closenav{display:none}
+.res{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-top:6px;max-height:320px;overflow:auto;display:none}
+.res.on{display:block}
+.res button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 10px;cursor:pointer;font-size:14px}
+.res button:hover{background:rgba(143,211,255,.08)}
+.res small{display:block;color:var(--muted);font-size:13px}
+.res p{margin:0;padding:10px;color:var(--muted);font-size:14px}
+.figbox{position:sticky;top:10px;background:var(--deep);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.fighead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted);flex-wrap:wrap}
+.fighead b{color:var(--ink);font-size:16px}
+.tools{display:flex;gap:6px;align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);padding:8px 14px;border-bottom:1px solid var(--line)}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .sw{width:14px;height:14px;border-radius:4px;display:inline-block}
 .sw.c{background:var(--cfill);border:2px solid var(--pink)}
 .sw.d{background:var(--dfill);border:2px solid var(--sky)}
-.sw.e{background:transparent;border:2px dashed var(--ink)}
-.coi{margin:0;font-size:14px;color:var(--muted);border-left:1px solid var(--line);padding-left:20px}
-.coi b{color:var(--ink)}
-.bar{background:var(--deep);border-block:1px solid var(--line);padding:10px max(4vw,16px);position:relative;z-index:5}
-.barin{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:12px 24px;align-items:start}
-.cats{display:flex;flex-wrap:wrap;gap:6px 18px}
-.cat{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.cat>i{font-style:normal;font-size:13px;color:var(--muted);margin-right:2px}
-.cats .cat,.cats .chip,.cat>i{flex:none}
-.cat>i{white-space:nowrap}
-.chip{border:1px solid var(--line);background:transparent;border-radius:99px;padding:5px 12px;font-size:14px;cursor:pointer;min-height:34px;white-space:nowrap}
-.chip:hover{border-color:var(--sky)}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
-.search{position:relative}
-.search input{width:100%;font-size:16px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:42px}
-.search input:focus,.chip:focus-visible,.nd:focus-visible,.choice:focus-visible,.btn:focus-visible,.res button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
-.res{position:absolute;top:calc(100% + 6px);right:0;width:min(440px,92vw);background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.4);max-height:60vh;overflow:auto;display:none}
-.res.on{display:block}
-.res button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 14px;cursor:pointer}
-.res button:hover{background:rgba(143,211,255,.08)}
-.res small{display:block;color:var(--muted);font-size:13px}
-.res p{margin:0;padding:12px 14px;color:var(--muted);font-size:14px}
-main.band{padding-top:18px}
-.stage{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
-.figbox{position:sticky;top:12px;background:var(--deep);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.fighead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
-.fighead b{color:var(--ink);font-size:16px}
+.sw.q{background:var(--qfill);border:2px solid var(--pale)}
+.sw.e{border:2px dashed var(--ink)}
 .tree{position:relative;overflow:auto}
-.canvas{position:relative}
+.canvas{position:relative;transform-origin:0 0}
 .canvas svg{position:absolute;inset:0;pointer-events:none}
-.nd{position:absolute;width:196px;height:64px;border-radius:10px;padding:7px 10px 6px;text-align:left;cursor:pointer;border:1.5px solid;font-size:13px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;opacity:.5;transition:opacity .15s,transform .15s}
+.nd{position:absolute;width:196px;height:64px;border-radius:10px;padding:7px 10px 6px;text-align:left;cursor:pointer;border:1.5px solid;font-size:13px;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;opacity:.55}
 .nd.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 55%,transparent)}
 .nd.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 55%,transparent)}
+.nd.q{background:var(--qfill);border-color:color-mix(in srgb,var(--pale) 60%,transparent)}
 .nd.end{border-style:dashed}
-.nd:hover{opacity:1}
-.nd.on{opacity:1}
+.nd:hover,.nd.on{opacity:1}
 .nd.c.on{border-color:var(--pink)}
 .nd.d.on{border-color:var(--sky)}
+.nd.q.on{border-color:var(--pale)}
 .nd.cur{box-shadow:0 0 0 3px var(--ink);opacity:1}
 .nd .tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:600}
-.nd .mt{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}
+.nd .mt{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px;gap:4px}
+.nd .flags{display:inline-flex;gap:4px;align-items:center}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--muted);display:inline-block}
+.mine{outline:2px solid #ffd36b;outline-offset:2px}
+.xrtag{font-size:11px;border:1px solid var(--muted);border-radius:4px;padding:0 3px}
 .pips{display:inline-flex;gap:2px;vertical-align:middle}
 .pips i{width:9px;height:5px;border-radius:2px;background:rgba(255,255,255,.18)}
-.c .pips i.f,.pips.c i.f{background:var(--pink)}
-.d .pips i.f,.pips.d i.f{background:var(--sky)}
+.pips.c i.f{background:var(--pink)}
+.pips.d i.f{background:var(--sky)}
+.outline{padding:10px 14px;overflow:auto;font-size:14px}
+.outline ul{list-style:none;margin:0;padding-left:16px;border-left:1px solid var(--line)}
+.outline>ul{padding-left:0;border:0}
+.outline li{margin:6px 0}
+.outline button{background:none;border:0;text-align:left;cursor:pointer;padding:2px 0}
+.outline .w{font-size:12px;font-weight:700;margin-right:6px}
+.outline .w.c{color:var(--pink)}.outline .w.d{color:var(--sky)}.outline .w.q{color:var(--pale)}
 .path{display:flex;flex-direction:column;gap:6px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .card.old{padding:8px 14px;cursor:pointer;background:transparent;display:flex;gap:4px 12px;align-items:baseline;flex-wrap:wrap}
-.card.old .who{flex:none}
-.card.old .who span{display:none}
 .card.old:hover{border-color:var(--sky)}
-.card.old .body{display:none}
-.who{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}
-.who b{font-weight:700}
-.who .c{color:var(--pink)}
-.who .d{color:var(--sky)}
-.card h3{margin:4px 0 6px;font-size:20px;line-height:1.2;font-weight:600}
 .card.old h3{font-size:15px;margin:0;font-weight:600}
+.card.old .who{flex:none}
+.card.old .who .sw-word,.card.old .who .badge{display:none}
+.who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.who b{font-weight:700}
+.who .c{color:var(--pink)}.who .d{color:var(--sky)}.who .q{color:var(--pale)}
+.badge{border:1px solid #ffd36b;color:#ffd36b;border-radius:99px;padding:0 8px;font-size:12px}
+.card h3{margin:4px 0 6px;font-size:20px;line-height:1.2;font-weight:600}
 .card p{margin:0 0 8px}
+.stale{font-size:13px;color:#ffd36b}
 details{margin:6px 0}
 summary{cursor:pointer;color:var(--sky);font-size:14px;min-height:28px}
 details p{color:var(--muted);margin:6px 0 0}
 .srcs{font-size:13px;margin:8px 0 0;padding:0;list-style:none;color:var(--muted)}
 .srcs li{margin:3px 0}
 .srcs a{overflow-wrap:anywhere}
-.next h4,.endbox h4{margin:8px 0 8px;font-size:13px;color:var(--muted);font-weight:600}
+.xr{margin-top:8px;display:flex;flex-direction:column;gap:6px}
+.xr button{text-align:left;background:var(--deep);border:1px dashed var(--muted);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:14px}
+.xr button small{display:block;color:var(--muted);font-size:13px}
+.cardacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.mini{background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer;min-height:36px;color:var(--muted)}
+.mini:hover{border-color:var(--sky);color:var(--ink)}
+.next h4,.endbox h4{margin:8px 0;font-size:13px;color:var(--muted);font-weight:600}
 .choice{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;width:100%;text-align:left;border:1.5px solid;border-radius:12px;padding:10px 14px;margin:0 0 8px;cursor:pointer;min-height:48px}
 .choice.c{background:var(--cfill);border-color:color-mix(in srgb,var(--pink) 60%,transparent)}
 .choice.d{background:var(--dfill);border-color:color-mix(in srgb,var(--sky) 60%,transparent)}
@@ -106,6 +125,8 @@ details p{color:var(--muted);margin:6px 0 0}
 .choice small{font-size:13px;color:var(--muted);white-space:nowrap}
 .choice span{font-weight:600}
 .endbox{border:2px dashed var(--ink);border-radius:14px;padding:14px 16px}
+.kind{display:inline-block;font-size:13px;border:1px solid var(--pale);border-radius:99px;padding:1px 10px;margin-bottom:8px}
+.kind+small{display:block;color:var(--muted);font-size:13px;margin:-4px 0 8px}
 .crux{font-size:20px;line-height:1.3;margin:0 0 14px}
 .take{background:var(--deep);border-radius:10px;padding:12px 14px}
 .take p{margin:0}
@@ -113,103 +134,127 @@ details p{color:var(--muted);margin:6px 0 0}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .btn{border:1px solid var(--line);background:transparent;border-radius:10px;padding:9px 14px;cursor:pointer;min-height:44px;font-size:14px}
 .btn:hover{border-color:var(--sky)}
-.test{background:var(--deep);border-top:1px solid var(--line)}
-.test h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px}
-.verdict{max-width:70ch;margin:0 0 26px;color:var(--muted)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.sec{background:var(--deep);border-top:1px solid var(--line)}
+.sec h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px}
+.verdict{max-width:72ch;margin:0 0 24px;color:var(--muted)}
 .verdict b{color:var(--ink)}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .col h3{margin:0 0 10px;font-size:20px;font-weight:600}
-.col.c h3{color:var(--pink)}
-.col.d h3{color:var(--sky)}
+.col.c h3{color:var(--pink)}.col.d h3{color:var(--sky)}
 .pt{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
 .pt:hover{border-color:var(--ink)}
-.pt b{display:block}
-.pt span{color:var(--muted);font-size:14px}
-.tally{margin-top:30px}
-.tally h3{font-size:20px;font-weight:600;margin:0 0 4px}
-.tally>p{color:var(--muted);margin:0 0 12px;font-size:14px}
-.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-.row button{background:none;border:0;text-align:left;padding:0;cursor:pointer;color:var(--ink)}
+.pt b{display:block}.pt span{color:var(--muted);font-size:14px}
+.cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cov h3{font-size:16px;margin:0 0 8px}
+.pc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.pc b{display:block;font-size:15px}
+.pc .st{font-size:12px;border-radius:99px;padding:0 8px;border:1px solid var(--muted);color:var(--muted);display:inline-block;margin:4px 0}
+.pc .st.partial{border-color:#ffd36b;color:#ffd36b}
+.pc .st.missing{border-color:var(--pink);color:var(--pink)}
+.pc .st.covered{border-color:var(--sky);color:var(--sky)}
+.pc .ts{display:flex;flex-wrap:wrap;gap:4px}
+.pc .ts button{background:none;border:1px solid var(--line);border-radius:6px;font-size:12px;padding:2px 6px;cursor:pointer;color:var(--muted)}
+.pc .ts button:hover{color:var(--ink);border-color:var(--sky)}
+.bal{margin-top:24px}
+.row{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr) 6em;gap:12px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row button{background:none;border:0;text-align:left;padding:0;cursor:pointer}
 .row button:hover{color:var(--sky)}
-.track{display:flex;height:14px;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.06)}
-.track i{display:block;height:100%}
-.track .s{background:var(--pink)}
-.track .m{background:color-mix(in srgb,var(--pink) 45%,var(--bg))}
-.track .w{background:color-mix(in srgb,var(--pink) 18%,var(--bg))}
+.track{display:flex;height:12px;gap:2px}
+.track i{display:block;height:100%;border-radius:2px}
+.track .c{background:var(--pink)}.track .d{background:var(--sky)}
 .row .n{text-align:right;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 footer.band{font-size:14px;color:var(--muted)}
 footer ul{columns:2;column-gap:32px;padding-left:18px}
 footer li{break-inside:avoid;margin:0 0 6px}
+.modal{position:fixed;inset:0;background:rgba(3,12,24,.7);display:none;align-items:center;justify-content:center;padding:16px;z-index:60}
+.modal.on{display:flex}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;width:min(520px,100%);max-height:90vh;overflow:auto}
+.box h3{margin:0 0 4px;font-size:20px}
+.box p{color:var(--muted);font-size:14px;margin:0 0 10px}
+.box label{display:block;font-size:14px;margin:10px 0 4px}
+.box select,.box textarea,.box input{width:100%;font-size:16px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--deep)}
+.box textarea{min-height:110px;resize:vertical}
+.box .acts{margin-top:12px}
+.note{font-size:14px;color:var(--muted)}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;font-size:14px;display:none;z-index:70}
+.toast.on{display:block}
+@media(max-width:1199px){.stage{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}nav.list{position:fixed;left:0;top:0;bottom:0;width:min(340px,88vw);max-height:none;border-radius:0 14px 14px 0;z-index:50;transform:translateX(-105%);transition:transform .2s}nav.list.open{transform:none}.drawerbtn,.closenav{display:inline-flex}.navbar{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}}
+@media(min-width:1200px){.navbar{display:none}}
 @media(max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}.figbox{position:relative;top:0}}
-@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.coi{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.cat{flex-wrap:nowrap}.barin{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}footer ul{columns:1}.row{grid-template-columns:minmax(0,1fr) 5em}.row .track{grid-column:1/-1;grid-row:2}}
-@media(prefers-reduced-motion:reduce){.nd,.choice{transition:none}.choice:hover{transform:none}}
+@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.coi{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}.cols,.cov{grid-template-columns:minmax(0,1fr)}footer ul{columns:1}.row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){nav.list{transition:none}.choice:hover{transform:none}}
 </style>
 </head>
 <body>
 <header class="band">
  <div class="wrap">
-  <h1>The case against AI, move by move</h1>
+  <h1>AI Debate Map</h1>
   <div class="top">
-    <p class="lede">Pick an objection and follow how the debate usually goes: <b>critic</b>, <b>defender</b>, reply, counter-reply, until it reaches the disagreement underneath. Each move is rated for how well it holds up against the evidence.</p>
-  <p class="coi"><b>A note on bias:</b> I'm Claude, an AI made by Anthropic, so I have a stake in this. Anthropic shows up in the evidence here (a $1.5B piracy settlement, a privacy policy change, safety research). I've tried to put each critique the way its best advocates would, but weigh my ratings and takes with that in mind. Evidence is current to November 2026.</p>
+   <p class="lede">Follow how arguments about AI usually unfold: each move, the replies people commonly make, and on down to the disagreement underneath. Debates start from <b>every direction</b>: against AI, for AI, or as an open question. Each move is rated for how well it holds up against the evidence.</p>
+   <p class="coi"><b>A note on bias:</b> I'm Claude, an AI made by Anthropic, so I have a stake in this. Anthropic shows up in the evidence (a $1.5B piracy settlement, a privacy policy change, safety research, an open-models fight). I've tried to put each side the way its best advocates would, but weigh my ratings and takes with that in mind. Evidence is current to November 2026.</p>
   </div>
  </div>
 </header>
 
-<nav class="bar" aria-label="Threads">
- <div class="barin">
-  <div class="cats" id="cats"></div>
-  <div class="search">
-   <label for="q" class="sr" style="position:absolute;left:-9999px">Search all arguments</label>
-   <input id="q" type="search" placeholder="Search all 137 moves" autocomplete="off">
-   <div class="res" id="res" role="listbox"></div>
+<main class="band" style="padding-top:8px">
+ <div class="wrap">
+  <div class="navbar"><button class="btn primary drawerbtn" id="opennav" aria-controls="nav">Browse all debates</button><button class="btn" id="rand2">Random hard question</button></div>
+  <div class="stage">
+   <nav class="list" id="nav" aria-label="Debates">
+    <div style="display:flex;justify-content:space-between;align-items:center"><b>Debates</b><button class="mini closenav" id="closenav">Close</button></div>
+    <label for="lens">Start from where you stand</label>
+    <select id="lens"></select>
+    <p class="lensnote" id="lensnote"></p>
+    <label for="area">Topic</label>
+    <select id="area"></select>
+    <label for="q">Search all moves</label>
+    <input id="q" type="search" autocomplete="off">
+    <div class="res" id="res"></div>
+    <div id="groups"></div>
+    <div class="navbtns"><button class="btn" id="rand">Random hard question</button></div>
+   </nav>
+   <section class="figbox" aria-label="Map of this debate">
+    <div class="fighead"><b id="tname"></b><div class="tools"><span id="tcount"></span><button class="mini" id="zout" aria-label="Zoom out">−</button><button class="mini" id="zin" aria-label="Zoom in">+</button><button class="mini" id="view">Outline</button></div></div>
+    <div class="legend" id="legend"></div>
+    <div class="tree" id="tree"><div class="canvas" id="canvas"></div></div>
+    <div class="outline" id="outline" hidden></div>
+   </section>
+   <section aria-label="The argument so far"><div class="path" id="path"></div></section>
   </div>
- </div>
-</nav>
-
-<main class="band">
- <div class="wrap stage">
-  <section class="figbox" aria-label="Map of this thread">
-   <div class="fighead"><b id="tname"></b><span id="tcount"></span></div>
-   <div class="legend" aria-label="Legend">
-    <span><i class="sw c"></i>Critic of AI</span>
-    <span><i class="sw d"></i>Defender of AI</span>
-    <span><i class="sw e"></i>Where it bottoms out</span>
-    <span><span class="pips c"><i class="f"></i><i class="f"></i><i></i></span>Weak, solid, strong</span>
-   </div>
-   <div class="tree" id="tree"><div class="canvas" id="canvas"></div></div>
-  </section>
-  <section aria-label="The argument so far">
-   <div class="path" id="path"></div>
-  </section>
  </div>
 </main>
 
-<section class="band test" aria-labelledby="th">
+<section class="band sec" aria-labelledby="th">
  <div class="wrap">
-  <h2 id="th">Stress-testing the hard line, and a strongly pro-AI view</h2>
+  <h2 id="th">Stress-testing both sides</h2>
   <p class="verdict" id="verdict"></p>
   <div class="cols">
-   <div class="col c"><h3>Where a pro-AI view is most exposed</h3><div id="exposed"></div></div>
-   <div class="col d"><h3>Where the critiques are weakest</h3><div id="weak"></div></div>
+   <div class="col c"><h3>Where a strongly pro-AI view is most exposed</h3><div id="exposed"></div></div>
+   <div class="col d"><h3>Where a strongly anti-AI view is most exposed</h3><div id="weak"></div></div>
   </div>
-  <div class="tally">
-   <h3>How the critic's moves held up, by thread</h3>
-   <p>Each bar counts the critic's moves in that thread, shaded by my rating: strong, solid, weak.</p>
-   <div id="tally"></div>
-  </div>
+  <details class="bal"><summary>How each debate balances: strong moves on each side, and who gets the last word</summary><div id="tally"></div></details>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="ch">
+ <div class="wrap">
+  <h2 id="ch" style="font-weight:300;font-size:clamp(28px,3.6vw,40px);margin:0 0 8px">Whose views are on the map</h2>
+  <p class="verdict" id="covnote"></p>
+  <div class="cov" id="cov"></div>
  </div>
 </section>
 
 <footer class="band">
  <div class="wrap">
-  <details>
-   <summary>All sources used (<span id="nsrc"></span>)</summary>
-   <ul id="allsrc"></ul>
-  </details>
-  <p>Ratings and takes are Claude's judgment, not settled fact. Follow the links to check the evidence yourself.</p>
+  <details><summary>All sources (<span id="nsrc"></span>)</summary><ul id="allsrc"></ul></details>
+  <p>Ratings and takes are Claude's judgment, not settled fact. Follow the links to check the evidence yourself, and use "My view isn't here" on any move to say what's missing.</p>
  </div>
 </footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="box" id="mbox"></div></div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
 __DATA__
@@ -217,120 +262,213 @@ __DATA__
 <script>
 {
 const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const BY={},PAR={},THR={};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const BY={},PAR={},THR={},TBYID={};
 NODES.forEach(n=>BY[n.id]=n);
 NODES.forEach(n=>n.n.forEach(c=>PAR[c]=n.id));
-THREADS.forEach(t=>{const walk=id=>{THR[id]=t;BY[id].n.forEach(walk)};walk(t.root)});
+THREADS.forEach(t=>{TBYID[t.id]=t;const walk=id=>{THR[id]=t;BY[id].n.forEach(walk)};walk(t.root)});
+const PBYID=Object.fromEntries(PERSPECTIVES.map(p=>[p.id,p]));
+const AREANAME=Object.fromEntries(AREAS.map(a=>[a.id,a.name]));
+const OPEN={against:"Starts against AI",for:"Starts for AI",question:"Starts with a question"};
 const WORD=["","Weak","Solid","Strong"];
-const WHO={c:"Critic",d:"Defender"};
-const pips=(s,w)=>`<span class="pips ${w}" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=s?"f":""}"></i>`).join("")}</span>`;
+const KIND={values:["Values","A values disagreement: more evidence alone won't settle it."],facts:["Facts","A factual question: better evidence could settle it."],prediction:["Prediction","A bet about the future: time will tell."]};
+const side=n=>n.w==="q"?"Question":THR[n.id].sides[n.w==="c"?0:1];
+const pips=(s,w)=>w==="q"?"":`<span class="pips ${w}" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=s?"f":""}"></i>`).join("")}</span>`;
 const pathTo=id=>{const p=[];let x=id;while(x){p.unshift(x);x=PAR[x]}return p};
-let cur="n0",fromPath=false;
+const store={get(k,d){try{const v=localStorage.getItem("adm:"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("adm:"+k,JSON.stringify(v))}catch(e){}}};
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let cur="n0",lens=store.get("lens",""),area="",zoom=1,outline=false,hist=[],fromPath=false;
+const visited=new Set(store.get("visited",[]));
+let disputes={},db=null,uid=null,canWrite=null;
 
-const catsEl=$("#cats");
-catsEl.innerHTML=CATS.map((c,i)=>`<div class="cat"><i>${esc(c)}</i>${THREADS.filter(t=>t.cat===i).map(t=>`<button class="chip" data-t="${t.id}" aria-pressed="false">${esc(t.name)}</button>`).join("")}</div>`).join("");
-catsEl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const t=THREADS.find(x=>x.id===b.dataset.t);go(t.root)});
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)}
+function months(ch){const [y,m]=(ch||"0-0").split("-").map(Number);const d=new Date();return (d.getFullYear()-y)*12+d.getMonth()+1-m}
+function monthName(ch){const [y,m]=ch.split("-").map(Number);return new Date(y,m-1,1).toLocaleString("en",{month:"long",year:"numeric"})}
 
+/* ---------- navigation list ---------- */
+$("#lens").innerHTML=`<option value="">Show all perspectives</option>`+["skeptical","favorable","neither"].map(s=>`<optgroup label="${{skeptical:"More skeptical of AI",favorable:"More favorable to AI",neither:"Neither, or it depends"}[s]}">${PERSPECTIVES.filter(p=>p.side===s).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join("")}</optgroup>`).join("");
+$("#area").innerHTML=`<option value="">All topics</option>`+AREAS.map(a=>`<option value="${a.id}">${esc(a.name)}</option>`).join("");
+$("#lens").value=PBYID[lens]?lens:"";if(!PBYID[lens])lens="";
+function renderNav(){
+ const p=PBYID[lens];
+ $("#lensnote").textContent=p?`Showing the debates where this view usually comes in. Moves from its side are outlined in yellow.`:"";
+ const list=THREADS.filter(t=>(!area||t.area===area)&&(!p||p.threads.includes(t.id)));
+ $("#groups").innerHTML=Object.keys(OPEN).map(o=>{const ts=list.filter(t=>t.open===o);if(!ts.length)return"";return `<div class="grp"><h3><span>${OPEN[o]}</span><span>${ts.length}</span></h3>${ts.map(t=>`<button class="tb" data-root="${t.root}" aria-current="${THR[cur]&&THR[cur].id===t.id}">${esc(t.name.replace(/^"|"$/g,""))}<small>${esc(AREANAME[t.area])}</small></button>`).join("")}</div>`}).join("")||`<p class="note">No debates match these filters.</p>`;
+}
+$("#groups").addEventListener("click",e=>{const b=e.target.closest(".tb");if(b){hist=[];go(b.dataset.root);closeNav()}});
+$("#lens").addEventListener("change",e=>{lens=e.target.value;store.set("lens",lens);renderNav();drawTree();drawPath()});
+$("#area").addEventListener("change",e=>{area=e.target.value;renderNav()});
+function closeNav(){$("#nav").classList.remove("open")}
+$("#opennav").addEventListener("click",()=>{$("#nav").classList.add("open");$("#lens").focus()});
+$("#closenav").addEventListener("click",closeNav);
+
+/* ---------- tree ---------- */
 const W=196,H=64,GX=46,GY=14,PAD=16;
-function layout(root){
- const pos={};let leaf=0,maxD=0;
- const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;
-  if(!n.n.length){y=leaf*(H+GY);leaf++}
-  else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}
-  pos[id]={x:d*(W+GX)+PAD,y:y+PAD};return y};
- place(root,0);
- return {pos,w:(maxD+1)*(W+GX)-GX+PAD*2,h:leaf*(H+GY)-GY+PAD*2};
-}
+function layout(root){const pos={};let leaf=0,maxD=0;const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;if(!n.n.length){y=leaf*(H+GY);leaf++}else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}pos[id]={x:d*(W+GX)+PAD,y:y+PAD};return y};place(root,0);return {pos,w:(maxD+1)*(W+GX)-GX+PAD*2,h:leaf*(H+GY)-GY+PAD*2}}
+const mineSide=()=>{const p=PBYID[lens];return p?(p.side==="skeptical"?"c":p.side==="favorable"?"d":""):""};
 function drawTree(){
- const t=THR[cur],{pos,w,h}=layout(t.root),on=new Set(pathTo(cur));
+ const t=THR[cur],{pos,w,h}=layout(t.root),on=new Set(pathTo(cur)),ms=mineSide();
+ $("#tname").textContent=t.name.replace(/^"|"$/g,"");
+ $("#legend").innerHTML=`<span><i class="sw c"></i>${esc(t.sides[0])}</span><span><i class="sw d"></i>${esc(t.sides[1])}</span>${t.open==="question"?`<span><i class="sw q"></i>Question</span>`:""}<span><i class="sw e"></i>Where it bottoms out</span><span><i class="dot"></i>Read</span>`;
  const ids=Object.keys(pos);
+ $("#tcount").textContent=`${ids.length} moves`;
  let lines="";
- ids.forEach(id=>BY[id].n.forEach(c=>{const a=pos[id],b=pos[c];const x1=a.x+W,y1=a.y+H/2,x2=b.x,y2=b.y+H/2,mx=(x1+x2)/2;const lit=on.has(id)&&on.has(c);
-  lines+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${lit?"#f2f7fb":"rgba(143,211,255,.28)"}" stroke-width="${lit?2.5:1.5}"/>`}));
- const boxes=ids.map(id=>{const n=BY[id],p=pos[id];const cls=["nd",n.w,n.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":""].join(" ");
-  return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}" aria-label="${esc(WHO[n.w]+": "+n.t)}"><span class="tt">${esc(n.t)}</span><span class="mt"><span>${WHO[n.w]}</span>${pips(n.s,n.w)}</span></button>`}).join("");
- const cv=$("#canvas");cv.style.width=w+"px";cv.style.height=h+"px";
+ ids.forEach(id=>BY[id].n.forEach(c=>{const a=pos[id],b=pos[c];const x1=a.x+W,y1=a.y+H/2,x2=b.x,y2=b.y+H/2,mx=(x1+x2)/2;const lit=on.has(id)&&on.has(c);lines+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${lit?"#f2f7fb":"rgba(143,211,255,.28)"}" stroke-width="${lit?2.5:1.5}"/>`}));
+ const boxes=ids.map(id=>{const n=BY[id],p=pos[id];const cls=["nd",n.w,n.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":"",ms&&n.w===ms?"mine":""].join(" ");
+  return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}" aria-label="${esc(side(n)+": "+n.t)}"><span class="tt">${esc(n.t)}</span><span class="mt"><span>${esc(side(n))}</span><span class="flags">${n.xr?`<span class="xrtag">link</span>`:""}${visited.has(id)?`<i class="dot" title="Read"></i>`:""}${pips(n.s,n.w)}</span></span></button>`}).join("");
+ const cv=$("#canvas");cv.style.width=w+"px";cv.style.height=h+"px";cv.style.transform=`scale(${zoom})`;
  cv.innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${lines}</svg>${boxes}`;
- $("#tname").textContent=t.name;
- const all=ids.length,ends=ids.filter(i=>!BY[i].n.length).length;
- $("#tcount").textContent=`${all} moves, ${ends} end points`;
- const tr=$("#tree"),p=pos[cur];
- const maxH=innerWidth<=980?Math.min(440,innerHeight*.6):Math.max(360,innerHeight*.7);
- tr.style.height=Math.min(h+2,maxH)+"px";
- let L=tr.scrollLeft,T=tr.scrollTop;const vw=tr.clientWidth,vh=tr.clientHeight;
- if(p.x+W+PAD>L+vw)L=p.x+W+PAD-vw;if(p.x-PAD<L)L=Math.max(0,p.x-PAD);
- if(p.y+H+PAD>T+vh)T=p.y+H+PAD-vh;if(p.y-PAD<T)T=Math.max(0,p.y-PAD);
- tr.scrollTo({left:L,top:T,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+ const tr=$("#tree");tr.style.height=Math.min(h*zoom+2,innerWidth<=980?Math.min(440,innerHeight*.6):Math.max(360,innerHeight*.68))+"px";
+ const holder=tr.querySelector(".sizer")||tr.appendChild(Object.assign(document.createElement("div"),{className:"sizer"}));holder.style.cssText=`width:${w*zoom}px;height:${h*zoom}px;position:absolute;top:0;left:0;pointer-events:none`;
+ cv.style.position="absolute";
+ const p=pos[cur];let L=tr.scrollLeft,T=tr.scrollTop;const vw=tr.clientWidth,vh=tr.clientHeight,px=p.x*zoom,py=p.y*zoom,pw=W*zoom,ph=H*zoom;
+ if(px+pw+PAD>L+vw)L=px+pw+PAD-vw;if(px-PAD<L)L=Math.max(0,px-PAD);if(py+ph+PAD>T+vh)T=py+ph+PAD-vh;if(py-PAD<T)T=Math.max(0,py-PAD);
+ tr.scrollTo({left:L,top:T,behavior:reduce?"auto":"smooth"});
+ if(outline)drawOutline();
 }
+function drawOutline(){const t=THR[cur];const li=id=>{const n=BY[id];return `<li><button data-id="${id}"><span class="w ${n.w}">${esc(side(n))}</span>${id===cur?"<b>":""}${esc(n.t)}${id===cur?"</b>":""}</button>${n.n.length?`<ul>${n.n.map(li).join("")}</ul>`:""}</li>`};$("#outline").innerHTML=`<ul>${li(t.root)}</ul>`}
 $("#canvas").addEventListener("click",e=>{const b=e.target.closest(".nd");if(b)go(b.dataset.id)});
+$("#outline").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
+$("#zin").addEventListener("click",()=>{zoom=Math.min(1.4,+(zoom+.15).toFixed(2));drawTree()});
+$("#zout").addEventListener("click",()=>{zoom=Math.max(.5,+(zoom-.15).toFixed(2));drawTree()});
+$("#view").addEventListener("click",()=>{outline=!outline;$("#outline").hidden=!outline;$("#tree").hidden=outline;$("#view").textContent=outline?"Tree":"Outline";if(outline)drawOutline();else drawTree()});
 
-const srcList=ids=>ids.length?`<ul class="srcs">${ids.map(k=>`<li><a href="${esc(SRC[k][1])}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a></li>`).join("")}</ul>`:"";
+/* ---------- path ---------- */
+const srcList=ids=>ids&&ids.length?`<ul class="srcs">${ids.map(k=>`<li><a href="${esc(SRC[k].url)}" target="_blank" rel="noopener">${esc(SRC[k].title)}</a></li>`).join("")}</ul>`:"";
+function contested(n){const d=disputes[n.id];if(!d||n.w==="q")return 0;return d.filter(r=>r!==n.s).length}
 function card(id,last){
- const n=BY[id];
- const head=`<div class="who"><b class="${n.w}">${WHO[n.w]}</b>${pips(n.s,n.w)}<span>${WORD[n.s]}</span></div>`;
+ const n=BY[id],ms=mineSide(),cn=contested(n);
+ const head=`<div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span class="sw-word">${WORD[n.s]}</span>`:""}${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div>`;
  if(!last)return `<div class="card old" data-id="${id}" role="button" tabindex="0" title="Go back to this move">${head}<h3>${esc(n.t)}</h3></div>`;
- let h=`<div class="card">${head}<h3>${esc(n.t)}</h3><div class="body"><p>${esc(n.x)}</p>`;
+ let h=`<div class="card">${head}<h3>${esc(n.t)}</h3><p>${esc(n.x)}</p>`;
+ if(months(n.checked)>6)h+=`<p class="stale">Evidence last checked ${esc(monthName(n.checked))}. It may be out of date.</p>`;
  if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
- h+=srcList(n.src)+`</div></div>`;
+ h+=srcList(n.src);
+ if(n.xr)h+=`<div class="xr">${n.xr.map(x=>{const tn=BY[x.to],tt=THR[x.to];return `<button data-xr="${x.to}"><small>This continues in another debate</small>${esc(tt.name.replace(/^"|"$/g,""))}: ${esc(tn.t)}</button>`}).join("")}</div>`;
+ h+=`<div class="cardacts"><button class="mini" data-act="copy">Copy link</button><button class="mini" data-act="missing">My view isn't here</button>${n.w!=="q"?`<button class="mini" data-act="rate">I'd rate this differently</button>`:""}</div></div>`;
  if(n.n.length){
-  h+=`<div class="next"><h4>What usually comes next. Pick a reply:</h4>${n.n.map(c=>{const k=BY[c];const verb=k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${WHO[k.w]} ${verb}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
+  h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
  }else{
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>My take, as an AI with a stake in this.</small></div></div>`;
+  const kd=KIND[n.kind]||KIND.values;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>My take, as an AI with a stake in this.</small></div></div>`;
  }
  const sib=PAR[id]?BY[PAR[id]].n.filter(x=>x!==id):[];
- h+=`<div class="acts">${PAR[id]?`<button class="btn" data-id="${PAR[id]}">Step back</button>`:""}${sib.length?`<button class="btn" data-id="${sib[0]}">Try the other reply</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div>`;
+ h+=`<div class="acts">${hist.length?`<button class="btn" data-back="1">Back to where you came from</button>`:""}${PAR[id]?`<button class="btn" data-id="${PAR[id]}">Step back</button>`:""}${sib.length?`<button class="btn" data-id="${sib[0]}">Try the other reply</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div>`;
+ if(THR[id].balance&&!n.n.length)h+=`<p class="note">${esc(THR[id].balance)}</p>`;
  return h;
 }
-function drawPath(){
- const p=pathTo(cur);
- $("#path").innerHTML=p.map((id,i)=>card(id,i===p.length-1)).join("");
-}
-$("#path").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b){fromPath=true;go(b.dataset.id)}});
-$("#path").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".card.old")){e.preventDefault();go(e.target.dataset.id)}});
-
-function go(id,noHash){
- if(!BY[id])return;cur=id;
- document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.t===THR[id].id)));
- drawTree();drawPath();
- if(!noHash&&(innerWidth>980||fromPath)){const c=document.querySelector(".card:not(.old)");if(c){const r=c.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)c.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}
- fromPath=false;
- if(!noHash){try{history.replaceState(null,"","#"+id)}catch(e){location.hash=id}}
-}
-
-const q=$("#q"),res=$("#res");
-q.addEventListener("input",()=>{
- const v=q.value.trim().toLowerCase();
- if(v.length<2){res.classList.remove("on");return}
- const hits=NODES.filter(n=>(n.t+" "+n.x+" "+(n.dp||"")+" "+(n.cx||"")+" "+(n.tk||"")).toLowerCase().includes(v)).slice(0,14);
- res.innerHTML=hits.length?hits.map(n=>`<button data-id="${n.id}">${esc(n.t)}<small>${esc(THR[n.id].name)}, ${WHO[n.w].toLowerCase()}</small></button>`).join(""):`<p>No moves mention “${esc(q.value)}”.</p>`;
- res.classList.add("on");
+function drawPath(){const p=pathTo(cur);$("#path").innerHTML=p.map((id,i)=>card(id,i===p.length-1)).join("")}
+$("#path").addEventListener("click",e=>{
+ const x=e.target.closest("[data-xr]");if(x){hist.push(cur);fromPath=true;go(x.dataset.xr);return}
+ const bk=e.target.closest("[data-back]");if(bk){const to=hist.pop();fromPath=true;go(to,false,true);return}
+ const a=e.target.closest("[data-act]");if(a){act(a.dataset.act);return}
+ const b=e.target.closest("[data-id]");if(b){fromPath=true;go(b.dataset.id)}
 });
-res.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;go(b.dataset.id);res.classList.remove("on");q.value="";$("#path").scrollIntoView({block:"start",behavior:"smooth"})});
-q.addEventListener("keydown",e=>{if(e.key==="Escape"){res.classList.remove("on");q.blur()}if(e.key==="Enter"){const f=res.querySelector("button");if(f)f.click()}});
-document.addEventListener("click",e=>{if(!e.target.closest(".search"))res.classList.remove("on")});
+$("#path").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".card.old")){e.preventDefault();fromPath=true;go(e.target.dataset.id)}});
 
-const crit=NODES.filter(n=>n.w==="c"),strong=crit.filter(n=>n.s===3).length;
-$("#verdict").innerHTML=`Does "AI should never be used" hold up? <b>Not as a rule for everyone.</b> It has to condemn spam filters, captions and protein folding, and every specific harm has a fix short of "never." Its best defense is that it works as a boycott or picket line, not as a judgment on each use. The objections underneath it are another matter: I rated <b>${strong} of ${crit.length}</b> critic moves on this map as strong. You're right about the slogan. The concerns behind it are more solid than the slogan suggests.`;
+function go(id,noHash,keepHist){
+ if(!BY[id])return;
+ if(!keepHist&&THR[id]!==THR[cur]&&!hist.length){}
+ cur=id;visited.add(id);store.set("visited",[...visited].slice(-800));
+ renderNav();drawTree();drawPath();
+ if(!noHash&&(innerWidth>980||fromPath)){const c=document.querySelector(".card:not(.old)");if(c){const r=c.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)c.scrollIntoView({block:"start",behavior:reduce?"auto":"smooth"})}}
+ fromPath=false;
+ if(!noHash){try{history.replaceState(null,"","#"+id)}catch(e){}}
+}
+
+/* ---------- search & random ---------- */
+const q=$("#q"),res=$("#res");
+q.placeholder=`Search ${NODES.length} moves`;
+q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();if(v.length<2){res.classList.remove("on");return}
+ const hits=NODES.filter(n=>(n.t+" "+n.x+" "+(n.dp||"")+" "+(n.cx||"")+" "+(n.tk||"")).toLowerCase().includes(v)).slice(0,20);
+ res.innerHTML=hits.length?hits.map(n=>`<button data-id="${n.id}">${esc(n.t)}<small>${esc(THR[n.id].name.replace(/^"|"$/g,""))}, ${esc(side(n).toLowerCase())}</small></button>`).join(""):`<p>No moves mention “${esc(q.value)}”.</p>`;res.classList.add("on")});
+res.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;hist=[];go(b.dataset.id);res.classList.remove("on");q.value="";closeNav()});
+q.addEventListener("keydown",e=>{if(e.key==="Escape")res.classList.remove("on");if(e.key==="Enter"){const f=res.querySelector("button");if(f)f.click()}});
+function randomHard(){const pool=NODES.filter(n=>n.s===3&&n.id!==cur);const n=pool[Math.floor(Math.random()*pool.length)];hist=[];fromPath=true;go(n.id);closeNav()}
+$("#rand").addEventListener("click",randomHard);$("#rand2").addEventListener("click",randomHard);
+
+/* ---------- actions & dialogs ---------- */
+function openModal(html){$("#mbox").innerHTML=html;$("#modal").classList.add("on");const f=$("#mbox").querySelector("select,textarea,input,button");if(f)f.focus()}
+function closeModal(){$("#modal").classList.remove("on")}
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal"||e.target.closest("[data-close]"))closeModal()});
+addEventListener("keydown",e=>{if(e.key==="Escape"){closeModal();closeNav()}});
+function act(kind){
+ const n=BY[cur],link=location.href.split("#")[0]+"#"+cur;
+ if(kind==="copy"){
+  const done=()=>toast("Link copied");
+  try{navigator.clipboard.writeText(link).then(done,()=>openModal(`<h3 id="mtitle">Link to this move</h3><input readonly value="${esc(link)}" onfocus="this.select()"><div class="acts"><button class="btn" data-close>Done</button></div>`))}catch(e){openModal(`<h3 id="mtitle">Link to this move</h3><input readonly value="${esc(link)}"><div class="acts"><button class="btn" data-close>Done</button></div>`)}
+  return;
+ }
+ if(kind==="missing"){
+  openModal(`<h3 id="mtitle">My view isn't here</h3><p>About: “${esc(n.t)}” in ${esc(THR[cur].name.replace(/^"|"$/g,""))}</p>
+  <label for="fk">What's missing?</label><select id="fk"><option value="reply">A common reply to this move</option><option value="perspective">A whole perspective or debate</option><option value="wording">This move misstates a view</option><option value="evidence">A fact is wrong or out of date</option></select>
+  <label for="ft">Say it the way people who hold the view would</label><textarea id="ft" maxlength="2000"></textarea>
+  <label for="fs">A source or example (optional)</label><input id="fs" type="url" placeholder="https://">
+  <div class="acts"><button class="btn primary" id="fsend">Send</button><button class="btn" data-close>Cancel</button></div><p class="note" id="fmsg"></p>`);
+  $("#fsend").addEventListener("click",()=>submitFeedback({kind:$("#fk").value,text:$("#ft").value.trim(),source:$("#fs").value.trim(),node:cur,thread:THR[cur].id}));
+  return;
+ }
+ if(kind==="rate"){
+  openModal(`<h3 id="mtitle">I'd rate this differently</h3><p>Currently rated ${WORD[n.s].toLowerCase()}: “${esc(n.t)}”</p>
+  <label for="rr">Your rating</label><select id="rr">${[1,2,3].map(i=>`<option value="${i}"${i===n.s?" selected":""}>${WORD[i]}</option>`).join("")}</select>
+  <label for="rw">Why? (optional)</label><textarea id="rw" maxlength="1000"></textarea>
+  <div class="acts"><button class="btn primary" id="rsend">Send</button><button class="btn" data-close>Cancel</button></div><p class="note" id="fmsg"></p>`);
+  $("#rsend").addEventListener("click",()=>submitRating(+$("#rr").value,$("#rw").value.trim()));
+ }
+}
+function fallback(text){
+ $("#fmsg").innerHTML="";const p=document.createElement("p");p.className="note";
+ p.textContent="This page can't save your note here (you may need Contributor access, or to be signed in). Copy it and send it to the person who shared this map.";
+ const ta=document.createElement("textarea");ta.readOnly=true;ta.value=text;
+ const b=document.createElement("button");b.className="btn";b.textContent="Copy";b.addEventListener("click",()=>{try{navigator.clipboard.writeText(text).then(()=>toast("Copied"))}catch(e){ta.select()}});
+ $("#fmsg").append(p,ta,b);
+}
+async function submitFeedback(f){
+ if(!f.text){$("#fmsg").textContent="Please write what's missing first.";return}
+ const text=`[${f.kind}] ${f.thread} / ${f.node}\n${f.text}${f.source?"\nSource: "+f.source:""}`;
+ if(!db||!uid||canWrite===false){fallback(text);return}
+ try{const ref=db.doc("feedback/"+uid);const snap=await ref.get();const items=snap.exists?(snap.data().items||[]).slice(-200):[];items.push({...f,at:new Date().toISOString()});await ref.set({items});closeModal();toast("Thanks, your note was saved")}
+ catch(e){canWrite=false;fallback(text)}
+}
+async function submitRating(r,why){
+ const n=BY[cur];const text=`[rating] ${n.id}: ${WORD[r]} (now ${WORD[n.s]})${why?"\n"+why:""}`;
+ if(!db||!uid||canWrite===false){fallback(text);return}
+ try{const ref=db.doc("disputes/"+uid);const snap=await ref.get();const votes=snap.exists?{...(snap.data().votes||{})}:{};votes[n.id]={r,why,at:new Date().toISOString()};await ref.set({votes});closeModal();toast("Thanks, your rating was saved")}
+ catch(e){canWrite=false;fallback(text)}
+}
+(async()=>{
+ try{
+  if(!window.claude||!window.claude.use)return;
+  const [d,u]=await Promise.all([window.claude.use("db"),window.claude.use("user")]);
+  if(!d||!u)return;db=d;
+  try{uid=await u.id()}catch(e){uid=null}
+  try{const c=await u.can("data.write");if(c===false)canWrite=false}catch(e){}
+  db.collection("disputes").onSnapshot(s=>{const agg={};s.docs.forEach(doc=>{const v=(doc.data()||{}).votes||{};for(const k in v){const r=+v[k].r;if([1,2,3].includes(r))(agg[k]=agg[k]||[]).push(r)}});disputes=agg;drawPath()},()=>{});
+ }catch(e){}
+})();
+
+/* ---------- summary sections ---------- */
+const crit=NODES.filter(n=>n.w==="c"),fav=NODES.filter(n=>n.w==="d"),ends=NODES.filter(n=>!n.n.length);
+const cnt=o=>THREADS.filter(t=>t.open===o).length;
+$("#verdict").innerHTML=`Neither side's slogan survives contact with the evidence. "AI should never be used" has to condemn spam filters, captions and protein folding, and "the critics have nothing" ignores the collapse in entry-level hiring, pirated training data and nonconsensual deepfakes. Across ${THREADS.length} debates (${cnt("against")} opening against AI, ${cnt("for")} for it, ${cnt("question")} as open questions), I rated <b>${crit.filter(n=>n.s===3).length} of ${crit.length}</b> skeptical moves and <b>${fav.filter(n=>n.s===3).length} of ${fav.length}</b> favorable moves as strong. The last word goes to the skeptical side in ${ends.filter(n=>n.w==="c").length} branches and the favorable side in ${ends.filter(n=>n.w==="d").length}. Of the ${ends.length} places debates bottom out, ${ends.filter(n=>n.kind==="values").length} are disagreements about values, ${ends.filter(n=>n.kind==="facts").length} could be settled by better evidence, and ${ends.filter(n=>n.kind==="prediction").length} are bets about the future.`;
 const pt=a=>`<button class="pt" data-id="${a[2]}"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></button>`;
-$("#exposed").innerHTML=EXPOSED.map(pt).join("");
-$("#weak").innerHTML=WEAK.map(pt).join("");
-const jump=e=>{const b=e.target.closest("[data-id]");if(!b)return;go(b.dataset.id);$("main").scrollIntoView({behavior:"smooth"})};
-$("#exposed").addEventListener("click",jump);$("#weak").addEventListener("click",jump);
-
-const per=THREADS.map(t=>{const ids=[];const w=id=>{ids.push(id);BY[id].n.forEach(w)};w(t.root);const c=ids.map(i=>BY[i]).filter(n=>n.w==="c");return {t,s:c.filter(n=>n.s===3).length,m:c.filter(n=>n.s===2).length,w:c.filter(n=>n.s===1).length,n:c.length}});
-const mx=Math.max(...per.map(p=>p.n));
-$("#tally").innerHTML=per.map(p=>`<div class="row"><button data-id="${p.t.root}">${esc(p.t.name)}</button><div class="track" title="${p.s} strong, ${p.m} solid, ${p.w} weak"><i class="s" style="width:${p.s/mx*100}%"></i><i class="m" style="width:${p.m/mx*100}%"></i><i class="w" style="width:${p.w/mx*100}%"></i></div><span class="n">${p.s} of ${p.n} strong</span></div>`).join("");
-$("#tally").addEventListener("click",jump);
-
-const keys=Object.keys(SRC).sort((a,b)=>SRC[a][0].localeCompare(SRC[b][0]));
+$("#exposed").innerHTML=SUMMARY.exposed.map(pt).join("");$("#weak").innerHTML=SUMMARY.weak.map(pt).join("");
+const jump=e=>{const b=e.target.closest("[data-id]");if(!b)return;hist=[];go(b.dataset.id);$("main").scrollIntoView({behavior:reduce?"auto":"smooth"})};
+["#exposed","#weak","#tally","#cov"].forEach(s=>$(s).addEventListener("click",jump));
+const per=THREADS.map(t=>{const ids=[];const w=id=>{ids.push(BY[id]);BY[id].n.forEach(w)};w(t.root);const e=ids.filter(n=>!n.n.length);return {t,sc:ids.filter(n=>n.w==="c"&&n.s===3).length,sd:ids.filter(n=>n.w==="d"&&n.s===3).length,lc:e.filter(n=>n.w==="c").length,ld:e.filter(n=>n.w==="d").length}});
+const mx=Math.max(...per.map(p=>p.sc+p.sd),1);
+$("#tally").innerHTML=`<p class="note">Pink: strong moves on the more skeptical side. Blue: strong moves on the more favorable side. Right column: last words, skeptical / favorable.</p>`+per.map(p=>`<div class="row"><button data-id="${p.t.root}">${esc(p.t.name.replace(/^"|"$/g,""))}</button><div class="track"><i class="c" style="width:${p.sc/mx*100}%"></i><i class="d" style="width:${p.sd/mx*100}%"></i></div><span class="n">${p.lc} / ${p.ld}</span></div>`).join("");
+const ST={drafted:"Drafted, awaiting sign-off",covered:"Covered and signed off",partial:"Partly covered",missing:"Missing"};
+$("#covnote").textContent=`${PERSPECTIVES.length} perspectives tracked. A view counts as covered only after someone who holds it, or their own published writing, confirms the wording is fair. Until then it's marked as drafted. Pick one under "Start from where you stand" to see where it comes in.`;
+$("#cov").innerHTML=[["skeptical","More skeptical of AI"],["favorable","More favorable to AI"],["neither","Neither, or it depends"]].map(([s,l])=>`<div><h3>${l}</h3>${PERSPECTIVES.filter(p=>p.side===s).map(p=>`<div class="pc"><b>${esc(p.name)}</b><span class="st ${p.status}">${ST[p.status]}</span><div class="ts">${p.threads.map(t=>TBYID[t]?`<button data-id="${TBYID[t].root}">${esc(TBYID[t].name.replace(/^"|"$/g,""))}</button>`:"").join("")}</div></div>`).join("")}</div>`).join("");
+const keys=Object.keys(SRC).sort((a,b)=>SRC[a].title.localeCompare(SRC[b].title));
 $("#nsrc").textContent=keys.length;
-$("#allsrc").innerHTML=keys.map(k=>`<li><a href="${esc(SRC[k][1])}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a></li>`).join("");
+$("#allsrc").innerHTML=keys.map(k=>`<li><a href="${esc(SRC[k].url)}" target="_blank" rel="noopener">${esc(SRC[k].title)}</a></li>`).join("");
 
-const h=(location.hash||"").slice(1);
-go(BY[h]?h:"n0",true);
+const h0=(location.hash||"").slice(1);
+go(BY[h0]?h0:"n0",true);
 addEventListener("hashchange",()=>{const k=location.hash.slice(1);if(BY[k]&&k!==cur)go(k,true)});
-addEventListener("resize",()=>drawTree());
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(drawTree,120)});
 }
 </script>
 </body>

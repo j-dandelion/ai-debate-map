@@ -1,31 +1,47 @@
 # Contributing
 
-## Adding a move
+## Adding a reply to an existing debate
 
-1. Find the move you're replying to in `src/data.js` and add your move's `id` to its `n` list.
-2. Add your move. Ids follow the path: a reply to `n3a` is `n3a1`, its sibling is `n3a2`, and a reply to `n3a1` is `n3a1a`.
-3. If your move ends the branch, include `cx` (the underlying disagreement) and `tk` (the take). If you're extending a branch, move the parent's `cx` and `tk` down to the new end point.
-4. Add any new sources to `SRC`.
+1. Open `data/threads/<debate>.json` and find the move you're replying to.
+2. Add your move's `id` to that move's `n` list. Ids follow the path: a reply to `n3a` is `n3a1`, its sibling is `n3a2`, and a reply to `n3a1` is `n3a1a`.
+3. If your move ends the branch, give it `cx`, `tk` and `kind`. If you're extending a branch that used to end, move the old end point's `cx`, `tk` and `kind` down to the new end.
+4. Set `"checked": "YYYY-MM"`, and add any new sources to `data/sources.json`.
 5. Run `node scripts/check.js` and `python3 scripts/build.py`, then preview `dist/index.html`.
+
+## Adding a debate
+
+Create `data/threads/<id>.json`:
+
+```json
+{ "id": "example", "area": "policy", "open": "for", "name": "\"Opening claim in quotes\"",
+  "sides": ["Critic", "Defender"], "lenses": [], "nodes": [ ...first node is the opening... ] }
+```
+
+- `open` is `against` (opening move `w: "c"`), `for` (`w: "d"`), or `question` (`w: "q"`, no strength).
+- Add the id to `data/order.json` where it should appear, and to any perspective in `data/perspectives.json` that typically makes these arguments.
+- Keep the opening mix balanced. The checker warns if either `against` or `for` passes 60% of the debates that open with a side.
+- Link to existing sub-debates with `xr` instead of copying them.
 
 ## Standards for a move
 
-- **Recognizable:** someone who holds this view would say "yes, that's what I mean."
+- **Recognizable:** someone who holds the view would say "yes, that's what I mean."
 - **Short:** 1–3 sentences in the main text. Put detail in `dp`.
 - **Sourced:** any figure or event needs a source, and figures carry their date.
 - **Rated honestly:** 3 means it holds up well against the best reply. 2 means it's reasonable but has real gaps. 1 means it's common but weak.
+- **Fair endings:** a branch ends where the other side has no strong reply left, not where the writer stopped. If one side keeps getting the last word, add a `balance` note to the debate explaining why.
 - **Plain language:** no jargon without a short explanation.
 
-## Adding a missing perspective
+## Adding or signing off a perspective
 
-Open a "Missing perspective" issue first. Say:
-- who holds the view
-- what they would say first
-- what the strongest reply to it is
-- where it fits on the map (a new thread, or a branch of an existing one)
+`data/perspectives.json` tracks who holds each view and how well the map covers it. The `status` field means:
 
-Mark it covered in `ROADMAP.md` only after someone who holds the view, or their own writing, confirms the wording is fair.
+- `missing`: no content yet
+- `partial`: thin coverage
+- `drafted`: content exists, waiting for sign-off
+- `covered`: signed off, with `signoff: true`
 
-## Disputing a rating
+Only change a perspective to `covered` after someone who holds the view, or their own published writing, confirms the wording is fair. Record who confirmed it, or which writing you checked against, in the commit message.
 
-Open a "Rating dispute" issue with the move id, the rating you'd give, and why.
+## Reader feedback
+
+Readers with Contributor access can use "My view isn't here" and "I'd rate this differently" on the live page. Submissions land in the artifact database (`feedback/*`, `disputes/*`), where the quarterly sweep triages them into issues using the templates in `.github/ISSUE_TEMPLATE`.
