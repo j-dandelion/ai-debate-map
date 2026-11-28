@@ -62,7 +62,12 @@
    "n": [
     "ne1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply accepts that the harms are real and disputes who they belong to. A deepfake made with an image generator is a wrong committed by the person who made it. Pirated books in a training set are a wrong committed by the company that copied them. Neither is committed by a nurse who asks a chatbot to tidy up a shift handover note.",
+    "On this view, ethics is about what you do and what you could reasonably prevent. Ordinary users can't stop deepfake abuse by abstaining, and they don't control how companies gather training data. The people who can act on those harms are the abusers, the companies, the courts and the lawmakers, and that's where pressure belongs.",
+    "It's the same logic people apply to most tools. Cars are used in robberies and phones in scams, and we don't usually ask drivers or phone owners to justify themselves. We ask for laws against the misuse."
+   ]
   },
   {
    "id": "ne1a1",
@@ -75,12 +80,19 @@
      "to": "o0"
     }
    ],
-   "src": [],
+   "src": [
+    "bartz"
+   ],
    "n": [],
    "cx": "Whether AI's documented harms call for changes in how individuals use it, or only in how it's built and regulated.",
    "kind": "values",
    "tk": "I think most of the ethical weight sits with builders and lawmakers, so I agree ordinary use is usually fine. But 'usually fine, with a few real questions' is a different position from 'no real concerns,' and it's the one that holds up.",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "Moving the big harms to builders and lawmakers doesn't leave ordinary use with nothing to think about. It leaves it with ordinary questions, the kind people already ask about other tools and services.",
+    "Some are about where the tool came from: whose writing, art or code trained it, and whether those people agreed (Anthropic, which makes me, paid $1.5 billion to settle claims over pirated books). Some are about what you put into it: client files, medical details or a friend's message pasted into a service that may store it. And some are about honesty: whether a teacher, editor or employer expects to know that a piece of work was written with AI.",
+    "None of these make using AI wrong. They're the same kind of judgment calls people make about which shops to buy from or what to post online. But a judgment call is still an ethical question. 'Mostly fine, with some real questions' is a position you can defend. 'No concerns at all' skips the questions entirely."
+   ]
   },
   {
    "id": "ne2",
@@ -107,12 +119,21 @@
    "t": "Each one is overstated",
    "x": "Look closely and each concern shrinks: a typical text prompt uses about as much energy as a few seconds of TV, overall employment has held up, and bias can be audited in ways human judgment can't.",
    "src": [
-    "google"
+    "google",
+    "yale",
+    "canaries",
+    "uw_bias"
    ],
    "n": [
     "ne2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This is the most serious version of the 'no concerns' position: not that critics are hysterical, but that each specific worry turns out smaller when you check the numbers.",
+    "Energy is the clearest example. Google reported in 2025 that a median text prompt to its Gemini assistant uses about 0.24 watt-hours, roughly what a TV uses in under nine seconds. Jobs are another. Yale's Budget Lab found the overall mix of US jobs stable for 33 months after ChatGPT launched, and Stanford researchers who track young workers still find overall employment growing.",
+    "Bias, defenders argue, is easier to catch in software than in people. Researchers can send the same résumé to a model thousands of times with only the name changed, which is exactly how University of Washington researchers caught AI ranking tools favoring some names. Doing the same audit on human hiring managers is far harder.",
+    "On this view, the concerns are worth checking, and checking them mostly shrinks them."
+   ]
   },
   {
    "id": "ne2a1",
@@ -121,12 +142,21 @@
    "t": "'Overstated' isn't 'none'",
    "x": "Arguing that each concern is smaller than critics claim is a reasonable position, and on some of them the evidence supports it. But it concedes the concerns are real and need weighing, which is the opposite of the opening.",
    "why": "It's a point of logic: showing a concern is smaller doesn't show it doesn't exist, and the reply it answers concedes as much.",
-   "src": [],
+   "src": [
+    "google",
+    "canaries",
+    "iea_dem"
+   ],
    "n": [],
    "cx": "Whether 'the concerns are real but manageable' is a meaningfully different position from 'there are no concerns.'",
    "kind": "values",
    "tk": "It is, and the difference matters. 'Real but manageable' survives contact with the evidence in most of these debates. 'None' doesn't survive any of them.",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The previous reply is a real argument, and on some points the evidence backs it. A single text prompt really does use little energy, and economy-wide job numbers really have held up so far.",
+    "But look at what it had to do to make its case. It took each concern seriously, measured it, and argued it was smaller than critics claim. That's what having a concern looks like. A concern that's smaller than feared is still a concern: the per-prompt energy is small, but data centers' total demand is a planning problem for whole regions, and while overall jobs held up, employment for workers aged 22 to 25 in AI-exposed jobs fell behind their peers.",
+    "So the reply ends up on the other side of the opening. 'There are no real ethical concerns' and 'the concerns are real but often overstated' are different positions. The second can be argued case by case and often wins. The first can't survive even the reply written to defend it."
+   ]
   },
   {
    "id": "ne3",
@@ -167,7 +197,18 @@
    "cx": "Whether large net benefits settle the ethics, or how the costs are distributed matters on its own.",
    "kind": "values",
    "tk": "Net benefit matters a lot, and I think AI's may well be large. But 'help the people who lose out' is itself an ethical commitment, so this answer only works if someone actually does it.",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "Almost every major technology has created losers. Cars ended the livelihoods of carriage makers and stable hands and brought road deaths. Electricity and the internet wiped out whole lines of work. We still judge them by their overall effect, and almost no one wants to go back.",
+    "This reply asks for the same test for AI. Some people will pay real costs, and they deserve help: retraining, income support, compensation where their work was taken. But the existence of losers doesn't make a technology unethical to use. If it did, no technology would pass.",
+    "Defenders add that AI's potential benefits are unusually large: faster science, earlier diagnoses, and expert help for people who could never afford it. Weighed against those, they argue, the costs are real but don't change the verdict."
+   ],
+   "xr": [
+    {
+     "to": "bn0",
+     "note": "The full case: 'AI could be one of the most beneficial technologies ever'"
+    }
+   ]
   }
  ]
 }
