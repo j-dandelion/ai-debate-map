@@ -135,3 +135,16 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 - [ ] Quarterly evidence sweep as a scheduled task (needs the owner's OK).
 - [ ] Triage reader feedback and disputes after each sweep.
 - [ ] Steelman sign-off and outside re-rating (Phases 1 and 3) remain the most valuable things a person can do.
+
+# Round 3 (Nov 2026): Rosé Pine Moon and a map-first layout
+
+See `docs/plan-round3.md` for the plan, the review and the layout options.
+
+- [x] Rosé Pine Moon palette, with contrast checked (all text at 4.5:1 or better)
+- [x] Map-first stage with a floating card (design B), and a bottom sheet on phones
+- [x] Debate list in a drawer with reading progress; search with highlighting and keyboard navigation
+- [x] Fit and readable default zoom, drag to pan, arrow keys, and reply-to-map highlighting
+- [x] "Where to next" at end points
+- [x] Accessibility audit: 0 axe-core violations
+- [ ] Owner review of the new layout on a real phone (touch drag on the sheet and pinch behavior)
+

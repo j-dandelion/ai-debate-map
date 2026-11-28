@@ -14,8 +14,9 @@ Every end point names the core disagreement, tags it as a matter of **values**, 
 
 ## What's on the page
 
+- **A map-first layout** (Rosé Pine Moon colors): the debate's tree fills the screen, and the move you're on floats over it as a card (a bottom sheet on phones). Drag to pan, Ctrl+scroll or the buttons to zoom, Fit to see the whole debate, and arrow keys to move.
 - **A start screen** with three doors (starts against AI, for AI, or with a question), a short how-to-read guide, and the note on bias.
-- **A list of all debates**, grouped by opening (against, for, question) and filterable by topic.
+- **A debate drawer** (☰, or "/" to search), grouped by opening, filterable by topic, with how much of each debate you've read.
 - **"Start from where you stand":** pick one of 30 perspectives to see the debates where that view comes in, with its side's moves outlined.
 - **Search** across every move, a **random hard question** button, and **tree or outline view** with zoom, column labels and arrow-key navigation.
 - **Why this rating:** every move rated strong explains why, and "How ratings work" shows the rubric (`docs/rating-audit.md`).

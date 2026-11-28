@@ -7,6 +7,7 @@ chrome = sys.argv[1] if len(sys.argv) > 1 else "/usr/bin/google-chrome"
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
     pg = b.new_page(viewport={"width": 1200, "height": 630})
-    pg.goto((root / "dist/index.html").as_uri()); pg.wait_for_timeout(900)
+    pg.goto((root / "dist/index.html").as_uri() + "#n2"); pg.wait_for_timeout(900)
+    pg.evaluate("document.getElementById('stage').scrollIntoView()"); pg.wait_for_timeout(600)
     pg.screenshot(path=str(root / "dist/thumb.png")); b.close()
 print("wrote dist/thumb.png")
