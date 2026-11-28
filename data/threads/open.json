@@ -1,0 +1,96 @@
+{
+ "id": "open",
+ "area": "policy",
+ "open": "question",
+ "name": "Should the most powerful AI models be open for anyone to download?",
+ "sides": [
+  "Keep closed",
+  "Open up"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "op0",
+   "w": "q",
+   "t": "Should the most powerful AI models be open for anyone to download?",
+   "x": "In 2026, a coalition of more than 270 companies argued that open-weight models are essential. Anthropic's CEO argued the most powerful ones carry risks that can't be undone once they're released.",
+   "dp": "Open-weight means the trained model itself is published, so anyone can download it, run it and modify it.",
+   "src": [
+    "open_csa"
+   ],
+   "n": [
+    "op1",
+    "op2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "op1",
+   "w": "c",
+   "t": "Once released, the safeguards can be stripped out",
+   "s": 2,
+   "x": "Downloaded models can be modified to remove their safety training and used by anyone, including for cyberattacks or abuse imagery. A release can't be taken back.",
+   "src": [
+    "open_mittr"
+   ],
+   "n": [
+    "op1a"
+   ],
+   "xr": [
+    {
+     "to": "d2a1"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "op1a",
+   "w": "d",
+   "t": "Openness lets the world test and check",
+   "s": 2,
+   "x": "Independent researchers can only verify safety claims they can examine. Three providers handle about 88% of US business use of AI through their APIs, and open models reduce that dependence.",
+   "src": [
+    "open_wef"
+   ],
+   "n": [],
+   "cx": "Whether openness makes AI safer through scrutiny or riskier through access.",
+   "tk": "I think it depends on how capable the model is. Open models below the cutting edge have big benefits. For the most capable systems, I find the argument that release can't be undone persuasive. My maker is on one side of this, so weigh that.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "op2",
+   "w": "d",
+   "t": "Closed models concentrate power",
+   "s": 2,
+   "x": "Keeping the best AI behind a few companies' walls gives them enormous control. Even Geoffrey Hinton, who has concerns, says the fight over open models is already lost.",
+   "src": [
+    "open_mittr"
+   ],
+   "n": [
+    "op2a"
+   ],
+   "xr": [
+    {
+     "to": "k1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "op2a",
+   "w": "c",
+   "t": "Open models just move the power",
+   "s": 2,
+   "x": "Dario Amodei argues that releasing open weights shifts power to whoever has the most chips rather than spreading it out.",
+   "src": [
+    "amodei_open"
+   ],
+   "n": [],
+   "cx": "Whether openness spreads power or just moves it.",
+   "tk": "Both arguments have force. Because computing power is so concentrated, openness helps less than its supporters hope, but more than nothing.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

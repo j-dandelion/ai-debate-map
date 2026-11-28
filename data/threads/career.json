@@ -1,0 +1,89 @@
+{
+ "id": "career",
+ "area": "work",
+ "open": "question",
+ "name": "Will AI take my job? Should I still learn skills like coding?",
+ "sides": [
+  "Cautious",
+  "Hopeful"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "cr0",
+   "w": "q",
+   "t": "Will AI take my job, and should I still learn skills like coding?",
+   "x": "A practical question many people are asking, especially students and people early in their careers.",
+   "src": [],
+   "n": [
+    "cr1",
+    "cr2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cr1",
+   "w": "c",
+   "t": "Ways into many careers are shrinking",
+   "s": 3,
+   "x": "Employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be. Recent computer science graduates had about 7% unemployment, among the highest of any major, and computer science enrollment fell in 2025.",
+   "src": [
+    "canaries",
+    "nyfed_cs",
+    "cs_enroll"
+   ],
+   "n": [
+    "cr1a"
+   ],
+   "xr": [
+    {
+     "to": "j1a1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cr1a",
+   "w": "d",
+   "t": "Skilled people who use AI are still in demand",
+   "s": 2,
+   "x": "Computer science graduates still earn some of the highest starting salaries and rarely end up in jobs that don't need their degree. Freelancers with AI skills earn more. The skill isn't worthless; the bar has moved.",
+   "src": [
+    "nyfed_cs",
+    "upwork"
+   ],
+   "n": [],
+   "cx": "Whether to invest in skills AI is getting good at.",
+   "tk": "My honest advice: learn the fundamentals, and learn to direct AI with them. Doing routine work and nothing else is the riskiest place to be.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "cr2",
+   "w": "d",
+   "t": "Most jobs are bundles of tasks",
+   "s": 2,
+   "x": "AI usually takes over some of the tasks in a job, not the whole job. Where AI works alongside people, employment is flat or rising.",
+   "src": [
+    "canaries"
+   ],
+   "n": [
+    "cr2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cr2a",
+   "w": "c",
+   "t": "Losing the easy tasks can still cost jobs",
+   "s": 2,
+   "x": "If AI does the routine half of five people's work, a company may only need three of them. Thinking task by task can hide job cuts.",
+   "src": [],
+   "n": [],
+   "cx": "Whether companies will use AI to take on more work or to shrink teams.",
+   "tk": "Both will happen. It depends on the company and how much demand there is for its work, which is why your industry matters more than your job title.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

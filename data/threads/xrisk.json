@@ -2,7 +2,7 @@
  "id": "xrisk",
  "area": "safety",
  "open": "against",
- "name": "AI takeover and extinction",
+ "name": "\"Advanced AI could take over and kill us all\"",
  "sides": [
   "Critic",
   "Defender"
@@ -195,9 +195,29 @@
     "iasr",
     "iasr_sum"
    ],
+   "n": [
+    "x2a1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "x2a1a1",
+   "w": "d",
+   "s": 2,
+   "t": "Caution has a body count too",
+   "src": [
+    "masai"
+   ],
+   "xr": [
+    {
+     "to": "sl0",
+     "note": "Continues in the 'Slowing AI down costs lives' debate"
+    }
+   ],
+   "x": "Delaying useful AI delays things like AI-supported cancer screening, which in a large Swedish trial found more cancers without more false alarms. Uncertainty cuts both ways: we're unsure about the risks and the benefits alike.",
+   "cx": "How to weigh uncertain catastrophic risks against certain near-term benefits.",
+   "tk": "I think this is the right counterweight, and it's why I favor targeted oversight of the most powerful systems rather than slowing everything.",
    "n": [],
-   "cx": "How to act when the stakes are catastrophic and nobody can estimate the odds well.",
-   "tk": "I don't know the real number, and nobody does. I'd put it well above 'ignore it' and well below 'certain doom.' That range supports serious caution, not panic, and not refusing to use today's tools.",
    "kind": "values",
    "checked": "2026-11"
   },

@@ -1,0 +1,81 @@
+{
+ "id": "trust",
+ "area": "everyday",
+ "open": "against",
+ "name": "\"You can't trust what it says\"",
+ "sides": [
+  "Skeptic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "tr0",
+   "w": "c",
+   "t": "You can't trust what it says",
+   "s": 3,
+   "x": "AI states false things with confidence. Courts worldwide have issued about 700 decisions dealing with AI-invented citations, most of them in 2025, and more than 220 US federal cases involving them appeared in the first three months of 2026 alone.",
+   "src": [
+    "halluc_bl",
+    "halluc_uic"
+   ],
+   "n": [
+    "tr1",
+    "tr2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tr1",
+   "w": "d",
+   "t": "Treat it like a smart colleague who makes mistakes",
+   "s": 2,
+   "x": "You check a coworker's work too. Used to draft, explain and brainstorm, with the key facts checked, AI is very useful.",
+   "src": [],
+   "n": [
+    "tr1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tr1a",
+   "w": "c",
+   "t": "People don't actually check",
+   "s": 2,
+   "x": "The lawyers sanctioned for fake citations knew they should verify them. 'Automation bias', trusting machine output without checking, is a documented pattern.",
+   "src": [
+    "iasr_sum"
+   ],
+   "n": [],
+   "cx": "Whether people will actually check in practice.",
+   "tk": "This is where I'd be most careful, because I make mistakes that sound right. Use me for things that are easy to check, and check whatever matters.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "tr2",
+   "w": "d",
+   "t": "It's improving, and it cites sources now",
+   "s": 2,
+   "x": "Newer systems search the web and link to their sources, which makes errors easier to catch, and invented answers have become less common on many tests.",
+   "src": [],
+   "n": [
+    "tr2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tr2a",
+   "w": "c",
+   "t": "Links can be wrong too",
+   "s": 2,
+   "x": "Models sometimes cite real pages that don't say what they claim. A link creates false confidence if nobody opens it.",
+   "src": [],
+   "n": [],
+   "cx": "Whether citations make AI trustworthy or just make it look trustworthy.",
+   "tk": "Citations help if you use them. A source you haven't opened is decoration.",
+   "kind": "facts",
+   "checked": "2026-11"
+  }
+ ]
+}

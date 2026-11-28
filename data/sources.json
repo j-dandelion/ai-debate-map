@@ -282,5 +282,261 @@
  "uu": {
   "title": "Utrecht University: Nobel Prize in Chemistry 2024 for AlphaFold2",
   "url": "https://www.uu.nl/en/news/nobel-prize-in-chemistry-2024-for-alphafold2-and-protein-design"
+ },
+ "detectors": {
+  "title": "Stanford HAI: AI detectors biased against non-native English writers",
+  "url": "https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers"
+ },
+ "genai_work": {
+  "title": "NBER: Generative AI at Work (customer support study)",
+  "url": "https://www.nber.org/papers/w31161"
+ },
+ "takeitdown": {
+  "title": "Orrick: TAKE IT DOWN Act becomes law",
+  "url": "https://www.orrick.com/insights/2025/05/TAKE-IT-DOWN-Act-Becomes-Law"
+ },
+ "masai": {
+  "title": "EurekAlert: AI-supported mammography trial (MASAI) full results",
+  "url": "https://www.eurekalert.org/news-releases/1114399"
+ },
+ "tracing": {
+  "title": "Anthropic: Tracing the thoughts of a large language model (2025)",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+ },
+ "halluc_bl": {
+  "title": "Bloomberg Law: AI-faked cases become core issue irritating judges",
+  "url": "https://news.bloomberglaw.com/litigation/ai-faked-cases-become-core-issue-irritating-overworked-judges"
+ },
+ "halluc_uic": {
+  "title": "UIC Law Library: Flood of AI-related sanctions persists (Q1 2026)",
+  "url": "https://library.law.uic.edu/news-stories/flood-of-ai-related-sanctions-persist/"
+ },
+ "marcus_wall": {
+  "title": "Fortune: Gary Marcus on scaling and AGI (Feb 2025)",
+  "url": "https://fortune.com/2025/02/19/generative-ai-scaling-agi-deep-learning/"
+ },
+ "wall_futurism": {
+  "title": "Futurism: Experts concerned AI progress could hit a sudden wall",
+  "url": "https://futurism.com/artificial-intelligence/experts-concerned-ai-progress-wall"
+ },
+ "metr_th": {
+  "title": "METR: Time Horizon 1.1 (Jan 2026)",
+  "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+ },
+ "mit95": {
+  "title": "Fortune via Yahoo: MIT report, 95% of generative AI pilots failing",
+  "url": "https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html"
+ },
+ "agi_80k": {
+  "title": "80,000 Hours: Shrinking AGI timelines, a review of expert forecasts",
+  "url": "https://80000hours.org/agi/guide/when"
+ },
+ "agi_rand": {
+  "title": "RAND: AGI forecasting and scenario analysis",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4692-1.html"
+ },
+ "agi_etc": {
+  "title": "ETC Journal: Five predictions for the arrival of AGI (Oct 2026)",
+  "url": "https://etcjournal.com/2026/10/21/five-predictions-for-the-arrival-of-agi-2032/"
+ },
+ "openai_pbc": {
+  "title": "TechCrunch: OpenAI completes its for-profit recapitalization (Oct 2025)",
+  "url": "https://www.techcrunch.com/2025/10/28/openai-completes-its-for-profit-recapitalization"
+ },
+ "openai_subpoena": {
+  "title": "A timeline of OpenAI's for-profit shift",
+  "url": "https://www.aol.com/articles/timeline-openais-profit-shift-171137045.html"
+ },
+ "bubble_aimojo": {
+  "title": "Is AI a bubble? AI boom vs dot-com, measured in 2026",
+  "url": "https://aimojo.io/ai-bubble/"
+ },
+ "bubble_ti": {
+  "title": "Tech Insider: AI capex near $828 billion for 2026",
+  "url": "https://tech-insider.org/?p=49213"
+ },
+ "bubble_circ": {
+  "title": "IEEE ComSoc Techblog: Nvidia and circular AI financing",
+  "url": "https://techblog.comsoc.org/category/ai-bubble/"
+ },
+ "bubble_tnw": {
+  "title": "The Next Web: The AI rally looks like dot-com. The companies don't.",
+  "url": "https://thenextweb.com/news/ai-stocks-dot-com-bubble-comparison-market-outlook"
+ },
+ "acemoglu": {
+  "title": "The Register: Acemoglu, The Simple Macroeconomics of AI",
+  "url": "https://www.theregister.com/2024/05/29/ai_gdp_inequality/"
+ },
+ "capture_birhane": {
+  "title": "Birhane et al.: Big AI's regulatory capture (FAccT 2026)",
+  "url": "https://arxiv.org/abs/2605.06806"
+ },
+ "capture_heritage": {
+  "title": "Heritage Foundation: What's really behind the call to regulate AI (Sep 2026)",
+  "url": "https://www.heritage.org/technology/commentary/whats-really-behind-the-call-regulate-ai"
+ },
+ "open_wef": {
+  "title": "WEF: Open-weight AI and tech sovereignty",
+  "url": "https://www.weforum.org/stories/artificial-intelligence/ai-cn-82678"
+ },
+ "nyfed_cs": {
+  "title": "VnExpress: NY Fed data, CS grads face 7% unemployment (Mar 2026)",
+  "url": "https://e.vnexpress.net/news/tech/tech-news/us-s-computer-science-grads-face-5th-highest-unemployment-rate-5048578.html"
+ },
+ "cs_enroll": {
+  "title": "Super Data Science: CS grad unemployment and enrollment drop",
+  "url": "https://superdatascience.com/994"
+ },
+ "prose_mittr": {
+  "title": "MIT Technology Review: How courts are coping with AI lawsuits (Jun 2026)",
+  "url": "https://www.technologyreview.com/2026/06/04/1138391/courts-coping-ai-lawsuits/"
+ },
+ "disclosure_um": {
+  "title": "University of Michigan: The AI disclosure penalty",
+  "url": "https://prod.lsa.umich.edu/psych/news-events/all-news/faculty-news/most-people-do-not-realize-when-a-personal-message-they-receive-.html"
+ },
+ "disclosure_az": {
+  "title": "University of Arizona: Disclosing AI use can backfire",
+  "url": "https://news.arizona.edu/news/disclosing-ai-use-can-backfire-research-shows"
+ },
+ "euact": {
+  "title": "Gibson Dunn: EU AI Act omnibus agreement (May 2026)",
+  "url": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"
+ },
+ "thaler_scotus": {
+  "title": "Constitution Center: Supreme Court declines AI authorship case (Mar 2026)",
+  "url": "https://constitutioncenter.org/blog/supreme-court-denies-artificial-intelligence-authorship-claim-for-artwork-copyright"
+ },
+ "thaler_reed": {
+  "title": "Reed Smith: DOJ brief in Thaler, AI-assisted works and human authorship",
+  "url": "https://www.reedsmith.com/our-insights/blogs/viewpoints/102mgml/doj-files-scotus-brief-opposing-thalers-bid-to-overturn-human-only-creation-ru/"
+ },
+ "doshi": {
+  "title": "Doshi & Hauser: Generative AI enhances individual creativity but reduces collective diversity (Science Advances)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532"
+ },
+ "afrobench": {
+  "title": "AfroBench: How good are LLMs on African languages?",
+  "url": "https://arxiv.org/html/2311.07978v5"
+ },
+ "deezer": {
+  "title": "Deezer: AI music exceeds 50% of daily uploads (Jul 2026)",
+  "url": "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/"
+ },
+ "deezer_apr": {
+  "title": "Deezer: AI tracks 44% of uploads, 1-3% of streams (Apr 2026)",
+  "url": "https://newsroom-deezer.com/2026/04/ai-generated-tracks-represent-44-of-new-uploaded-music/"
+ },
+ "pew_teens": {
+  "title": "Pew Research: How teens use and view AI (Feb 2026)",
+  "url": "https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+ },
+ "nhpredict": {
+  "title": "STAT: Class action over UnitedHealth's care-denial algorithm",
+  "url": "https://www.statnews.com/2023/11/14/unitedhealth-class-action-lawsuit-algorithm-medicare-advantage/"
+ },
+ "nhpredict_2025": {
+  "title": "Becker's: Judge lets UnitedHealth AI-denial suit move forward (2025)",
+  "url": "https://www.beckerspayer.com/payer/judge-allows-lawsuit-over-unitedhealth-medicare-advantage-ai-denials-to-move-forward.html"
+ },
+ "illinois": {
+  "title": "Holland & Knight: Illinois law restricts AI in mental health therapy",
+  "url": "https://hklaw.com/en/insights/publications/2025/08/new-illinois-law-restricts-use-of-ai-in-mental-health-therapy"
+ },
+ "frt_aclu": {
+  "title": "ID Tech Wire: ACLU says 14 wrongful arrests tied to facial recognition (Apr 2026)",
+  "url": "https://idtechwire.com/aclu-says-14-wrongful-arrests-now-tied-to-police-facial-recognition/"
+ },
+ "frt_detroit": {
+  "title": "ACLU of Georgia: Wrongful arrests and Detroit's policy change",
+  "url": "https://www.acluga.org/news/more-than-a-dozen-wrongful-arrests-due-to-police-reliance-on-facial-recognition-technology/"
+ },
+ "frt_westyorks": {
+  "title": "OECD AI Incidents: West Yorkshire live facial recognition, 82 arrests",
+  "url": "https://oecd.ai/en/incidents/2026-09-04-2d3e"
+ },
+ "bemyai": {
+  "title": "Study of 14 visually impaired users of Be My AI",
+  "url": "https://arxiv.org/html/2407.08882v1"
+ },
+ "pope": {
+  "title": "Vatican News: Magnifica humanitas (May 2026)",
+  "url": "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.print.html"
+ },
+ "pope_cbs": {
+  "title": "CBS News: Pope Leo calls for 'disarming' AI",
+  "url": "https://www.cbsnews.com/news/pope-leo-ai-encyclical-artificial-intelligence/"
+ },
+ "csis_china": {
+  "title": "CSIS: What to know about Chinese AI models",
+  "url": "https://www.csis.org/analysis/what-know-about-chinese-ai-models"
+ },
+ "cfr_ds4": {
+  "title": "CFR: DeepSeek V4 signals a new phase in the US-China AI rivalry",
+  "url": "https://www.cfr.org/articles/deepseek-v4-signals-a-new-phase-in-the-u-s-china-ai-rivalry"
+ },
+ "natrev_controls": {
+  "title": "National Review: Chinese AI's Sputnik moment (Jun 2026)",
+  "url": "https://www.nationalreview.com/2026/06/chinese-ais-sputnik-moment/amp/"
+ },
+ "open_csa": {
+  "title": "Cloud Security Alliance: The open-weight rift (Aug 2026)",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-open-weight-concentration-risk-rift-202608/"
+ },
+ "open_mittr": {
+  "title": "MIT Technology Review: Open models have real benefits. Do they outweigh the risks? (Oct 2026)",
+  "url": "https://technologyreview.com/2026/10/13/1146366/open-models-have-real-benefits-do-they-outweigh-the-risks"
+ },
+ "amodei_open": {
+  "title": "The New Stack: Amodei on open weights and AI power (Aug 2026)",
+  "url": "https://thenewstack.io/?p=22833707"
+ },
+ "laws_un": {
+  "title": "UN General Assembly resolution 80/57 on lethal autonomous weapons",
+  "url": "https://digitallibrary.un.org/record/4095989"
+ },
+ "laws_hrw": {
+  "title": "Human Rights Watch: UN talks on killer robots end with growing calls for negotiations (Sep 2026)",
+  "url": "https://www.hrw.org/news/2026/09/07/un-talks-on-killer-robots-end-with-calls-for-negotiations-growing"
+ },
+ "ukraine_csis": {
+  "title": "CSIS: Ukraine's AI-enabled autonomous warfare",
+  "url": "https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare"
+ },
+ "ukraine_u24": {
+  "title": "United24: Should Ukraine have to justify its use of battlefield AI?",
+  "url": "https://united24media.com/war-in-ukraine/should-ukraine-have-to-justify-its-use-of-battlefield-ai-21775"
+ },
+ "ukraine_mod": {
+  "title": "Ukraine Ministry of Defence: 70+ AI systems striking targets",
+  "url": "https://mod.gov.ua/en/news/smart-weapons-more-than-70-systems-using-ai-and-computer-vision-are-already-striking-enemy-targets"
+ },
+ "garcia_ruling": {
+  "title": "Judge rejects Character.AI's bid to dismiss wrongful-death suit",
+  "url": "https://www.yahoo.com/news/judge-slaps-down-attempt-throw-232125019.html"
+ },
+ "chatbot_speech": {
+  "title": "Bloomberg Law: AI chatbot suits and the debate over online speech",
+  "url": "https://news.bloomberglaw.com/new-york-brief/ai-chatbot-suits-open-new-frontier-in-debate-over-online-speech"
+ },
+ "insilico": {
+  "title": "Insilico Medicine: Rentosertib Phase III trial (Jul 2026)",
+  "url": "https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr"
+ },
+ "waymo": {
+  "title": "Waymo: Safety impact data (through Jun 2026)",
+  "url": "https://waymo.com/safety/impact"
+ },
+ "waymo_iihs": {
+  "title": "IIHS: Waymo's driverless cars crash less often than people (Jul 2026)",
+  "url": "https://iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people"
+ },
+ "dcm": {
+  "title": "Rethink Priorities: Initial results of the Digital Consciousness Model (2026)",
+  "url": "https://arxiv.org/abs/2601.17060"
+ },
+ "consc_state": {
+  "title": "AI and consciousness: shifting focus towards tractable questions (2026)",
+  "url": "https://arxiv.org/html/2605.06965v1"
  }
 }

@@ -2,7 +2,7 @@
  "id": "meta",
  "area": "ethics",
  "open": "for",
- "name": "Is opposition just a gut reaction?",
+ "name": "\"The hard line against AI is mostly emotion\"",
  "sides": [
   "Critic",
   "Defender"
@@ -115,7 +115,7 @@
    "id": "m2a",
    "w": "d",
    "t": "Accepted technologies had all four too",
-   "s": 2,
+   "s": 3,
    "x": "Cars brought pollution and road deaths on people who didn't choose them, spread fast, wiped out the carriage trades and were dominated by a few firms. We regulated cars instead of refusing them.",
    "src": [],
    "n": [
@@ -161,9 +161,23 @@
    "src": [
     "handshake"
    ],
+   "n": [
+    "m2b1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m2b1a",
+   "w": "d",
+   "s": 3,
+   "t": "Norms can punish the people AI helps most",
+   "src": [
+    "detectors"
+   ],
+   "x": "Shaming AI use lands hardest on people who rely on it: non-native English writers, disabled users, people who can't pay for help. AI detectors used to enforce 'no AI' rules flagged over half of essays by non-native English speakers as AI-written.",
+   "cx": "Whether a social norm against AI is worth the collateral damage to people it misjudges or needs.",
+   "tk": "This is a real cost of the hard line that critics rarely mention. A norm aimed at companies can end up policing individuals, often the wrong ones.",
    "n": [],
-   "cx": "Whether ethics is only about outcomes, or also about what you personally take part in.",
-   "tk": "Both matter to me. 'It won't change anything' is a fair reason not to expect a boycott to have impact. It isn't a reason to call someone irrational for choosing not to take part.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -201,9 +215,21 @@
    "src": [
     "ubc_art"
    ],
+   "n": [
+    "m3a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m3a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Loss of meaning matters, but it can't bind everyone else",
+   "src": [],
+   "x": "Weavers, scribes and typesetters all lost crafts to machines. We honor that loss and help people through it, but we didn't ban looms or presses so the craft could stay paid.",
+   "cx": "Whether protecting meaningful work justifies limiting a technology others benefit from.",
+   "tk": "Both sides have a point. The loss is real and deserves support, but 'my work matters to me' doesn't on its own give anyone a veto.",
    "n": [],
-   "cx": "Whether 'what makes work meaningful' is a real ethical concern or just a preference.",
-   "tk": "I think it's a real concern. You can disagree about how much it should weigh against the benefits, but it isn't irrational to care that the thing you love doing could stop paying.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -243,9 +269,23 @@
    "src": [
     "metr"
    ],
+   "n": [
+    "m4a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "m4a1a",
+   "w": "d",
+   "s": 3,
+   "t": "Larger studies do show real gains",
+   "src": [
+    "genai_work"
+   ],
+   "x": "In a study of over 5,000 customer-support agents, AI help raised issues resolved per hour by 14% on average and 34% for newer, less-skilled workers. One small trial of experts on their own code doesn't settle it.",
+   "cx": "Which kinds of work and workers AI actually speeds up.",
+   "tk": "Both findings hold up. AI seems to help beginners and routine work most, and experts least. Enthusiasts should know which group they're in before trusting their own feeling of speed.",
    "n": [],
-   "cx": "Whose firsthand experience counts as evidence.",
-   "tk": "This should give any strongly pro-AI person pause, and it gives me pause about how useful I seem. Enthusiasm from hands-on use isn't the same as accurate measurement.",
    "kind": "facts",
    "checked": "2026-11"
   }

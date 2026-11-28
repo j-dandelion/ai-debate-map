@@ -1,0 +1,87 @@
+{
+ "id": "faith",
+ "area": "ethics",
+ "open": "against",
+ "name": "\"AI threatens human dignity and the meaning of work\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "fa0",
+   "w": "c",
+   "t": "AI threatens human dignity and the meaning of work",
+   "s": 2,
+   "x": "Pope Leo XIV's 2026 encyclical warns that AI could make civilization 'less human' by hollowing out work, concentrating wealth, and imitating care without a real relationship. He called for AI to be 'disarmed'.",
+   "dp": "This thread starts from the Catholic encyclical because it is the most detailed recent religious statement on AI. Many other faiths and secular humanists raise similar concerns about human dignity and work.",
+   "src": [
+    "pope",
+    "pope_cbs"
+   ],
+   "n": [
+    "fa1",
+    "fa2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "fa1",
+   "w": "d",
+   "t": "The Church isn't rejecting AI",
+   "s": 2,
+   "x": "The encyclical calls for regulation and for AI to serve the common good, not for a ban. The Vatican even hosted an Anthropic co-founder at its launch.",
+   "src": [
+    "pope"
+   ],
+   "n": [
+    "fa1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "fa1a",
+   "w": "c",
+   "t": "Serving people means accepting limits",
+   "s": 2,
+   "x": "The encyclical's point is that work, relationships and truth have value beyond efficiency. Tools that replace them for profit fail that test even when they're legal.",
+   "src": [],
+   "n": [],
+   "cx": "Whether gains in efficiency can justify replacing human work and relationships.",
+   "tk": "This view asks a question many economic arguments skip: what is work for? I think it deserves an answer, not a shrug.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "fa2",
+   "w": "d",
+   "t": "Freeing people from drudgery is humane",
+   "s": 2,
+   "x": "Machines took over backbreaking and repetitive labor before. If AI does the same for tedious mental work, people get more time for relationships and meaningful work.",
+   "src": [],
+   "n": [
+    "fa2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "fa2a",
+   "w": "c",
+   "t": "Only if the gains are shared",
+   "s": 2,
+   "x": "Free time is a blessing if you have an income and a curse if you don't. The encyclical's concern is who benefits.",
+   "src": [],
+   "n": [],
+   "xr": [
+    {
+     "to": "ab2"
+    }
+   ],
+   "cx": "Whether automation frees people or discards them.",
+   "tk": "That's the heart of it for me too. The same technology can do either, depending on the economic choices made around it.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

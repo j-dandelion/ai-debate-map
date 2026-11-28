@@ -1,0 +1,83 @@
+{
+ "id": "surveil",
+ "area": "policy",
+ "open": "against",
+ "name": "\"AI supercharges surveillance and policing\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "sv0",
+   "w": "c",
+   "t": "AI supercharges surveillance and policing",
+   "s": 3,
+   "x": "Facial recognition has led to at least 14 documented wrongful arrests in the US, mostly of Black people, after police acted on bad matches.",
+   "src": [
+    "frt_aclu",
+    "frt_detroit"
+   ],
+   "n": [
+    "sv1",
+    "sv2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sv1",
+   "w": "d",
+   "t": "It also catches dangerous people",
+   "s": 2,
+   "x": "Live facial recognition used by West Yorkshire Police in England led to 82 arrests of wanted suspects in under a year, including people linked to serious crimes.",
+   "src": [
+    "frt_westyorks"
+   ],
+   "n": [
+    "sv1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sv1a",
+   "w": "c",
+   "t": "Whether it works isn't the question",
+   "s": 2,
+   "x": "Surveillance can work and still give the state too much power. Tools that track everyone in public change what it means to be free in public, whoever runs them.",
+   "src": [],
+   "n": [],
+   "cx": "How much privacy in public to give up to catch suspects.",
+   "tk": "I lean toward strict limits: warrants, audits, and no arrests based on a match alone. Detroit adopted a rule like that after a settlement.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "sv2",
+   "w": "d",
+   "t": "Fix how police use it, not the tool",
+   "s": 2,
+   "x": "The wrongful arrests happened because police treated a match as proof. Detroit's settlement banned arrests based only on a facial-recognition lead plus a photo lineup.",
+   "src": [
+    "frt_detroit"
+   ],
+   "n": [
+    "sv2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sv2a",
+   "w": "c",
+   "t": "Rules wear down under pressure",
+   "s": 2,
+   "x": "Policies only work if officers follow them, and many wrongful arrests happened in departments that had policies. Some cities have banned the tools outright.",
+   "src": [],
+   "n": [],
+   "cx": "Whether safeguards hold up in practice.",
+   "tk": "The track record suggests safeguards help but fail sometimes. I'd require them by law and check whether they're followed.",
+   "kind": "facts",
+   "checked": "2026-11"
+  }
+ ]
+}

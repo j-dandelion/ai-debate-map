@@ -1,0 +1,94 @@
+{
+ "id": "ethical",
+ "area": "ethics",
+ "open": "question",
+ "name": "What would make an AI product ethical enough to use?",
+ "sides": [
+  "Not yet",
+  "Good enough"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "et0",
+   "w": "q",
+   "t": "What would make an AI product ethical enough to use?",
+   "x": "Instead of 'AI: yes or no', many critics' demands can be read as a checklist. Which items matter most?",
+   "src": [],
+   "n": [
+    "et1",
+    "et2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "et1",
+   "w": "c",
+   "t": "Consent and payment for training data",
+   "s": 3,
+   "x": "Train only on licensed or opted-in data, pay creators, and stop using pirated material. Licensing deals are spreading, but they mostly reach big rights-holders.",
+   "src": [
+    "lawsuits",
+    "bartz"
+   ],
+   "n": [
+    "et1a"
+   ],
+   "xr": [
+    {
+     "to": "n3a1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "et1a",
+   "w": "d",
+   "t": "That would favor the biggest companies",
+   "s": 2,
+   "x": "Only giant firms can afford to license everything, which could shut out smaller and open developers.",
+   "src": [],
+   "n": [],
+   "xr": [
+    {
+     "to": "cp0"
+    }
+   ],
+   "cx": "Whether fair data practices and open competition can coexist.",
+   "tk": "That's a real tension. Group licensing schemes, like the ones that already exist for music, might ease it.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "et2",
+   "w": "c",
+   "t": "Honest limits and real accountability",
+   "s": 2,
+   "x": "Clear labeling, opt-in use of people's data, independent safety testing, protections for minors, and liability for foreseeable harm.",
+   "src": [
+    "anth_terms",
+    "chatbot_laws"
+   ],
+   "n": [
+    "et2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "et2a",
+   "w": "d",
+   "t": "Many products are already moving that way",
+   "s": 2,
+   "x": "Some states now require chatbots to disclose they're not human and to protect minors, the EU requires labeling, and some companies publish their safety tests.",
+   "src": [
+    "chatbot_laws",
+    "euact"
+   ],
+   "n": [],
+   "cx": "Whether progress is fast enough to justify using AI now.",
+   "tk": "I think one person can reasonably use AI now while pushing for this checklist, and another can reasonably wait for more of it. That's a fair disagreement, not a moral failing on either side.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

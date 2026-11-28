@@ -1,0 +1,74 @@
+{
+ "id": "training",
+ "area": "ethics",
+ "open": "for",
+ "name": "\"Training is no different from human learning\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "tn0",
+   "w": "d",
+   "t": "Training is no different from human learning",
+   "s": 2,
+   "x": "People read books and look at art and learn from them without paying every author. Models learn patterns the same way.",
+   "src": [],
+   "n": [
+    "tn1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tn1",
+   "w": "c",
+   "t": "Scale and replacement change it",
+   "s": 3,
+   "x": "A person can't absorb millions of works and then turn out competing work on demand for almost nothing. Fair-use law weighs the harm to the original's market.",
+   "src": [
+    "cleary"
+   ],
+   "n": [
+    "tn1a"
+   ],
+   "xr": [
+    {
+     "to": "c2a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tn1a",
+   "w": "d",
+   "t": "Courts have accepted the comparison so far",
+   "s": 2,
+   "x": "In 2025, a federal judge ruled that training on books the company had bought was fair use because the use was transformative.",
+   "src": [
+    "bartz"
+   ],
+   "n": [
+    "tn1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tn1a1",
+   "w": "c",
+   "t": "Only for copies obtained legally",
+   "s": 2,
+   "x": "The same ruling said building a library from pirated books wasn't fair use, which led to a $1.5 billion settlement. And other courts haven't ruled yet.",
+   "src": [
+    "bartz",
+    "cleary"
+   ],
+   "n": [],
+   "cx": "Whether the learning comparison holds at industrial scale.",
+   "tk": "I think the comparison is partly right about how training works and weak on the economics. I'm built this way, so weigh my read with that in mind.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

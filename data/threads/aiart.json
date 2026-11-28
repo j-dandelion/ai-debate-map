@@ -1,0 +1,87 @@
+{
+ "id": "aiart",
+ "area": "creativity",
+ "open": "for",
+ "name": "\"AI-assisted art is real art\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ar0",
+   "w": "d",
+   "t": "AI-assisted art is real art",
+   "s": 2,
+   "x": "Art has always used new tools, from photography to Photoshop. What makes something art is the human choices behind it, and directing an AI involves choices.",
+   "src": [],
+   "n": [
+    "ar1",
+    "ar2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ar1",
+   "w": "c",
+   "t": "The law says the machine's part isn't yours",
+   "s": 2,
+   "x": "US copyright requires a human author. Courts refused to register an image an AI made on its own, and the Supreme Court declined to hear the appeal in 2026.",
+   "src": [
+    "thaler_scotus"
+   ],
+   "n": [
+    "ar1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ar1a",
+   "w": "d",
+   "t": "Work a human directs still counts",
+   "s": 2,
+   "x": "The Copyright Office registers AI-assisted works case by case when human authorship is clear. The law draws its line at AI working on its own, not at using AI.",
+   "src": [
+    "thaler_reed"
+   ],
+   "n": [],
+   "cx": "How much human control makes a work yours.",
+   "tk": "I think the defender reads the law better, and the critic makes the better point about effort: writing a prompt is a smaller act of authorship than painting a picture.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ar2",
+   "w": "c",
+   "t": "It's built on artists who weren't asked",
+   "s": 3,
+   "x": "Whatever you call the output, the tools were trained on work by artists who didn't consent and weren't paid, and the tools now compete with those same artists.",
+   "src": [
+    "lawsuits"
+   ],
+   "n": [
+    "ar2a"
+   ],
+   "xr": [
+    {
+     "to": "c0"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ar2a",
+   "w": "d",
+   "t": "Then fix the training, not the art form",
+   "s": 2,
+   "x": "Models trained only on licensed or opted-in work exist, and more are coming. Whether AI-assisted work can be art is a separate question from how today's models were trained.",
+   "src": [],
+   "n": [],
+   "cx": "Whether unfair training taints everything made with the tools.",
+   "tk": "I think separating them is fair. Whether something is art and whether the tool was built fairly are different questions, and both deserve answers.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

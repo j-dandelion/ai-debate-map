@@ -1,0 +1,94 @@
+{
+ "id": "wall",
+ "area": "capabilities",
+ "open": "question",
+ "name": "Is AI progress hitting a wall?",
+ "sides": [
+  "Slowing",
+  "Accelerating"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "wl0",
+   "w": "q",
+   "t": "Is AI progress hitting a wall?",
+   "x": "Since 2024, critics have argued that making models bigger is paying off less and less. Others point to measures that keep climbing.",
+   "src": [],
+   "n": [
+    "wl1",
+    "wl2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl1",
+   "w": "c",
+   "t": "Scaling is running out of steam",
+   "s": 2,
+   "x": "Bigger models are paying off less, good training text is running out, and some big releases, like GPT-5 in 2025, brought only modest gains on benchmarks. Yoshua Bengio has warned the field could hit a wall nobody foresees.",
+   "src": [
+    "marcus_wall",
+    "wall_futurism"
+   ],
+   "n": [
+    "wl1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl1a",
+   "w": "d",
+   "t": "The length of tasks AI can finish keeps doubling",
+   "s": 3,
+   "x": "METR measures how long a task, in human working time, AI agents can complete on their own. Its 2026 update found that length doubling about every four months since 2024, faster than the earlier seven-month trend.",
+   "src": [
+    "metr_th"
+   ],
+   "n": [
+    "wl1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl1a1",
+   "w": "c",
+   "t": "One benchmark isn't the world",
+   "s": 2,
+   "x": "Benchmarks max out and can be gamed, and METR's tasks are mostly software. Real-world adoption lags far behind: most company AI pilots still show no measurable effect on profits.",
+   "src": [
+    "mit95"
+   ],
+   "n": [],
+   "cx": "Whether benchmark trends predict usefulness in the real world.",
+   "tk": "I think the measured trend is real and fast, and turning it into everyday value is slower and more uneven. Each camp is watching a different set of numbers.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl2",
+   "w": "d",
+   "t": "New methods keep taking over",
+   "s": 2,
+   "x": "When plain scaling slowed, reasoning models and agents took over. So far, a wall for one technique has meant a detour for the field, not a stop.",
+   "src": [],
+   "n": [
+    "wl2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "wl2a",
+   "w": "c",
+   "t": "Every boom says that before it ends",
+   "s": 2,
+   "x": "AI booms in the 1970s and 1980s ended in 'AI winters' when promises outran results. Confidence that a new trick will always turn up isn't evidence.",
+   "src": [],
+   "n": [],
+   "cx": "Whether the last few years predict the next few.",
+   "tk": "Nobody knows. I'd weight recent trends heavily without treating them as guaranteed, especially with this much money riding on them.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

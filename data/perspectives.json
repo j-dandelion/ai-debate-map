@@ -1,1 +1,356 @@
-[]
+[
+ {
+  "id": "artists",
+  "name": "Working artists and illustrators",
+  "side": "skeptical",
+  "threads": [
+   "never",
+   "art",
+   "copy",
+   "aiart",
+   "sameness"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "writers",
+  "name": "Writers, translators and voice actors",
+  "side": "skeptical",
+  "threads": [
+   "art",
+   "copy",
+   "sameness",
+   "disclose"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "labor",
+  "name": "Labor and union perspectives",
+  "side": "skeptical",
+  "threads": [
+   "jobs",
+   "labor",
+   "career",
+   "abundance"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "enviro",
+  "name": "Environmentalists",
+  "side": "skeptical",
+  "threads": [
+   "energy",
+   "water"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "faith",
+  "name": "Religious and spiritual objections",
+  "side": "skeptical",
+  "threads": [
+   "faith",
+   "connect"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "trad",
+  "name": "Traditionalist and family-centered concerns",
+  "side": "skeptical",
+  "threads": [
+   "kids",
+   "connect",
+   "faith"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "teachers",
+  "name": "Teachers and educators",
+  "side": "skeptical",
+  "threads": [
+   "skills",
+   "tutor",
+   "kids",
+   "okay"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "disab_care",
+  "name": "Disability advocates worried about automated care",
+  "side": "skeptical",
+  "threads": [
+   "accessibility",
+   "health"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "globalsouth",
+  "name": "Global South and data-colonialism critiques",
+  "side": "skeptical",
+  "threads": [
+   "labor",
+   "sameness"
+  ],
+  "status": "partial",
+  "signoff": false
+ },
+ {
+  "id": "indigenous",
+  "name": "Indigenous data sovereignty",
+  "side": "skeptical",
+  "threads": [
+   "sameness"
+  ],
+  "status": "partial",
+  "signoff": false
+ },
+ {
+  "id": "civlib",
+  "name": "Privacy and civil-liberties advocates",
+  "side": "skeptical",
+  "threads": [
+   "privacy",
+   "surveil"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "harmed",
+  "name": "People harmed by AI: deepfake targets, the wrongly arrested, denied patients",
+  "side": "skeptical",
+  "threads": [
+   "fakes",
+   "surveil",
+   "health"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "xrisk",
+  "name": "People worried about extinction-level risk",
+  "side": "skeptical",
+  "threads": [
+   "xrisk",
+   "hypocrisy",
+   "slowing"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "hypeskeptic",
+  "name": "AI-hype skeptics",
+  "side": "skeptical",
+  "threads": [
+   "auto",
+   "wall",
+   "bubble",
+   "trust"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "eacc",
+  "name": "Accelerationists (e/acc)",
+  "side": "favorable",
+  "threads": [
+   "slowing",
+   "agi",
+   "abundance",
+   "hype"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "libertarian",
+  "name": "Free-market libertarians",
+  "side": "favorable",
+  "threads": [
+   "capture",
+   "tool",
+   "race"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "opensource",
+  "name": "Open-source advocates",
+  "side": "favorable",
+  "threads": [
+   "open",
+   "capture",
+   "smallbiz"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "disab_access",
+  "name": "Disabled people who rely on AI as an accessibility tool",
+  "side": "favorable",
+  "threads": [
+   "accessibility",
+   "never"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "underserved",
+  "name": "People who can't afford professionals, and non-native English writers",
+  "side": "favorable",
+  "threads": [
+   "privilege",
+   "meta"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "scientists",
+  "name": "Scientists and doctors",
+  "side": "favorable",
+  "threads": [
+   "slowing",
+   "safer",
+   "health",
+   "use"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "aiartists",
+  "name": "Artists who use AI",
+  "side": "favorable",
+  "threads": [
+   "aiart",
+   "okay"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "pragmatists",
+  "name": "Pragmatic everyday users",
+  "side": "favorable",
+  "threads": [
+   "use",
+   "tool",
+   "okay",
+   "trust"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "natsec",
+  "name": "National-security hawks",
+  "side": "favorable",
+  "threads": [
+   "race",
+   "military"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "builders",
+  "name": "Small-business owners and builders",
+  "side": "favorable",
+  "threads": [
+   "smallbiz",
+   "productivity"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "welfare",
+  "name": "People who think AI may deserve moral consideration",
+  "side": "neither",
+  "threads": [
+   "conscious"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "undecided",
+  "name": "Undecided or just curious",
+  "side": "neither",
+  "threads": [
+   "okay",
+   "ethical",
+   "disclose",
+   "bubble"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "companycritics",
+  "name": "Critics of the companies but not the technology",
+  "side": "neither",
+  "threads": [
+   "hypocrisy",
+   "power",
+   "capture"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "parents",
+  "name": "Parents",
+  "side": "neither",
+  "threads": [
+   "kids",
+   "tutor"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "investors",
+  "name": "Investors",
+  "side": "neither",
+  "threads": [
+   "bubble",
+   "abundance"
+  ],
+  "status": "drafted",
+  "signoff": false
+ },
+ {
+  "id": "youngworkers",
+  "name": "Students and early-career workers",
+  "side": "neither",
+  "threads": [
+   "career",
+   "jobs",
+   "okay"
+  ],
+  "status": "drafted",
+  "signoff": false
+ }
+]

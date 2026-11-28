@@ -1,0 +1,87 @@
+{
+ "id": "abundance",
+ "area": "money",
+ "open": "for",
+ "name": "\"AI will create abundance for everyone\"",
+ "sides": [
+  "Skeptic",
+  "Optimist"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ab0",
+   "w": "d",
+   "t": "AI will create abundance for everyone",
+   "s": 2,
+   "x": "If AI makes knowledge work cheap, goods and services get cheaper, science speeds up, and everyone ends up richer, the way industrialization raised living standards.",
+   "src": [],
+   "n": [
+    "ab1",
+    "ab2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ab1",
+   "w": "c",
+   "t": "Serious estimates are much more modest",
+   "s": 2,
+   "x": "Economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years. Goldman Sachs forecast about 7% added to global GDP. Neither looks like abundance.",
+   "src": [
+    "acemoglu"
+   ],
+   "n": [
+    "ab1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ab1a",
+   "w": "d",
+   "t": "Early estimates miss what's new",
+   "s": 2,
+   "x": "Acemoglu's estimate assumed AI could profitably do only about 5% of tasks. If capabilities keep compounding, that assumption ages quickly.",
+   "src": [
+    "metr_th"
+   ],
+   "n": [],
+   "cx": "How fast AI's share of useful work will grow.",
+   "tk": "The honest range is wide. 'Modest gains' and 'transformation' are both plausible, which is a good reason to avoid confident promises in either direction.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ab2",
+   "w": "c",
+   "t": "Abundance for whom?",
+   "s": 3,
+   "x": "Industrialization did raise living standards, but only after decades of upheaval and political fights over wages and hours. Without similar policies, AI's gains could pool with the people who own it.",
+   "src": [
+    "autor_net"
+   ],
+   "n": [
+    "ab2a"
+   ],
+   "xr": [
+    {
+     "to": "j2a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ab2a",
+   "w": "d",
+   "t": "Lower prices reach everyone",
+   "s": 2,
+   "x": "Even if owners capture the profits, cheaper services reach everyone, the way cheap computing and phones did.",
+   "src": [],
+   "n": [],
+   "cx": "Whether lower prices make up for unequal gains.",
+   "tk": "Partly. Cheaper services help, but they don't pay the rent if your wages fall. For most people, abundance won't mean much without policies that share the gains.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

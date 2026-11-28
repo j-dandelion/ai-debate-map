@@ -2,7 +2,7 @@
  "id": "privacy",
  "area": "ethics",
  "open": "against",
- "name": "Privacy",
+ "name": "\"AI collects your private data\"",
  "sides": [
   "Critic",
   "Defender"
@@ -75,9 +75,21 @@
    "s": 2,
    "x": "Health worries, relationship problems and work secrets: chats are more personal than searches, and AI agents can now read your email and files.",
    "src": [],
+   "n": [
+    "p2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "p2a1",
+   "w": "d",
+   "s": 2,
+   "t": "Private options exist",
+   "src": [],
+   "x": "Models can run on your own device, many services let you turn off training, and business plans usually exclude your data. You can get the benefits without handing over your secrets.",
+   "cx": "Whether privacy should depend on users choosing the right settings.",
+   "tk": "True for people who know to look. Defaults still decide what most people get, so I'd still push for stricter rules.",
    "n": [],
-   "cx": "Whether more personal data deserves stricter rules.",
-   "tk": "I mostly agree with the critic. The sensible response is careful settings and stricter rules, not avoiding AI altogether.",
    "kind": "values",
    "checked": "2026-11"
   }

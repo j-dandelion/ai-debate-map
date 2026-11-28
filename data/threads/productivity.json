@@ -1,0 +1,88 @@
+{
+ "id": "productivity",
+ "area": "work",
+ "open": "for",
+ "name": "\"AI makes workers much more productive\"",
+ "sides": [
+  "Skeptic",
+  "Enthusiast"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "pd0",
+   "w": "d",
+   "t": "AI makes workers much more productive",
+   "s": 3,
+   "x": "In a study of more than 5,000 customer-support agents, AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
+   "src": [
+    "genai_work"
+   ],
+   "n": [
+    "pd1",
+    "pd2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "pd1",
+   "w": "c",
+   "t": "The gains vary a lot",
+   "s": 2,
+   "x": "Experienced workers saw little benefit in that study. In METR's trial, experienced developers were actually slowed down while believing they'd been sped up.",
+   "src": [
+    "metr",
+    "genai_work"
+   ],
+   "n": [
+    "pd1a"
+   ],
+   "xr": [
+    {
+     "to": "m4a1"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "pd1a",
+   "w": "d",
+   "t": "Then use it where it helps",
+   "s": 2,
+   "x": "If AI helps beginners and routine work most, that's still a big deal: that's where most people start, and where training is expensive.",
+   "src": [],
+   "n": [],
+   "cx": "Who benefits most from AI help, and whether it's good for them long term.",
+   "tk": "I think the evidence supports 'big gains for some tasks and people, little for others.' Blanket claims in either direction go too far.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "pd2",
+   "w": "c",
+   "t": "Results at companies lag far behind",
+   "s": 2,
+   "x": "MIT researchers found 95% of corporate AI pilots had no measurable effect on profits, often because the tools didn't fit how the work actually gets done.",
+   "src": [
+    "mit95"
+   ],
+   "n": [
+    "pd2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "pd2a",
+   "w": "d",
+   "t": "New technology always takes time to pay off",
+   "s": 2,
+   "x": "Electricity and computers took years to show up in productivity statistics, because companies had to reorganize around them first.",
+   "src": [],
+   "n": [],
+   "cx": "Whether slow results at companies mean the gains are small or just delayed.",
+   "tk": "Probably delayed for some companies and small for others. I'd be skeptical of anyone who's sure which is which.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

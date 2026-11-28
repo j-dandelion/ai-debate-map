@@ -1,0 +1,83 @@
+{
+ "id": "privilege",
+ "area": "everyday",
+ "open": "for",
+ "name": "\"Refusing AI is a privilege\"",
+ "sides": [
+  "Skeptic",
+  "Enthusiast"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "pv0",
+   "w": "d",
+   "t": "Refusing AI is a privilege",
+   "s": 3,
+   "x": "People who can afford lawyers, tutors and designers lose little by refusing AI. For people who can't, it's often the only help available. As AI spread, the share of US federal lawsuits filed without a lawyer rose from 11% to about 17%.",
+   "src": [
+    "prose_mittr"
+   ],
+   "n": [
+    "pv1",
+    "pv2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "pv1",
+   "w": "c",
+   "t": "Cheap help can be bad help",
+   "s": 2,
+   "x": "AI legal help hasn't improved self-represented people's chances of winning, and invented AI citations have led to sanctions in hundreds of court cases. Bad advice can be worse than none.",
+   "src": [
+    "prose_mittr",
+    "halluc_bl"
+   ],
+   "n": [
+    "pv1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "pv1a",
+   "w": "d",
+   "t": "The comparison is with no help at all",
+   "s": 2,
+   "x": "For most people, the alternative isn't a lawyer; it's facing the system alone. Judges report better-written filings from people without lawyers. Better isn't perfect.",
+   "src": [
+    "prose_mittr"
+   ],
+   "n": [],
+   "cx": "Whether imperfect help is better than none.",
+   "tk": "I think usually yes, with clear warnings to check the facts. This is one of the strongest pro-AI arguments, and critics rarely answer it.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "pv2",
+   "w": "c",
+   "t": "Then fund real help",
+   "s": 2,
+   "x": "The answer to unaffordable lawyers is legal aid, not a chatbot that's sometimes wrong. Offering AI instead can become an excuse to cut human services.",
+   "src": [],
+   "n": [
+    "pv2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "pv2a",
+   "w": "d",
+   "t": "Both, and AI is here now",
+   "s": 2,
+   "x": "Legal aid has been underfunded for decades. People need help today, and AI can stretch the services that exist.",
+   "src": [],
+   "n": [],
+   "cx": "Whether AI help replaces human services or adds to them.",
+   "tk": "I'd push for both, and watch for AI being used to justify cuts. That's a real risk, but not a reason to keep the tool from people.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

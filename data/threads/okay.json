@@ -1,0 +1,122 @@
+{
+ "id": "okay",
+ "area": "everyday",
+ "open": "question",
+ "name": "Is it okay for me to use AI for school, work or my art?",
+ "sides": [
+  "Cautious",
+  "Comfortable"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ok0",
+   "w": "q",
+   "t": "Is it okay for me to use AI for school, work or my art?",
+   "x": "Not a policy question, but a personal one most people face.",
+   "src": [],
+   "n": [
+    "ok1",
+    "ok2",
+    "ok3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ok1",
+   "w": "c",
+   "t": "Not when the point is to learn",
+   "s": 2,
+   "x": "If an assignment exists to build a skill, having AI do it defeats the purpose. In one study, students who started with AI were less engaged and remembered less of their own essays.",
+   "src": [
+    "mit_brain"
+   ],
+   "n": [
+    "ok1a"
+   ],
+   "xr": [
+    {
+     "to": "s1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ok1a",
+   "w": "d",
+   "t": "Use it as a tutor, not a ghostwriter",
+   "s": 2,
+   "x": "In the same study, students who wrote first and then used AI to revise stayed highly engaged. The tool isn't the problem; the order is.",
+   "src": [
+    "mit_brain"
+   ],
+   "n": [],
+   "cx": "Whether people will use it to learn or to skip learning.",
+   "tk": "That's my view too. Ask yourself whether you could do it without me afterwards.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ok2",
+   "w": "d",
+   "t": "At work, it's like any other tool",
+   "s": 2,
+   "x": "Using AI for routine drafting or analysis is like using spellcheck or a calculator, as long as you take responsibility for the result and follow your employer's rules.",
+   "src": [],
+   "n": [
+    "ok2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ok2a",
+   "w": "c",
+   "t": "Unless you pass its judgment off as yours",
+   "s": 2,
+   "x": "If clients or colleagues are paying for your expertise, quietly substituting AI's output for your own judgment can mislead them.",
+   "src": [],
+   "n": [],
+   "xr": [
+    {
+     "to": "ds0"
+    }
+   ],
+   "cx": "When using AI at work becomes misrepresenting your work.",
+   "tk": "I think the line is responsibility and honesty: you own what you send, and you don't claim skills you didn't use.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ok3",
+   "w": "c",
+   "t": "For art, it depends what you value",
+   "s": 2,
+   "x": "If your art matters to you as your own expression, handing the making to AI may take away the very thing you care about. Many artists also object to how the models were trained.",
+   "src": [],
+   "n": [
+    "ok3a"
+   ],
+   "xr": [
+    {
+     "to": "ar0"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ok3a",
+   "w": "d",
+   "t": "Many artists use it as one tool among many",
+   "s": 2,
+   "x": "Some use it for reference, mockups or brainstorming and do the final work themselves. The US Copyright Office registers AI-assisted works when the human contribution is substantial.",
+   "src": [
+    "thaler_reed"
+   ],
+   "n": [],
+   "cx": "What you want your art to be.",
+   "tk": "This one is genuinely personal. I'd just be upfront with your audience about how you made it.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

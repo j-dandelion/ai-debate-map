@@ -1,0 +1,92 @@
+{
+ "id": "capture",
+ "area": "policy",
+ "open": "for",
+ "name": "\"Regulating AI now would lock in the big companies\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "cp0",
+   "w": "d",
+   "t": "Regulating AI now would lock in the big companies",
+   "s": 2,
+   "x": "Big firms can afford to comply with rules; startups can't. Researchers and think tanks across the political spectrum warn that AI rules can be shaped to shut out competitors.",
+   "dp": "This is called regulatory capture: an industry influencing its regulators so that rules serve the industry rather than the public.",
+   "src": [
+    "capture_birhane",
+    "capture_heritage"
+   ],
+   "n": [
+    "cp1",
+    "cp2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cp1",
+   "w": "c",
+   "t": "No rules locks them in too",
+   "s": 2,
+   "x": "The biggest companies already dominate, and without rules they set the terms alone. The kind of capture experts worry about most is regulation that ends up weak or absent.",
+   "src": [
+    "capture_birhane"
+   ],
+   "n": [
+    "cp1a"
+   ],
+   "xr": [
+    {
+     "to": "k1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cp1a",
+   "w": "d",
+   "t": "Then write rules that scale with size",
+   "s": 2,
+   "x": "Rules can apply only to the biggest models and companies, leaving small developers free.",
+   "src": [],
+   "n": [],
+   "cx": "Whether regulation can be designed so it doesn't favor the incumbents.",
+   "tk": "I think tiered rules aimed at the biggest systems are the best answer to both worries.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "cp2",
+   "w": "c",
+   "t": "Some harms need rules regardless",
+   "s": 2,
+   "x": "Deepfake abuse, discrimination in hiring and unsafe chatbots for kids are already hurting people. Waiting for perfect rules means accepting those harms.",
+   "src": [],
+   "n": [
+    "cp2a"
+   ],
+   "xr": [
+    {
+     "to": "d2a1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cp2a",
+   "w": "d",
+   "t": "Existing laws already cover a lot",
+   "s": 2,
+   "x": "Laws against fraud and discrimination, and product-safety laws, already apply to AI. Enforce them before writing new ones.",
+   "src": [],
+   "n": [],
+   "cx": "Whether old laws are enough for a new technology.",
+   "tk": "They cover more than people think, and less than is needed. New, targeted rules seem justified where the gaps are clear.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

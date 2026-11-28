@@ -1,0 +1,80 @@
+{
+ "id": "tutor",
+ "area": "society",
+ "open": "for",
+ "name": "\"AI tutors could transform education\"",
+ "sides": [
+  "Skeptic",
+  "Enthusiast"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "tu0",
+   "w": "d",
+   "t": "AI tutors could transform education",
+   "s": 2,
+   "x": "One-on-one tutoring is one of the most effective ways to teach, and it has always been expensive. AI could give every student a patient tutor.",
+   "src": [],
+   "n": [
+    "tu1",
+    "tu2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tu1",
+   "w": "c",
+   "t": "Students mostly use it to skip the work",
+   "s": 2,
+   "x": "About 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of their schoolwork with AI's help.",
+   "src": [
+    "pew_teens"
+   ],
+   "n": [
+    "tu1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tu1a",
+   "w": "d",
+   "t": "Design matters",
+   "s": 2,
+   "x": "Tools built to ask questions instead of handing over answers, and assignments that use AI openly, can steer students toward learning.",
+   "src": [],
+   "n": [],
+   "cx": "Whether schools can shape how students use AI.",
+   "tk": "I think the tutoring potential is real and mostly unrealized. Ordinary chatbots are built to answer questions, not to teach.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "tu2",
+   "w": "c",
+   "t": "Learning needs struggle",
+   "s": 2,
+   "x": "Early research suggests leaning heavily on AI weakens memory and engagement. In one study, students who started with AI remembered less of their own work.",
+   "src": [
+    "mit_brain"
+   ],
+   "n": [
+    "tu2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tu2a",
+   "w": "d",
+   "t": "Good tutors manage the struggle",
+   "s": 2,
+   "x": "A tutor that gives hints instead of answers keeps the useful struggle and takes away the hopeless kind.",
+   "src": [],
+   "n": [],
+   "cx": "Whether AI tutors will be built for learning or for engagement.",
+   "tk": "This is mostly a question of design and incentives. I'd watch whether schools or app makers set the defaults.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

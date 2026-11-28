@@ -1,0 +1,87 @@
+{
+ "id": "military",
+ "area": "policy",
+ "open": "against",
+ "name": "\"Machines must never decide to kill\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ml0",
+   "w": "c",
+   "t": "Machines must never decide to kill",
+   "s": 3,
+   "x": "AI weapons that choose and attack targets on their own take human judgment out of killing. In 2025, the UN General Assembly voted 164 to 6 to address autonomous weapons, and 76 countries now back negotiating a treaty.",
+   "src": [
+    "laws_un",
+    "laws_hrw"
+   ],
+   "n": [
+    "ml1",
+    "ml2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ml1",
+   "w": "d",
+   "t": "AI can make strikes more precise",
+   "s": 2,
+   "x": "Better targeting can mean less harm to civilians. In Ukraine, AI navigation that keeps drones on course against signal jamming makes strikes three to four times more likely to succeed.",
+   "src": [
+    "ukraine_csis"
+   ],
+   "n": [
+    "ml1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ml1a",
+   "w": "c",
+   "t": "Precision doesn't make it legitimate",
+   "s": 2,
+   "x": "A machine can hit its target precisely and still hit the wrong target. Ukrainian defense-industry sources have claimed the first soldiers killed by fully autonomous weapons, and no official policy governs them.",
+   "src": [
+    "ukraine_u24"
+   ],
+   "n": [],
+   "cx": "Whether a human must make each decision to use lethal force.",
+   "tk": "I think a human should be accountable for every decision to kill. Precision is a reason to use AI to help with targeting, not a reason to take the human out.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ml2",
+   "w": "d",
+   "t": "A country under attack can't afford to wait",
+   "s": 2,
+   "x": "Ukraine uses more than 70 AI-enabled systems to strike Russian targets while defending itself. A country under attack can't disarm on its own.",
+   "src": [
+    "ukraine_mod"
+   ],
+   "n": [
+    "ml2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ml2a",
+   "w": "c",
+   "t": "That's exactly why a treaty is needed",
+   "s": 2,
+   "x": "Without shared rules, every side feels forced to automate further. The treaties on landmines and chemical weapons came from the same logic.",
+   "src": [
+    "laws_hrw"
+   ],
+   "n": [],
+   "cx": "Whether international rules can hold in wartime.",
+   "tk": "I find both positions sympathetic. A country defending itself has real urgency, and so does the case for rules before fully autonomous killing becomes normal.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

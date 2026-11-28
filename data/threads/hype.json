@@ -1,0 +1,93 @@
+{
+ "id": "hype",
+ "area": "safety",
+ "open": "for",
+ "name": "\"AI doom talk is marketing\"",
+ "sides": [
+  "Worried",
+  "Skeptical of doom"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "hp0",
+   "w": "d",
+   "t": "AI doom talk is marketing",
+   "s": 2,
+   "x": "Warnings that AI could end the world make the technology sound more powerful, help big labs argue only they can be trusted with it, and distract from harms happening now.",
+   "src": [],
+   "n": [
+    "hp1",
+    "hp2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hp1",
+   "w": "c",
+   "t": "Many of the worried have nothing to sell",
+   "s": 3,
+   "x": "Geoffrey Hinton left Google to speak freely about the risks. Hundreds of scientists and public figures signed a 2025 call to ban superintelligence until it can be made safe, and the heads of the biggest labs didn't sign.",
+   "src": [
+    "super_nbc",
+    "super_unsw"
+   ],
+   "n": [
+    "hp1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hp1a",
+   "w": "d",
+   "t": "Sincere worry can still serve big companies",
+   "s": 2,
+   "x": "Researchers have documented how appeals to danger and national interest get used to justify rules that favor big companies. Good intentions don't prevent that.",
+   "src": [
+    "capture_birhane"
+   ],
+   "n": [],
+   "xr": [
+    {
+     "to": "k1a"
+    }
+   ],
+   "cx": "Whether to judge a risk claim by who benefits from it or by its evidence.",
+   "tk": "Judge the evidence, and watch the policy. A real risk can still be used to push self-serving rules.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "hp2",
+   "w": "c",
+   "t": "Present and future risks aren't rivals",
+   "s": 2,
+   "x": "Testing, audits and liability help with both today's harms and tomorrow's. And real incidents, like a state-backed group using an AI agent for cyber-espionage, show the capabilities are already dangerous.",
+   "src": [
+    "espionage"
+   ],
+   "n": [
+    "hp2a"
+   ],
+   "xr": [
+    {
+     "to": "x4a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hp2a",
+   "w": "d",
+   "t": "Then regulate the harms we can see",
+   "s": 2,
+   "x": "Concrete harms like fraud and deepfakes can be handled with existing law. Speculative extinction scenarios are a poor basis for sweeping rules.",
+   "src": [],
+   "n": [],
+   "cx": "How much policy should rest on speculative risks.",
+   "tk": "I'd start with the concrete harms and add targeted oversight for the most capable systems, because waiting for proof of a catastrophe isn't an option.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

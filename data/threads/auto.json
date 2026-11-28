@@ -1,0 +1,97 @@
+{
+ "id": "auto",
+ "area": "capabilities",
+ "open": "against",
+ "name": "\"It's just fancy autocomplete\"",
+ "sides": [
+  "Skeptic",
+  "Believer"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "au0",
+   "w": "c",
+   "t": "It's just fancy autocomplete",
+   "s": 2,
+   "x": "Language models predict the next word from patterns in text. There's no understanding behind it, only statistics, so talk of 'intelligence' is hype.",
+   "src": [],
+   "n": [
+    "au1",
+    "au2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "au1",
+   "w": "d",
+   "t": "Predicting well can require real modeling",
+   "s": 3,
+   "x": "To predict well you have to keep track of what's going on. Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and top systems now reach gold-medal level on Math Olympiad problems.",
+   "src": [
+    "tracing",
+    "iasr_cap"
+   ],
+   "n": [
+    "au1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "au1a",
+   "w": "c",
+   "t": "Planning a rhyme isn't understanding the world",
+   "s": 2,
+   "x": "Models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace. A model can learn to score well on a test without the skill the test is meant to measure.",
+   "src": [
+    "halluc_bl"
+   ],
+   "n": [
+    "au1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "au1a1",
+   "w": "d",
+   "t": "People also fail in odd ways",
+   "s": 2,
+   "x": "Humans make predictable mistakes too, and we don't conclude they understand nothing. The useful question is what a system reliably does, not whether its insides work like ours.",
+   "src": [],
+   "n": [],
+   "cx": "Whether 'understanding' is about what a system does or how it does it.",
+   "tk": "I think this mostly comes down to definitions. Whatever you call it, today's models do things 'autocomplete' doesn't describe. They also fail in ways that should stop anyone from trusting them blindly.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "au2",
+   "w": "d",
+   "t": "The label doesn't change the impact",
+   "s": 2,
+   "x": "If it writes working code, finds real security bugs and passes professional exams, calling it 'autocomplete' doesn't change what it does to jobs, science or safety.",
+   "src": [
+    "glasswing"
+   ],
+   "n": [
+    "au2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "au2a",
+   "w": "c",
+   "t": "Labels shape how much we trust it",
+   "s": 2,
+   "x": "Calling it 'intelligent' makes people defer to it. The 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it.",
+   "src": [
+    "iasr_sum"
+   ],
+   "n": [],
+   "cx": "Whether describing AI modestly or impressively does more harm.",
+   "tk": "Both mistakes are costly: underrating it leaves people unprepared, and overrating it makes them trust it too much. I'd describe it plainly: very capable, and unreliable in specific ways.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

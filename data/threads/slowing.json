@@ -1,0 +1,88 @@
+{
+ "id": "slowing",
+ "area": "safety",
+ "open": "for",
+ "name": "\"Slowing AI down costs lives\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "sl0",
+   "w": "d",
+   "t": "Slowing AI down costs lives",
+   "s": 2,
+   "x": "AI is already finding cancers earlier and designing drugs; a drug discovered with AI for a lung disease entered final-stage (Phase III) trials in 2026. Every year of delay is lives not saved.",
+   "src": [
+    "masai",
+    "insilico"
+   ],
+   "n": [
+    "sl1",
+    "sl2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sl1",
+   "w": "c",
+   "t": "Most of the risk isn't from medical AI",
+   "s": 2,
+   "x": "Nobody is proposing to pause mammogram tools. Calls to slow down target the most powerful general-purpose systems, where the risks are largest.",
+   "src": [
+    "super_unsw"
+   ],
+   "n": [
+    "sl1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sl1a",
+   "w": "d",
+   "t": "General-purpose systems drive the breakthroughs",
+   "s": 2,
+   "x": "The same general-purpose models are increasingly used in science and security, from biology to finding software vulnerabilities. Slowing them slows the benefits too.",
+   "src": [
+    "glasswing"
+   ],
+   "n": [],
+   "cx": "Whether the benefits and the risks can be separated.",
+   "tk": "Partly. Many medical tools are narrow and low-risk, and some benefits do depend on the most advanced models. Oversight targeted at the most powerful systems seems better than either a pause or no brakes at all.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "sl2",
+   "w": "c",
+   "t": "Lives lost in a catastrophe count too",
+   "s": 2,
+   "x": "If there's even a small chance of a catastrophe, its expected cost can outweigh the benefits of speed. A delay costs years; a catastrophe can't be undone.",
+   "src": [],
+   "n": [
+    "sl2a"
+   ],
+   "xr": [
+    {
+     "to": "x2a1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sl2a",
+   "w": "d",
+   "t": "Small probabilities can justify anything",
+   "s": 2,
+   "x": "Using tiny chances of extinction to override large, certain benefits is a recipe for paralysis.",
+   "src": [],
+   "n": [],
+   "cx": "How to weigh certain benefits against uncertain catastrophes.",
+   "tk": "This is the deepest disagreement on the map. I'd avoid both extremes: invest heavily in safety without stopping beneficial uses.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

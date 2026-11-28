@@ -1,0 +1,87 @@
+{
+ "id": "kids",
+ "area": "society",
+ "open": "question",
+ "name": "Should kids use AI?",
+ "sides": [
+  "Cautious",
+  "Open"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "kd0",
+   "w": "q",
+   "t": "Should kids use AI?",
+   "x": "About 64% of US teens use chatbots, and many parents don't know it: only 51% of parents think their teen does.",
+   "src": [
+    "pew_teens"
+   ],
+   "n": [
+    "kd1",
+    "kd2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "kd1",
+   "w": "c",
+   "t": "Companion chatbots aren't safe for kids",
+   "s": 3,
+   "x": "Lawsuits allege chatbots harmed teenagers, Kentucky sued a chatbot company, and Character.AI and Meta barred minors from their AI chatbots after the scrutiny.",
+   "src": [
+    "companion",
+    "chatbot_laws"
+   ],
+   "n": [
+    "kd1a"
+   ],
+   "xr": [
+    {
+     "to": "h1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "kd1a",
+   "w": "d",
+   "t": "Then restrict companions, not all AI",
+   "s": 2,
+   "x": "Homework help, coding practice and creative tools are different from bots designed to act like a friend or partner. Rules can target the riskiest designs.",
+   "src": [],
+   "n": [],
+   "cx": "Where to draw the line between helpful tools and risky products for kids.",
+   "tk": "I agree with going after companion bots and designs built to keep kids hooked first. Kids will need to learn to use AI well, and that's better done with guidance than in secret.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "kd2",
+   "w": "d",
+   "t": "They'll need these skills",
+   "s": 2,
+   "x": "AI will be part of most jobs. Teaching kids to use it critically is better than banning it and leaving them to figure it out alone.",
+   "src": [],
+   "n": [
+    "kd2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "kd2a",
+   "w": "c",
+   "t": "Basics come first",
+   "s": 2,
+   "x": "Kids need to learn to write, reason and do math themselves before they can judge what AI tells them. Leaning on it too early can stunt those skills.",
+   "src": [
+    "mit_brain"
+   ],
+   "n": [],
+   "cx": "At what age and stage AI helps more than it hurts.",
+   "tk": "I'd lean toward basics first and guided use later, with parents and teachers actually knowing what kids are using.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

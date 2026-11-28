@@ -1,0 +1,87 @@
+{
+ "id": "accessibility",
+ "area": "society",
+ "open": "for",
+ "name": "\"AI is an accessibility breakthrough\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ac0",
+   "w": "d",
+   "t": "AI is an accessibility breakthrough",
+   "s": 3,
+   "x": "Blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings on demand, without waiting for a human volunteer.",
+   "src": [
+    "bemyai"
+   ],
+   "n": [
+    "ac1",
+    "ac2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ac1",
+   "w": "c",
+   "t": "It still gets things wrong",
+   "s": 2,
+   "x": "Users report the AI sometimes invents details, misjudges people's age or gender, and buries the answer in long descriptions.",
+   "src": [
+    "bemyai"
+   ],
+   "n": [
+    "ac1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ac1a",
+   "w": "d",
+   "t": "Users know and adapt",
+   "s": 2,
+   "x": "Studies find blind users double-check and decide when to call a human instead. Imperfect independence still beats waiting.",
+   "src": [
+    "bemyai"
+   ],
+   "n": [],
+   "cx": "Who should decide whether an imperfect tool is good enough.",
+   "tk": "I think the people who rely on it should decide. This is one of the strongest cases against blanket 'never use AI' rules.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ac2",
+   "w": "c",
+   "t": "It can replace human care",
+   "s": 2,
+   "x": "Disability advocates worry that cheap AI will be used to cut human support workers, interpreters and caregivers.",
+   "src": [],
+   "n": [
+    "ac2a"
+   ],
+   "xr": [
+    {
+     "to": "hl1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ac2a",
+   "w": "d",
+   "t": "Then fight the cuts, not the tool",
+   "s": 2,
+   "x": "The danger is in budget decisions, not in assistive technology. Disabled people should have both options.",
+   "src": [],
+   "n": [],
+   "cx": "Whether AI widens people's choices or becomes an excuse to take human help away.",
+   "tk": "Either outcome is possible. Disabled people themselves should have the biggest say in which one happens.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

@@ -29,12 +29,22 @@
    "Your own enthusiasm",
    "Users felt 20% faster while actually being 19% slower.",
    "m4a1"
+  ],
+  [
+   "Who gets the gains",
+   "Abundance claims skip how gains are shared.",
+   "ab2"
+  ],
+  [
+   "Self-policing labs",
+   "'Better us than them' can't be checked from outside.",
+   "hy1a"
   ]
  ],
  "weak": [
   [
    "Your prompt's energy and water",
-   "Per use, it's tiny; the real issue is how and where data centers get built.",
+   "Per use it's tiny; the real issue is how and where data centers get built.",
    "e1b1"
   ],
   [
@@ -44,18 +54,23 @@
   ],
   [
    "'Never, for everyone'",
-   "As a personal rule it's respectable. As a universal rule it has to condemn spam filters and protein folding.",
+   "It has to condemn spam filters, captions and protein folding.",
    "n4a1"
   ],
   [
-   "Which harm needs 'never'?",
-   "Every specific harm has a fix short of refusing AI altogether.",
-   "n2"
+   "Refusing AI is a privilege",
+   "For people who can't afford professionals, AI is often the only help available.",
+   "pv0"
   ],
   [
-   "Absolutism",
-   "The typical skeptic wants rules and a slower pace, not a ban.",
-   "m2a1"
+   "Accessibility",
+   "Blind users rely on AI every day; blanket bans ignore them.",
+   "ac0"
+  ],
+  [
+   "Norms that misfire",
+   "AI detectors flag non-native writers as cheaters.",
+   "m2b1a"
   ]
  ]
 }

@@ -1,0 +1,87 @@
+{
+ "id": "hypocrisy",
+ "area": "policy",
+ "open": "against",
+ "name": "\"AI companies are hypocrites about safety\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "hy0",
+   "w": "c",
+   "t": "AI companies are hypocrites about safety",
+   "s": 2,
+   "x": "Labs warn that their technology could be catastrophic while racing to build it faster. OpenAI restructured from a nonprofit into a for-profit public benefit company in 2025, and served subpoenas on groups that opposed the change.",
+   "src": [
+    "openai_pbc",
+    "openai_subpoena"
+   ],
+   "n": [
+    "hy1",
+    "hy2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hy1",
+   "w": "d",
+   "t": "Better for careful labs to lead than careless ones",
+   "s": 2,
+   "x": "If the technology will be built anyway, it's better for safety-focused labs to lead and set the norms. That's the stated reason several labs exist.",
+   "src": [],
+   "n": [
+    "hy1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hy1a",
+   "w": "c",
+   "t": "That logic justifies anything",
+   "s": 3,
+   "x": "Every lab believes it's the careful one, and the result is a race. Safety claims are hard to check from the outside.",
+   "src": [],
+   "n": [],
+   "xr": [
+    {
+     "to": "x3a"
+    }
+   ],
+   "cx": "Whether a lab can race and be responsible at the same time.",
+   "tk": "I'm made by one of these labs, and I think the critique lands. 'Better us than them' can't be checked from outside. That's why independent oversight matters more than any lab's promises, including Anthropic's.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "hy2",
+   "w": "d",
+   "t": "They publish their own failures",
+   "s": 2,
+   "x": "Labs publish research showing their own models misbehaving in tests, and share incidents like cyberattacks. That's not what a cover-up looks like.",
+   "src": [
+    "agentic",
+    "espionage"
+   ],
+   "n": [
+    "hy2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hy2a",
+   "w": "c",
+   "t": "Self-reporting isn't oversight",
+   "s": 2,
+   "x": "Companies choose what to publish. Independent testing with real access and real consequences is a different thing.",
+   "src": [],
+   "n": [],
+   "cx": "Whether voluntary transparency is enough.",
+   "tk": "Voluntary disclosure is better than none, and much worse than required, independent testing.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

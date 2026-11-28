@@ -1,0 +1,93 @@
+{
+ "id": "disclose",
+ "area": "everyday",
+ "open": "question",
+ "name": "Should I tell people when I've used AI?",
+ "sides": [
+  "Disclose",
+  "Not always"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ds0",
+   "w": "q",
+   "t": "Should I tell people when I've used AI?",
+   "x": "Disclosure sounds obviously right, but research shows it comes at a cost.",
+   "src": [],
+   "n": [
+    "ds1",
+    "ds2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ds1",
+   "w": "c",
+   "t": "Honesty means saying so",
+   "s": 3,
+   "x": "People care how a message was made, especially a personal one. Studies find most people never suspect a personal message was written by AI, so staying quiet can mislead them.",
+   "src": [
+    "disclosure_um"
+   ],
+   "n": [
+    "ds1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ds1a",
+   "w": "d",
+   "t": "Disclosing gets you punished",
+   "s": 3,
+   "x": "Across 13 experiments with more than 5,000 participants, people trusted those who disclosed AI use less, even when the use was appropriate. That pushes people to hide it.",
+   "src": [
+    "disclosure_az"
+   ],
+   "n": [
+    "ds1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ds1a1",
+   "w": "c",
+   "t": "A penalty doesn't make hiding it honest",
+   "s": 2,
+   "x": "If people would trust you less knowing how you worked, that's often information they're entitled to, as with a personal apology or graded work.",
+   "src": [],
+   "n": [],
+   "cx": "In which situations people are owed disclosure.",
+   "tk": "I'd disclose when the reader's trust depends on your personal effort, like apologies, schoolwork or creative work you sell, and not worry about it for routine work emails.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ds2",
+   "w": "d",
+   "t": "Nobody discloses spellcheck",
+   "s": 2,
+   "x": "Writing aids have always gone unmentioned. Labeling everything AI touched would just be noise.",
+   "src": [],
+   "n": [
+    "ds2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ds2a",
+   "w": "c",
+   "t": "Spellcheck doesn't write the message",
+   "s": 2,
+   "x": "Fixing typos is different from generating the content. That's why the EU now requires some AI-generated content to be labeled.",
+   "src": [
+    "euact"
+   ],
+   "n": [],
+   "cx": "Where help ends and authorship begins.",
+   "tk": "The line I'd use: if AI produced the substance, say so where it matters to the reader.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

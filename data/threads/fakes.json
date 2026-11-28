@@ -2,7 +2,7 @@
  "id": "fakes",
  "area": "society",
  "open": "against",
- "name": "Misinformation and deepfakes",
+ "name": "\"AI floods the world with fakes\"",
  "sides": [
   "Critic",
   "Defender"
@@ -114,9 +114,23 @@
    "s": 3,
    "x": "Once capable image models can be downloaded by anyone, the safeguards are only as strong as the least careful developer. The harm to victims doesn't depend on which company made the tool.",
    "src": [],
+   "n": [
+    "d2a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "d2a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Then go after the abuse with law",
+   "src": [
+    "takeitdown"
+   ],
+   "x": "The 2025 TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made ones, a federal crime, and requires platforms to remove them within 48 hours of a request. Targeting abusers and platforms doesn't require banning image models.",
+   "cx": "Whether laws aimed at misuse can keep up with tools anyone can download.",
+   "tk": "Laws like this are the right direction, and they came fast. Enforcement against anonymous users of open models is the hard part, so the critic's worry doesn't go away.",
    "n": [],
-   "cx": "Whether to judge a technology by its responsible users or its worst ones.",
-   "tk": "I'd judge it by both. This is one of the clearest harms already happening, and the honest pro-AI answer is strong laws and liability, not 'that's not real AI.'",
    "kind": "values",
    "checked": "2026-11"
   },

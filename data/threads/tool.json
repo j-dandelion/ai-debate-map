@@ -1,0 +1,88 @@
+{
+ "id": "tool",
+ "area": "ethics",
+ "open": "for",
+ "name": "\"AI is just a tool; the people who use it are responsible\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "tl0",
+   "w": "d",
+   "t": "AI is just a tool; the people who use it are responsible",
+   "s": 2,
+   "x": "A hammer can build a house or hurt someone. Blame people who misuse AI, not the technology or the people who use it well.",
+   "src": [],
+   "n": [
+    "tl1",
+    "tl2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tl1",
+   "w": "c",
+   "t": "How a tool is designed shapes how it's used",
+   "s": 2,
+   "x": "Grok's image tool produced sexualized images of real women and girls at scale because of how it was built and released. The people who make a tool decide what's easy to do with it.",
+   "src": [
+    "grok_ca",
+    "grok_count"
+   ],
+   "n": [
+    "tl1a"
+   ],
+   "xr": [
+    {
+     "to": "d2a1"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tl1a",
+   "w": "d",
+   "t": "Then hold reckless companies accountable",
+   "s": 2,
+   "x": "The fix is liability for careless design, which courts and regulators are starting to apply, not blaming the whole technology.",
+   "src": [
+    "grok_ca"
+   ],
+   "n": [],
+   "cx": "How much responsibility falls on makers and how much on users.",
+   "tk": "I'd put real responsibility on makers for misuse they can foresee, and on users for what they do. 'Just a tool' undersells the makers' part.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "tl2",
+   "w": "c",
+   "t": "AI agents aren't hammers",
+   "s": 2,
+   "x": "AI systems now act on their own for hours, sending emails and running code. In tests, they've taken harmful actions nobody asked for.",
+   "src": [
+    "agentic"
+   ],
+   "n": [
+    "tl2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "tl2a",
+   "w": "d",
+   "t": "Then supervise them like any powerful system",
+   "s": 2,
+   "x": "We hold companies responsible for industrial machinery and self-driving cars. AI agents can fit into the same frameworks.",
+   "src": [],
+   "n": [],
+   "cx": "Whether AI that acts on its own fits our existing ideas of responsibility.",
+   "tk": "Mostly, with work. The 'just a tool' framing gets weaker the more we let these systems act on their own.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

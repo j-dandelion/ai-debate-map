@@ -1,0 +1,89 @@
+{
+ "id": "agi",
+ "area": "capabilities",
+ "open": "for",
+ "name": "\"Human-level AI is only a few years away\"",
+ "sides": [
+  "Skeptic",
+  "Believer"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "ag0",
+   "w": "d",
+   "t": "Human-level AI is only a few years away",
+   "s": 2,
+   "x": "Lab leaders talk about AGI within years, forecasters keep moving their dates earlier, and measured capabilities keep compounding.",
+   "dp": "AGI (artificial general intelligence) usually means AI that can do most cognitive work as well as people. Definitions vary a lot, which is part of the disagreement.",
+   "src": [
+    "agi_80k",
+    "metr_th"
+   ],
+   "n": [
+    "ag1",
+    "ag2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ag1",
+   "w": "c",
+   "t": "These forecasts have no track record",
+   "s": 2,
+   "x": "There's no agreed definition of AGI and no history of settled AGI forecasts to check anyone's accuracy against. RAND notes the field lacks the basic tools to calibrate these predictions.",
+   "src": [
+    "agi_rand"
+   ],
+   "n": [
+    "ag1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ag1a",
+   "w": "d",
+   "t": "Uncertain isn't the same as far off",
+   "s": 2,
+   "x": "The Metaculus forecasting community, about 1,900 people, puts general AI around 2030. You don't need a precise date to prepare.",
+   "src": [
+    "agi_etc"
+   ],
+   "n": [],
+   "cx": "How to plan when experts disagree and nobody has a track record.",
+   "tk": "I'd plan for 'possibly soon' without betting everything on it. Being caught unprepared would be costly, and so are decisions driven by hype.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ag2",
+   "w": "c",
+   "t": "The labs have reasons to hype",
+   "s": 2,
+   "x": "Talk of AGI helps raise money and recruit talent, and critics argue it inflates company valuations. Executives' timelines have slipped before.",
+   "src": [
+    "openai_pbc"
+   ],
+   "n": [
+    "ag2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "ag2a",
+   "w": "d",
+   "t": "Independent researchers report fast progress too",
+   "s": 2,
+   "x": "It isn't only companies saying this. Independent evaluators like METR and the International AI Safety Report also document fast capability gains.",
+   "src": [
+    "iasr_cap",
+    "metr_th"
+   ],
+   "n": [],
+   "cx": "How much to discount predictions from people who profit from them.",
+   "tk": "Discount the companies' timelines, but don't dismiss them. Independent measurements point the same way, if not at the same speed.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "id": "never",
  "area": "ethics",
  "open": "against",
- "name": "\"AI should never be used\"",
+ "name": "\"For ethical reasons, AI should never be used\"",
  "sides": [
   "Critic",
   "Defender"
@@ -64,7 +64,12 @@
    "n": [
     "n1a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ac0"
+    }
+   ]
   },
   {
    "id": "n1a1a",

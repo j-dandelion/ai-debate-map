@@ -1,0 +1,114 @@
+{
+ "id": "sameness",
+ "area": "creativity",
+ "open": "against",
+ "name": "\"AI will make culture bland and the same\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "sm0",
+   "w": "c",
+   "t": "AI will make culture bland and the same",
+   "s": 2,
+   "x": "If millions of people draft, design and compose with the same few models, their work starts to converge on the same styles and ideas.",
+   "src": [],
+   "n": [
+    "sm1",
+    "sm2",
+    "sm3"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sm1",
+   "w": "d",
+   "t": "It helps people create more",
+   "s": 2,
+   "x": "In an experiment published in Science Advances, writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
+   "src": [
+    "doshi"
+   ],
+   "n": [
+    "sm1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sm1a",
+   "w": "c",
+   "t": "Better one by one, more alike as a group",
+   "s": 3,
+   "x": "The same study found the AI-assisted stories were more similar to each other. Each writer gained, and the group lost variety.",
+   "src": [
+    "doshi"
+   ],
+   "n": [],
+   "cx": "Whether individual quality or overall variety matters more.",
+   "tk": "That study captures the trade-off neatly, and I think the loss of variety deserves more attention than it gets.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "sm2",
+   "w": "c",
+   "t": "Smaller languages and cultures get left out",
+   "s": 2,
+   "x": "Models perform much worse in many African and other less-documented languages, so their speakers get worse tools, and online content tilts further toward English.",
+   "src": [
+    "afrobench"
+   ],
+   "n": [
+    "sm2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sm2a",
+   "w": "d",
+   "t": "That gap is closing",
+   "s": 2,
+   "x": "Researchers are building test sets and data for dozens of African languages, and newer models do better on them, though still well behind English.",
+   "src": [
+    "afrobench"
+   ],
+   "n": [],
+   "cx": "Whether AI will narrow or widen the gap between big and small languages.",
+   "tk": "Both forces are real. Without deliberate investment in smaller languages, I'd expect the gap to persist.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "sm3",
+   "w": "c",
+   "t": "The flood crowds out human work",
+   "s": 2,
+   "x": "More than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day.",
+   "src": [
+    "deezer"
+   ],
+   "n": [
+    "sm3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sm3a",
+   "w": "d",
+   "t": "Listeners mostly ignore it",
+   "s": 2,
+   "x": "Those AI tracks get only 1% to 3% of plays on Deezer, and up to 85% of their plays were found to be fake and removed from royalty payments.",
+   "src": [
+    "deezer_apr"
+   ],
+   "n": [],
+   "cx": "Whether the flood matters if audiences don't choose it.",
+   "tk": "It's reassuring that audiences filter it out, but the flood still costs platforms, artists who share the royalty pool, and anyone searching for music.",
+   "kind": "facts",
+   "checked": "2026-11"
+  }
+ ]
+}

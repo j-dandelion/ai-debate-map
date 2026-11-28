@@ -2,7 +2,7 @@
  "id": "art",
  "area": "creativity",
  "open": "against",
- "name": "Artists and creative work",
+ "name": "\"AI is gutting creative livelihoods\"",
  "sides": [
   "Critic",
   "Defender"
@@ -90,7 +90,12 @@
    "n": [
     "a2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ar0"
+    }
+   ]
   },
   {
    "id": "a2a",
@@ -132,5 +137,6 @@
    "kind": "values",
    "checked": "2026-11"
   }
- ]
+ ],
+ "balance": "The critic keeps the last word in this thread because the evidence on lost income is strong. The case for AI-assisted art continues in its own thread."
 }

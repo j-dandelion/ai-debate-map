@@ -1,0 +1,85 @@
+{
+ "id": "health",
+ "area": "society",
+ "open": "against",
+ "name": "\"AI shouldn't make health decisions\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "hl0",
+   "w": "c",
+   "t": "AI shouldn't make health decisions",
+   "s": 3,
+   "x": "A class action alleges UnitedHealth used an algorithm to cut off rehab care for elderly patients, and that about 90% of the denials that were appealed got reversed. A judge let parts of the case go forward in 2025.",
+   "src": [
+    "nhpredict",
+    "nhpredict_2025"
+   ],
+   "n": [
+    "hl1",
+    "hl2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hl1",
+   "w": "d",
+   "t": "AI catches cancers doctors miss",
+   "s": 3,
+   "x": "In a Swedish trial of more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
+   "src": [
+    "masai"
+   ],
+   "n": [
+    "hl1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hl1a",
+   "w": "c",
+   "t": "Supporting doctors isn't deciding for them",
+   "s": 2,
+   "x": "Radiologists still reviewed the scans in that trial, and its authors say it doesn't support replacing doctors. The insurance case is about an algorithm overriding doctors to save money.",
+   "src": [
+    "masai"
+   ],
+   "n": [],
+   "cx": "Whether AI assists clinicians or overrides them.",
+   "tk": "I think this is the key line. AI as a second pair of eyes has strong evidence behind it. AI overriding medical judgment to cut costs is what people rightly fear.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "hl2",
+   "w": "c",
+   "t": "Mental-health chatbots can do harm",
+   "s": 2,
+   "x": "In 2025, Illinois banned AI from providing therapy, following restrictions in Nevada and Utah, citing harmful advice given to vulnerable people.",
+   "src": [
+    "illinois"
+   ],
+   "n": [
+    "hl2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "hl2a",
+   "w": "d",
+   "t": "Many people have no therapist at all",
+   "s": 2,
+   "x": "With long waitlists and high costs, some people find chatbots helpful between sessions or in place of them. Bans don't create more therapists.",
+   "src": [],
+   "n": [],
+   "cx": "Whether imperfect support is better than none for mental health.",
+   "tk": "For mental health I'm more cautious than for legal help, because the stakes for vulnerable people are high. Clear limits and a handoff to a human in a crisis matter more than either a ban or no rules.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

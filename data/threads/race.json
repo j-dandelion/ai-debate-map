@@ -1,0 +1,99 @@
+{
+ "id": "race",
+ "area": "policy",
+ "open": "for",
+ "name": "\"We must build it before authoritarian rivals do\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "rc0",
+   "w": "d",
+   "t": "We must build it before authoritarian rivals do",
+   "s": 2,
+   "x": "If democracies slow down, China sets the terms. Chinese models are only months behind US ones.",
+   "src": [
+    "csis_china"
+   ],
+   "n": [
+    "rc1",
+    "rc2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc1",
+   "w": "c",
+   "t": "Racing is how safety gets skipped",
+   "s": 2,
+   "x": "'They'll do it anyway' justifies cutting corners on testing. Arms-race thinking has led to dangerous outcomes before.",
+   "src": [],
+   "n": [
+    "rc1a"
+   ],
+   "xr": [
+    {
+     "to": "x3a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc1a",
+   "w": "d",
+   "t": "You can compete and stay careful",
+   "s": 2,
+   "x": "US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs. Experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
+   "src": [
+    "cfr_ds4"
+   ],
+   "n": [
+    "rc1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc1a1",
+   "w": "c",
+   "t": "The chip limits may be backfiring",
+   "s": 2,
+   "x": "Some analysts argue the export limits pushed China to build its own chips. DeepSeek's 2026 model was tuned to run on chips from the Chinese company Huawei.",
+   "src": [
+    "natrev_controls"
+   ],
+   "n": [],
+   "cx": "Whether competing and staying safe can be pursued together.",
+   "tk": "I think they can, but only with deliberate effort. Framing it as a race tends to make every safety step look like a gift to rivals.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc2",
+   "w": "c",
+   "t": "Who 'wins' matters less than how AI is used",
+   "s": 2,
+   "x": "A US lead doesn't guarantee good uses at home, and the harms on this map happen no matter which country builds the models.",
+   "src": [],
+   "n": [
+    "rc2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc2a",
+   "w": "d",
+   "t": "The values built into the leading systems matter",
+   "s": 2,
+   "x": "The countries that lead set the norms on surveillance, speech and access. That's a reason to prefer democracies in the lead.",
+   "src": [],
+   "n": [],
+   "cx": "Whether national leadership leads to better outcomes for people.",
+   "tk": "I share the preference for democracies leading, and I'd add that leading should mean leading on safety and rights too.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

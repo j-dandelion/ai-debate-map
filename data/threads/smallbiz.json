@@ -1,0 +1,87 @@
+{
+ "id": "smallbiz",
+ "area": "money",
+ "open": "for",
+ "name": "\"AI lets anyone start a business\"",
+ "sides": [
+  "Skeptic",
+  "Enthusiast"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "sb0",
+   "w": "d",
+   "t": "AI lets anyone start a business",
+   "s": 2,
+   "x": "One person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
+   "src": [],
+   "n": [
+    "sb1",
+    "sb2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sb1",
+   "w": "c",
+   "t": "If anyone can do it, it's worth less",
+   "s": 2,
+   "x": "When everyone has the same tools, the work gets cheaper and more crowded. On freelance platforms, demand for easily automated writing and coding jobs fell sharply after ChatGPT arrived.",
+   "src": [
+    "mgmtsci"
+   ],
+   "n": [
+    "sb1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sb1a",
+   "w": "d",
+   "t": "The advantage moves to judgment and taste",
+   "s": 2,
+   "x": "On Upwork, high-value contracts did better while cheap, repetitive work shrank. Knowing what to build, and for whom, still matters.",
+   "src": [
+    "upwork"
+   ],
+   "n": [],
+   "cx": "Whether cheap tools lift everyone or just crowd the field.",
+   "tk": "I think both happen: more people can start, and simple offerings quickly become commodities. The lasting advantage is knowing a customer's problem well.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "sb2",
+   "w": "c",
+   "t": "The platforms take the gains",
+   "s": 2,
+   "x": "Small businesses that depend on a few AI and cloud providers are renting their capabilities, and those providers can raise prices or change terms. Three providers handle about 88% of US business use of AI through their APIs.",
+   "src": [
+    "open_wef"
+   ],
+   "n": [
+    "sb2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sb2a",
+   "w": "d",
+   "t": "Open models are the way out",
+   "s": 2,
+   "x": "Open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider.",
+   "src": [],
+   "n": [],
+   "xr": [
+    {
+     "to": "op0"
+    }
+   ],
+   "cx": "Whether open models keep AI from becoming a landlord's market.",
+   "tk": "They help, and I'd want them to stay viable. Whether they keep pace with closed models is the open question.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  }
+ ]
+}

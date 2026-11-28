@@ -1,0 +1,82 @@
+{
+ "id": "responsible",
+ "area": "policy",
+ "open": "question",
+ "name": "Who's responsible when AI causes harm?",
+ "sides": [
+  "Blame the makers",
+  "Blame the users"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "rs0",
+   "w": "q",
+   "t": "Who's responsible when AI causes harm?",
+   "x": "The person who used it, the company that built it, the company that deployed it, or nobody?",
+   "src": [],
+   "n": [
+    "rs1",
+    "rs2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rs1",
+   "w": "c",
+   "t": "The companies that build and sell it",
+   "s": 2,
+   "x": "Courts are starting to treat chatbots as products. A federal judge let a wrongful-death suit against Character.AI go forward, saying the company hadn't explained why chatbot output counts as protected speech. Senators have proposed applying product-liability law to AI.",
+   "src": [
+    "garcia_ruling",
+    "chatbot_speech"
+   ],
+   "n": [
+    "rs1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rs1a",
+   "w": "d",
+   "t": "Too much liability freezes useful tools",
+   "s": 2,
+   "x": "If makers are liable for every misuse, they'll lock their tools down for everyone. Some argue chatbot output deserves free-speech protection, like books or video games.",
+   "src": [
+    "chatbot_speech"
+   ],
+   "n": [],
+   "cx": "How to balance accountability against discouraging useful tools.",
+   "tk": "I'd hold makers to a reasonable-care standard, as with other products, especially for minors. Unlimited liability and no liability both seem wrong.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rs2",
+   "w": "d",
+   "t": "The people who use it",
+   "s": 2,
+   "x": "Lawyers who file fake citations get sanctioned, not the chatbot maker. Professionals who use tools are responsible for their own work.",
+   "src": [
+    "halluc_bl"
+   ],
+   "n": [
+    "rs2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rs2a",
+   "w": "c",
+   "t": "Users can't see inside the tool",
+   "s": 2,
+   "x": "When a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook.",
+   "src": [],
+   "n": [],
+   "cx": "How to split responsibility between the people who build and the people who use.",
+   "tk": "Responsibility should be shared, and weighted toward whoever had the most control and knowledge. For professionals, that's often them. For kids, it's the company.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

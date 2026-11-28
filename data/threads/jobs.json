@@ -2,7 +2,7 @@
  "id": "jobs",
  "area": "work",
  "open": "against",
- "name": "Jobs",
+ "name": "\"AI will take people's jobs\"",
  "sides": [
   "Critic",
   "Defender"
@@ -148,9 +148,29 @@
    "src": [
     "capex_jobs"
    ],
+   "n": [
+    "j2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "j2a1",
+   "w": "d",
+   "s": 3,
+   "t": "Cheap expertise reaches ordinary people",
+   "src": [
+    "genai_work"
+   ],
+   "x": "The biggest measured gains go to the least experienced workers. And a chatbot that explains a lease, a diagnosis or a bug gives people who can't afford professionals help they never had.",
+   "xr": [
+    {
+     "to": "pv0",
+     "note": "Continues in the 'Refusing AI is a privilege' debate"
+    }
+   ],
+   "cx": "Whether access to cheap help offsets profits flowing to owners.",
+   "tk": "I think both happen at once: capital captures most of the money, and ordinary people still get real help. A full accounting has to count both.",
    "n": [],
-   "cx": "Whether growth that isn't broadly shared counts as a benefit to society.",
-   "tk": "Mostly right about who gets the money. But cheap access to expertise, like legal, medical or coding help, does reach ordinary people, which is part of why I'm not fully on the critic's side here.",
    "kind": "values",
    "checked": "2026-11"
   },

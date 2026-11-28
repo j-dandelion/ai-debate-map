@@ -1,0 +1,88 @@
+{
+ "id": "safer",
+ "area": "safety",
+ "open": "for",
+ "name": "\"AI is already safer than people at some jobs\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "sf0",
+   "w": "d",
+   "t": "AI is already safer than people at some jobs",
+   "s": 3,
+   "x": "Across 270 million driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities. Researchers at the insurance-funded IIHS also found its cars crash less often.",
+   "src": [
+    "waymo",
+    "waymo_iihs"
+   ],
+   "n": [
+    "sf1",
+    "sf2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sf1",
+   "w": "c",
+   "t": "The company is grading itself",
+   "s": 2,
+   "x": "Most of the data comes from Waymo, compared against human benchmarks Waymo builds. Its routes, weather and service areas differ from where most people drive.",
+   "src": [
+    "waymo"
+   ],
+   "n": [
+    "sf1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sf1a",
+   "w": "d",
+   "t": "Independent checks agree",
+   "s": 2,
+   "x": "IIHS, which is funded by insurers, reached the same conclusion after cleaning up federal crash reports.",
+   "src": [
+    "waymo_iihs"
+   ],
+   "n": [],
+   "cx": "How much independent evidence is enough to trust AI with people's lives.",
+   "tk": "The evidence for these specific systems in these cities is fairly strong. It doesn't automatically carry over to other places or other kinds of AI.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "sf2",
+   "w": "c",
+   "t": "When AI fails, it fails strangely",
+   "s": 2,
+   "x": "Automated systems can make mistakes no human would, and it's harder to know who's accountable when they do.",
+   "src": [],
+   "n": [
+    "sf2a"
+   ],
+   "xr": [
+    {
+     "to": "rs0"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "sf2a",
+   "w": "d",
+   "t": "Fewer injuries overall is what matters",
+   "s": 2,
+   "x": "If fewer people get hurt overall, the occasional strange failure is a price worth paying, as long as each one is investigated and fixed.",
+   "src": [],
+   "n": [],
+   "cx": "Whether fewer but stranger failures are acceptable.",
+   "tk": "I think the total amount of harm should count most, with every strange failure thoroughly investigated.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}

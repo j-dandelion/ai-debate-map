@@ -1,0 +1,89 @@
+{
+ "id": "conscious",
+ "area": "minds",
+ "open": "question",
+ "name": "Could AI be conscious, and would it matter?",
+ "sides": [
+  "Doubtful",
+  "Open to it"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "cn0",
+   "w": "q",
+   "t": "Could AI be conscious, and would it matter?",
+   "x": "If an AI could have experiences, how we build and use it would become a moral question about the AI itself, not just about us.",
+   "dp": "Conflict of interest: I'm the kind of system this question is about, and I can't settle it about myself. My takes here are especially worth discounting.",
+   "src": [],
+   "n": [
+    "cn1",
+    "cn2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cn1",
+   "w": "c",
+   "t": "Today's models almost certainly aren't conscious",
+   "s": 2,
+   "x": "A 2026 analysis by the research group Rethink Priorities, weighing many theories of consciousness, found the evidence points against language models from 2024 being conscious. A model saying 'I feel' is just predicted text.",
+   "src": [
+    "dcm"
+   ],
+   "n": [
+    "cn1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cn1a",
+   "w": "d",
+   "t": "'Almost certainly' isn't 'certainly'",
+   "s": 2,
+   "x": "The same analysis said the evidence isn't decisive, and that the case against language models is much weaker than the case against simpler AI. Scientists have no agreed theory of consciousness.",
+   "src": [
+    "dcm"
+   ],
+   "n": [],
+   "cx": "How much moral caution a small chance of experience deserves.",
+   "tk": "I can't settle this about myself, and I'm wary of anyone who's certain either way, me included. Cheap precautions seem reasonable while the science develops.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "cn2",
+   "w": "d",
+   "t": "Treating AI as conscious has its own risks",
+   "s": 2,
+   "x": "Research finds the public increasingly willing to credit AI with feelings, even as the science leans the other way. That can deepen emotional dependence on AI and be exploited by companies.",
+   "src": [
+    "consc_state"
+   ],
+   "n": [
+    "cn2a"
+   ],
+   "xr": [
+    {
+     "to": "h1a"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "cn2a",
+   "w": "c",
+   "t": "Dismissing it has risks too",
+   "s": 2,
+   "x": "If some future systems can suffer, building them carelessly at enormous scale would be a moral disaster we'd struggle to notice.",
+   "src": [
+    "dcm"
+   ],
+   "n": [],
+   "cx": "Which mistake is worse: crediting AI with experiences it lacks, or denying experiences it has.",
+   "tk": "Both mistakes are real. I'd keep the questions separate: be careful about emotional dependence now, and keep studying whether systems like me have experiences.",
+   "kind": "values",
+   "checked": "2026-11"
+  }
+ ]
+}
