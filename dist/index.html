@@ -88,7 +88,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .hx{flex:none;display:inline-flex;gap:3px;align-items:center;min-width:34px;padding-top:4px}
 .coi p{max-width:80ch}
 /* stage */
-.stage{position:relative;height:clamp(480px,calc(100svh - var(--tb) - 120px),860px);margin:6px max(2vw,12px) 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+.stage{position:relative;height:clamp(480px,calc(100svh - var(--tb) - 120px),860px);margin:6px auto 0;width:calc(100% - 2*max(2vw,12px));max-width:1180px;border:1px solid var(--line);border-radius:16px;overflow:hidden;
  background:var(--base) radial-gradient(circle at 1px 1px,var(--hl-med) 1px,transparent 1.2px) 0 0/22px 22px}
 .tree{position:absolute;inset:0;overflow:auto}
 @media(pointer:fine){.tree{overflow:hidden}}
@@ -112,7 +112,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .nd .flags{display:inline-flex;gap:4px;align-items:center}
 .mine{outline:2px solid var(--gold);outline-offset:2px}
 .xrtag{font-size:11px;border:1px solid var(--subtle);border-radius:4px;padding:0 3px}
-.maphead{position:absolute;left:14px;top:12px;z-index:5;max-width:calc(100% - clamp(340px,31vw,460px) - 56px);display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.maphead{position:absolute;left:14px;top:12px;z-index:5;max-width:calc(100% - clamp(340px,46%,560px) - 56px);display:flex;flex-direction:column;gap:6px;pointer-events:none}
 .maphead>*{pointer-events:auto}
 .mtitle{background:color-mix(in srgb,var(--surface) 94%,transparent);border:1px solid var(--line);border-radius:12px;padding:8px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;max-width:100%}
 .mtitle h2{margin:0;font-size:17px;font-weight:600;line-height:1.25}
@@ -133,7 +133,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .outline .w{font-size:12px;font-weight:700;margin-right:6px}
 .outline .w.c{color:var(--love)}.outline .w.d{color:var(--foam)}.outline .w.q{color:var(--subtle)}
 /* floating card / bottom sheet */
-.sheet{position:absolute;z-index:8;right:14px;top:12px;bottom:12px;width:clamp(340px,31vw,460px);display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(10,8,20,.45);overflow:hidden}
+.sheet{position:absolute;z-index:8;right:14px;top:12px;bottom:12px;width:clamp(340px,46%,560px);display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(10,8,20,.45);overflow:hidden}
 .sheet.min{bottom:auto}
 .sheet.min .sbody{display:none}
 .shead{flex:none;padding:10px 12px 8px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
@@ -158,13 +158,13 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .who b{font-weight:700}
 .who .c{color:var(--love)}.who .d{color:var(--foam)}.who .q{color:var(--subtle)}
 .badge{border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:0 8px;font-size:12px}
-.card h3{margin:4px 0 6px;font-size:21px;line-height:1.2;font-weight:600}
+.card h3{margin:4px 0 6px;font-size:19px;line-height:1.2;font-weight:600}
 .card p{margin:0 0 8px}
 .stale{font-size:13px;color:var(--gold)}
-.card .lead{font-size:17px;line-height:1.5}
+.card .lead{font-size:16px;line-height:1.5}
 details.depth{margin:4px 0 10px;border-left:2px solid var(--hl-high);padding-left:12px}
 details.depth summary{color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-details.depth p{color:var(--text);font-size:15px;line-height:1.6;margin:8px 0 0}
+details.depth p{color:var(--text);font-size:14px;line-height:1.6;margin:8px 0 0}
 .card .by{font-size:13px;color:var(--soft);margin:-2px 0 8px;font-style:italic}
 details.why summary{color:var(--gold)}
 details.why p{color:var(--text)}
@@ -302,7 +302,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
 @media(max-width:860px){.doors,.howto{grid-template-columns:minmax(0,1fr)}.door .ex button:nth-child(n+2){display:none}.door{padding:14px 16px 12px}}
 @media(max-width:760px){
  .topbar .tlabel{display:none}.rnd{display:inline}
- .stage{height:clamp(420px,calc(100svh - var(--tb) - 56px),760px);margin:6px 8px 0}
+ .stage{height:clamp(420px,calc(100svh - var(--tb) - 56px),760px);margin:6px 8px 0;width:auto;max-width:none}
  .maphead{max-width:calc(100% - 28px)}
  .mtitle{padding:6px 10px}.mtitle h2{font-size:15px}
  .lw{display:none}
@@ -333,7 +333,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
  <button class="tbtn" id="opennav" aria-controls="nav" aria-expanded="false">☰ <span class="tlabel">Debates</span></button>
  <button class="tbtn" id="opensearch" aria-label="Search all moves">⌕ <span class="tlabel">Search</span> <kbd class="tlabel">/</kbd></button>
  <button class="tbtn" id="rand2" aria-label="Random hard question"><span class="tlabel" aria-hidden="true">Random hard question</span><span aria-hidden="true" class="rnd">?</span></button>
- <nav class="toplinks" aria-label="Sections"><a href="#stage">Map</a><a href="#messy">Why it's messy</a><a href="#overview">Whole conversation</a><a href="#stress">Stress test</a><a href="#views">Whose views</a></nav>
+ <nav class="toplinks" aria-label="Sections"><a href="#stage">Map</a><a href="#overview">Whole conversation</a><a href="#messy">Why it's messy</a><a href="#stress">Stress test</a><a href="#views">Whose views</a></nav>
 </header>
 
 <section class="band hero" id="top" aria-label="Start here">
@@ -385,8 +385,18 @@ footer li{break-inside:avoid;margin:0 0 6px}
  <select id="area"></select>
  <div id="groups"></div>
  <div class="navbtns"><button class="btn" id="rand">Random hard question</button></div>
- <div class="navlinks"><a href="#stage">Map</a><a href="#messy">Why this is so messy</a><a href="#overview">The whole conversation</a><a href="#stress">Stress-testing both sides</a><a href="#views">Whose views are on the map</a></div>
+ <div class="navlinks"><a href="#stage">Map</a><a href="#overview">The whole conversation</a><a href="#messy">Why this is so messy</a><a href="#stress">Stress-testing both sides</a><a href="#views">Whose views are on the map</a></div>
 </nav>
+
+
+<section class="band" id="overview" aria-labelledby="ah">
+ <div class="wrap">
+  <h2 id="ah" class="h2">The whole conversation</h2>
+  <p class="verdict">Every debate on the map, grouped by topic. Color shows which way it opens. Lines show where an argument in one debate continues in another. Point at a debate to see its links, and click to open it.</p>
+  <div class="akey"><span><i class="sw c"></i>Starts against AI</span><span><i class="sw d"></i>Starts for AI</span><span><i class="sw q"></i>Starts with a question</span><span><i class="bar"></i>Longer bar: more moves</span></div>
+  <div class="atlas" id="atlas"><svg id="alines" aria-hidden="true"></svg><div class="agrid" id="agrid"></div></div>
+ </div>
+</section>
 
 <section class="band" id="messy" aria-labelledby="mh">
  <div class="wrap">
@@ -399,15 +409,6 @@ footer li{break-inside:avoid;margin:0 0 6px}
    <div class="mcard"><h3>The facts keep moving</h3><p>Figures that were solid a year ago are already out of date, and questions like "Is AI a bubble?" went from hypothetical to live in 2026. Every move on the map shows when its evidence was last checked.</p><button class="mini" data-id="bb0">See it in the bubble debate</button></div>
    <div class="mcard wide"><h3>That's why hard lines are tempting</h3><p>With a topic this tangled, a simple rule like "never use AI," or "the critics have nothing," spares you from re-deciding everything each time it comes up. That doesn't make the rule right, but it makes it understandable, on both sides.</p><div class="mbtns"><button class="mini" data-id="n0">"AI should never be used"</button><button class="mini" data-id="m0">"The hard line is mostly emotion"</button></div></div>
   </div>
- </div>
-</section>
-
-<section class="band" id="overview" aria-labelledby="ah">
- <div class="wrap">
-  <h2 id="ah" class="h2">The whole conversation</h2>
-  <p class="verdict">Every debate on the map, grouped by topic. Color shows which way it opens. Lines show where an argument in one debate continues in another. Point at a debate to see its links, and click to open it.</p>
-  <div class="akey"><span><i class="sw c"></i>Starts against AI</span><span><i class="sw d"></i>Starts for AI</span><span><i class="sw q"></i>Starts with a question</span><span><i class="bar"></i>Longer bar: more moves</span></div>
-  <div class="atlas" id="atlas"><svg id="alines" aria-hidden="true"></svg><div class="agrid" id="agrid"></div></div>
  </div>
 </section>
 
@@ -521,7 +522,7 @@ function drawTree(){
  const r=readOf(t),n=TNODES[t.id].length;
  $("#prog").innerHTML=`<i><b style="width:${Math.round(r/n*100)}%"></b></i>${r} of ${n} read`;
  const u=usable();
- const fz=Math.min(u.w/L.w,u.h/L.h);if(zmode==="auto")zoom=Math.max(.86,Math.min(1.3,fz));else if(zmode==="fit")zoom=Math.max(.4,Math.min(1.3,fz));
+ const fz=Math.min(u.w/L.w,u.h/L.h);if(zmode==="auto")zoom=Math.max(.8,Math.min(1.3,fz));else if(zmode==="fit")zoom=Math.max(.4,Math.min(1.3,fz));
  const cw=L.w*zoom,ch=L.h*zoom,ox=u.left+Math.max(0,(u.w-cw)/2),oy=u.top+Math.max(0,(u.h-ch)/2);
  let dl="";for(let d=0;d<=L.maxD;d++)dl+=`<span class="dl${d===curD?" on":""}" style="left:${d*(W+GX)}px">${d===0?"Opening":"Reply "+d}</span>`;
  let lines="";
