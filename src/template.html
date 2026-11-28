@@ -225,6 +225,15 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .res mark{background:color-mix(in srgb,var(--gold) 30%,transparent);color:var(--text);border-radius:2px}
 .res p{margin:0;padding:10px;color:var(--soft);font-size:14px}
 /* overview sections */
+.messy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.mcard.wide{grid-column:1/-1}
+.mcard h3{margin:0;font-size:18px;font-weight:600}
+.mcard p{margin:0;color:var(--soft)}
+.mcard p b{color:var(--text)}
+.mcard .mini,.mbtns{align-self:flex-start;margin-top:auto}
+.mbtns{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:760px){.messy{grid-template-columns:minmax(0,1fr)}}
 .h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px}
 .verdict{max-width:72ch;margin:0 0 24px;color:var(--soft)}
 .verdict b{color:var(--text)}
@@ -324,7 +333,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
  <button class="tbtn" id="opennav" aria-controls="nav" aria-expanded="false">☰ <span class="tlabel">Debates</span></button>
  <button class="tbtn" id="opensearch" aria-label="Search all moves">⌕ <span class="tlabel">Search</span> <kbd class="tlabel">/</kbd></button>
  <button class="tbtn" id="rand2" aria-label="Random hard question"><span class="tlabel" aria-hidden="true">Random hard question</span><span aria-hidden="true" class="rnd">?</span></button>
- <nav class="toplinks" aria-label="Sections"><a href="#stage">Map</a><a href="#overview">Whole conversation</a><a href="#stress">Stress test</a><a href="#views">Whose views</a></nav>
+ <nav class="toplinks" aria-label="Sections"><a href="#stage">Map</a><a href="#messy">Why it's messy</a><a href="#overview">Whole conversation</a><a href="#stress">Stress test</a><a href="#views">Whose views</a></nav>
 </header>
 
 <section class="band hero" id="top" aria-label="Start here">
@@ -376,8 +385,22 @@ footer li{break-inside:avoid;margin:0 0 6px}
  <select id="area"></select>
  <div id="groups"></div>
  <div class="navbtns"><button class="btn" id="rand">Random hard question</button></div>
- <div class="navlinks"><a href="#stage">Map</a><a href="#overview">The whole conversation</a><a href="#stress">Stress-testing both sides</a><a href="#views">Whose views are on the map</a></div>
+ <div class="navlinks"><a href="#stage">Map</a><a href="#messy">Why this is so messy</a><a href="#overview">The whole conversation</a><a href="#stress">Stress-testing both sides</a><a href="#views">Whose views are on the map</a></div>
 </nav>
+
+<section class="band" id="messy" aria-labelledby="mh">
+ <div class="wrap">
+  <h2 id="mh" class="h2">Why this is so messy</h2>
+  <p class="verdict">If thinking about AI leaves your head spinning, there are reasons for that. Each card below links to a place on the map where the problem shows up.</p>
+  <div class="messy">
+   <div class="mcard"><h3>"AI" isn't one thing</h3><p>A spam filter, a protein-folding model, a chatbot drafting your cover letter and an agent working on its own for hours all get the same name. Many arguments are really two people picturing different things.</p><button class="mini" data-id="n1">See it in "AI should never be used"</button></div>
+   <div class="mcard"><h3>The camps don't line up</h3><p>The people most worried that AI could end humanity tend to think it's extremely capable, while some of AI's sharpest critics are the least worried. Being "for" or "against" AI doesn't predict where someone lands on every question.</p><button class="mini" data-id="x0">See it in the extinction debate</button></div>
+   <div class="mcard"><h3>Most of it isn't about facts</h3><p><b id="valpct"></b> of the places where these debates bottom out are disagreements about values, like what work is for or how much risk is acceptable. More evidence won't settle those, so the same arguments keep looping.</p><button class="mini" data-randval="1">Show me one</button></div>
+   <div class="mcard"><h3>The facts keep moving</h3><p>Figures that were solid a year ago are already out of date, and questions like "Is AI a bubble?" went from hypothetical to live in 2026. Every move on the map shows when its evidence was last checked.</p><button class="mini" data-id="bb0">See it in the bubble debate</button></div>
+   <div class="mcard wide"><h3>That's why hard lines are tempting</h3><p>With a topic this tangled, a simple rule like "never use AI," or "the critics have nothing," spares you from re-deciding everything each time it comes up. That doesn't make the rule right, but it makes it understandable, on both sides.</p><div class="mbtns"><button class="mini" data-id="n0">"AI should never be used"</button><button class="mini" data-id="m0">"The hard line is mostly emotion"</button></div></div>
+  </div>
+ </div>
+</section>
 
 <section class="band" id="overview" aria-labelledby="ah">
  <div class="wrap">
@@ -752,6 +775,12 @@ $("#agrid").addEventListener("focusin",e=>{const p=e.target.closest(".apill");if
 $("#agrid").addEventListener("focusout",()=>lightAtlas(null));
 $("#agrid").addEventListener("click",e=>{const p=e.target.closest(".apill");if(p)openThread(p.dataset.t)});
 function markAtlas(){const id=THR[cur].id;document.querySelectorAll(".apill").forEach(p=>p.setAttribute("aria-current",p.dataset.t===id))}
+
+/* ---------- why it's messy ---------- */
+{const E=NODES.filter(n=>!n.n.length),V=E.filter(n=>n.kind==="values");$("#valpct").textContent=`About ${Math.round(V.length/E.length*100)}%`;
+ $("#messy").addEventListener("click",e=>{const b=e.target.closest("[data-id],[data-randval]");if(!b)return;hist=[];
+  if(b.dataset.randval){const pick=V[Math.floor(Math.random()*V.length)];go(pick.id,{outside:true});return}
+  go(b.dataset.id,{outside:true})})}
 
 /* ---------- start ---------- */
 setSheet(isPhone()?"half":"open");
