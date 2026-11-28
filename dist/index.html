@@ -88,7 +88,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .hx{flex:none;display:inline-flex;gap:3px;align-items:center;min-width:34px;padding-top:4px}
 .coi p{max-width:80ch}
 /* stage */
-.stage{position:relative;height:clamp(480px,calc(100svh - var(--tb) - 120px),860px);margin:6px auto 0;width:calc(100% - 2*max(2vw,12px));max-width:1180px;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+.stage{position:relative;height:clamp(480px,calc(100svh - var(--tb) - 120px),860px);margin:6px auto 0;width:calc(100% - 2*max(3vw,16px));max-width:1480px;border:1px solid var(--line);border-radius:16px;overflow:hidden;
  background:var(--base) radial-gradient(circle at 1px 1px,var(--hl-med) 1px,transparent 1.2px) 0 0/22px 22px}
 .tree{position:absolute;inset:0;overflow:auto}
 @media(pointer:fine){.tree{overflow:hidden}}
@@ -302,7 +302,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
 @media(max-width:860px){.doors,.howto{grid-template-columns:minmax(0,1fr)}.door .ex button:nth-child(n+2){display:none}.door{padding:14px 16px 12px}}
 @media(max-width:760px){
  .topbar .tlabel{display:none}.rnd{display:inline}
- .stage{height:clamp(420px,calc(100svh - var(--tb) - 56px),760px);margin:6px 8px 0;width:auto;max-width:none}
+ .stage{height:clamp(420px,calc(100svh - var(--tb) - 56px),760px);margin:6px 16px 0;width:auto;max-width:none}
  .maphead{max-width:calc(100% - 28px)}
  .mtitle{padding:6px 10px}.mtitle h2{font-size:15px}
  .lw{display:none}
