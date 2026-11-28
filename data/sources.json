@@ -710,5 +710,65 @@
  "ai_act_14": {
   "title": "EU AI Act, Article 14: Human oversight",
   "url": "https://artificialintelligenceact.eu/article/14/"
+ },
+ "xtb_nov": {
+  "title": "XTB: Is there an AI bubble? (updated November 2026)",
+  "url": "https://www.xtb.com/en/education/ai-bubble"
+ },
+ "sov_cracks": {
+  "title": "Sovereign Magazine: The cracks in the AI bubble are already in the stock market (Nov 2026)",
+  "url": "https://www.sovereignmagazine.com/article/ai-bubble-cracks-stock-market"
+ },
+ "cbs_dc": {
+  "title": "CBS News: Data centers are unpopular, and a powerful motor of economic growth",
+  "url": "https://cbsnews.com/news/data-centers-ai-investment-stocks-economy"
+ },
+ "ing_ai_gdp": {
+  "title": "ING Think: How much is AI contributing to US economic growth? (Aug 2026)",
+  "url": "https://think.ing.com/opinions/how-much-is-ai-contributing-to-us-economic-growth/"
+ },
+ "fortune_tech45": {
+  "title": "Fortune: If AI revenue doesn't catch up with spending, global stocks are at risk (2025)",
+  "url": "https://dc.fortune.com/2025/11/19/nvidia-earnings-artificial-intelligence-magnificent-seven-apple-stocks-investors-guide"
+ },
+ "brookings_ratepayer": {
+  "title": "Brookings: Boom or bust, how to protect ratepayers from the AI bubble",
+  "url": "https://www.brookings.edu/articles/boom-or-bust-how-to-protect-ratepayers-from-the-ai-bubble/"
+ },
+ "brookings_pledge": {
+  "title": "Brookings: The pledge to protect ratepayers from AI data center costs needs enforcement (2026)",
+  "url": "https://brookings.edu/articles/the-pledge-to-protect-ratepayers-from-ai-data-center-costs-needs-enforcement"
+ },
+ "luc_puco": {
+  "title": "Loyola University Chicago: AI data centers and rising electric bills",
+  "url": "https://blogs.luc.edu/compliance/?p=6838"
+ },
+ "salata_aep": {
+  "title": "Harvard Salata Institute: Data center demand and Ohio's large-load tariff",
+  "url": "https://salatainstitute.harvard.edu/?p=22020"
+ },
+ "ise_dark": {
+  "title": "ISE Magazine: The perils of irrational exuberance (dot-com fiber)",
+  "url": "https://www.isemag.com/professional-development-leadership/article/55293922/the-perils-of-irrational-exuberancethe-25th-anniversary-of-the-dot-com-boom"
+ },
+ "fiber_after": {
+  "title": "Techfinitive: The infrastructure nobody wanted is the infrastructure everyone uses",
+  "url": "https://www.techfinitive.com/features/the-infrastructure-nobody-wanted-is-the-infrastructure-everyone-uses/"
+ },
+ "gpu_depr": {
+  "title": "Yahoo Finance: How fast does an AI chip depreciate, and why it matters",
+  "url": "https://finance.yahoo.com/news/fast-does-ai-chip-depreciate-164511602.html"
+ },
+ "a100_util": {
+  "title": "Motley Fool: Understanding Michael Burry's bet against AI",
+  "url": "https://www.fool.com/investing/2025/11/22/understand-michael-burry-bet-against-ai-means"
+ },
+ "iese_debt": {
+  "title": "IESE Insight: An AI debt wave meets uneven balance-sheet risk",
+  "url": "https://www.iese.edu/insight/articles/ai-credit-market-debt/"
+ },
+ "bis_debt": {
+  "title": "BIS Quarterly Review: Financing the AI infrastructure boom (2026)",
+  "url": "https://www.bis.org/publications/qr-202603/financing-ai-infrastructure-boom-on-and-off-balance-sheet-borrowing"
  }
 }

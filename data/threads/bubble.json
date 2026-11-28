@@ -2,7 +2,7 @@
  "id": "bubble",
  "area": "money",
  "open": "question",
- "name": "Is AI a financial bubble?",
+ "name": "Is AI a financial bubble, and what happens if it pops?",
  "sides": [
   "Bear",
   "Bull"
@@ -12,17 +12,21 @@
   {
    "id": "bb0",
    "w": "q",
-   "t": "Is AI a financial bubble?",
-   "x": "Big Tech's planned 2026 capital spending runs to hundreds of billions of dollars, mostly for AI. Is this a boom that will pay off, or a bubble?",
+   "t": "Is AI a financial bubble, and what happens if it pops?",
+   "x": "Big Tech's 2026 capital spending runs to hundreds of billions of dollars, mostly for AI. In early November 2026, a sharp sell-off pulled the Nasdaq into correction territory, and some AI chip and power stocks were down 20% to 60% from their 2026 peaks. Is this a boom that will pay off, a bubble, and who gets hurt if it bursts?",
    "src": [
     "bubble_aimojo",
-    "bubble_ti"
+    "bubble_ti",
+    "xtb_nov",
+    "sov_cracks"
    ],
    "n": [
     "bb1",
-    "bb2"
+    "bb2",
+    "bb3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "dp": "A bubble is when prices run far ahead of the value underneath them. It matters beyond investors because a bust doesn't just erase paper gains: spending stops suddenly, jobs tied to the build-out vanish, savings fall, and bad loans spread the damage. The broader the exposure, the more people who never made the bet share the loss."
   },
   {
    "id": "bb1",
@@ -96,6 +100,145 @@
    "tk": "This is the risk I'd watch. It doesn't mean a crash is coming, but demand concentrated in a few customers makes one more likely.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3",
+   "w": "c",
+   "s": 2,
+   "t": "If it pops, people who never bet on AI pay too",
+   "x": "Hyperscalers were set to spend about $800 billion in 2026. One estimate puts tech investment at around a third of US economic growth this year, tech stocks are a huge share of the index funds in retirement accounts, and utilities are building power for data centers that may never come.",
+   "src": [
+    "cbs_dc",
+    "ing_ai_gdp",
+    "fortune_tech45",
+    "brookings_ratepayer"
+   ],
+   "n": [
+    "bb3a",
+    "bb3b",
+    "bb3c"
+   ],
+   "dp": "Estimates of AI's share of growth vary a lot with method, mainly in how they count imported chips and servers. Capital Economics puts the direct boost at about 0.3 percentage points of growth, far below the broadest estimates."
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3a",
+   "w": "d",
+   "s": 2,
+   "t": "Busts leave useful infrastructure behind",
+   "x": "After the dot-com crash, most of the fiber laid by bankrupt telecoms sat unused. Then it carried the streaming and cloud era. Overbuilt AI capacity would get cheaper for everyone in the same way.",
+   "src": [
+    "ise_dark",
+    "fiber_after"
+   ],
+   "n": [
+    "bb3a1"
+   ]
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3a1",
+   "w": "c",
+   "s": 2,
+   "t": "Chips age in years, fiber in decades",
+   "x": "Fiber in the ground lasts decades. Nvidia releases a new chip generation every year or so, while hyperscalers spread chip costs over about six years, a gap critics like investor Michael Burry say flatters their profits.",
+   "src": [
+    "gpu_depr"
+   ],
+   "n": [
+    "bb3a1a"
+   ]
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Older chips keep earning",
+   "x": "Chips don't stop working when a newer model comes out; they move to cheaper tasks. Nvidia says A100s it shipped six years ago are still running at full use.",
+   "src": [
+    "a100_util"
+   ],
+   "n": [],
+   "cx": "How long AI chips stay economically useful, and so how much of the build-out would survive a bust.",
+   "kind": "facts",
+   "tk": "Both sides have evidence: old chips do keep running, and newer ones do make them worth less. Unlike fiber, though, most of the value here is in hardware that ages, so I'd expect a bust to leave less useful infrastructure behind than the dot-com one did."
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3b",
+   "w": "d",
+   "s": 2,
+   "t": "It's mostly paid for with profits, not debt",
+   "x": "The 2008 crash spread through borrowed money. The biggest AI spenders are among the most profitable companies in history, paying mostly from their own cash flow.",
+   "src": [
+    "bubble_tnw"
+   ],
+   "n": [
+    "bb3b1"
+   ]
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3b1",
+   "w": "c",
+   "s": 3,
+   "t": "The borrowing is growing fast",
+   "x": "Hyperscaler bond issuance jumped from about $20 billion in 2024 to $109 billion in 2025, and more is going through off-balance-sheet deals with private credit funds, which the Bank for International Settlements has called \"shadow borrowing.\"",
+   "src": [
+    "iese_debt",
+    "bis_debt"
+   ],
+   "n": [
+    "bb3b1a"
+   ],
+   "why": "Precise figures from bond-market data and the Bank for International Settlements, and it claims only that borrowing is rising, not that a crisis is coming."
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3b1a",
+   "w": "d",
+   "s": 2,
+   "t": "These are some of the safest borrowers there are",
+   "x": "The big spenders mostly carry A to AA credit ratings, so the AI debt wave is almost entirely investment-grade, not the kind of shaky lending that brought down banks in 2008.",
+   "src": [
+    "iese_debt"
+   ],
+   "n": [],
+   "cx": "Whether a bust would stay inside tech stocks or spread through debt markets to the wider economy.",
+   "kind": "prediction",
+   "tk": "Most of this is still funded by profits and strong borrowers, which is a real difference from 2008. But the debt share is rising fast and partly sits off balance sheets, which is how manageable busts become messy ones."
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3c",
+   "w": "d",
+   "s": 2,
+   "t": "Ratepayers are getting protections",
+   "x": "New \"large load\" tariffs make data centers pay for a minimum share of the power they reserve even if they use less. After Ohio approved one, its biggest utility's projected data-center demand fell from about 30 gigawatts to 13, weeding out speculative projects.",
+   "src": [
+    "luc_puco",
+    "salata_aep"
+   ],
+   "n": [
+    "bb3c1"
+   ]
+  },
+  {
+   "checked": "2026-11",
+   "id": "bb3c1",
+   "w": "c",
+   "s": 2,
+   "t": "The protections are patchy",
+   "x": "Many of the safeguards are pledges and state-by-state rules. As of mid-2026, policy analysts were warning that the industry's ratepayer pledge still needed enforcement through utility commissions and legislatures.",
+   "src": [
+    "brookings_pledge"
+   ],
+   "n": [],
+   "cx": "Whether households will be shielded from the costs of power built for data centers that never arrive.",
+   "kind": "prediction",
+   "tk": "The tools exist and are spreading quickly. Whether ordinary customers are protected will depend on how strictly each state writes and enforces them, so it will vary a lot by where you live."
   }
  ]
 }
