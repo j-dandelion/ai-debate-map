@@ -117,7 +117,7 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 - [x] **Tree upgrades.** Column labels (Opening, Reply 1, Reply 2…), a stronger highlight on the path you took, and arrow-key navigation (← parent, → first reply, ↑↓ other replies).
 - [x] **Phone.** Put the argument first and fold the tree into a "Show map" toggle. Add a sticky bar with Step back / Other reply / Map.
 - [x] **"Your path" recap** at every end point: the moves you took, the kind of disagreement you landed on, and "Copy as text" for pasting into a discussion.
-- [x] **Phone reader and outline.** On phones each move fills the screen: summary, full text where it is written, sources last, replies pinned at the bottom (three, with Show all), and a full-screen "Whole debate" outline with reply counts, Strong and Last word tags, and "You are here". The map is hidden on phones; desktop is unchanged.
+- [x] **Phone reader and outline.** On phones each move fills the screen: summary, full text where it is written, sources last, replies pinned at the bottom (three, with Show all), and a full-screen "Whole debate" map (pannable, zoom buttons, tap to select, then Read this move). The map is hidden on phones; desktop is unchanged.
 - [x] **Thumbnail** for the gallery card and link previews.
 
 ## Phase 8: Show how ratings are made

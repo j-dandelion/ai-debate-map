@@ -28,8 +28,8 @@ with sync_playwright() as p:
     ph=page(390,844);ph.screenshot(path=OUT+"/b_ph_top.png");ph.click("[data-thread=never]");ph.wait_for_timeout(900);ph.screenshot(path=OUT+"/b_ph_reader.png")
     print("ph sw",ph.evaluate("document.documentElement.scrollWidth"),"reader",ph.locator("#rhead").is_visible(),"footer",ph.locator("#rfoot").is_visible())
     ph.evaluate("document.getElementById('sbody').scrollTop=1e6");ph.wait_for_timeout(300);print("progress",ph.evaluate("document.getElementById('rprogbar').style.width"));ph.screenshot(path=OUT+"/b_ph_bottom.png")
-    ph.click("#rhead [data-outline]");ph.wait_for_timeout(400);print("outline",ph.locator("#outline").is_visible(),ph.locator("#outline .pit").count());ph.screenshot(path=OUT+"/b_ph_outline.png")
-    ph.click("#outline .pit >> nth=0");ph.wait_for_timeout(500);print("after outline",ph.evaluate("location.hash"),"sheet",ph.locator("#sheet").is_visible(),"outline",ph.locator("#outline").is_visible())
+    ph.click("#rhead [data-outline]");ph.wait_for_timeout(500);print("map screen",ph.locator("#outline").is_visible(),ph.locator("#canvas .nd").count());ph.screenshot(path=OUT+"/b_ph_outline.png")
+    ph.evaluate("document.querySelectorAll('#canvas .nd')[1].click()");ph.wait_for_timeout(200);ph.click("[data-readsel]");ph.wait_for_timeout(500);print("after map",ph.evaluate("location.hash"),"sheet",ph.locator("#sheet").is_visible(),"outline",ph.locator("#outline").is_visible())
     if ph.locator("#rfoot .choice").count():
         ph.click("#rfoot .choice >> nth=0");ph.wait_for_timeout(500);print("reply",ph.evaluate("location.hash"))
     ph.goto(U+"#ab1");ph.wait_for_timeout(700);ph.evaluate("window.scrollTo(0,document.getElementById('stage').getBoundingClientRect().top+scrollY-52)");ph.wait_for_timeout(200)
@@ -39,13 +39,12 @@ with sync_playwright() as p:
     assert ph2.locator("#rhead").is_visible() and ph2.locator("#rfoot").is_visible(), "phone reader not shown"
     assert ph2.locator("#sbody .who span").last.inner_text()=="Reply 4", "depth label"
     assert ph2.evaluate("document.documentElement.scrollWidth")<=390, "phone page scrolls sideways"
-    ph2.click("#rhead [data-outline]");ph2.wait_for_timeout(300)
-    assert ph2.locator("#outline .here").count()==1, "You are here missing when outline opens"
-    ph2.click("#outline .ptog >> nth=0");ph2.wait_for_timeout(200)
-    ph2.click("#outline [data-reader]");ph2.wait_for_timeout(200)
-    ph2.click("#rhead [data-outline]");ph2.wait_for_timeout(300)
-    assert ph2.locator("#outline .here").count()==1, "You are here stays hidden after reopen"
-    assert ph2.evaluate("document.activeElement.textContent.trim()").startswith("Back to reading"), "focus on outline open"
+    ph2.click("#rhead [data-outline]");ph2.wait_for_timeout(500)
+    assert ph2.locator("#canvas .nd.cur").count()==1 and ph2.locator("#canvas .nd.sel").count()==1, "current move marked in map"
+    assert "You are here" in ph2.locator("#olsel").inner_text(), "You are here in bar"
+    assert ph2.locator("[data-omode]").count()==0, "outline toggle removed"
+    assert ph2.evaluate("document.activeElement.textContent.trim()").startswith("Back to reading"), "focus on map open"
+    ph2.click("#outline [data-reader]");ph2.wait_for_timeout(300);assert ph2.locator("#outline").is_hidden() and ph2.evaluate("document.getElementById('tree').parentNode.id")=="stage", "close returns the tree"
     # Phone reader is a fixed full-screen overlay: the page behind must not scroll, and Close must return to the page.
     ph3=page(390,844);ph3.evaluate("scrollTo({top:300,behavior:'instant'})");ph3.wait_for_timeout(150);y0=ph3.evaluate("scrollY")
     ph3.evaluate("document.querySelector('[data-thread=never]').click()");ph3.wait_for_timeout(600)
@@ -58,7 +57,7 @@ with sync_playwright() as p:
     assert ph3.evaluate("scrollY")==y0 and not ph3.evaluate("document.documentElement.classList.contains('lock')"), "page not restored"
     # Phone map mode inside Whole debate: toggle, tap selects, Read opens the move, tree returns to the stage.
     ph4=page(390,844,"#bn0");ph4.click("#rhead [data-outline]");ph4.wait_for_timeout(300)
-    ph4.click("[data-omode=map]");ph4.wait_for_timeout(700)
+    ph4.wait_for_timeout(300)
     assert ph4.evaluate("document.getElementById('tree').parentNode.id")=="olmain", "map not in outline"
     assert ph4.locator("#canvas .nd").count()>5, "map nodes missing"
     assert ph4.evaluate("document.documentElement.scrollWidth")<=390, "sideways scroll in map mode"
@@ -69,8 +68,6 @@ with sync_playwright() as p:
     ph4.click("[data-readsel]");ph4.wait_for_timeout(500)
     assert ph4.evaluate("location.hash")=="#"+want and ph4.locator("#outline").is_hidden(), "Read this move"
     assert ph4.evaluate("document.getElementById('tree').parentNode.id")=="stage", "tree not returned to stage"
-    ph4.click("#rhead [data-outline]");ph4.wait_for_timeout(300)
-    assert ph4.locator("#outline.map").count()==1, "map mode should persist"
-    ph4.click("[data-omode=outline]");ph4.wait_for_timeout(300)
-    assert ph4.locator("#outline .pit").count()>3 and ph4.evaluate("document.getElementById('tree').parentNode.id")=="stage", "back to outline"
+    ph4.click("#rhead [data-outline]");ph4.wait_for_timeout(500)
+    assert ph4.locator("#canvas .nd").count()>5, "map reopens"
     print("errors",errs);b.close()
