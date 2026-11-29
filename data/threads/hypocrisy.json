@@ -89,7 +89,12 @@
    "n": [
     "hy2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI companies are hypocrites about safety. The parent says labs warn their technology could be catastrophic while racing to build it faster, and that OpenAI restructured from a nonprofit into a for-profit public benefit company in 2025 and served subpoenas on groups that opposed the change.",
+    "The reply says hypocrisy would mean hiding the risks, and that the labs instead publish evidence of them. It points to research showing their own models misbehaving in tests and to shared incidents like cyberattacks, and says that is not what a cover-up looks like.",
+    "The reply below says self-reporting isn't oversight: companies choose what to publish, and independent testing with real access and real consequences is a different thing."
+   ]
   },
   {
    "id": "hy2a",

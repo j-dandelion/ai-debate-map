@@ -89,7 +89,12 @@
    "n": [
     "s2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that writing is how people figure out what they think. The parent cites an MIT study in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report's early evidence that relying on AI weakens critical thinking.",
+    "The reply says it depends how you use it. In the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement, so the reply recommends using AI as support, not as a substitute.",
+    "The reply below says that in practice many students use AI as a substitute. It says students hand in AI-written work, teachers can't reliably tell, and grades become a weaker signal of what students know."
+   ]
   },
   {
    "id": "s2",

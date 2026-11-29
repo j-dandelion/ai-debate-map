@@ -88,7 +88,12 @@
    "n": [
     "au2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that language models only predict the next word, with no understanding behind it. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
+    "The reply says the label doesn't change the impact. If the system writes working code, finds real security bugs and passes professional exams, then calling it 'autocomplete' doesn't change what it does to jobs, science or safety.",
+    "The reply below says labels shape how much we trust it. Calling it 'intelligent' makes people defer to it, and the 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it."
+   ]
   },
   {
    "id": "au2a",
