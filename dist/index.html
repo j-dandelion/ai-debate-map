@@ -338,6 +338,7 @@ footer li{break-inside:avoid;margin:0 0 6px}
 }
 @media(max-width:760px){
 #tree,#maphead{display:none}
+#olmain #tree{display:block;touch-action:pan-x pan-y}
 #stage{display:none}
 #stage.rdr{display:block;position:fixed;inset:0;z-index:70;height:100dvh;margin:0;width:100%;max-width:none;border:0;border-radius:0;background:var(--surface)}
 html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
@@ -367,8 +368,28 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 #rfoot .mini{margin-top:2px}
 #rfoot .pacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 #stage.ol #sheet{display:none}
-#outline{position:absolute;inset:0;width:auto;max-width:none;max-height:none;height:auto;border:0;border-radius:0;padding:0;background:var(--surface);z-index:9;overflow:auto}
-#outline .pol-head{position:sticky;top:0;z-index:1;display:flex;flex-direction:column;gap:2px;padding:8px 10px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
+#outline{position:absolute;inset:0;width:auto;max-width:none;max-height:none;height:auto;border:0;border-radius:0;padding:0;background:var(--surface);z-index:9;overflow:hidden;display:flex;flex-direction:column}
+#outline[hidden]{display:none}
+#olmain{flex:1;min-height:0;position:relative;overflow:auto}
+#outline.map #olmain{overflow:hidden}
+#outline.map #olist{display:none}
+#outline:not(.map) .mzoom,#outline:not(.map) #olsel{display:none}
+.orow{display:flex;align-items:center;gap:8px}
+#outline .pol-head .orow .rbtn{align-self:center}
+#outline .osub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.omode{display:flex;flex:1;margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.omode button{flex:1;min-height:40px;background:none;border:0;color:var(--soft);font-size:14px;cursor:pointer}
+.omode button[aria-pressed=true]{background:var(--overlay);color:var(--text);font-weight:600}
+.mzoom{position:absolute;right:10px;bottom:10px;z-index:3;display:flex;flex-direction:column;gap:6px}
+.mzoom button{width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:16px;cursor:pointer}
+#olsel{flex:none;border-top:1px solid var(--line);padding:10px 14px 12px;background:var(--surface)}
+#olsel small{display:block;font-size:12px;color:var(--soft)}
+#olsel b{display:block;font-size:15px;margin:2px 0 8px}
+#olsel .row{display:flex;gap:8px}
+#olsel .btn{flex:1;min-height:44px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--text);font-size:14px;cursor:pointer}
+#olsel .btn:first-child{background:var(--overlay)}
+.nd.sel{outline:3px solid var(--foam);outline-offset:3px}
+#outline .pol-head{flex:none;z-index:1;display:flex;flex-direction:column;gap:2px;padding:8px 10px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
 #outline .pol-head .rbtn{align-self:flex-start;padding:6px 10px}
 #outline .pol-head b{font-size:16px;padding:4px 10px 0}
 #outline .pol-head .osub{font-size:12px;color:var(--soft);padding:0 10px}
@@ -578,6 +599,7 @@ function layout(root){const pos={};let leaf=0,maxD=0;const place=(id,d)=>{maxD=M
 const mineSide=()=>{const p=PBYID[lens];return p?(p.side==="skeptical"?"c":p.side==="favorable"?"d":""):""};
 function usable(){
  const tr=$("#tree"),sh=$("#sheet"),mh=$("#maphead");
+ if(isPhone()&&outline&&omode==="map")return {left:12,top:6,right:64,bottom:12,w:Math.max(160,tr.clientWidth-76),h:Math.max(140,tr.clientHeight-18)};
  const left=18,top=mh.offsetTop+mh.offsetHeight+14;
  let right=18,bottom=isPhone()?16:40;
  if(isPhone())bottom=sh.offsetHeight+14;else right=sh.offsetWidth+40;
@@ -597,7 +619,7 @@ function drawTree(){
  let dl="";for(let d=0;d<=L.maxD;d++)dl+=`<span class="dl${d===curD?" on":""}" style="left:${d*(W+GX)}px">${d===0?"Opening":"Reply "+d}</span>`;
  let lines="";
  TNODES[t.id].forEach(id=>BY[id].n.forEach(c=>{const a=L.pos[id],b=L.pos[c];const x1=a.x+W,y1=a.y+H/2,x2=b.x,y2=b.y+H/2,mx=(x1+x2)/2;const lit=on.has(id)&&on.has(c);lines+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${lit?"#e0def4":"rgba(144,140,170,.45)"}" stroke-width="${lit?2.6:1.5}"/>`}));
- const boxes=TNODES[t.id].map(id=>{const k=BY[id],p=L.pos[id];const cls=["nd",k.w,k.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":"",ms&&k.w===ms?"mine":""].join(" ");
+ const boxes=TNODES[t.id].map(id=>{const k=BY[id],p=L.pos[id];const cls=["nd",k.w,k.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":"",id===osel&&isPhone()&&outline&&omode==="map"?"sel":"",ms&&k.w===ms?"mine":""].join(" ");
   return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}"${id===cur?' aria-current="true"':""}><span class="tt">${esc(k.t)}</span><span class="mt"><span>${esc(side(k))}<span class="sr">${k.w==="q"?"":", "+WORD[k.s].toLowerCase()}${visited.has(id)&&id!==cur?", read":""}</span></span><span class="flags">${k.xr?`<span class="xrtag">link</span>`:""}${visited.has(id)&&id!==cur?`<i class="dot" title="Read"></i>`:""}${pips(k.s,k.w)}</span></span></button>`}).join("");
  const cv=$("#canvas");cv.style.cssText=`left:${ox}px;top:${oy}px;width:${L.w}px;height:${L.h}px;transform:scale(${zoom})`;
  cv.innerHTML=`<svg width="${L.w}" height="${L.h}" viewBox="0 0 ${L.w} ${L.h}">${lines}</svg>${dl}${boxes}`;
@@ -608,12 +630,12 @@ function drawTree(){
  if(nx+nw>vr)SL+=nx+nw-vr;if(nx<SL+u.left)SL=Math.max(0,nx-u.left);
  if(ny+nh>vb)ST+=ny+nh-vb;if(ny<ST+u.top)ST=Math.max(0,ny-u.top);
  tr.scrollTo({left:SL,top:ST,behavior:reduce?"auto":"smooth"});
- if(outline)drawOutline();
+  if(outline&&!(isPhone()&&omode==="map"))drawOutline();
 }
 function drawOutline(){if(isPhone()){drawPhoneOutline();return}const t=THR[cur];const li=id=>{const n=BY[id];return `<li><button data-id="${id}"><span class="w ${n.w}">${esc(side(n))}</span>${id===cur?"<b>":""}${esc(n.t)}${id===cur?"</b>":""}</button>${n.n.length?`<ul>${n.n.map(li).join("")}</ul>`:""}</li>`};const o=$("#outline"),u=usable();o.style.top=u.top+"px";o.style.right=isPhone()?"14px":(u.right-14)+"px";if(isPhone())o.style.bottom=(u.bottom)+"px";o.innerHTML=`<ul>${li(t.root)}</ul>`}
 let dragged=false;
-$("#canvas").addEventListener("click",e=>{if(dragged)return;const b=e.target.closest(".nd");if(b)go(b.dataset.id,{focusTree:true})});
-$("#outline").addEventListener("click",e=>{const r=e.target.closest("[data-reader]");if(r){closeOutline();const rb=$("#rhead [data-outline]");if(rb)rb.focus({preventScroll:true});return}const tg=e.target.closest("[data-tog]");if(tg){const id=tg.dataset.tog,open=ocState.has(id)?ocState.get(id):pathTo(cur).includes(id);ocState.set(id,!open);drawPhoneOutline();const again=$("#outline [data-tog='"+id+"']");if(again)again.focus({preventScroll:true});return}const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
+$("#canvas").addEventListener("click",e=>{if(dragged)return;const b=e.target.closest(".nd");if(!b)return;if(isPhone()&&outline&&omode==="map"){selectNode(b.dataset.id);return}go(b.dataset.id,{focusTree:true})});
+$("#outline").addEventListener("click",e=>{if(e.target.closest("#tree"))return;const om=e.target.closest("[data-omode]");if(om){omode=om.dataset.omode;if(omode==="map")zmode="auto";drawPhoneOutline();const nb=$("#outline [data-omode='"+omode+"']");if(nb)nb.focus({preventScroll:true});if(omode==="map")setTimeout(()=>centerOn(cur),50);return}const zb=e.target.closest("[data-z]");if(zb){if(zb.dataset.z==="fit"){zmode="fit";drawTree()}else setZoom(zoom+(zb.dataset.z==="in"?.15:-.15));return}if(e.target.closest("[data-readsel]")){go(osel);const rb=$("#rhead .rbtn");if(rb)rb.focus({preventScroll:true});return}if(e.target.closest("[data-mine]")){selectNode(cur);centerOn(cur);const rs=$("#olsel [data-readsel]");if(rs)rs.focus({preventScroll:true});return}const r=e.target.closest("[data-reader]");if(r){closeOutline();const rb=$("#rhead [data-outline]");if(rb)rb.focus({preventScroll:true});return}const tg=e.target.closest("[data-tog]");if(tg){const id=tg.dataset.tog,open=ocState.has(id)?ocState.get(id):pathTo(cur).includes(id);ocState.set(id,!open);drawPhoneOutline();const again=$("#outline [data-tog='"+id+"']");if(again)again.focus({preventScroll:true});return}const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
 const setZoom=z=>{zmode="manual";zoom=Math.max(.45,Math.min(1.6,+z.toFixed(2)));drawTree()};
 $("#zin").addEventListener("click",()=>setZoom(zoom+.15));
 $("#zout").addEventListener("click",()=>setZoom(zoom-.15));
@@ -706,13 +728,25 @@ function drawPhoneOutline(){
   if(open)k.n.forEach(c=>walk(c,d+1));
  };
  walk(t.root,0);
- $("#outline").innerHTML=`<div class="pol-head"><button class="rbtn back" data-reader="1">${ICO_BACK}<span>Back to reading</span></button><b>Whole debate</b><span class="osub">${esc(nm(t))} · ${TNODES[t.id].length} moves</span></div><ul class="pol">${rows.join("")}</ul>`;
+ const o=$("#outline");
+ if(!$("#olhead",o))o.innerHTML=`<div class="pol-head" id="olhead"></div><div id="olmain"><ul class="pol" id="olist"></ul><div class="mzoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">&minus;</button><button data-z="fit" aria-label="Fit the whole debate">Fit</button></div></div><div id="olsel" aria-live="polite"></div>`;
+ const mp=omode==="map";o.classList.toggle("map",mp);
+ $("#olhead").innerHTML=`<div class="orow"><button class="rbtn back" data-reader="1">${ICO_BACK}<span>Back<span class="sr"> to reading</span></span></button><div class="omode" role="group" aria-label="View"><button data-omode="outline" aria-pressed="${!mp}">Outline</button><button data-omode="map" aria-pressed="${mp}">Map</button></div></div><b>Whole debate</b><span class="osub">${esc(nm(t))} · ${TNODES[t.id].length} moves</span>`;
+ $("#olist").innerHTML=rows.join("");
+ const tr=$("#tree"),mn=$("#olmain");
+ if(mp){if(tr.parentNode!==mn)mn.insertBefore(tr,mn.firstChild);if(!osel||!BY[osel]||THR[osel]!==t)osel=cur;drawTree();renderSel()}
+ else restoreTree();
 }
+let omode="outline",osel=null;
+function restoreTree(){const tr=$("#tree"),st=$("#stage");if(tr.parentNode!==st)st.insertBefore(tr,st.firstChild)}
+function renderSel(){const k=BY[osel];if(!k)return;const d=pathTo(osel).length;$("#olsel").innerHTML=`<small>${esc(side(k))} · ${d===1?"Opening":"Reply "+(d-1)}${osel===cur?" · You are here":""}</small><b>${esc(k.t)}</b><div class="row"><button class="btn" data-readsel="1">Read this move</button>${osel!==cur?`<button class="btn" data-mine="1">Show my place</button>`:""}</div>`}
+function selectNode(id){osel=id;document.querySelectorAll("#canvas .nd.sel").forEach(b=>b.classList.remove("sel"));const b=document.querySelector('#canvas .nd[data-id="'+id+'"]');if(b)b.classList.add("sel");renderSel()}
+function centerOn(id){const b=document.querySelector('#canvas .nd[data-id="'+id+'"]'),tr=$("#tree");if(!b)return;const r=b.getBoundingClientRect(),t=tr.getBoundingClientRect();tr.scrollTo({left:tr.scrollLeft+r.left-t.left-(t.width-r.width)/2,top:tr.scrollTop+r.top-t.top-(t.height-r.height)/2,behavior:reduce?"auto":"smooth"})}
 let rdrFrom=null,rdrY=0;
 function openReader(){if(!isPhone())return;const st=$("#stage");if(!st.classList.contains("rdr")){rdrFrom=document.activeElement;st.classList.add("rdr");document.documentElement.classList.add("lock");setTimeout(()=>{const b=$("#rhead .rbtn");if(b)b.focus({preventScroll:true})},30)}}
 function closeReader(){closeOutline();const st=$("#stage");if(!st.classList.contains("rdr"))return;st.classList.remove("rdr");document.documentElement.classList.remove("lock");scrollTo({top:rdrY,behavior:"instant"});if(rdrFrom&&document.contains(rdrFrom))rdrFrom.focus({preventScroll:true});rdrFrom=null}
-function openOutline(){outline=true;ocState=new Map();const o=$("#outline");o.removeAttribute("style");o.hidden=false;$("#stage").classList.add("ol");if(isPhone())drawPhoneOutline();o.scrollTop=0;const bk=$("#outline [data-reader]");if(bk)bk.focus({preventScroll:true})}
-function closeOutline(){if(!outline&&$("#outline").hidden)return;outline=false;$("#stage").classList.remove("ol");$("#outline").hidden=true;$("#view").textContent="Outline";$("#view").setAttribute("aria-pressed","false")}
+function openOutline(){outline=true;osel=cur;ocState=new Map();const o=$("#outline");o.removeAttribute("style");o.hidden=false;$("#stage").classList.add("ol");if(isPhone())drawPhoneOutline();osel=cur;const mm=$("#olmain");if(mm)mm.scrollTop=0;if(omode==="map")setTimeout(()=>centerOn(cur),50);const bk=$("#outline [data-reader]");if(bk)bk.focus({preventScroll:true})}
+function closeOutline(){restoreTree();if(!outline&&$("#outline").hidden)return;outline=false;$("#stage").classList.remove("ol");$("#outline").hidden=true;$("#view").textContent="Outline";$("#view").setAttribute("aria-pressed","false")}
 function renderSheet(){if(isPhone()){renderReader();return}
  const id=cur,n=BY[id],ms=mineSide(),cn=contested(n),path=pathTo(id);
  const p=PAR[id];$("#sb-back").hidden=!p;$("#sb-other").hidden=!p||BY[p].n.length<2;

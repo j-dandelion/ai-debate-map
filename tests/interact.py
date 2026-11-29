@@ -56,4 +56,21 @@ with sync_playwright() as p:
     ph3.keyboard.press("Escape");ph3.wait_for_timeout(200)
     assert not ph3.locator("#stage.rdr").count(), "Escape did not close the reader"
     assert ph3.evaluate("scrollY")==y0 and not ph3.evaluate("document.documentElement.classList.contains('lock')"), "page not restored"
+    # Phone map mode inside Whole debate: toggle, tap selects, Read opens the move, tree returns to the stage.
+    ph4=page(390,844,"#bn0");ph4.click("#rhead [data-outline]");ph4.wait_for_timeout(300)
+    ph4.click("[data-omode=map]");ph4.wait_for_timeout(700)
+    assert ph4.evaluate("document.getElementById('tree').parentNode.id")=="olmain", "map not in outline"
+    assert ph4.locator("#canvas .nd").count()>5, "map nodes missing"
+    assert ph4.evaluate("document.documentElement.scrollWidth")<=390, "sideways scroll in map mode"
+    ph4.evaluate("document.querySelectorAll('#canvas .nd')[1].click()");ph4.wait_for_timeout(300)
+    assert ph4.locator("#canvas .nd.sel").count()==1 and ph4.locator("#outline").is_visible(), "tap should select, not navigate"
+    want=ph4.evaluate("document.querySelector('#canvas .nd.sel').dataset.id")
+    ph4.click("[data-z=in]");ph4.wait_for_timeout(300);ph4.click("[data-z=fit]");ph4.wait_for_timeout(300)
+    ph4.click("[data-readsel]");ph4.wait_for_timeout(500)
+    assert ph4.evaluate("location.hash")=="#"+want and ph4.locator("#outline").is_hidden(), "Read this move"
+    assert ph4.evaluate("document.getElementById('tree').parentNode.id")=="stage", "tree not returned to stage"
+    ph4.click("#rhead [data-outline]");ph4.wait_for_timeout(300)
+    assert ph4.locator("#outline.map").count()==1, "map mode should persist"
+    ph4.click("[data-omode=outline]");ph4.wait_for_timeout(300)
+    assert ph4.locator("#outline .pit").count()>3 and ph4.evaluate("document.getElementById('tree').parentNode.id")=="stage", "back to outline"
     print("errors",errs);b.close()
