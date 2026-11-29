@@ -85,7 +85,12 @@
    "n": [
     "e1a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that a typical text prompt isn't the whole picture. The parent says reasoning models, image and video generation and agents running for hours use far more, and that per-prompt figures leave out training and the huge total number of prompts.",
+    "The reply says the total is still small worldwide. It says even in 2030, data centers come to just under 3% of the world's electricity, and that the International Energy Agency (IEA) calls the emissions increase small for the energy sector and says it could be offset by efficiency gains that AI makes possible.",
+    "The reply below says 'could be offset' is carrying a lot. It says those offsets depend on adoption choices that haven't been made yet, that natural gas is expanding now to meet data-center demand, and that a small share that grows about 15% a year is still a real addition."
+   ]
   },
   {
    "id": "e1a1a",

@@ -45,7 +45,12 @@
     "d1a"
    ],
    "checked": "2026-11",
-   "why": "Backed by several post-election analyses."
+   "why": "Backed by several post-election analyses.",
+   "body": [
+    "This reply answers the claim that AI floods the world with fakes. The parent lists deepfake scams, fake news, cloned voices and nonconsensual sexual images.",
+    "The reply says the election fear hasn't materialized. It says the 'fake news' part of the worry has not shown up where it was most feared, that in 2024 AI's measurable effect on elections was small, and that changing many minds at once is hard, with cheap edits and ordinary lies doing more damage than deepfakes.",
+    "The reply below says elections were never the main harm. It says the damage showed up somewhere else: recorded deepfake fraud losses reached about $3.7 billion, and 89% of that came in 2025 and 2026."
+   ]
   },
   {
    "id": "d1a",
@@ -73,7 +78,12 @@
    "n": [
     "d1a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that elections were never the main harm. The parent says the damage showed up somewhere else: recorded deepfake fraud losses reached about $3.7 billion, and 89% of that came in 2025 and 2026.",
+    "The reply says fraud existed before AI. It says scammers used phones and email long before deepfakes, and that AI is just a new tool for an old crime.",
+    "The reply below says that making a crime cheaper matters. A convincing clone of your boss's or your child's voice used to be out of reach for small-time scammers, and it says making a harm cheap and easy to scale is a real moral responsibility for whoever makes the tool."
+   ]
   },
   {
    "id": "d1a1a",

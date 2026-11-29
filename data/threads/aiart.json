@@ -85,7 +85,12 @@
     }
    ],
    "checked": "2026-11",
-   "why": "The facts about training are undisputed, and the reply accepts them."
+   "why": "The facts about training are undisputed, and the reply accepts them.",
+   "body": [
+    "This reply answers the claim that AI-assisted art is real art. The parent says art has always used new tools, from photography to Photoshop, that what makes something art is the human choices behind it, and that directing an AI involves choices.",
+    "The reply says the 'human choices' still lean on artists who weren't asked. It says the choices made when directing an AI are choices among outputs from tools trained on work by artists who didn't consent and weren't paid, so the work isn't wholly the human's own, and it adds that the tools now compete with those same artists.",
+    "The reply below says to fix the training, not the art form. It says models trained only on licensed or opted-in work exist and more are coming, and that whether AI-assisted work can be art is a separate question from how today's models were trained."
+   ]
   },
   {
    "id": "ar2a",
