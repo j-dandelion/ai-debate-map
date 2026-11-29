@@ -98,3 +98,10 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Metrics:** 534 to 543 moves, 184 to 189 end points, 377 to 395 sources, in-depth bodies 279 to 288 of 543 (53%), cross-debate pairs 120 to 121.
 - **Open:** check whether Clay or the Polymath project has published anything since Nov 29; whether Masullo's reported problems were resolved; Alpöge/Buckmaster unforced Navier-Stokes claim (not yet a move).
 - **Publish:** artifact version 1795949948-f488. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
+
+## 2026-11-29: Summary wording fixes (about 04:10)
+- **Request:** (1) "Your own enthusiasm" in the pro-AI "most exposed" list sat oddly beside the "Larger studies do show real gains" reply (`m4a1a`, which answers it); (2) the verdict sentence "Neither side's slogan survives..." may miss the mark for someone with an extreme view on one part of AI, such as generative AI.
+- **Changed:** replaced the `m4a1` entry with `sm1a` ("More alike as a group": the study showing AI helps individual writers also found their stories more similar), which ends its branch unanswered and rests on the pro-AI side's own source. Rewrote the verdict opening to name the two blanket claims (no AI of any kind; the critics have nothing) and say that positions aimed at one part of AI, such as generative AI, are tested debate by debate.
+- **Review:** small text fix, careful self-review instead of a reviewer subagent. Checked that `sm1a` is a strong move with no reply and that its text matches its node.
+- **Open:** the verdict still says "I rated", which is first person (owner decision on first-person text still pending, leads.md).
+- **Publish:** artifact version 1795950553-9293. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
