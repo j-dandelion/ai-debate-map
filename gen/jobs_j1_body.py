@@ -1,0 +1,8 @@
+import json
+f='data/threads/jobs.json'; t=json.load(open(f)); D={n['id']:n for n in t['nodes']}
+D['j1']['body']=[
+ "The evidence is a study of US census data from 1940 to 2018 by David Autor, Caroline Chin, Anna Salomons and Bryan Seegmiller, published in the Quarterly Journal of Economics. It found that roughly 60% of the jobs people hold today did not exist as occupations in 1940. The share varies by sector: about 74% of professional jobs and about 85% of health-services jobs are in occupations that emerged since 1940, against about 46% in manufacturing.",
+ "The study also says where new work comes from. Technology creates some of it, such as the 'solar photovoltaic electrician' (first recorded in 2018), but consumer demand creates much of the rest, for example tattooers and personal health-care aides for an aging population. So the defender's point is not that machines directly make every new job, but that new occupations keep appearing as incomes, tastes and needs change.",
+ "What the finding doesn't show is that every individual displaced worker finds comparable work, or that the pattern continues. The MIT News summary notes that after 1980, manufacturing declined, automation eliminated much clerical work, and new jobs split into high-end professional work and lower-paying services, which the authors call a polarization of the occupational structure. Autor himself says the post-1980 pattern could change, since 'we're in a period of potentially consequential technology transition' and the effects of AI on work are unclear. The critic's reply, 'Not lately, and not for the same people', builds on this later period."]
+D['j1']['src']=D['j1'].get('src',[])
+json.dump(t,open(f,'w'),indent=1,ensure_ascii=False); open(f,'a').write('\n')
