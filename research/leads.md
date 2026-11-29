@@ -9,7 +9,7 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 
 - **Benefits debate follow-ups.** Deepen the remaining moves (about 8 bodies still missing after the 2026-11-28 depth unit). Consider a skeptic reply that ends one more branch: optimists still have the last word in 4 of 6. Recheck Glasswing (independent triage) and FDA approval status in Q1 2027.
 - **Depth: finish partly deepened debates.** After the Nov 28 loop run: `wealth` 6 of 17, `energy` 1 of 20, `wall` 2 of 11, `rsi` 5 of 13, `mathai` 4 of 9, `psychosis` 4 of 8, `conscious` 1 of 5; `jobs` (j2, j1a1, j1a2, j2a1, j3a still open), `copy` (c2, c4 and replies), `xrisk` and `never`/`meta` replies next. Use only sources already in the map or fetch and verify first (the Nov 28 bodies were checked against pages).
-- **Source-check pending.** The first Nov 28 bodies batch was independently reviewed and fixed (d2ff2f0). Not yet reviewed: copy c2/c4, xrisk x2, wealth wr1a/wr1b/wr1b1/wr5a/wr2a, never n6 (Startup Fortune not rechecked).
+- **Source-check pending.** The first Nov 28 bodies batch was independently reviewed and fixed (d2ff2f0). Second batch reviewed and fixed (99b0032). Still unreviewed: copy c2, wealth wr1b, never n6 (Startup Fortune not rechecked).
 - **Jobs j0 node text.** Done Nov 28: reworded to the Pew and Challenger figures it can source.
 - **Milcos watch.** D.C. Circuit en banc petition (filed Oct 13) and the government's Ninth Circuit appeal (notice Oct 26) are pending; recheck in Q1 2027. Also an OpenAI-contract critique reply.
 - **Agents follow-ups.** A sourced benefit figure for the defender side; insurer exclusions status; METR time horizon 1.1 doubling time (not confirmed from METR sources).
