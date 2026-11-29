@@ -6,10 +6,11 @@ The goal: map the whole conversation about AI, not just the ethics. A reader of 
 
 Run `node scripts/check.js` for live numbers. At the end of this round:
 
-- 49 debates, 337 moves, 118 end points, 135 sources
-- Openings: 23 against AI, 16 for AI, 10 neutral questions
-- Last word: skeptical side 56, favorable side 62. In v1 it was 36 to 15.
-- Strong moves: skeptical side 49 of 163, favorable side 22 of 164
+- 61 debates, 531 moves, 184 end points, 365 sources (Nov 28, 2026, end of the hour-long loop run)
+- Openings: 26 against AI, 20 for AI, 15 neutral questions
+- Last word: skeptical side 85, favorable side 99. In v1 it was 36 to 15.
+- Strong moves: skeptical side 68 of 254, favorable side 33 of 262
+- Cross-debate links: 121 debate pairs, 74 of them two-way
 - 30 perspectives tracked: 28 drafted, 2 partly covered, none signed off yet
 
 **Known open issue:** the skeptical side still has twice as many moves rated strong. It may be honest (critics often make narrow, well-evidenced points, while defenders make broad ones), or it may be leftover overcorrection by Claude. Only an outside re-rating can tell (see Phase 1).
@@ -24,10 +25,10 @@ The map has two axes. **Topic** is what the debate is about. **Opening** is wher
 | Capabilities and hype | Just autocomplete · Hitting a wall? · AGI soon |
 | Money | Bubble? · Abundance · Anyone can start a business |
 | Work and careers | Jobs · Will AI take my job? · Productivity |
-| Everyday use | Can't trust it · Is it okay for me? · Should I disclose? · Refusing is a privilege |
+| Everyday use | Can't trust it · Should agents act on their own? · Is it okay for me? · Should I disclose? · Refusing is a privilege |
 | Creativity and culture | Creative livelihoods · AI-assisted art is art · Culture gets bland |
 | Society and relationships | Fakes · Stop thinking · AI tutors · Kids · Companionship · Health decisions · Accessibility |
-| Policy and power | Big-tech power · Surveillance · Race with China · Regulatory capture · Open models · Autonomous weapons · Who's responsible · Company hypocrisy |
+| Policy and power | Big-tech power · Surveillance · Race with China · "It's inevitable" · Regulatory capture · Open models · Autonomous weapons · Company limits on military use · Who's responsible · Company hypocrisy |
 | Safety and long-term risk | Takeover and extinction · Doom talk is marketing · Slowing costs lives · Already safer at some jobs |
 | Minds and moral status | Could AI be conscious? |
 
