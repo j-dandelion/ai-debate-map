@@ -1,0 +1,266 @@
+{
+ "id": "inevit",
+ "area": "policy",
+ "open": "for",
+ "name": "\"AI is inevitable, so resisting it is pointless\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "in0",
+   "w": "d",
+   "s": 2,
+   "t": "AI will keep spreading whatever any of us does",
+   "x": "About one in six people worldwide used a generative AI tool in the second half of 2025, by Microsoft's estimate. The cost of a given level of capability keeps falling, and downloadable models trail the best ones by only months, so no single company, country or person can stop it. The useful question is how to shape it, not whether.",
+   "src": [
+    "ms_diffusion_jan2026",
+    "epoch_price",
+    "epoch_open",
+    "boycott"
+   ],
+   "n": [
+    "in1",
+    "in2",
+    "in3"
+   ],
+   "by": "Often made by people who build with AI, and by critics who would rather argue about rules than refusal",
+   "xr": [
+    {
+     "to": "rc0",
+     "note": "The 'someone else will build it' version of inevitability"
+    },
+    {
+     "to": "m2b",
+     "note": "Whether one person's refusal changes anything"
+    }
+   ],
+   "checked": "2026-11",
+   "body": [
+    "The strongest form of this argument is about incentives, not destiny. Generative AI reached about one in six people worldwide by the second half of 2025, by Microsoft's estimate, and the cost of reaching a given level of capability keeps falling. Models anyone can download trail the best closed ones by about four months, so what one lab builds is available to everyone else not long after.",
+    "That makes unilateral restraint expensive and often pointless. A company that holds back loses customers to one that doesn't. A country that holds back can buy the same tools from abroad. A person who abstains still meets AI inside search, email, maps and the software they use at work. On this view the realistic fights are over rules, standards and who gets the gains, and time spent on whether AI should exist is time not spent on those.",
+    "What the argument does and doesn't claim: it's about whether AI as a whole can be stopped, not about whether any particular use is good. The replies that follow ask whether 'inevitable' hides choices, whether it serves the people selling AI, and whether past technologies were really stopped."
+   ]
+  },
+  {
+   "id": "in1",
+   "w": "c",
+   "s": 3,
+   "t": "Spreading is not the same as being unshaped",
+   "x": "'Inevitable' covers two claims. That AI keeps spreading is likely. That nothing about how it spreads can change doesn't follow. Who owns it, who is liable, which uses are banned, how fast it goes and what it costs are all set by laws, contracts and purchases that people make.",
+   "n": [
+    "in1a"
+   ],
+   "lg": true,
+   "why": "Pure reasoning: the second claim needs its own support, and the fact of spread doesn't supply it.",
+   "checked": "2026-11"
+  },
+  {
+   "id": "in1a",
+   "w": "d",
+   "s": 2,
+   "t": "Then the effort belongs in rules, not refusal",
+   "x": "Granting that, the practical choice is between working on how AI is governed and abstaining from it. Someone who learns AI and pushes for limits plausibly has more say in how it's used at work, at school or in their field than someone who stays out.",
+   "n": [
+    "in1a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in1a1",
+   "w": "c",
+   "s": 2,
+   "t": "Collective action, strikes included, is how some rules got made",
+   "x": "Hollywood writers struck for 148 days in 2023, mainly over pay and residuals, with AI one of the issues. The contract that ended it says AI-generated material isn't a writer's work or source material (so it can't cut a writer's credit or pay), and that a studio can't require a writer to use AI software. The strike was a main source of the bargaining power behind those terms.",
+   "src": [
+    "wga_harvard",
+    "wga_authors"
+   ],
+   "n": [
+    "in1a1a"
+   ],
+   "xr": [
+    {
+     "to": "m2b1",
+     "note": "The same case for refusal as a way to set norms"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in1a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Few workers have a union's leverage",
+   "x": "Just 10.0% of US wage and salary workers belonged to a union in 2025, and 5.9% in the private sector. A strike works when a group can stop production, and most people who refuse AI at work or school can't.",
+   "src": [
+    "bls_union"
+   ],
+   "n": [
+    "in1a1a1"
+   ],
+   "xr": [
+    {
+     "to": "l0",
+     "note": "Who holds bargaining power in AI-era work"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in2",
+   "w": "c",
+   "s": 2,
+   "t": "We have stopped technologies before",
+   "x": "The Montreal Protocol, signed in 1987, regulates nearly 100 man-made chemicals. A UN-backed panel reported in 2023 that nearly 99% of the banned ozone-depleting substances had been phased out, and that the ozone layer is on track to recover to 1980 levels by about 2040 over most of the world if current policies hold.",
+   "src": [
+    "wmo_ozone",
+    "unep_montreal"
+   ],
+   "n": [
+    "in2a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in2a",
+   "w": "d",
+   "s": 2,
+   "t": "A model is a file that can be copied",
+   "x": "Phasing out a class of chemicals meant changing what factories made, and it had ready substitutes and a limited set of producers (reasoning, not a sourced figure). Model weights are files: once published they can't be recalled, and downloadable models trail the best closed ones by about four months.",
+   "src": [
+    "epoch_open"
+   ],
+   "n": [
+    "in2a1"
+   ],
+   "xr": [
+    {
+     "to": "op0",
+     "note": "The open-model debate behind this point"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in2a1",
+   "w": "c",
+   "s": 2,
+   "t": "The costliest systems do have chokepoints",
+   "x": "The most capable models need huge amounts of computing power. Microsoft reported in November 2025 that the US and China host 86% of the world's data-center capacity (the report doesn't state how that was measured). Capacity that concentrated is something governments can see and, if they choose, regulate (data-center capacity is not the same thing as frontier training compute), so rules aimed at the frontier don't need to catch every downloadable model.",
+   "src": [
+    "ms_diffusion_nov2025"
+   ],
+   "n": [
+    "in2a1a"
+   ],
+   "xr": [
+    {
+     "to": "rc6a",
+     "note": "The same concentration, argued as a limit on who can race"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in3",
+   "w": "c",
+   "s": 2,
+   "t": "The framing is not neutral",
+   "x": "'Adopt now or be left behind' is useful to companies that profit from adoption. One opinion piece on IE University's IE Insights argues that the framing also lets companies present voluntary slowdowns as responsibility and strengthens their role in defining AI governance, while the public is excluded from the debate about the technology we want.",
+   "src": [
+    "ie_inevit"
+   ],
+   "n": [
+    "in3a"
+   ],
+   "by": "People skeptical of AI hype",
+   "checked": "2026-11"
+  },
+  {
+   "id": "in3a",
+   "w": "d",
+   "s": 3,
+   "t": "Who benefits doesn't decide whether it's true",
+   "x": "Industry has an interest in saying AI will spread, and that alone doesn't make the prediction wrong. A claim has to be checked against evidence, whoever makes it.",
+   "n": [
+    "in3a1"
+   ],
+   "lg": true,
+   "why": "Pure reasoning: where a claim comes from doesn't settle whether it is true.",
+   "checked": "2026-11"
+  },
+  {
+   "id": "in3a1",
+   "w": "c",
+   "s": 2,
+   "t": "Then check it: most people haven't used it",
+   "x": "By Microsoft's estimate about one in six people used generative AI in the second half of 2025, so five in six hadn't in that period, and the share rose 1.2 percentage points on the first half (Microsoft calls it continued growth). Two researchers argue that the claim that AI will profoundly transform society carries a heavy burden of proof, partly because long-run technology predictions are unreliable. That is a claim about transformation, not about how many people use it.",
+   "src": [
+    "ms_diffusion_jan2026",
+    "fisher_arxiv"
+   ],
+   "n": [
+    "in3a1a"
+   ],
+   "xr": [
+    {
+     "to": "wl0",
+     "note": "Whether progress and uptake keep going at this pace"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in3a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Uneven spread didn't stop the internet",
+   "x": "About three-quarters of the world was online in 2025, yet 94% of people in high-income countries used the internet against 23% in low-income countries, according to the ITU. Technologies spread unevenly for decades, and one still in the middle of spreading doesn't show that its direction is open.",
+   "src": [
+    "itu_2025"
+   ],
+   "n": [],
+   "cx": "Whether today's uneven AI uptake is the early stage of a spread or a sign that it won't take over.",
+   "tk": "An early, uneven curve fits both stories. What would separate them is whether usage keeps climbing outside the places where it started.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "in2a1a",
+   "w": "d",
+   "s": 2,
+   "t": "The two biggest hosts are rivals",
+   "x": "Rules on frontier systems would need the US and China, which host most of the capacity, to bind themselves at the same moment while racing each other. A limit that only one side accepts is the situation the race debate describes, and it does nothing about models already published.",
+   "n": [],
+   "cx": "Whether the US and China would agree to limit frontier systems.",
+   "tk": "Rules on the biggest systems are easier to enforce than rules on everyday ones, if governments choose to act. It would take the US and China acting together, and it does little about models already published. Which matters more depends on whether the main risks come from the frontier or from the wide spread of ordinary tools.",
+   "kind": "prediction",
+   "xr": [
+    {
+     "to": "rc0",
+     "note": "The race logic that makes joint limits hard"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in1a1a1",
+   "w": "c",
+   "s": 2,
+   "t": "Courts and legislatures are levers too",
+   "x": "A judge approved a $1.5 billion settlement over pirated books in Anthropic's training data in July 2026, and the EU has banned a defined list of AI uses since February 2025. Neither needed a union. Collective action also runs through lawsuits, professional bodies and votes.",
+   "src": [
+    "bartz",
+    "eu_ai_first_rules"
+   ],
+   "n": [],
+   "cx": "Whether most people can reach a lever, or only the organized and well-funded.",
+   "tk": "The writers' deal shows organized action can win concrete terms, and lawsuits and laws show there are other routes. Whether most workers can reach any of them, given that union membership is low and litigation is costly, is the open part.",
+   "kind": "facts",
+   "checked": "2026-11"
+  }
+ ]
+}

@@ -182,7 +182,8 @@
    "slop",
    "benefits",
    "rsi",
-   "mathai"
+   "mathai",
+   "inevit"
   ],
   "status": "drafted",
   "signoff": false
@@ -200,7 +201,8 @@
    "noethics",
    "benefits",
    "rsi",
-   "mathai"
+   "mathai",
+   "inevit"
   ],
   "status": "drafted",
   "signoff": false
@@ -295,7 +297,8 @@
    "bubble",
    "noethics",
    "benefits",
-   "psychosis"
+   "psychosis",
+   "inevit"
   ],
   "status": "drafted",
   "signoff": false
@@ -319,7 +322,8 @@
   "threads": [
    "smallbiz",
    "productivity",
-   "noethics"
+   "noethics",
+   "inevit"
   ],
   "status": "drafted",
   "signoff": false

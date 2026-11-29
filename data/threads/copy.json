@@ -164,6 +164,10 @@
     {
      "to": "tn1",
      "note": "The same argument in the training debate."
+    },
+    {
+     "to": "sp2",
+     "note": "The creators' side: AI answers cut traffic to the sites they learned from"
     }
    ]
   },

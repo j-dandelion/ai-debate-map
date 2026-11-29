@@ -19,7 +19,7 @@ The map should cover the arguments people really make, in roughly the words they
 | Being anti-AI works as an identity signal; dissent invites a pile-on | Substack, Tildes | Partly (`meta`) |
 | People who build with AI see critics as stuck in 2023 | X via Digg | Partly (`hype`, `wall`) |
 | AI uses lots of resources and gives nothing back | LessWrong shortform quoting a common claim | Yes (`energy`, `use`) |
-| "AI is inevitable, so resisting is pointless" (and the reply that inevitability is a sales pitch) | HN "LLM Inevitabilism" thread, 1,700+ points (Jul 2025) | **No** (lead) |
+| "AI is inevitable, so resisting is pointless" (and the reply that inevitability is a sales pitch) | HN "LLM Inevitabilism" thread, 1,700+ points (Jul 2025); essays by Furze, Sanguinetti (IE), Eisikovits | **Added** (`inevit`, Nov 28) |
 | AI writes bad code and creates tech debt / huge productivity gains | HN, constantly (2026) | Yes (`productivity`, `meta` m4a1) |
 | AI hardware goes obsolete fast, unlike fiber in 2000 | HN (2026) | Yes (`bubble`, "Chips age in years, fiber in decades") |
 | "Is AI moving faster than people think?" (a viral Feb 2026 X post by an AI company CEO, about 80M views, and replies) | X via podcasts | Partly (`hype`, `agi`) |
@@ -32,3 +32,4 @@ The map should cover the arguments people really make, in roughly the words they
 
 - **2026-11-28:** First pass during setup. One search; leads recorded in `leads.md`.
 - **2026-11-28 (run 2):** Searched `site:reddit.com AI debate`, `site:x.com` hot takes and Ask HN threads. Reddit roundup newsletters on Google Groups (search "Reddit AI Summary" or "Redsum Intelligence") are a useful way to see Reddit topics, since Reddit itself is blocked. New lead: AI "inevitabilism." Confirmed the map already covers several recurring arguments (chip depreciation, code quality).
+- **2026-11-28 (run 3):** Searched the inevitability framing (essays, HN thread, academic papers). Found the argument comes in three versions: it will spread, someone else will build it, and resisting is pointless. The critique says it hides choices and serves sellers; the reply is that a claim's origin doesn't decide its truth. Turned into the `inevit` debate.

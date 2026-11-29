@@ -169,6 +169,10 @@
     {
      "to": "o2",
      "note": "Whether one person's use changes anything."
+    },
+    {
+     "to": "in0",
+     "note": "The collective version of the same claim"
     }
    ]
   },

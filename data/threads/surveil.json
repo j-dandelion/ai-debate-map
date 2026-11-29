@@ -91,7 +91,13 @@
    "cx": "Whether safeguards hold up in practice.",
    "tk": "The track record suggests safeguards help but fail sometimes. I'd require them by law and check whether they're followed.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rc3",
+     "note": "The democracy-versus-dictatorship split, applied to policing"
+    }
+   ]
   }
  ]
 }

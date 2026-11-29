@@ -34,6 +34,10 @@
     {
      "to": "ag0",
      "note": "Whether human-level AI is close."
+    },
+    {
+     "to": "in3a1",
+     "note": "Whether 'inevitable' is a forecast with evidence or an assumption"
     }
    ]
   },

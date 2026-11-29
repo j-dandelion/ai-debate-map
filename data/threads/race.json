@@ -35,6 +35,10 @@
     {
      "to": "hy1",
      "note": "Whether 'better us than them' justifies racing between companies."
+    },
+    {
+     "to": "in0",
+     "note": "Whether \"inevitable\" is a fact or a way of ending the argument"
     }
    ]
   },

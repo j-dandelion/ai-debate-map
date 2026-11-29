@@ -40,7 +40,17 @@
    "n": [
     "rs1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ps1a",
+     "note": "A case of makers' responsibility when chatbots harm users"
+    },
+    {
+     "to": "d2a",
+     "note": "A case of makers' responsibility for misuse: image tools"
+    }
+   ]
   },
   {
    "id": "rs1a",

@@ -1318,5 +1318,41 @@
  "ms_diffusion_nov2025": {
   "title": "Microsoft: AI Diffusion Report, mapping global AI adoption and innovation (Nov 2025)",
   "url": "https://news.microsoft.com/source/emea/features/ai-diffusion-report-mapping-global-ai-adoption-and-innovation-3/"
+ },
+ "wmo_ozone": {
+  "title": "WMO and UNEP: Ozone layer recovery is on track (Jan 2023)",
+  "url": "https://wmo.int/news/media-centre/ozone-layer-recovery-track-helping-avoid-global-warming-05degc"
+ },
+ "ie_inevit": {
+  "title": "IE Insights: Is AI Inevitable? (Oct 2026, opinion)",
+  "url": "https://www.ie.edu/insights/articles/is-ai-inevitable/"
+ },
+ "fisher_arxiv": {
+  "title": "Fisher and Severini: Making AI Inevitable? Historical perspective and the problems of predicting long-term technological change (arXiv, Aug 2025)",
+  "url": "https://arxiv.org/abs/2508.16692"
+ },
+ "wga_authors": {
+  "title": "Authors Guild: WGA agreement introduces key protections against AI (2023)",
+  "url": "https://authorsguild.org/news/wga-agreement-introduces-key-protections-for-tv-and-film-writers-against-ai/"
+ },
+ "wga_harvard": {
+  "title": "Harvard Journal on Sports and Entertainment Law: Hollywood unions take different approaches to AI protections (Oct 2023)",
+  "url": "https://journals.law.harvard.edu/jsel/2023/10/hollywood-unions-take-different-approaches-to-ai-protections"
+ },
+ "bls_union": {
+  "title": "US Bureau of Labor Statistics: Union members, 2025",
+  "url": "https://www.bls.gov/news.release/union2.nr0.htm"
+ },
+ "itu_2025": {
+  "title": "ITU: Facts and Figures 2025 (Nov 2025)",
+  "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-facts-and-figures.aspx"
+ },
+ "unep_montreal": {
+  "title": "UNEP OzonAction: About the Montreal Protocol",
+  "url": "https://www.unep.org/ozonaction/who-we-are/about-montreal-protocol"
+ },
+ "eu_ai_first_rules": {
+  "title": "European Commission: First rules of the AI Act are now applicable (Feb 2025)",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/first-rules-artificial-intelligence-act-are-now-applicable"
  }
 }
