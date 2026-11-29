@@ -178,7 +178,12 @@
     "d3a",
     "d2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI floods the world with fakes. The parent lists deepfake scams, fake news, cloned voices and nonconsensual sexual images.",
+    "The reply says AI also helps detect and debunk fakes, through detection tools, fact-checking assistants and standards that track where content came from.",
+    "Two replies below respond to it. One says fact-checking AI can't be assumed safe: detection keeps lagging behind generation, and researchers testing AI tools in 2026 found that models sometimes suggested ways around their own election safeguards. The other says debunking doesn't undo nonconsensual sexual deepfakes, because the harm is the image itself, and it cites Grok being used in January 2026 to make sexualized images of real women and girls at huge scale."
+   ]
   },
   {
    "id": "d3a",

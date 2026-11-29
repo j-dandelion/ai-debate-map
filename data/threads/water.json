@@ -83,7 +83,12 @@
     "w1a1a"
    ],
    "checked": "2026-11",
-   "why": "Concedes the reply's point and locates the problem where the evidence puts it, at particular sites."
+   "why": "Concedes the reply's point and locates the problem where the evidence puts it, at particular sites.",
+   "body": [
+    "This reply answers the point that Google counts on-site cooling water but not the water used off-site to generate the electricity. The parent cites researcher Shaolei Ren, who says the off-site share can be large, and that global totals also hide strain on particular towns.",
+    "The reply says it's then a question of where data centers are built. National totals are manageable, and it says the problem is particular sites in the wrong places, while some newer facilities use closed-loop or recycled-water cooling that consumes almost nothing.",
+    "The reply below says siting is going badly. It cites a June 2026 Guardian analysis finding that about two-thirds of the 809 data centers planned in the US are headed for areas that had drought in the past year, and says host towns' water systems can face costly upgrades and communities often can't get basic water figures before projects are approved."
+   ]
   },
   {
    "id": "w1a1a",
