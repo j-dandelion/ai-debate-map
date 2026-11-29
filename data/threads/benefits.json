@@ -138,7 +138,7 @@
    "xr": [
     {
      "to": "hl1",
-     "note": "The screening trial in the health debate"
+     "note": "The same Swedish screening trial, with more detail."
     }
    ],
    "checked": "2026-11"
@@ -215,7 +215,7 @@
     },
     {
      "to": "ac0",
-     "note": "Related: the accessibility debate"
+     "note": "The accessibility debate's case that AI opens access to expert help."
     }
    ],
    "checked": "2026-11"
@@ -235,8 +235,8 @@
    "n": [],
    "xr": [
     {
-     "to": "tr0",
-     "note": "Related: 'You can't trust what it says'"
+     "to": "tu1",
+     "note": "How many students use AI to skip the work."
     }
    ],
    "cx": "Whether AI help reaches people in forms that actually work, or mostly as unsupervised chatbots.",
@@ -345,6 +345,12 @@
     "Big general-purpose technologies often look disappointing at first. Electric power was commercially available by the early 1880s, yet US productivity didn't leap until the 1920s, four decades later. Economic historian Paul David showed why: factories first swapped a steam engine for an electric one and changed little else. The gains came when factories were redesigned around many small motors.",
     "Computers may have followed a similar pattern, but the cause is disputed. Robert Solow wrote in 1987 that the computer age was visible everywhere but in the productivity statistics, and the gains showed up in the late 1990s. Some economists blamed slow diffusion, others blamed the way output is measured.",
     "On this view, small early estimates for AI are what you'd expect. The tools exist, but businesses haven't yet reorganized work around them, and that reorganization is where most of the payoff comes from."
+   ],
+   "xr": [
+    {
+     "to": "pd2a",
+     "note": "Why new technology can take years to pay off."
+    }
    ]
   },
   {
@@ -405,7 +411,7 @@
    "xr": [
     {
      "to": "sl1a",
-     "note": "Related: the debate about slowing AI down"
+     "note": "The debate about slowing AI down."
     }
    ],
    "cx": "Whether AI's benefits can be separated from its harms, and who should decide the trade-off.",

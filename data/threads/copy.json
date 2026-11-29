@@ -25,7 +25,17 @@
     "c4"
    ],
    "checked": "2026-11",
-   "why": "The core facts (training without permission, dozens of lawsuits) are not in dispute."
+   "why": "The core facts (training without permission, dozens of lawsuits) are not in dispute.",
+   "xr": [
+    {
+     "to": "ar2",
+     "note": "The same claim as it affects artists."
+    },
+    {
+     "to": "n2a",
+     "note": "The 'built on theft' claim as a reason never to use AI."
+    }
+   ]
   },
   {
    "id": "c1",
@@ -182,7 +192,13 @@
    "n": [
     "c3a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "et1",
+     "note": "Whether licensing deals amount to consent and payment."
+    }
+   ]
   },
   {
    "id": "c3a",

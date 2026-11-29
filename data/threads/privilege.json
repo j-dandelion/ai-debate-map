@@ -33,7 +33,13 @@
     "The pattern repeats elsewhere. In a World Bank trial in Nigeria, six weeks of after-school tutoring with GPT-4 produced learning gains equal to 1.5 to 2 years of ordinary schooling, in a country where private tutors are out of reach for most families. Blind and low-vision people use AI to read mail and describe their surroundings without waiting for a volunteer. People writing in their second language use it to sound fluent, and they're also the people AI-detection tools most often wrongly accuse of cheating.",
     "This move doesn't show that AI help is good help; that's the next question in this debate. It shows that a blanket 'never use AI' rule costs the least for the people who need help the least."
    ],
-   "why": "Four independent lines of evidence (legal aid gaps, a randomized tutoring trial, accessibility use, and detector bias) show the cost of refusing AI falls on people without alternatives. It explicitly leaves the quality question to the next move and doesn't treat the filing data as proof of cause."
+   "why": "Four independent lines of evidence (legal aid gaps, a randomized tutoring trial, accessibility use, and detector bias) show the cost of refusing AI falls on people without alternatives. It explicitly leaves the quality question to the next move and doesn't treat the filing data as proof of cause.",
+   "xr": [
+    {
+     "to": "bn3",
+     "note": "The expert-help argument this builds on."
+    }
+   ]
   },
   {
    "id": "pv1",

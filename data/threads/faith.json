@@ -31,7 +31,7 @@
    "xr": [
     {
      "to": "j0",
-     "note": "The jobs argument underneath."
+     "note": "The jobs argument this builds on."
     }
    ]
   },
@@ -67,7 +67,7 @@
    "xr": [
     {
      "to": "j1a2",
-     "note": "Whether job loss is a policy problem."
+     "note": "A policy answer to job loss."
     }
    ]
   },
@@ -118,13 +118,7 @@
     "fa4a"
    ],
    "checked": "2026-11",
-   "s": 2,
-   "xr": [
-    {
-     "to": "hl0",
-     "note": "Whether AI should be making health decisions."
-    }
-   ]
+   "s": 2
   },
   {
    "id": "fa4a",

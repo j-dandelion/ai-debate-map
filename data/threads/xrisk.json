@@ -29,7 +29,13 @@
     "x4"
    ],
    "checked": "2026-11",
-   "by": "AI safety researchers and some AI pioneers, such as Geoffrey Hinton and Yoshua Bengio"
+   "by": "AI safety researchers and some AI pioneers, such as Geoffrey Hinton and Yoshua Bengio",
+   "xr": [
+    {
+     "to": "n2b",
+     "note": "The 'never' position that rests on catastrophic risk."
+    }
+   ]
   },
   {
    "id": "x1",
@@ -67,7 +73,7 @@
    "xr": [
     {
      "to": "au0",
-     "note": "Whether 'just autocomplete' still fits."
+     "note": "The 'just autocomplete' counter-claim."
     }
    ],
    "cx": "How capable today's AI really is, and how fast that is changing.",
@@ -102,13 +108,7 @@
    ],
    "checked": "2026-11",
    "why": "Directly supported by stress tests across many developers.",
-   "by": "People worried about extinction risk",
-   "xr": [
-    {
-     "to": "ri3",
-     "note": "Labs say safe self-improvement is an unsolved problem."
-    }
-   ]
+   "by": "People worried about extinction risk"
   },
   {
    "id": "x1a1a1",
@@ -295,7 +295,13 @@
     "x3a1"
    ],
    "checked": "2026-11",
-   "by": "People worried about extinction risk"
+   "by": "People worried about extinction risk",
+   "xr": [
+    {
+     "to": "hy1a",
+     "note": "A critique of 'if we don't, someone worse will'."
+    }
+   ]
   },
   {
    "id": "x3a1",
@@ -314,6 +320,10 @@
     {
      "to": "rc5",
      "note": "The US-China AI channel, a first step and its limits."
+    },
+    {
+     "to": "ml2a",
+     "note": "A treaty as the answer to arms races."
     }
    ]
   },

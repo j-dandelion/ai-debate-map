@@ -23,7 +23,13 @@
     "l2"
    ],
    "checked": "2026-11",
-   "why": "Documented by investigative reporting; the replies change the comparison rather than disputing the facts."
+   "why": "Documented by investigative reporting; the replies change the comparison rather than disputing the facts.",
+   "xr": [
+    {
+     "to": "gs0",
+     "note": "The Global South debate on data work and AI."
+    }
+   ]
   },
   {
    "id": "l1",

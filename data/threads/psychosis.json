@@ -35,7 +35,17 @@
     "ps2",
     "ps3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "h1a",
+     "note": "Products designed to keep users hooked."
+    },
+    {
+     "to": "cn2",
+     "note": "Whether treating AI as conscious deepens this."
+    }
+   ]
   },
   {
    "id": "ps1",
@@ -148,7 +158,7 @@
    "xr": [
     {
      "to": "hl2a",
-     "note": "Related: 'Many people have no therapist at all'"
+     "note": "The argument that many people have no access to therapy."
     }
    ],
    "checked": "2026-11"

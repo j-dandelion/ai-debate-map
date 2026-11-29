@@ -24,13 +24,7 @@
     "p1",
     "p2"
    ],
-   "checked": "2026-11",
-   "xr": [
-    {
-     "to": "sv0",
-     "note": "Data collected about you can feed surveillance."
-    }
-   ]
+   "checked": "2026-11"
   },
   {
    "id": "p1",

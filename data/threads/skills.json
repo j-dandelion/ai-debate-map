@@ -23,7 +23,17 @@
     "s1",
     "s2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "fa5",
+     "note": "The argument that skills fade when machines do the work."
+    },
+    {
+     "to": "tr1a",
+     "note": "Evidence on whether people check AI answers."
+    }
+   ]
   },
   {
    "id": "s1",
@@ -82,7 +92,7 @@
    "xr": [
     {
      "to": "tu1",
-     "note": "Whether tutoring designed for learning changes this."
+     "note": "How many students use AI to skip the work."
     }
    ]
   },

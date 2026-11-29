@@ -43,7 +43,13 @@
    "n": [
     "j1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "n6a1",
+     "note": "The farm-jobs history behind this claim."
+    }
+   ]
   },
   {
    "id": "j1a",
@@ -152,7 +158,13 @@
    "n": [
     "j2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "pd0",
+     "note": "Evidence on AI productivity gains."
+    }
+   ]
   },
   {
    "id": "j2a",

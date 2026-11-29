@@ -61,6 +61,10 @@
     {
      "to": "j2a",
      "note": "The same point in the jobs debate"
+    },
+    {
+     "to": "n6a",
+     "note": "The tractor analogy and who owns the gains."
     }
    ],
    "checked": "2026-11"
@@ -158,8 +162,8 @@
    "checked": "2026-11",
    "xr": [
     {
-     "to": "j3",
-     "note": "Whether AI helps workers more than it replaces them."
+     "to": "j2a1",
+     "note": "The same evidence that AI helps less experienced workers most."
     }
    ]
   },
@@ -202,11 +206,11 @@
    "xr": [
     {
      "to": "ab2b",
-     "note": "Related: the abundance debate"
+     "note": "Whether abundance would break up concentrated power."
     },
     {
      "to": "j2a1",
-     "note": "Related: the jobs debate"
+     "note": "Whether cheap expertise reaches ordinary people."
     }
    ],
    "checked": "2026-11"
@@ -336,8 +340,8 @@
    ],
    "xr": [
     {
-     "to": "gs0",
-     "note": "Continues in the Global South debate"
+     "to": "gs1a",
+     "note": "The same adoption figures, in the Global South debate."
     }
    ],
    "checked": "2026-11"

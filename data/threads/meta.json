@@ -26,7 +26,13 @@
     "m3",
     "m4"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "n5",
+     "note": "The identity-and-fear claim."
+    }
+   ]
   },
   {
    "id": "m1",
@@ -290,7 +296,13 @@
     "m4a1a"
    ],
    "checked": "2026-11",
-   "why": "A controlled trial directly measured the gap between perceived and actual speed. It claims only that self-reports are biased."
+   "why": "A controlled trial directly measured the gap between perceived and actual speed. It claims only that self-reports are biased.",
+   "xr": [
+    {
+     "to": "pd1",
+     "note": "Evidence that the gains vary a lot."
+    }
+   ]
   },
   {
    "id": "m4a1a",

@@ -28,6 +28,16 @@
     "'Recursive self-improvement' means AI doing the work that makes the next AI better, so each generation arrives faster than the last. It isn't a single event. Researchers describe a ladder: people writing all the code, then chatbots helping with snippets, then coding agents, then agents that run experiments and hand work to other agents. The last rung, systems that build and train their successors with little human input, hasn't been shown yet.",
     "What has changed is how far up the ladder the labs say they are. Anthropic says AI wrote over 80% of the code merged into its codebase by May 2026. OpenAI said in September 2026 that it had reached an 'automated research intern', a system that does well-defined research tasks under human direction. These are the companies' own descriptions. One outside check of Anthropic exists, and it was partly redacted. None has been published for OpenAI.",
     "The debate has two parts: whether the loop is really speeding up progress, and what follows if it does. People who agree on the facts can still disagree sharply on the second part."
+   ],
+   "xr": [
+    {
+     "to": "wl0",
+     "note": "Whether progress is hitting a wall."
+    },
+    {
+     "to": "ag0",
+     "note": "Whether human-level AI is close."
+    }
    ]
   },
   {

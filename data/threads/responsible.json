@@ -19,7 +19,13 @@
     "rs1",
     "rs2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "tl0",
+     "note": "Whether the people who use a tool are the ones responsible."
+    }
+   ]
   },
   {
    "id": "rs1",

@@ -28,7 +28,7 @@
    "xr": [
     {
      "to": "ri0",
-     "note": "If AI starts doing AI research, timelines could shorten."
+     "note": "Whether AI is already speeding up AI research."
     },
     {
      "to": "wl0",
@@ -77,7 +77,13 @@
    "n": [
     "ag2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "hp0",
+     "note": "The claim that doom talk is marketing."
+    }
+   ]
   },
   {
    "id": "ag2a",
@@ -101,7 +107,7 @@
     },
     {
      "to": "x1a",
-     "note": "Fast progress and what it means for risk."
+     "note": "The risk debate's account of fast capability gains."
     }
    ]
   }

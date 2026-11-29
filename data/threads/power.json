@@ -23,7 +23,13 @@
     "k2"
    ],
    "checked": "2026-11",
-   "why": "Specific, sourced spending and market figures."
+   "why": "Specific, sourced spending and market figures.",
+   "xr": [
+    {
+     "to": "sb2",
+     "note": "Platforms taking the gains."
+    }
+   ]
   },
   {
    "id": "k1",

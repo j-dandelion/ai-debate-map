@@ -35,7 +35,13 @@
    "n": [
     "ab1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "bn5",
+     "note": "The 'could be' critique of claims about benefits."
+    }
+   ]
   },
   {
    "id": "ab1a",
@@ -71,8 +77,8 @@
      "note": "Who owns the gains from AI, argued from the worker's side."
     },
     {
-     "to": "wr1",
-     "note": "Who owns the gains: the wealth debate"
+     "to": "fa2a",
+     "note": "The argument that the gains have to be shared on purpose."
     }
    ],
    "checked": "2026-11",
@@ -109,6 +115,10 @@
     {
      "to": "k1",
      "note": "Whether competition and open models stop power from concentrating."
+    },
+    {
+     "to": "wr3",
+     "note": "The case that cheap AI spreads the gains as lower prices."
     }
    ],
    "dp": "This is the case many strongly pro-AI people make: post-scarcity doesn't just make everyone richer, it dissolves the advantages that concentrated power depends on, the way printing broke the monopoly on books."

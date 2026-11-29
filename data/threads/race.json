@@ -25,7 +25,17 @@
     "rc4",
     "rc5"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "x3",
+     "note": "Why racing is dangerous, in the risk debate."
+    },
+    {
+     "to": "hy1",
+     "note": "Whether 'better us than them' justifies racing between companies."
+    }
+   ]
   },
   {
    "id": "rc1",
@@ -41,10 +51,6 @@
     {
      "to": "x3a",
      "note": "Racing as an arms-race dynamic."
-    },
-    {
-     "to": "ri3",
-     "note": "Racing to automate AI research raises the same safety question."
     }
    ],
    "checked": "2026-11"
@@ -88,13 +94,7 @@
    "n": [
     "rc2a"
    ],
-   "checked": "2026-11",
-   "xr": [
-    {
-     "to": "sv0",
-     "note": "How states use AI on their own people."
-    }
-   ]
+   "checked": "2026-11"
   },
   {
    "id": "rc2a",
@@ -126,7 +126,7 @@
    "xr": [
     {
      "to": "sv2a",
-     "note": "Safeguards on AI surveillance can be removed when priorities change."
+     "note": "Whether policies actually constrain how police and agencies use AI."
     }
    ],
    "checked": "2026-11"

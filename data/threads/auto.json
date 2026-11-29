@@ -20,7 +20,13 @@
     "au1",
     "au2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "x1",
+     "note": "The same dismissal, argued in the risk debate."
+    }
+   ]
   },
   {
    "id": "au1",

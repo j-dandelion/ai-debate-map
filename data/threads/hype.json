@@ -29,6 +29,10 @@
     {
      "to": "x0",
      "note": "The risk claim at issue."
+    },
+    {
+     "to": "hy0",
+     "note": "Whether labs' safety claims are hypocritical."
     }
    ]
   },

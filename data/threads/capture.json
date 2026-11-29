@@ -24,7 +24,13 @@
     "cp1",
     "cp2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "hp1a",
+     "note": "Whether sincere safety concern can serve big companies."
+    }
+   ]
   },
   {
    "id": "cp1",

@@ -23,13 +23,7 @@
     "hl1",
     "hl2"
    ],
-   "checked": "2026-11",
-   "xr": [
-    {
-     "to": "tr0",
-     "note": "Whether AI health answers can be trusted."
-    }
-   ]
+   "checked": "2026-11"
   },
   {
    "id": "hl1",
@@ -78,7 +72,7 @@
    "xr": [
     {
      "to": "ps0",
-     "note": "Related: 'Chatbots are pushing people into delusions'"
+     "note": "The debate over chatbots and delusions."
     }
    ]
   },
