@@ -1478,5 +1478,17 @@
  "openai_atlas": {
   "title": "OpenAI: Continuously hardening ChatGPT Atlas against prompt injection attacks (Dec 22, 2025)",
   "url": "https://openai.com/index/hardening-atlas-against-prompt-injection"
+ },
+ "ucla_collingridge": {
+  "title": "UCLA Law Review: Social Control of Technological Risks: The Dilemma of Knowledge and Control in Practice, and Ways to Surmount It",
+  "url": "https://www.uclalawreview.org/?p=7106"
+ },
+ "arxiv_innov_rights": {
+  "title": "Position paper: If Innovation in AI Systematically Violates Fundamental Rights, Is It Innovation at All? (arXiv 2511.00027)",
+  "url": "https://arxiv.org/pdf/2511.00027"
+ },
+ "collingridge_wiki": {
+  "title": "Wikipedia: Collingridge dilemma",
+  "url": "https://en.wikipedia.org/wiki/Collingridge_dilemma"
  }
 }

@@ -51,7 +51,8 @@
    "t": "Spreading is not the same as being unshaped",
    "x": "'Inevitable' covers two claims. That AI keeps spreading is likely. That nothing about how it spreads can change doesn't follow. Who owns it, who is liable, which uses are banned, how fast it goes and what it costs are all set by laws, contracts and purchases that people make.",
    "n": [
-    "in1a"
+    "in1a",
+    "in1b"
    ],
    "lg": true,
    "why": "Pure reasoning: the second claim needs its own support, and the fact of spread doesn't supply it.",
@@ -284,6 +285,36 @@
    "cx": "Whether most people can reach a lever, or only the organized and well-funded.",
    "tk": "The writers' deal shows organized action can win concrete terms, and lawsuits and laws show there are other routes. Whether most workers can reach any of them, given that union membership is low and litigation is costly, is the open part.",
    "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "in1b",
+   "w": "d",
+   "s": 2,
+   "t": "Rules are easiest to change when we know least",
+   "x": "David Collingridge's 1980 book The Social Control of Technology described a double bind. Early in a technology's life, its harms aren't well enough known to support effective control. By the time they are known, the technology is entrenched and change is costly. A defender can say this is what 'inevitable' points to: not that nothing can be changed, but that the window when change is easiest is the window when we know least.",
+   "src": [
+    "ucla_collingridge",
+    "collingridge_wiki"
+   ],
+   "n": [
+    "in1b1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "in1b1",
+   "w": "c",
+   "s": 2,
+   "t": "The dilemma isn't a counsel of despair",
+   "x": "A 2025 position paper notes that Collingridge did not claim the dilemma is insurmountable; he advocated governance that adapts as evidence arrives. One practical reading of that answer is rules written to be reviewed and revised, instead of fixed once (an interpretation, not a quotation from the paper). The same paper argues this matters for AI because deployment in high-stakes areas can embed problems before they are recognized.",
+   "src": [
+    "arxiv_innov_rights"
+   ],
+   "n": [],
+   "cx": "Whether rules can be made early enough to matter and flexible enough not to be wrong.",
+   "tk": "Whether adaptive rules can be written and enforced in practice is open. One side points to the cost of waiting until harms are visible, the other to the risk of guessing wrong early and locking in the guess.",
+   "kind": "prediction",
    "checked": "2026-11"
   }
  ]
