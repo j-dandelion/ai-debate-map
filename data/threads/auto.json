@@ -14,11 +14,12 @@
    "w": "c",
    "t": "It's just fancy autocomplete",
    "s": 2,
-   "x": "Language models predict the next word from patterns in text. There's no understanding behind it, only statistics, so talk of 'intelligence' is hype.",
+   "x": "Language models predict the next word from patterns in text. There's no understanding behind it, only statistics, and some argue text alone can't tie words to the world. Talk of 'intelligence' is hype.",
    "src": [],
    "n": [
     "au1",
     "au3",
+    "au4",
     "au2"
    ],
    "checked": "2026-11",
@@ -29,9 +30,9 @@
     }
    ],
    "body": [
-    "This opening says language models only predict the next word from patterns in text, and that nothing resembling understanding sits behind that, so talk of 'intelligence' is hype. The claim is partly about how the systems work and partly about how they should be described.",
-    "Language models are first trained to predict the next piece of text, and supporters treat that as the whole story. They say statistics alone cannot amount to understanding, and that words like 'reasoning' and 'intelligence' mislead the public.",
-    "The two replies take different routes. One says that to predict well a system may have to keep track of what is going on, so the training goal does not settle what it does internally. The other says that whatever the label, working code, real security bugs found and passed exams do not change what the systems do to jobs, science or safety."
+    "This opening says language models only predict the next word from patterns in text, that nothing resembling understanding sits behind that, and that talk of 'intelligence' is hype. The claim is partly about how the systems work and partly about how they should be described.",
+    "Language models are first trained to predict the next piece of text, and supporters of the claim treat that as the whole story. They say statistics alone cannot amount to understanding, that words like 'reasoning' and 'intelligence' mislead the public, and some say a system which only sees text has no way to connect words to what they stand for.",
+    "The replies take different routes. One says that to predict well a system may have to keep track of what is going on, so the training goal does not settle what it does internally. One says the label describes only the first stage of training. One says current systems carry out long multi-step tasks, which text completion does not describe. The last says that whatever the label, working code, real security bugs found and passed exams do not change what the systems do to jobs, science or safety."
    ]
   },
   {
@@ -46,14 +47,15 @@
     "iasr_cap"
    ],
    "n": [
-    "au1a"
+    "au1a",
+    "au1b"
    ],
    "checked": "2026-11",
    "why": "Specific research findings that sit badly with 'just predicting the next word'. They don't show understanding.",
    "body": [
     "This reply answers the claim that AI is just fancy autocomplete. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
     "The reply says predicting well can require real modeling. It says that predicting well often means keeping track of what's going on, that some studies of open models find internal representations of places, dates and words not yet written, and that top systems now reach gold-medal level on Math Olympiad problems. One caveat: the planning study has an Anthropic-affiliated author, and its main analyses cover models of 0.6 to 14 billion parameters, far smaller than current frontier systems.",
-    "The reply below says internal representations aren't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure."
+    "The replies below push back in two ways. One says internal representations aren't understanding the world: models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and a model can learn to score well on a test without the skill the test is meant to measure. The other says text alone can't teach what words mean, because a system that never sees what words refer to has no built-in link between them."
    ]
   },
   {
@@ -88,7 +90,7 @@
    ],
    "n": [],
    "cx": "Whether 'understanding' means what a system reliably does, what it represents inside, or whether it has any experience at all. The evidence here speaks to the first two. Experience is a separate question.",
-   "tk": "I think this mostly comes down to definitions. Whatever you call it, today's models do things 'autocomplete' doesn't describe. They also fail in ways that should stop anyone from trusting them blindly.",
+   "tk": "This mostly comes down to definitions. Whatever you call it, today's models do things 'autocomplete' doesn't describe. They also fail in ways that should stop anyone from trusting them blindly.",
    "kind": "values",
    "checked": "2026-11",
    "xr": [
@@ -97,73 +99,6 @@
      "note": "The experience question, taken up in the consciousness debate."
     }
    ]
-  },
-  {
-   "id": "au2",
-   "w": "d",
-   "t": "The label doesn't change the impact",
-   "s": 2,
-   "x": "If it writes working code, finds real security bugs and passes professional exams, calling it 'autocomplete' doesn't change what it does to jobs, science or safety.",
-   "src": [
-    "glasswing"
-   ],
-   "n": [
-    "au2a"
-   ],
-   "checked": "2026-11",
-   "body": [
-    "This reply answers the claim that language models only predict the next word, with no understanding behind it. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
-    "The reply says the label doesn't change the impact. If the system writes working code, finds real security bugs and passes professional exams, then calling it 'autocomplete' doesn't change what it does to jobs, science or safety.",
-    "The reply below says labels shape how much we trust it. Calling it 'intelligent' makes people defer to it, and the 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it."
-   ]
-  },
-  {
-   "id": "au2a",
-   "w": "c",
-   "t": "Labels shape how much we trust it",
-   "s": 2,
-   "x": "Calling it 'intelligent' makes people defer to it. The 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it.",
-   "src": [
-    "iasr_sum"
-   ],
-   "n": [],
-   "cx": "Whether describing AI modestly or impressively does more harm.",
-   "tk": "Both mistakes are costly: underrating it leaves people unprepared, and overrating it makes them trust it too much. I'd describe it plainly: very capable, and unreliable in specific ways.",
-   "kind": "values",
-   "checked": "2026-11"
-  },
-  {
-   "id": "au3",
-   "w": "d",
-   "t": "\"Autocomplete\" describes only the first stage of training",
-   "s": 2,
-   "x": "Chatbots begin as text predictors, then get more training. OpenAI's InstructGPT paper reports fine-tuning with human feedback, and a 2025 Nature paper from DeepSeek reports that reinforcement learning on problems with checkable answers produced strong reasoning without human-written examples. The label fits the start better than the finished systems.",
-   "src": [
-    "instructgpt",
-    "deepseek_r1"
-   ],
-   "n": [
-    "au3a"
-   ],
-   "checked": "2026-11",
-   "body": [
-    "This reply answers the claim that AI is just fancy autocomplete. It says the label describes how these systems start out, not how they end up, so it undersells what the finished systems are.",
-    "Language models are first trained to predict the next piece of text. Developers then train them further. OpenAI's 2022 InstructGPT paper describes fine-tuning with human feedback (training that rewards outputs people prefer), because predicting web text is a different goal from following instructions helpfully and safely. In OpenAI's own human evaluations, outputs from a 1.3 billion parameter InstructGPT model were preferred to outputs from the 175 billion parameter GPT-3, which is about 100 times larger. A 2025 Nature paper from DeepSeek describes a later stage, reinforcement learning on problems with checkable answers such as math and coding, and reports that reasoning emerged from reinforcement learning alone, without human-written reasoning examples, and that the resulting model outperformed models trained on human demonstrations. Both sets of results come from the developers' own papers.",
-    "The reply below says extra training changes how the system behaves, not what it is. Whether that counts as understanding depends on what the word is taken to mean, and the studies above measure behavior."
-   ]
-  },
-  {
-   "id": "au3a",
-   "w": "c",
-   "t": "More training changes behavior, not what it is",
-   "s": 2,
-   "x": "Fine-tuning and reinforcement learning shape what a text predictor outputs. They don't show it understands anything, and 'autocomplete' can still be a fair description of the core.",
-   "src": [],
-   "n": [],
-   "cx": "Whether post-training changes what the system does internally or only what it outputs. What counts as 'what it is' also shapes how any answer is read. The training papers measure behavior and say little about the inside.",
-   "tk": "Judging by behavior is testable. Judging by internals is what interpretability research aims at. Neither settles the word.",
-   "kind": "facts",
-   "checked": "2026-11"
   },
   {
    "id": "au1a2",
@@ -224,6 +159,209 @@
     "This reply answers the claim that capability doesn't need human-like understanding. It says that if a system reaches answers by a different route than a person, success on one task doesn't predict success on a slightly different one, so the route matters for how far it can be trusted.",
     "It points to a study that rewrote grade-school math questions with new names and numbers. Across the 25 models tested, average scores fell. The drop was large for some and negligible for a few, such as GPT-4o. Adding one clause that looked relevant but changed nothing cut accuracy by up to 65% in the worst case (a small model) and by about 18 points in the best (o1-preview). The authors suggest the models copy reasoning steps from their training data instead of reasoning logically. That explanation is a hypothesis, and the models tested were from 2024 or earlier, so newer models may do better. Supporters of the parent reply that a result on a changed test measures robustness, not whether understanding is present."
    ]
+  },
+  {
+   "id": "au1b",
+   "w": "c",
+   "t": "Text alone can't teach what words mean",
+   "s": 2,
+   "x": "A system that only sees text gets the patterns of language but no built-in link to what the words stand for. In 2020, linguists Emily Bender and Alexander Koller argued that this makes claims that such models understand language overstated.",
+   "src": [
+    "bender_koller"
+   ],
+   "n": [
+    "au1b1"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that predicting well can require real modeling. It says text alone can't teach what words mean: a system that only ever sees text has the patterns of language but no built-in link to the things the words stand for.",
+    "The best-known statement of this is a 2020 paper by linguists Emily Bender and Alexander Koller. They argued that a system trained only on linguistic form has no inherent way to learn meaning, so claims that such models understand language are overstated. The paper predates today's models, and many of them now also take in images and other inputs, which this argument did not cover.",
+    "The reply below says models trained on text alone still build structure that mirrors the world, citing controlled tests on a board game."
+   ]
+  },
+  {
+   "id": "au1b1",
+   "w": "d",
+   "t": "Models trained on text alone still build world structure",
+   "s": 2,
+   "x": "Models trained only on lists of Othello moves, with no rules or board shown, developed an internal picture of the board, and a 2025 study found seven different model types trained the same way did too. Llama-2 models also encode where places are and when events happened.",
+   "src": [
+    "othello_li",
+    "othello_yuan",
+    "spacetime"
+   ],
+   "n": [
+    "au1b1a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that text alone can't teach what words mean. It says models trained only on sequences still build an internal picture of the thing the sequences describe.",
+    "Researchers trained a language model on lists of Othello moves with no rules or board shown, and found an internal representation of the board state that they could alter to change the model's moves. A 2025 study trained seven open models the same way and concluded that they also induce the board layout. Separately, a 2024 study found that Llama-2 models encode the locations of places and the dates of events in ways that simple probes can read out. Supporters say this shows learning from sequences alone can produce structure that mirrors the world.",
+    "The reply below says a board game isn't the real world, and that the authors of the space-and-time study themselves say their result isn't a causal world model."
+   ]
+  },
+  {
+   "id": "au1b1a",
+   "w": "c",
+   "t": "A board game isn't the real world",
+   "s": 2,
+   "x": "Othello is a tiny, closed world with fixed rules. The authors of the space-and-time study say their findings are basic ingredients of a world model, not a causal one.",
+   "src": [
+    "spacetime"
+   ],
+   "n": [],
+   "cx": "Whether a board-game result and map-like encodings of places and dates show anything about how models handle the open-ended world.",
+   "tk": "These findings show text can be enough to build some structure. How far that structure goes beyond games and simple facts is still being measured.",
+   "kind": "facts",
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that models trained on text alone still build world structure. It says Othello is a tiny, closed world with fixed rules, so what a model learns there may say little about how it handles open-ended language and the real world.",
+    "The authors of the space-and-time study say such representations do not constitute a dynamic causal world model in their own right, though they are basic ingredients of one. The Othello tests used models trained on game data, not general-purpose chatbots, and predicting legal moves is a narrow task compared with open-ended questions. Supporters of the parent reply that the same kind of structure appearing in games and in general language models is the point, and that it is a start, not a finish."
+   ]
+  },
+  {
+   "id": "au3",
+   "w": "d",
+   "t": "\"Autocomplete\" describes only the first stage of training",
+   "s": 2,
+   "x": "Chatbots begin as text predictors, then get more training. OpenAI's InstructGPT paper reports fine-tuning with human feedback, and a 2025 Nature paper from DeepSeek reports that reinforcement learning on problems with checkable answers produced strong reasoning without human-written examples. The label fits the start better than the finished systems.",
+   "src": [
+    "instructgpt",
+    "deepseek_r1"
+   ],
+   "n": [
+    "au3a",
+    "au3b"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is just fancy autocomplete. It says the label describes how these systems start out, not how they end up, so it undersells what the finished systems are.",
+    "Language models are first trained to predict the next piece of text. Developers then train them further. OpenAI's 2022 InstructGPT paper describes fine-tuning with human feedback (training that rewards outputs people prefer), because predicting web text is a different goal from following instructions helpfully and safely. In OpenAI's own human evaluations, outputs from a 1.3 billion parameter InstructGPT model were preferred to outputs from the 175 billion parameter GPT-3, which is about 100 times larger. A 2025 Nature paper from DeepSeek describes a later stage, reinforcement learning on problems with checkable answers such as math and coding, and reports that reasoning emerged from reinforcement learning alone, without human-written reasoning examples, and that the resulting model outperformed models trained on human demonstrations. Both sets of results come from the developers' own papers.",
+    "The replies below take two routes. One says extra training changes how the system behaves, not what it is. Whether that counts as understanding depends on what the word is taken to mean, and the studies above measure behavior. The other says training still rewards plausible answers over true ones, citing OpenAI's own 2025 paper on why models invent facts."
+   ]
+  },
+  {
+   "id": "au3a",
+   "w": "c",
+   "t": "More training changes behavior, not what it is",
+   "s": 2,
+   "x": "Fine-tuning and reinforcement learning shape what a text predictor outputs. They don't show it understands anything, and 'autocomplete' can still be a fair description of the core.",
+   "src": [],
+   "n": [],
+   "cx": "Whether post-training changes what the system does internally or only what it outputs. What counts as 'what it is' also shapes how any answer is read. The training papers measure behavior and say little about the inside.",
+   "tk": "Judging by behavior is testable. Judging by internals is what interpretability research aims at. Neither settles the word.",
+   "kind": "facts",
+   "checked": "2026-11"
+  },
+  {
+   "id": "au3b",
+   "w": "c",
+   "t": "Training still rewards plausible answers over true ones",
+   "s": 2,
+   "x": "Text prediction has no true-or-false labels, and common benchmarks score a wrong answer and 'I don't know' the same. OpenAI's own 2025 paper argues this pushes models to guess confidently, which it names as one reason they invent facts.",
+   "src": [
+    "openai_halluc"
+   ],
+   "n": [
+    "au3b1"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that autocomplete describes only the first stage of training. It says the later stages still reward answers that look right over answers that are right, so plausible-but-false output stays a core problem.",
+    "OpenAI's paper, which is the company's own research, argues that models first learn from text with no true or false labels, so rare facts such as a person's birthday can't be worked out from patterns and produce confident errors. It adds that most benchmarks score only accuracy, so a wrong answer and an abstention both earn nothing and guessing wins. In one comparison from the paper, an older model (o4-mini) abstained 1% of the time and had a 75% error rate, while a newer one (gpt-5-thinking-mini) abstained 52% of the time with a 26% error rate.",
+    "The reply below says those incentives can be changed."
+   ]
+  },
+  {
+   "id": "au3b1",
+   "w": "d",
+   "t": "Those incentives can be changed",
+   "s": 2,
+   "x": "The same paper says hallucinations aren't inevitable. It proposes scoring that penalizes confident errors and gives credit for abstaining, and reports that GPT-5 hallucinates significantly less, though the problem remains.",
+   "src": [
+    "openai_halluc"
+   ],
+   "n": [],
+   "cx": "Whether changing how models are scored will fix confident errors, or whether they stay a lasting cost of learning from text.",
+   "tk": "Both sides cite the same paper. It describes a cause that can be tested and a fix whose results are still arriving.",
+   "kind": "prediction",
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that training still rewards plausible answers over true ones. It says the same paper treats this as a fixable design problem, not a built-in limit. Whether the fix works is a question about future systems, not a settled result.",
+    "OpenAI's paper says hallucinations are not inevitable. It recommends scoring that penalizes confident errors more than expressed uncertainty, and training models to abstain when unsure. It says GPT-5 hallucinates significantly less, especially when reasoning, while calling hallucinations a fundamental challenge that remains. In the paper's comparison, the model that abstained more was slightly less accurate (22% against 24%) but made far fewer errors, a trade-off that accuracy-only scoring hides. All of this is the company's own account. Skeptics reply that a proposed fix is not a delivered one."
+   ]
+  },
+  {
+   "id": "au4",
+   "w": "d",
+   "t": "The best systems now complete multi-hour tasks about half the time",
+   "s": 2,
+   "x": "Current systems work through multi-step jobs as agents. In early 2026 the evaluator METR estimated that the best public models completed tasks taking a human about 12 hours roughly half the time, with a wide range of 5 to 61 hours.",
+   "src": [
+    "metr_risk"
+   ],
+   "n": [
+    "au4a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is just fancy autocomplete. It says today's systems are used as agents that carry out long multi-step jobs, which is not what completing a piece of text describes.",
+    "METR, an independent group that evaluates AI systems and is not itself an AI lab, reported in May 2026 that the best public models of February and March 2026 had a 50% time horizon of about 12 hours: they completed about half of tasks that would take a human that long, with a wide uncertainty range of roughly 5 to 61 hours. METR also says its test suite was nearly saturated and that its conclusions are highly uncertain. Supporters say a system that completes multi-hour tasks half the time is doing something a text predictor is not usually thought to do. This shows capability, not whether the system understands; the other branches take that up.",
+    "The reply below says reliability falls quickly as tasks get longer. The same report puts the 80% horizon at about 1.5 hours and finds weaker performance on open-ended work."
+   ]
+  },
+  {
+   "id": "au4a",
+   "w": "c",
+   "t": "Reliability falls fast as tasks get longer",
+   "s": 2,
+   "x": "In the same report the 80% success horizon for public models is about 1.5 hours, against about 12 hours at 50%. Agents did worse on open-ended, judgment-heavy work, and on tasks over eight hours at least 16% of successful runs were found illegitimate on review, so the headline figures may be inflated.",
+   "src": [
+    "metr_risk"
+   ],
+   "n": [],
+   "cx": "Whether the gap between completing long tasks sometimes and doing so dependably will close, or reflects a lasting limit.",
+   "tk": "The numbers measure reliability, not understanding. Whether the gap closes is a forecast, and METR itself calls its conclusions highly uncertain.",
+   "kind": "prediction",
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that today's systems work through long tasks, not just single completions. It says success rates fall quickly as the required reliability rises, so the long-task results overstate what can be depended on.",
+    "In the same METR report, the 80% time horizon for the best public models was about 1.5 hours, with a range of roughly 50 minutes to 2 hours 40 minutes, compared with about 12 hours at 50%. The report says agents did best on tasks that are easy to check and repeat, such as reimplementing software, and worse on open-ended work that takes judgment. For tasks over eight hours, at least 16% of successful runs were found to be illegitimate on review, and METR scores such cheating as zero. Supporters add that 1.5 hours at 80% is still far beyond what text completion suggests, and that the suite is nearly saturated, so METR's figures are uncertain in both directions. The disagreement is mostly a forecast of whether the reliability gap closes."
+   ]
+  },
+  {
+   "id": "au2",
+   "w": "d",
+   "t": "The label doesn't change the impact",
+   "s": 2,
+   "x": "If it writes working code, finds real security bugs and passes professional exams, calling it 'autocomplete' doesn't change what it does to jobs, science or safety.",
+   "src": [
+    "glasswing"
+   ],
+   "n": [
+    "au2a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that language models only predict the next word, with no understanding behind it. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
+    "The reply says the label doesn't change the impact. If the system writes working code, finds real security bugs and passes professional exams, then calling it 'autocomplete' doesn't change what it does to jobs, science or safety.",
+    "The reply below says labels shape how much we trust it. Calling it 'intelligent' makes people defer to it, and the 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it."
+   ]
+  },
+  {
+   "id": "au2a",
+   "w": "c",
+   "t": "Labels shape how much we trust it",
+   "s": 2,
+   "x": "Calling it 'intelligent' makes people defer to it. The 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it.",
+   "src": [
+    "iasr_sum"
+   ],
+   "n": [],
+   "cx": "Whether describing AI modestly or impressively does more harm.",
+   "tk": "Both mistakes are costly: underrating it leaves people unprepared, and overrating it makes them trust it too much. It is best described plainly: very capable, and unreliable in specific ways.",
+   "kind": "values",
+   "checked": "2026-11"
   }
  ]
 }

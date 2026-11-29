@@ -81,3 +81,5 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - Rhyme/planning evidence: no independent test on a current closed frontier model was found (Nov 2026). Open-model results are mixed and small-scale. Revisit if a lab-independent frontier-scale interpretability study appears. Ma & Rui (2605.07984) affiliations were not shown on the abstract page.
 
 - Understanding follow-ups: au1a3a rests on 2024-era models (GSM-Symbolic). Look for a robustness study on 2026 frontier models to confirm or retire it. Mitchell & Krakauer page showed no affiliations; PNAS 2023 confirmed via NSF record.
+
+- Autocomplete debate, recency: the Othello, space-time, GSM-Symbolic and planning studies use small or 2024-era open models. Look for results on current frontier models from groups outside the labs. A 2025 Anthropic study found reasoning traces often omit hints the model used (Claude 3.7 Sonnet, R1); left out as dated, revisit with a newer replication. Bender & Koller predates multimodal models; look for a recent grounding study.

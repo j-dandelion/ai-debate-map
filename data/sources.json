@@ -1610,5 +1610,21 @@
  "gsm_symbolic": {
   "title": "Mirzadeh et al.: GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models (ICLR 2025)",
   "url": "https://arxiv.org/abs/2410.05229"
+ },
+ "bender_koller": {
+  "title": "Bender & Koller: Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data (ACL 2020)",
+  "url": "https://aclanthology.org/2020.acl-main.463/"
+ },
+ "othello_li": {
+  "title": "Li et al.: Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task (ICLR 2023)",
+  "url": "https://arxiv.org/abs/2210.13382"
+ },
+ "othello_yuan": {
+  "title": "Yuan & Søgaard: Revisiting the Othello World Model Hypothesis (ICLR 2025 workshop)",
+  "url": "https://arxiv.org/abs/2503.04421"
+ },
+ "metr_risk": {
+  "title": "METR: Frontier Risk Report, February to March 2026 (May 2026)",
+  "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/"
  }
 }
