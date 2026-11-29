@@ -19,7 +19,13 @@
     "ds1",
     "ds2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ok2a",
+     "note": "Passing AI's judgment off as your own."
+    }
+   ]
   },
   {
    "id": "ds1",

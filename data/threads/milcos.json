@@ -119,7 +119,13 @@
    "n": [
     "mc2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "rc5",
+     "note": "The race debate's point that racing and slowing down aren't the only choices."
+    }
+   ]
   },
   {
    "id": "mc2a",

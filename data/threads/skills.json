@@ -65,7 +65,13 @@
    "n": [
     "s1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ok1",
+     "note": "Whether using AI is okay when the point is to learn."
+    }
+   ]
   },
   {
    "id": "s1a1",

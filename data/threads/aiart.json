@@ -20,7 +20,17 @@
     "ar1",
     "ar2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "a2",
+     "note": "The case that AI opens creativity up to everyone."
+    },
+    {
+     "to": "ok3",
+     "note": "The personal version: is it okay to use AI for art."
+    }
+   ]
   },
   {
    "id": "ar1",

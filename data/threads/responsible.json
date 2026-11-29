@@ -28,6 +28,10 @@
     {
      "to": "aq2",
      "note": "The case of AI agents that take actions"
+    },
+    {
+     "to": "sf2",
+     "note": "How strange AI failures complicate who is responsible."
     }
    ]
   },

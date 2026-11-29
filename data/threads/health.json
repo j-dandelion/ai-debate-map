@@ -38,7 +38,13 @@
     "hl1a"
    ],
    "checked": "2026-11",
-   "why": "A large randomized trial with clear results."
+   "why": "A large randomized trial with clear results.",
+   "xr": [
+    {
+     "to": "bn2",
+     "note": "The benefits debate's medicine case, with the same Swedish screening trial."
+    }
+   ]
   },
   {
    "id": "hl1a",

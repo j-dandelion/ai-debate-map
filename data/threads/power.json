@@ -41,7 +41,17 @@
    "n": [
     "k1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ab2b",
+     "note": "The abundance debate's version: does cheap AI break up power."
+    },
+    {
+     "to": "op2",
+     "note": "Whether closed models concentrate power, argued in the open-models debate."
+    }
+   ]
   },
   {
    "id": "k1a",

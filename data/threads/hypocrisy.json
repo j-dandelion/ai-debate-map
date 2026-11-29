@@ -106,6 +106,10 @@
     {
      "to": "sf1",
      "note": "A case of a company grading its own work."
+    },
+    {
+     "to": "ps2a",
+     "note": "The same self-grading problem in chatbot-psychosis fixes."
     }
    ]
   }

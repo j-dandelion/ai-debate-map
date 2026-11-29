@@ -28,6 +28,10 @@
     {
      "to": "cr0",
      "note": "The personal version of the jobs question."
+    },
+    {
+     "to": "fa0",
+     "note": "The dignity and meaning-of-work version of the jobs argument."
     }
    ]
   },

@@ -83,6 +83,12 @@
     "A coding agent can merge far more code without the product improving by the same amount. Anthropic's own essay says lines of code overstate real gains and that employees' self-estimates of their output are probably too high. A commentary on OpenAI's announcement made the same point from outside: the company set the target, wrote the definition, took the measurements and graded itself. The 3.1 figure counts agent running time, with many agents working at once, and OpenAI itself says such metrics are hard to interpret.",
     "There is independent evidence that self-reports can mislead. In a 2025 randomized trial by METR, experienced developers expected AI to make them 24% faster and still believed it had made them 20% faster afterward. They were actually 19% slower. A 2026 follow-up said developers were probably faster by then, but its own data was weak evidence of how much.",
     "None of this shows that nothing is happening. It shows that the largest numbers are the labs' own, so the question is what outside measurement says."
+   ],
+   "xr": [
+    {
+     "to": "hy2a",
+     "note": "The same problem with company self-reporting on safety."
+    }
    ]
   },
   {
@@ -136,7 +142,13 @@
    ],
    "checked": "2026-11",
    "s": 2,
-   "by": "AI lab researchers"
+   "by": "AI lab researchers",
+   "xr": [
+    {
+     "to": "mr4",
+     "note": "AI tools finding new results in computing and math."
+    }
+   ]
   },
   {
    "id": "ri2a1",

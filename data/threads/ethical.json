@@ -19,7 +19,13 @@
     "et1",
     "et2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ok0",
+     "note": "The personal question: is it okay to use AI at all."
+    }
+   ]
   },
   {
    "id": "et1",
