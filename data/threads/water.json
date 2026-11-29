@@ -44,7 +44,12 @@
    "n": [
     "w1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that data centers drain water from communities. The parent says cooling uses water, mostly treated drinking water drawn from local public systems, and that about a quarter of data centers sit in areas already under water stress.",
+    "The reply says that per prompt, it's about five drops of water. It says Google measured 0.26 mL per typical prompt, and that worldwide, data-center water use is small next to farming or manufacturing.",
+    "The reply below says that figure leaves out the power plant's water. It cites researcher Shaolei Ren, who points out that Google counts on-site cooling but not the water used off-site to generate the electricity, which can be a large share, and it adds that global totals also hide strain on particular towns."
+   ]
   },
   {
    "id": "w1a",
