@@ -1,6 +1,6 @@
 # Notes: lefttosolve.com and the Riemann hypothesis result (checked 2026-11-29)
 
-Status: research only. Nothing here is in `data/` yet. Everything below was read from the cited page on 2026-11-29 unless marked **unverified**.
+Status: the proposed `mathai` additions below were built on Nov 29 (see `docs/loop-log.md`); this file keeps the research behind them. Everything below was read from the cited page on 2026-11-29 unless marked **unverified**.
 
 ## Verdict on lefttosolve.com
 A lead, not a source. The operator is not named, sponsor logos are sold (from $200), its own counts disagree (52,574 vs 56,582 open; 1,724 vs 2,481 solved), and "Solved" mixes very different evidence. Its `/status` page (21 "Solved", 100 "Claimed, not verified" when read) is a useful index of claims, because it separates the two and links its sources. Cite the primary sources below, not the site.

@@ -6,12 +6,12 @@ The goal: map the whole conversation about AI, not just the ethics. A reader of 
 
 Run `node scripts/check.js` for live numbers. At the end of this round:
 
-- 61 debates, 534 moves, 184 end points, 377 sources (Nov 29, 2026, end of the coherence and depth run)
+- 61 debates, 543 moves, 189 end points, 395 sources (Nov 29, 2026, after adding the Riemann hypothesis branch to `mathai`)
 - Openings: 26 against AI, 20 for AI, 15 neutral questions
 - Last word: skeptical side 87, favorable side 97. In v1 it was 36 to 15.
 - Strong moves: skeptical side 68 of 256, favorable side 33 of 263
-- In-depth bodies: 279 of 534 moves (52%)
-- Cross-debate links: 120 debate pairs, 91 of them two-way
+- In-depth bodies: 288 of 543 moves (53%)
+- Cross-debate links: 121 debate pairs, 91 of them two-way
 - 30 perspectives tracked: 28 drafted, 2 partly covered, none signed off yet
 
 **Known open issue:** the skeptical side still has twice as many moves rated strong. It may be honest (critics often make narrow, well-evidenced points, while defenders make broad ones), or it may be leftover overcorrection by Claude. Only an outside re-rating can tell (see Phase 1).

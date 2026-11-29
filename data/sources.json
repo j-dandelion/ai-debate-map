@@ -1506,5 +1506,77 @@
  "ballard_ross": {
   "title": "Ballard Spahr: Third Circuit addresses fair use in AI training but leaves generative AI questions unresolved (Oct 2026)",
   "url": "https://www.ballardspahr.com/insights/alerts-and-articles/2026/10/third-circuit-addresses-fair-use-in-ai-training-but-leaves-generative-ai-questions-unresolved"
+ },
+ "alpoge_note": {
+  "title": "Levent Alpöge: note announcing a proof of the Riemann hypothesis made with Claude (Nov 20, 2026)",
+  "url": "https://alpo.ge/remark.pdf"
+ },
+ "lean_rh": {
+  "title": "Lean FRO and Mathlib Initiative: Lean verification of the Riemann Hypothesis, joint statement (Nov 21, 2026)",
+  "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis"
+ },
+ "sutherland_rh": {
+  "title": "Andrew Sutherland (MIT): RH Lean proof, verification files (Nov 2026)",
+  "url": "https://math.mit.edu/~drew/grh/"
+ },
+ "rubinstein_rh": {
+  "title": "Michael Rubinstein (Waterloo): an independent check of the Lean proof of RH and GRH (Nov 21, 2026)",
+  "url": "https://mrubinst.github.io/grh-lean-verification/"
+ },
+ "nature_rh": {
+  "title": "Nature: Mathematicians astounded by AI and human-written proofs of iconic Riemann hypothesis (Nov 20, 2026)",
+  "url": "https://www.nature.com/articles/d41586-026-03812-7"
+ },
+ "quanta_rh": {
+  "title": "Quanta Magazine: As mathematicians race to verify AI Riemann proof, a human proof emerges (Nov 20, updated Nov 24, 2026)",
+  "url": "https://www.quantamagazine.org/update/169569/"
+ },
+ "conv_rh": {
+  "title": "The Conversation: The riemann hypothesis, AI and a proof no human can read (Nov 23, 2026)",
+  "url": "https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276"
+ },
+ "newsci_rh": {
+  "title": "New Scientist: Mathematicians are amazed by 'holy grail' proof of Riemann hypothesis (Nov 20, 2026)",
+  "url": "https://www.newscientist.com/article/2600235-mathematicians-are-amazed-by-holy-grail-proof-of-riemann-hypothesis"
+ },
+ "ahm_statement": {
+  "title": "Association for Human Mathematics: statement on the announced proof of the Riemann Hypothesis (Nov 20, 2026)",
+  "url": "https://www.ahmath.org/statements"
+ },
+ "sernau_grh": {
+  "title": "Luke Sernau: short Lean 4 proof of the Generalized Riemann Hypothesis, README (Nov 25, 2026)",
+  "url": "https://github.com/lsernau/grh-lean"
+ },
+ "sutherland_short": {
+  "title": "Andrew Sutherland (MIT): shorter GRH Lean proof, verification files (Nov 26, 2026)",
+  "url": "https://math.mit.edu/~drew/shortgrh"
+ },
+ "tao_polymath": {
+  "title": "Terence Tao's blog: G.R.H. Polymath, guest post by Sahay, Sawin and Silberman (Nov 24, 2026)",
+  "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+ },
+ "clay_rules": {
+  "title": "Clay Mathematics Institute: rules for the Millennium Prize Problems",
+  "url": "https://www.claymath.org/millennium-problems/rules"
+ },
+ "vakil_masullo": {
+  "title": "Ravi Vakil, Math 216 blog: Hurried announcement: Alessandro Masullo GRH (Nov 20, updated Nov 22, 2026)",
+  "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/"
+ },
+ "kcl_ns": {
+  "title": "King's College London: OpenAI's Navier-Stokes proof called into question (Oct 27, 2026)",
+  "url": "https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question"
+ },
+ "arxiv_ns": {
+  "title": "Navier-Stokes lost in translation: why Lean verification of AI autoformalisation does not guarantee correct natural language proofs (arXiv 2610.08144, Oct 2026)",
+  "url": "https://arxiv.org/abs/2610.08144"
+ },
+ "loeffler_stoll": {
+  "title": "David Loeffler and Michael Stoll: Formalizing zeta and L-functions in Lean (arXiv 2503.00959, 2025)",
+  "url": "https://arxiv.org/abs/2503.00959"
+ },
+ "tao_nov20": {
+  "title": "Terence Tao's blog: Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis (Nov 20, 2026)",
+  "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
  }
 }
