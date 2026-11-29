@@ -43,24 +43,19 @@
  ],
  "weak": [
   [
-   "How much energy and water AI really uses",
-   "One prompt uses very little, and data centers' own cooling uses a small fraction of what golf courses and lawns do. The bigger questions are power-plant water, growth and where they're built.",
-   "w3"
-  ],
-  [
-   "The election apocalypse",
-   "The 2024 predictions mostly didn't come true.",
-   "d1"
-  ],
-  [
-   "'Never, for everyone'",
-   "It has to condemn spam filters, fraud checks and captions for deaf viewers.",
-   "n4a1"
-  ],
-  [
    "The upside you'd give up",
    "Medicine and science are already speeding up, and the payoff could be among the biggest of any technology. A hard \"no\" bets against that.",
    "bn0"
+  ],
+  [
+   "How much water AI really uses",
+   "On site, data centers use far less water than golf courses or lawns. The bigger water question is power-plant water, about 211 billion gallons in 2023.",
+   "w3"
+  ],
+  [
+   "A personal rule, not a universal one",
+   "It has to condemn spam filters, fraud checks and captions for deaf viewers.",
+   "n4a1"
   ],
   [
    "Refusing AI is a privilege",
@@ -76,6 +71,11 @@
    "Norms that misfire",
    "AI detectors flag non-native writers as cheaters.",
    "m2b1a"
+  ],
+  [
+   "The election apocalypse",
+   "The 2024 predictions mostly didn't come true.",
+   "d1"
   ]
  ]
 }

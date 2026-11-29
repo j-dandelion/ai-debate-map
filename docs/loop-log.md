@@ -112,3 +112,9 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Review:** small text removal, careful self-review instead of a reviewer subagent. Checked the counts against the data.
 - **Open:** the generated sentence still says "I rated", which is first person (owner decision on first-person text still pending, leads.md).
 - **Publish:** artifact version 1795950940-21f5. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
+
+## 2026-11-29: Reordered and reworded the "most exposed" anti-AI list (about 04:20)
+- **Request:** move "The upside you'd give up" to the top of the anti-AI "most exposed" list; narrow "How much energy and water AI really uses" to water; move "The election apocalypse" to the bottom; rename "Never, for everyone".
+- **Changed (`data/summary.json`, weak list):** order is now upside, water, personal rule, refusing as privilege, accessibility, norms that misfire, election apocalypse. The water entry is now "How much water AI really uses" (on-site use vs golf and lawns, power-plant water at about 211 billion gallons in 2023, both from node `w3`). "Never, for everyone" is now "A personal rule, not a universal one", matching the title of node `n4a1`.
+- **Review:** small text change, careful self-review instead of a reviewer subagent. Checked each entry's node id and its figures against the node text.
+- **Publish:** artifact version 1795951090-dfcb. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
