@@ -42,7 +42,12 @@
    "n": [
     "cn1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of whether AI could be conscious and whether it would matter. The parent says that if an AI could have experiences, how we build and use it would become a moral question about the AI itself, not just about us.",
+    "The reply says today's models almost certainly aren't conscious. It cites a 2026 analysis by the research group Rethink Priorities, which weighed many theories of consciousness and found the evidence points against language models from 2024 being conscious, and it says a model saying 'I feel' is just predicted text.",
+    "The reply below says 'almost certainly' isn't 'certainly'. It says the same analysis found the evidence isn't decisive and that the case against language models is much weaker than the case against simpler AI, and that scientists have no agreed theory of consciousness."
+   ]
   },
   {
    "id": "cn1a",
