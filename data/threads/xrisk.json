@@ -198,7 +198,12 @@
     "x2a"
    ],
    "checked": "2026-11",
-   "by": "AI optimists and many working researchers"
+   "by": "AI optimists and many working researchers",
+   "body": [
+    "The survey behind the argument is by AI Impacts: 2,778 researchers who had presented or published at high-profile AI conferences and journals, described by Scientific American as the biggest such poll to date and the third by AI Impacts since 2016. Respondents estimated the chance of AI causing human extinction or 'similarly permanent and severe disempowerment'. The article reports that half of respondents put the probability at 5% or more; it doesn't state a median figure explicitly, and it doesn't give a response rate (about 20,000 researchers were asked, but it is unclear whether that was the whole invitation pool).",
+    "The defender's reading is that a typical estimate of 5% means most researchers think the outcome is unlikely, and that the poll shows a split instead of a consensus for alarm. The article itself is critical of the survey's framing, and it names researchers who raise doubts. Thomas Dietterich, a former AAAI president who declined to take part, says the framing assumes an existential-risk perspective and that respondents weren't asked to justify their numbers. Tim van Erven, who took part, says the survey speculates about extinction without specifying a mechanism. Margaret Mitchell says the sample leaves out ethics-focused venues and may skew toward researchers with a strong wish to be heard.",
+    "The article also notes partial funding for AI Impacts from effective-altruism-linked groups, which critics suggest may have shaped the framing; it presents that as a question, not proof of bias. AI Impacts' lead researcher, Katja Grace, defends the value of the poll and says the team widened its outreach to address earlier criticism about low response numbers. All of this concerns forecasts, which are speculative and unsupported by stated reasoning. The critic's reply asks what a 5% chance of extinction would mean if it were right."
+   ]
   },
   {
    "id": "x2a",
