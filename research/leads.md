@@ -8,7 +8,12 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 - **Group effort handoff.** At the final polish phase, credit all contributing models and people (footer and README). Keep new text out of the first person.
 
 - **Benefits debate follow-ups.** Deepen the remaining moves (about 8 bodies still missing after the 2026-11-28 depth unit). Consider a skeptic reply that ends one more branch: optimists still have the last word in 4 of 6. Recheck Glasswing (independent triage) and FDA approval status in Q1 2027.
-- **Depth: finish partly deepened debates.** `wealth` (6 of 17), then continue with `queue.js` (never, meta, jobs, copy, xrisk).
+- **Depth: finish partly deepened debates.** After the Nov 28 loop run: `wealth` 6 of 17, `energy` 1 of 20, `wall` 2 of 11, `rsi` 5 of 13, `mathai` 4 of 9, `psychosis` 4 of 8, `conscious` 1 of 5; `jobs` (j2, j1a1, j1a2, j2a1, j3a still open), `copy` (c2, c4 and replies), `xrisk` and `never`/`meta` replies next. Use only sources already in the map or fetch and verify first (the Nov 28 bodies were checked against pages).
+- **Source-check pending.** The Nov 28 bodies batch (jobs j0/j1/j1a/j2a/j3, meta m0-m4, never n3-n6, copy c0/c1/c3) went to an independent reviewer; fixes from that review are in the next commit if any.
+- **Jobs j0 node text.** 'Companies openly sell AI as a way to do the same work with fewer people' is not covered by its cited Pew page; the body now uses Challenger counts. Consider adding a source or rewording the node.
+- **Milcos watch.** D.C. Circuit en banc petition (filed Oct 13) and the government's Ninth Circuit appeal (notice Oct 26) are pending; recheck in Q1 2027. Also an OpenAI-contract critique reply.
+- **Agents follow-ups.** A sourced benefit figure for the defender side; insurer exclusions status; METR time horizon 1.1 doubling time (not confirmed from METR sources).
+- **Reverse links.** 30 one-way cross-debate pairs remain (check.js lists counts); the 17 added Nov 28 took two-way pairs from 74 to 91.
 - **Strong moves with no source** (12 listed in the queue). Add sources or downgrade.
 - **Mobile on a real phone.** Owner check of bottom-sheet drag and tap behavior (emulated 390px is done, commit 9b4f5fa).
 
