@@ -42,7 +42,12 @@
    "n": [
     "b1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI bakes in discrimination by pointing out that people are biased too. The parent says models trained on human data repeat human bias in hiring, lending and policing, and the reply says humans are biased as well.",
+    "The reply adds that AI can be audited: a model can be tested on thousands of cases and fixed, while a hiring manager's judgment cannot be audited.",
+    "The reply below says the advantage is mostly unused. Apart from one New York City law, there is no requirement for independent audits of hiring AI, and in a follow-up study people given an AI's recommendations copied its biases."
+   ]
   },
   {
    "id": "b1a",

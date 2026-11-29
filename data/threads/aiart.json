@@ -98,7 +98,11 @@
    "cx": "Whether unfair training taints everything made with the tools.",
    "tk": "I think separating them is fair. Whether something is art and whether the tool was built fairly are different questions, and both deserve answers.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI-assisted work leans on artists who were not asked or paid. The reply says models trained only on licensed or opted-in work exist, and more are coming.",
+    "The reply says the question of whether AI-assisted work can be art is separate from how today's models were trained. The parent says the choices made when directing an AI are choices among outputs from tools trained on work by artists who did not consent and were not paid."
+   ]
   }
  ]
 }

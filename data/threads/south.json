@@ -83,7 +83,12 @@
     "gs2a"
    ],
    "checked": "2026-11",
-   "s": 2
+   "s": 2,
+   "body": [
+    "This reply answers the claim that AI is built on the Global South for the Global North by pointing out that few countries make their own chips or airplanes either. The parent says poorer countries supply cheap labeling work and data, while the computing power, profits and decisions stay in a few rich countries.",
+    "The reply says cloud access lets anyone use top models without building a data center.",
+    "The reply below says renting means depending on someone else. Africa and Latin America together have about 3% of global AI computing capacity, so their data is mostly processed abroad, under foreign companies and laws, and a Kenyan startup building African-language models says it has to rent servers far away."
+   ]
   },
   {
    "id": "gs2a",

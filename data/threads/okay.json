@@ -73,7 +73,12 @@
    "n": [
     "ok2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of whether it is okay to use AI for school, work or art by taking the workplace case. The reply says that using AI for routine drafting or analysis is like using spellcheck or a calculator, as long as you take responsibility for the result and follow your employer's rules.",
+    "The reply sets two conditions. The first is taking responsibility for the result. The second is following the employer's rules.",
+    "The reply below adds that if clients or colleagues are paying for your expertise, quietly substituting AI's output for your own judgment can mislead them."
+   ]
   },
   {
    "id": "ok2a",
@@ -92,7 +97,12 @@
    "cx": "When using AI at work becomes misrepresenting your work.",
    "tk": "I think the line is responsibility and honesty: you own what you send, and you don't claim skills you didn't use.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply adds a condition to the claim that using AI at work is like using any other tool. The reply says that if clients or colleagues are paying for your expertise, quietly substituting AI's output for your own judgment can mislead them.",
+    "The concern is honesty about what is being provided: the reply says quietly substituting AI's output for your own judgment can mislead those paying for your expertise.",
+    "The parent's condition is taking responsibility for the result and following employer rules. This reply adds a further condition about whose judgment the client or colleague believes they are getting."
+   ]
   },
   {
    "id": "ok3",

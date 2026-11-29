@@ -73,7 +73,12 @@
    "n": [
     "p2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI collects your private data by pointing to precedent. The reply says big tech has collected data for decades, through social media and search, and that AI is not unique in doing so.",
+    "The reply's point is that data collection by AI follows what social media and search companies have long done. The parent describes chats, documents and scraped personal information becoming training data and being kept for years.",
+    "The reply below says AI is different in a different way: people tell chatbots more. It lists health worries, relationship problems and work secrets, and says chats are more personal than searches, and that AI agents can now read your email and files."
+   ]
   },
   {
    "id": "p2a",

@@ -85,7 +85,12 @@
      "note": "Requiring audits for harms like discrimination."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that regulating now would lock in big companies. The parent says big firms can afford to comply with rules and startups cannot, and that researchers and think tanks across the political spectrum warn that AI rules can be shaped to shut out competition.",
+    "The reply says that deepfake abuse, discrimination in hiring and unsafe chatbots for kids are already hurting people, and that waiting for perfect rules means accepting those harms.",
+    "The reply below says existing laws already cover a lot: laws against fraud and discrimination, and product-safety laws, already apply to AI, and it argues for enforcing them before writing new ones."
+   ]
   },
   {
    "id": "cp2a",
@@ -98,7 +103,12 @@
    "cx": "Whether old laws are enough for a new technology.",
    "tk": "They cover more than people think, and less than is needed. New, targeted rules seem justified where the gaps are clear.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that some harms need rules regardless by saying existing law already applies to AI. The reply says laws against fraud and discrimination, and product-safety laws, already apply, and that they should be enforced before new ones are written.",
+    "The parent names deepfake abuse, discrimination in hiring and unsafe chatbots for kids as harms already happening, and says waiting for perfect rules means accepting them.",
+    "The reply says existing laws cover 'a lot'. This is the reply's answer to the parent's call for rules: enforce the laws that exist first, and write new ones afterward."
+   ]
   }
  ]
 }

@@ -170,7 +170,11 @@
    "cx": "How to weigh certain costs now against uncertain benefits later.",
    "tk": "Fair hit. 'AI will fix climate' is the pro-AI argument I'd drop first, unless you can point to specific results already in use.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI could help cut emissions elsewhere by comparing what is certain with what is hoped for. The reply says the emissions are certain and happening now, while the climate benefits are hoped for and depend on who uses AI for what.",
+    "The reply adds that, in its words, most computing power today goes to chat, code and media rather than climate work. The parent names grid optimization, discovering new materials and better weather forecasts as the possible savings."
+   ]
   },
   {
    "id": "e3",

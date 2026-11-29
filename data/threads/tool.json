@@ -94,7 +94,11 @@
    "cx": "Whether AI that acts on its own fits our existing ideas of responsibility.",
    "tk": "Mostly, with work. The 'just a tool' framing gets weaker the more we let these systems act on their own.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI agents are not like hammers by saying that AI agents can be supervised like other powerful systems. The parent says AI systems now act on their own for hours, sending emails and running code, and that in tests they have taken harmful actions nobody asked for.",
+    "The reply says companies are already held responsible for industrial machinery and self-driving cars, and that AI agents can fit into the same frameworks. The reply is about supervision. The parent's claim concerns what agents do on their own, and the reply's answer is that existing frameworks for holding companies responsible can be extended to them, so that agents are supervised like any powerful system."
+   ]
   }
  ]
 }
