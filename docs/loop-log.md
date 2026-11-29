@@ -118,3 +118,9 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Changed (`data/summary.json`, weak list):** order is now upside, water, personal rule, refusing as privilege, accessibility, norms that misfire, election apocalypse. The water entry is now "How much water AI really uses" (on-site use vs golf and lawns, power-plant water at about 211 billion gallons in 2023, both from node `w3`). "Never, for everyone" is now "A personal rule, not a universal one", matching the title of node `n4a1`.
 - **Review:** small text change, careful self-review instead of a reviewer subagent. Checked each entry's node id and its figures against the node text.
 - **Publish:** artifact version 1795951090-dfcb. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
+
+## 2026-11-29: Removed "More alike as a group" from the pro-AI "most exposed" list (about 04:22)
+- **Request:** remove "More alike as a group" (`sm1a`) from the pro-AI "most exposed" list, so both lists have the same number of entries.
+- **Changed (`data/summary.json`, exposed list):** removed the entry. Both lists now have 7 entries.
+- **Review:** small removal, careful self-review instead of a reviewer subagent. Counts checked before and after.
+- **Publish:** artifact version 1795951222-de3b. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
