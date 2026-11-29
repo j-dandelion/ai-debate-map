@@ -51,7 +51,12 @@
     }
    ],
    "checked": "2026-11",
-   "why": "Specific, checkable conditions tied to the main documented harm, and honest about who licensing deals currently reach."
+   "why": "Specific, checkable conditions tied to the main documented harm, and honest about who licensing deals currently reach.",
+   "body": [
+    "This reply answers the question of what would make an AI product ethical enough to use. The parent says that instead of 'AI: yes or no', many critics' demands can be read as a checklist, and asks which items matter most.",
+    "The reply puts consent and payment for training data on the checklist: train only on licensed or opted-in data, pay creators, and stop using pirated material. It says licensing deals are spreading, but they mostly reach big rights-holders.",
+    "The reply below says that would favor the biggest companies: only giant firms can afford to license everything, which it says could shut out smaller and open developers."
+   ]
   },
   {
    "id": "et1a",
