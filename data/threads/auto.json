@@ -47,7 +47,12 @@
     "au1a"
    ],
    "checked": "2026-11",
-   "why": "Specific research findings that directly contradict 'just predicting the next word'. It doesn't claim understanding."
+   "why": "Specific research findings that directly contradict 'just predicting the next word'. It doesn't claim understanding.",
+   "body": [
+    "This reply answers the claim that AI is just fancy autocomplete. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
+    "The reply says predicting well can require real modeling. It says that to predict well you have to keep track of what's going on, that Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and that top systems now reach gold-medal level on Math Olympiad problems.",
+    "The reply below says planning a rhyme isn't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure."
+   ]
   },
   {
    "id": "au1a",

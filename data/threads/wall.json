@@ -173,6 +173,11 @@
    "checked": "2026-11",
    "n": [
     "wl3a1"
+   ],
+   "body": [
+    "This reply answers the claim that AI is now helping build the next AI. The parent says Anthropic says AI writes most of its code, that both it and OpenAI say AI runs growing parts of their research, and that if the tools that make AI better are themselves AI, progress doesn't have to depend on bigger models alone.",
+    "The reply says faster coding isn't faster progress. Writing code is one step in research, and deciding what to try, reviewing results and getting enough computing power can become the limits. It says Anthropic's own essay names these limits and says progress could flatten.",
+    "The reply below says AI can now run whole experiments, not just write code. It cites Anthropic's report that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week, that humans still chose the problem and the scoring rule, and that Anthropic says the result didn't transfer cleanly to production-scale models."
    ]
   },
   {
