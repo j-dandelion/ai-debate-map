@@ -16,7 +16,8 @@
    "x": "AI agents don't just answer. They take actions such as sending email, editing files, running code and making purchases. The question is how much access to give them, and who answers when they get it wrong.",
    "n": [
     "aq1",
-    "aq2"
+    "aq2",
+    "aq3"
    ],
    "checked": "2026-11"
   },
@@ -24,10 +25,11 @@
    "id": "aq1",
    "w": "d",
    "t": "Delegating is the point of an agent",
-   "x": "A tool that only suggests still leaves a person doing every step. Agents that can act finish the task, and organizations are deploying them quickly: a vendor-sponsored survey of 750 executives and technical leaders in April 2026 reported the number of agents roughly doubling in four months. That shows adoption, not that the agents delivered value. The vendor sells agent-management software, the results are self-reported, and the article gives no sampling or question wording.",
+   "x": "A tool that only suggests still leaves a person doing every step. Agents that can act finish the task, and organizations are deploying them quickly: a vendor-sponsored survey of 750 executives and technical leaders in April 2026 reported the number of agents roughly doubling in four months. That shows adoption, not that the agents delivered value. The vendor sells agent-management software, the results are self-reported, and the article gives no sampling or question wording. Measured capability is rising too: in METR's March 2025 analysis, the length of software tasks agents can complete at 50% reliability, measured by how long humans take, had doubled about every seven months since 2019 (METR's own page now says this reflects the data at publication and points to a newer task suite). That is a measure of task difficulty, not of how long an agent works unattended, and 50% reliability means failing half the time.",
    "s": 2,
    "src": [
-    "gravitee_tc"
+    "gravitee_tc",
+    "metr_horizon"
    ],
    "n": [
     "aq1a"
@@ -150,6 +152,54 @@
    "src": [
     "insurers_tc"
    ]
+  },
+  {
+   "id": "aq3",
+   "w": "c",
+   "s": 2,
+   "t": "Agents can be hijacked by what they read",
+   "x": "Agents act on content they read, and that content can hide instructions in web pages, documents or emails. In December 2025 OpenAI wrote that prompt injection is unlikely to ever be fully solved, comparing it to scams and social engineering on the web, and the UK's National Cyber Security Centre warned that such attacks may never be fully mitigated, advising professionals to reduce risk and impact instead.",
+   "src": [
+    "tc_openai_inj",
+    "openai_atlas"
+   ],
+   "n": [
+    "aq3a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq3a",
+   "w": "d",
+   "s": 2,
+   "t": "Scams are managed, not eliminated, and people still use the web",
+   "x": "Phishing and fraud are never fully solved either, and people still use email and online banking. OpenAI describes layered safeguards: an automated attacker that probes its own agent, a rapid-response loop for patching, a logged-out mode, and advice to give agents specific instructions instead of broad access. It says its aim is to materially reduce real-world risk over time and raise the cost of exploitation. The argument is that the goal is a risk smaller than the benefit, not zero.",
+   "src": [
+    "openai_atlas",
+    "tc_openai_inj",
+    "aol_inj"
+   ],
+   "n": [
+    "aq3a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq3a1",
+   "w": "c",
+   "s": 2,
+   "t": "The safe settings remove much of the point",
+   "x": "OpenAI says wide latitude makes it easier for hidden or malicious content to influence an agent. Its own advice is to limit access, avoid vague 'do whatever is needed' instructions and use logged-out modes. One summary of that guidance (Unite.AI) says following it reduces the product's appeal, though OpenAI also says narrow tasks make attacks harder, not impossible. The more an agent can do, the more one hidden instruction can cost.",
+   "src": [
+    "openai_atlas",
+    "aol_inj",
+    "unite_inj"
+   ],
+   "n": [],
+   "cx": "Whether agents can be made safe enough without giving up the broad access that makes them useful.",
+   "tk": "Narrower, more closely scoped agents expose less to a hidden instruction but do less for the user; broader ones do more and expose more. Where the right point sits depends on the task: low-stakes errands tolerate more risk than anything touching money or private data.",
+   "kind": "values",
+   "checked": "2026-11"
   }
  ]
 }

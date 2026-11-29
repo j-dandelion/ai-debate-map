@@ -1458,5 +1458,25 @@
  "lawfare_rehear": {
   "title": "Lawfare: Why Anthropic is asking for a rehearing en banc (Oct 2026, opinion)",
   "url": "https://www.lawfaremedia.org/article/why-anthropic-is-asking-for-a-rehearing-en-banc"
+ },
+ "tc_openai_inj": {
+  "title": "TechCrunch: OpenAI says AI browsers may always be vulnerable to prompt injection attacks (Dec 22, 2025)",
+  "url": "https://techcrunch.com/2025/12/22/openai-says-ai-browsers-may-always-be-vulnerable-to-prompt-injection-attacks/"
+ },
+ "aol_inj": {
+  "title": "Fortune via AOL: OpenAI says AI browsers like ChatGPT may never be fully secure from prompt injection (Dec 2025)",
+  "url": "https://www.aol.com/finance/openai-says-ai-browsers-chatgpt-161050241.html"
+ },
+ "unite_inj": {
+  "title": "Unite.AI: OpenAI admits AI browsers may never be fully secure (Dec 2025)",
+  "url": "https://www.unite.ai/?p=230264"
+ },
+ "metr_horizon": {
+  "title": "METR: Measuring AI ability to complete long tasks (Mar 2025)",
+  "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+ },
+ "openai_atlas": {
+  "title": "OpenAI: Continuously hardening ChatGPT Atlas against prompt injection attacks (Dec 22, 2025)",
+  "url": "https://openai.com/index/hardening-atlas-against-prompt-injection"
  }
 }
