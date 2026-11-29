@@ -71,7 +71,7 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Open follow-ups:** see research/leads.md (milcos appeals status, OpenAI reply, agents benefit evidence, inevit bodies, Collingridge move).
 
 ### Addendum, same run (18:55 to 19:21)
-- **Time spent:** continued until the one-hour mark (21:46 deadline 19:21:46), checking the clock with the time tool before each publish; the earlier entry's 18:55 wrap-up was an early checkpoint, not the end.
+- **Time spent:** continued until the one-hour mark (deadline 19:21:46), checking the clock with the time tool before each publish; the earlier entry's 18:55 wrap-up was an early checkpoint, not the end.
 - **Further units shipped (commit, artifact version):**
   1. `agents`: prompt-injection branch (aq3 to aq3a1) and a METR task-length point in aq1, independently reviewed (8 findings applied, incl. NCSC wording, an OpenAI primary source and a fairer leaf take) (7446155, v1795917438-06d6).
   2. 17 more reverse cross-links; two-way pairs 74 to 91 (af5f017, v1795917504-8111). The generator rewrote every thread file, so trailing newlines were restored before committing; next time edit only the touched files.
