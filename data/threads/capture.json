@@ -50,7 +50,12 @@
      "note": "Whether competition among a few giants still means concentrated power."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that regulating AI now would lock in the big companies. The parent says big firms can afford to comply with rules while startups can't, and that researchers and think tanks across the political spectrum warn that AI rules can be shaped to shut out competitors.",
+    "The reply says no rules locks them in too. It says the biggest companies already dominate and, without rules, set the terms alone, and that the kind of capture experts worry about most is regulation that ends up weak or absent.",
+    "The reply below says to write rules that scale with size: rules can apply only to the biggest models and companies, leaving small developers free."
+   ]
   },
   {
    "id": "cp1a",

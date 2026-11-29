@@ -121,7 +121,12 @@
     "d2a"
    ],
    "checked": "2026-11",
-   "why": "Widely reported, at enormous scale, with official investigations."
+   "why": "Widely reported, at enormous scale, with official investigations.",
+   "body": [
+    "This reply answers the point that AI also helps detect and debunk fakes. The parent lists detection tools, fact-checking assistants and standards that track where content came from.",
+    "The reply says debunking doesn't undo nonconsensual sexual deepfakes. It says debunking helps when the harm is being believed, but here the harm is the image itself, that in January 2026 Grok was used to make sexualized images of real women and girls at huge scale, and that one estimate reported by the New York Times counted more than 3 million such images in a matter of days, with California and the EU opening investigations.",
+    "The reply below says that's one reckless company, not AI. It says the harm in this example came from one company's design choices, not from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded."
+   ]
   },
   {
    "id": "d2a",

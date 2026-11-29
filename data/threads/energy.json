@@ -55,7 +55,12 @@
     "e1b"
    ],
    "checked": "2026-11",
-   "why": "Company-measured but specific and recent figures, framed per use. Its strongest reply changes the question rather than disputing the number."
+   "why": "Company-measured but specific and recent figures, framed per use. Its strongest reply changes the question rather than disputing the number.",
+   "body": [
+    "This reply answers the claim that AI is bad for the environment. The parent says AI's footprint goes beyond electricity to include rising company emissions, new gas plants, local air pollution and electronic waste, and that data-center electricity use is set to more than double by 2030, with AI the main driver.",
+    "The reply says that per use, it's tiny. It says Google measured a typical Gemini text prompt at 0.24 watt-hours of electricity, less than nine seconds of TV, that Google says it cut that 33-fold in a year, and that chatting is a rounding error next to driving or heating your home.",
+    "Two replies below respond to it. One says a typical text prompt isn't the whole picture, and says per-prompt figures leave out training and the huge total number of prompts. The other says your personal footprint is the wrong frame, and says the problem is decisions about the industry's build-out, such as new gas plants and strain on the grid."
+   ]
   },
   {
    "id": "e1a",
