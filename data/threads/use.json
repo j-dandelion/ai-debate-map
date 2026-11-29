@@ -54,6 +54,11 @@
      "to": "bn0",
      "note": "The full case: 'AI could be one of the most beneficial technologies ever'"
     }
+   ],
+   "body": [
+    "This reply answers the claim that using AI makes you complicit. The parent says every prompt adds to demand for the data centers, the scraped data and the underpaid labelers, and that if the system is built on harms, using it endorses them.",
+    "The reply says refusing AI means refusing its benefits too. It says AlphaFold won a share of the 2024 Chemistry Nobel and is used by researchers worldwide, that an Anthropic-run AI security project reported over 10,000 serious software vulnerabilities in about a month, and that treating all AI use as complicity means turning those down as well.",
+    "The reply below says those benefits don't come from your chatbot use. It says protein folding and security scanning don't depend on anyone generating images, and that a critic can support AI for science and still object to consumer uses that carry the harms without the big payoffs."
    ]
   },
   {
@@ -113,7 +118,12 @@
    "n": [
     "o2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that one person's use changes nothing. The parent says one person's prompts are a rounding error in energy, data and revenue.",
+    "The reply says everyone saying that adds up to the whole. It says the same logic excuses every shared harm, from littering to not voting, and that philosophers argue about this (it's called the collective action problem), but 'I'm just one person' doesn't settle it.",
+    "The reply below says to use the levers that actually work. It says policy, company decisions and where real money goes shift outcomes far more than one person abstaining, and advises using AI and pushing for better rules."
+   ]
   },
   {
    "id": "o2a1",
