@@ -132,3 +132,8 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Tests:** `interact.py` now asserts the reader, the depth label, no sideways scroll, "You are here" (also after collapse and reopen), focus on open, and the cross-debate back button. Playwright at 1440, 1024 and 390px: errors []. `axe.py` total 0.
 - **Metrics:** unchanged (543 moves, 189 end points, 61 debates, no data changes).
 - **Publish:** artifact version 1795953264-5f8d (patch mode, `index.html` only). The publish warns that the page has no custom thumbnail. That was already true before this change (the artifact has only ever had `index.html`), and the desktop look didn't change, so no new `thumb.png`.
+
+## 2026-11-29: Phone reader as a full-screen overlay (about 08:05)
+- **Request:** nested scrolling on phones (page plus reader). Make it a dedicated page or drawer.
+- **Changed (`src/template.html`, phone only):** the reader is now a fixed full-screen overlay (`#stage.rdr`) that opens when a debate or move is chosen. The page behind is locked (`html.lock`), so only the move's text scrolls. A close X, "All debates" at the opening, and Escape close it and restore the page scroll position. The map section is hidden on phones. Deep links open the reader directly. Desktop unchanged (pixel-compared at 1440px).
+- **Review:** small, behaviour-focused change to the already-reviewed reader; self-review plus asserted tests (full-screen box, page does not scroll under wheel input, Escape restores scroll and lock). No independent reviewer. Playwright errors [], axe total 0.

@@ -46,4 +46,14 @@ with sync_playwright() as p:
     ph2.click("#rhead [data-outline]");ph2.wait_for_timeout(300)
     assert ph2.locator("#outline .here").count()==1, "You are here stays hidden after reopen"
     assert ph2.evaluate("document.activeElement.textContent.trim()").startswith("Back to reading"), "focus on outline open"
+    # Phone reader is a fixed full-screen overlay: the page behind must not scroll, and Close must return to the page.
+    ph3=page(390,844);ph3.evaluate("scrollTo({top:300,behavior:'instant'})");ph3.wait_for_timeout(150);y0=ph3.evaluate("scrollY")
+    ph3.evaluate("document.querySelector('[data-thread=never]').click()");ph3.wait_for_timeout(600)
+    box=ph3.evaluate("(()=>{const r=document.getElementById('stage').getBoundingClientRect();return [r.top,r.height,innerHeight]})()")
+    assert box[0]==0 and abs(box[1]-box[2])<1, ("reader not full screen",box)
+    ph3.mouse.move(200,300);ph3.mouse.wheel(0,3000);ph3.wait_for_timeout(300);ph3.mouse.wheel(0,3000);ph3.wait_for_timeout(300)
+    assert ph3.evaluate("scrollY")==300, "page scrolled under the reader"
+    ph3.keyboard.press("Escape");ph3.wait_for_timeout(200)
+    assert not ph3.locator("#stage.rdr").count(), "Escape did not close the reader"
+    assert ph3.evaluate("scrollY")==y0 and not ph3.evaluate("document.documentElement.classList.contains('lock')"), "page not restored"
     print("errors",errs);b.close()
