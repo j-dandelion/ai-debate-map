@@ -29,7 +29,7 @@
   {
    "id": "sm1",
    "w": "d",
-   "t": "It helps people create more",
+   "t": "AI can lift individual creativity",
    "s": 2,
    "x": "AI can lift individual creativity, so sameness isn't a given. In an experiment published in Science Advances, writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
    "src": [
@@ -90,9 +90,9 @@
   {
    "id": "sm3",
    "w": "c",
-   "t": "AI volume competes with human creators for attention",
+   "t": "Even if writers gain, AI output competes with human work",
    "s": 2,
-   "x": "More than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day. Human work now competes with machine volume for attention.",
+   "x": "Even if each writer is helped, the amount of AI-made work competes with human work for attention. More than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day.",
    "src": [
     "deezer"
    ],

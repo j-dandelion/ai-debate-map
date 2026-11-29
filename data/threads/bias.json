@@ -54,7 +54,7 @@
    "w": "c",
    "t": "It could be audited, but mostly isn't",
    "s": 3,
-   "x": "Apart from one New York City law, there's no requirement for independent audits of hiring AI. And in a follow-up study, people given an AI's recommendations copied its biases.",
+   "x": "Apart from one New York City law, there's no requirement for independent audits of hiring AI. And in one study, people given an AI's recommendations copied its biases.",
    "src": [
     "uw_bias",
     "uw_mirror"

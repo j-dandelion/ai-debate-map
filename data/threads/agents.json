@@ -76,7 +76,7 @@
    "id": "aq1a1a",
    "w": "c",
    "t": "The fixes are optional, and often skipped",
-   "x": "In the same October survey 39% of enterprises said some or most of their agents share credentials. In the vendor survey (self-reported, methodology not described), stated confidence in agent visibility rose from 82.6% to 91.8% between December 2025 and April 2026 while monitoring coverage rose from about 47% to about 52%, and 85% of organizations had no formal accountability structure for agent behavior. When good practice is each company's choice, the careless ones stay exposed, and so do their customers.",
+   "x": "In the same October survey 39% of enterprises said some or most of their agents share credentials. In a separate vendor-sponsored survey of 750 executives and technical leaders (April 2026; self-reported, methodology not described), stated confidence in agent visibility rose from 82.6% to 91.8% between December 2025 and April 2026 while monitoring coverage rose from about 47% to about 52%, and 85% of organizations had no formal accountability structure for agent behavior. When good practice is each company's choice, the careless ones stay exposed, and so do their customers.",
    "s": 2,
    "src": [
     "vb_oct2026",
@@ -92,7 +92,7 @@
    "id": "aq2",
    "w": "c",
    "t": "No one is clearly responsible when an agent acts",
-   "x": "An agent involves a developer, a company deploying it and a user. Air Canada argued in 2024 that its chatbot was a separate legal entity responsible for its own actions, and a British Columbia tribunal rejected that as a remarkable submission. In the vendor-run survey only 7.2% of organizations could name an individual responsible when an agent acts (self-reported; methodology not described).",
+   "x": "An agent involves a developer, a company deploying it and a user. Air Canada argued in 2024 that its chatbot was a separate legal entity responsible for its own actions, and a British Columbia tribunal rejected that as a remarkable submission. In a vendor-sponsored survey of 750 executives and technical leaders (April 2026), only 7.2% of organizations could name an individual responsible when an agent acts (self-reported; methodology not described).",
    "s": 2,
    "src": [
     "aircanada_ctv",

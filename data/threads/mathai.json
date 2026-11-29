@@ -119,7 +119,7 @@
   {
    "id": "mr2a",
    "w": "d",
-   "t": "Early opacity doesn't last: the unit distance proof was improved within weeks",
+   "t": "Early opacity can be temporary: an earlier proof was improved within weeks",
    "x": "A proof that teaches little at first can teach a lot once humans digest it. After OpenAI's unit distance result, human mathematicians substantially improved it within weeks and used related techniques within days to solve other problems. The construction brought in ideas from a distant branch of mathematics. This is a different case from the Navier-Stokes proof, which is still being digested.",
    "src": [
     "quanta_erdos"
