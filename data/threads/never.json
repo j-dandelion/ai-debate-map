@@ -292,7 +292,12 @@
    "n": [
     "n4a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply accepts part of the charge and defends the practice. Refusing to reargue a question case by case is how many people hold serious commitments, and the examples given (vegetarianism, not crossing a picket line, not buying from a brutal regime) are positions many people respect. A bright line saves effort and resists the pressure to explain away one exception after another.",
+    "It also moves the question. If bright lines can be legitimate, calling one 'moral purity' settles nothing; what matters is whether the line is in the right place. A line against all AI use might sit in the wrong place, but showing that takes an argument about AI's specific harms, not a general objection to lines.",
+    "A skeptic of bright lines can answer that a line can be principled and still wrong, because it is only as good as the facts behind it. The reply does not deny that. It asks for the debate to be about where the line sits."
+   ]
   },
   {
    "id": "n4a1",
@@ -307,7 +312,12 @@
    "kind": "values",
    "checked": "2026-11",
    "why": "Sound logic: separates a personal commitment, which needs little defense, from a universal rule, which needs much more.",
-   "lg": true
+   "lg": true,
+   "body": [
+    "There are two different claims inside 'never use AI'. One is a personal commitment: a person chooses not to use it. The other is a rule for everyone: nobody should, and people who do are doing wrong.",
+    "The first needs only the person's own reasons, and it can be respected like any other conscience-based refusal. The second has to show that ordinary use is itself wrong, for instance through complicity in harms, and others dispute that case. Critics can say that some alleged harms, such as the use of creators' work without consent, are tied to the product itself.",
+    "Either way, separating the two claims makes the disagreement easier to handle: people can respect a personal refusal while still arguing about whether it should be a universal rule."
+   ]
   },
   {
    "id": "n5",
@@ -343,11 +353,16 @@
    "src": [],
    "n": [],
    "cx": "Whether to answer the strongest version of the hard line or the loudest one.",
-   "tk": "Your read on the loud version is often accurate. But you'll test your own view better against the boycott version than against the fear.",
+   "tk": "Your read on the loud version is often accurate. But you'll test your own view better against the boycott version than against the caricature.",
    "kind": "values",
    "checked": "2026-11",
    "why": "A basic point of reasoning: where a belief comes from doesn't decide whether it's true. It cuts against both sides equally.",
-   "lg": true
+   "lg": true,
+   "body": [
+    "This reply separates explaining a view from answering it. Showing that a belief is held for reasons of group identity says why people hold it, not whether it is false. The same test applied to pro-AI views would also find identity, so identity alone would discredit neither side.",
+    "It adds a practical point: describing the objection as identity lets a reader skip the strongest version of it, the boycott argument that using a product pays for and normalizes practices the person objects to. Testing a view against its best form says more than testing it against its loudest form.",
+    "A defender can answer that, in one study, most opponents said their view would not change even if AI proved beneficial, which bears on how much weight the view deserves in public debate. The reply's claim is only that describing a view as identity is not a rebuttal."
+   ]
   },
   {
    "id": "n6",

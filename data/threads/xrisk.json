@@ -99,7 +99,12 @@
     "x1a1a"
    ],
    "checked": "2026-11",
-   "by": "AI optimists and many AI builders"
+   "by": "AI optimists and many AI builders",
+   "body": [
+    "The claim separates ability from motive. A system can be very capable at tasks and still have no aims of its own beyond the ones it is given. In that picture the danger lies with the people who direct it, which is a familiar kind of risk, and the reply says the fear of a machine that wants to survive or take power borrows from fiction and does not describe how these systems are built.",
+    "A reply argues that labs are training systems to pursue objectives over long tasks, so an AI acting toward goals would be a design choice, not a movie plot. On that view it does not matter whether the system 'wants' anything in a human sense.",
+    "The disagreement is partly about how systems are built and partly about what counts as having a goal. The reply below disputes the claim that the only danger is human misuse, arguing that labs are deliberately building AI that pursues goals."
+   ]
   },
   {
    "id": "x1a1a",
@@ -292,6 +297,11 @@
      "to": "rc0",
      "note": "The race argument itself."
     }
+   ],
+   "body": [
+    "This reply grants the premise of those warning about takeover and disputes the remedy. It does not say loss of control is impossible. It says that if the risk is real, a developer or country that holds back alone does not remove it, because the others are free to carry on.",
+    "The argument matters because it changes who ends up building. If the careful developers pause and the less careful ones do not, the systems that exist are built under fewer checks. The claim depends on rivals actually continuing, which is a factual question about their behavior that can be checked case by case.",
+    "The strongest reply is that the same logic can justify racing past every safeguard, and that 'they'll do it anyway' is not a reason to speed up. That reply is the next move. A defender can accept it and still hold that the real choice is between restraint that is shared and restraint that is not, and that only the first does any good. Whether shared restraint can be achieved is what the following replies argue about."
    ]
   },
   {
@@ -338,6 +348,11 @@
      "to": "ml2a",
      "note": "A treaty as the answer to arms races."
     }
+   ],
+   "body": [
+    "This reply asks a narrower question: could a ban like the one called for in 2025 be enforced against states or labs that don't sign? A statement asking for restraint has no way of checking who complies, and a rival that stays out gains an edge.",
+    "Enforcement is the core of the point. Critics of a ban argue that without a way to verify compliance, the developers most likely to follow it are the careful ones, which leaves the field to those who do not.",
+    "The strongest reply is that hard is not impossible, and that treating the race as fixed helps make it so. Supporters of a ban point out that the alternative to coordination is not safety but the same race without limits, so an imperfect agreement may still be better than none. The disagreement is partly about feasibility and partly about whether the cost of an imperfect ban, holding back the careful, is worth its chance of binding the others."
    ]
   },
   {
@@ -357,6 +372,11 @@
      "to": "hp2",
      "note": "Whether present and future risks compete."
     }
+   ],
+   "body": [
+    "This reply does not argue that extinction is impossible. It argues that the scenario rests on untested assumptions about future systems having goals of their own, unlike harms such as bias, job disruption and deepfakes that are already documented.",
+    "It also makes a claim about motive: that talk of takeover can flatter the industry by making its products sound world-changing. A motive to exaggerate is compatible with a real risk, so the incentive point does not settle whether the risk is real. The reply's further point is about priorities: a risk can be taken seriously without displacing work on harms that are already documented.",
+    "The strongest reply is that the two concerns are not rivals and can be worked on at the same time. Read charitably, this move is a claim about priorities and evidence, not about whether the scenario is possible. Whether attention really works as a fixed budget is something readers can weigh for themselves."
    ]
   },
   {
@@ -389,7 +409,12 @@
     "x5a",
     "x5b"
    ],
-   "dp": "This is the most common form of the 'science fiction' objection: even granting that AI gets very smart, the step from smart to able to kill everyone runs into the friction of the real world."
+   "dp": "This is the most common form of the 'science fiction' objection: even granting that AI gets very smart, the step from smart to able to kill everyone runs into the friction of the real world.",
+   "body": [
+    "This reply attacks the path, not the destination. For a smarter AI to harm humanity at scale it would need power and resources, and the reply argues that institutions, supply chains and logistics are far messier than the scenarios assume. Being able to imagine the sequence does not make it plausible.",
+    "The argument rests on a general principle: each step in a scenario has to be possible in the real world, not just in a story. Critics answer that a system smarter than humans might find routes people have not anticipated. The two replies below argue that humans could lose control without any single AI taking over, and that dangerous routes need no physical robots.",
+    "Underneath is a burden-of-proof question. The defender says a scenario should be shown plausible before it drives policy. The critic's side says that when the stakes are this large, uncertainty is a reason for caution, not for dismissal."
+   ]
   },
   {
    "checked": "2026-11",

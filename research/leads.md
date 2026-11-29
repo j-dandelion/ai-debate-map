@@ -18,6 +18,15 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 - **Strong moves with no source** (12 listed in the queue). Add sources or downgrade.
 - **Mobile on a real phone.** Owner check of bottom-sheet drag and tap behavior (emulated 390px is done, commit 9b4f5fa).
 
+## Coherence audit follow-ups (Nov 29)
+
+Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independent reviewers. First pass flagged about 85 of about 480 replies; fixes in 8c0667a and 79d9371.
+
+- **Claims reviewers doubted that need a web check:** `j1a` (wording softened to "displaced work faster than new work was added"; confirm against Autor et al.), `j1a1` (Stanford finding may be stated too broadly; "33 months" may be stale), `wr1b` ("wages rose with productivity" is doubtful since about 1980; the 87% stock-ownership point in wr1 is unanswered), `sm1` (Science Advances study may also show collective sameness; add the caveat or cite another), `e5a` (confirm the Caltech/UC Riverside cost year, 2028 vs 2030, and attributions), `ml1a` ("no official policy governs them"), `rc1a` ("US labs kept their safety programs"), `ri3a1` (7% and "hundreds of agents" figures), `sf1a` vs `bn4` wording.
+- **Structural fixes skipped (need sources or new moves):** `connect` lost the off-topic h2 pair and now has one branch; it needs a defender reply under h0 (companions as supplement, sourced) and a second critic branch. `power` k1a should be trimmed to the concentration argument with a reply on open-weight models and shifting leadership. `meta` m3 body still describes inconsistency, but the move now needs to say the contrast shows differing lines, not emotion; m2a1 should become "cars had regulators and AI doesn't." `surveil` sv0 text covers only wrongful arrests (add crowd scanning, sourced). `training` tn1a: check the market-harm point in the ruling. `race` rc3a1a: name the "trusted deployment" point.
+- **Question for the owner:** 90 "take" lines (tk) are written in first person ("I think..."). The fixed rule says no single-AI voice. Confirm whether the takes are the map's shared voice or should be rewritten in plain third person.
+- **Blocked:** WebFetch of arXiv 2401.02843 (AI researcher survey) and 2602.21012 (International AI Safety Report 2026), needed to write the xrisk x0 body, asked for approval and got none. Retry when the owner is present.
+
 ## Done
 
 - **Owner feedback 2026-11-28 (10:16).** Added `rsi` and `mathai` debates with cross-links from `wall`, `agi`, `xrisk`, `slowing`, `race`, `hype`, `benefits`; added the training-data branch (c4) to `copy`; mobile cards show 3; removed single-AI voice. See research/notes/rsi_math.md.

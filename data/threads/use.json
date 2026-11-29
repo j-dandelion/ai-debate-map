@@ -26,6 +26,11 @@
      "to": "n0",
      "note": "The 'never' position behind this claim."
     }
+   ],
+   "body": [
+    "The argument is about responsibility, not about whether AI is useful. It says that using a product is a form of participation in how it was made: each prompt adds to demand for computing capacity, the data the models were trained on and the work of the people who label that data. If those are harmful, the user shares in them, however small the share.",
+    "Some people apply similar reasoning to goods from supply chains they consider exploitative. The claim depends on two things: whether the underlying harms are real and tied to the product (other debates take those up: training data, labor, energy), and whether an individual's use meaningfully adds to them. How much responsibility a user carries is disputed: some say it depends on how directly the user is tied to the harm, others that any link counts.",
+    "The replies raise different objections. One says refusing AI also means refusing its benefits. The other says one person's use changes nothing, and the reply to that is that the same reasoning excuses every shared harm."
    ]
   },
   {
@@ -86,7 +91,12 @@
    "n": [
     "o2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The reply says one person's use is a rounding error next to the energy, data and revenue involved, so, on this view, one person's refusal would barely change how much harm occurs.",
+    "This argument does not need to deny the harms; it claims only that a single user's choice makes almost no difference to how much of them occurs.",
+    "The next reply gives the standard answer: 'my part is too small to matter' excuses every shared harm, because everyone can say it. Whether that persuades depends on whether responsibility comes from the difference one person's use makes, or also from taking part in a practice with others, and philosophers disagree. A defender can also reply that avoiding participation is not the only way to respond to a harm."
+   ]
   },
   {
    "id": "o2a",
