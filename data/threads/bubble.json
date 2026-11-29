@@ -62,7 +62,7 @@
    "w": "d",
    "t": "The big spenders can fund the gap from profits",
    "s": 2,
-   "x": "Even if customer revenue trails the build-out, the firms spending the most are among the most profitable in history. Nvidia alone reported more than $120 billion in net income for fiscal 2026.",
+   "x": "Even if customer revenue trails the build-out, the firms spending the most are among the most profitable in history and pay largely from their own cash flow. Nvidia, which sells much of the hardware, alone reported more than $120 billion in net income for fiscal 2026.",
    "src": [
     "bubble_tnw"
    ],
@@ -219,7 +219,7 @@
    "w": "d",
    "s": 2,
    "t": "These are some of the safest borrowers there are",
-   "x": "The big spenders mostly carry A to AA credit ratings, so the AI debt wave is almost entirely investment-grade, not the kind of shaky lending that brought down banks in 2008. Off-balance-sheet private-credit deals are not covered by those ratings.",
+   "x": "The big spenders mostly carry A to AA credit ratings, so the bond part of this borrowing is mostly investment-grade, not the kind of shaky lending that brought down banks in 2008. Off-balance-sheet private-credit deals are not covered by those ratings.",
    "src": [
     "iese_debt"
    ],

@@ -34,7 +34,7 @@
   {
    "id": "d1",
    "w": "d",
-   "t": "The election apocalypse never came",
+   "t": "The election fear hasn't materialized",
    "s": 3,
    "x": "The 'fake news' part of the worry has not shown up where it was most feared. In 2024, AI's measurable effect on elections was small. Changing many minds at once is hard, and cheap edits and ordinary lies did more damage than deepfakes.",
    "src": [
@@ -173,7 +173,7 @@
   {
    "id": "d3a",
    "w": "c",
-   "t": "Detection is losing",
+   "t": "Fact-checking AI can't be assumed safe",
    "s": 2,
    "x": "Detection keeps lagging behind generation, and the assistants used for fact-checking can't be assumed safe: researchers testing AI tools in 2026 found that models sometimes suggested ways around their own election safeguards.",
    "src": [

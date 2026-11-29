@@ -319,7 +319,7 @@
   {
    "id": "x3a1",
    "w": "d",
-   "t": "A ban nobody can verify doesn't slow the race",
+   "t": "A ban can't be enforced against rivals",
    "s": 2,
    "x": "A ban can't be enforced against rival states or labs that don't sign, so in practice it would bind only the careful developers.",
    "src": [],

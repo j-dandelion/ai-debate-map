@@ -134,8 +134,8 @@
   {
    "id": "mr3",
    "w": "c",
-   "t": "The Navier-Stokes claim is clouded by a credit dispute",
-   "x": "Whether the result is genuinely independent AI discovery is contested. Tristan Buckmaster, who had been working on Navier-Stokes, told NPR he believes OpenAI was tipped off to his team's approach; OpenAI says its investigation found his Codex prompts could not have influenced its system. Twenty-five Fields Medalists issued a statement decrying 'misaligned goals' between AI companies and mathematicians. OpenAI then announced an advisory group that will advise on reviewing and sharing results but not on how fast OpenAI pursues them.",
+   "t": "OpenAI's Navier-Stokes claim is clouded by a credit dispute",
+   "x": "Whether OpenAI's claimed Navier-Stokes proof is independent AI discovery is contested. Tristan Buckmaster, who had been working on Navier-Stokes, told NPR he believes OpenAI was tipped off to his team's approach; OpenAI says its investigation found his Codex prompts could not have influenced its system. Twenty-five Fields Medalists issued a statement decrying 'misaligned goals' between AI companies and mathematicians. OpenAI then announced an advisory group that will advise on reviewing and sharing results but not on how fast OpenAI pursues them.",
    "src": [
     "npr_ns",
     "gpb_ns",
