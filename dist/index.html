@@ -17,7 +17,7 @@
    TYPE Hanken Grotesk 300 for the title, Hanken Grotesk for everything else
    LAYOUT slim top bar; start screen; full-bleed map stage with a floating card (bottom sheet on phones); overview sections below */
 :root{color-scheme:dark;
- --base:#232136;--surface:#2a273f;--overlay:#393552;--hl-low:#2a283e;--hl-med:#44415a;--hl-high:#56526e;
+ --base:#232136;--surface:#2a273f;--overlay:#393552;--hl-low:#2a283e;--hl-med:#44415a;--hl-high:#56526e;--dot:color-mix(in srgb,var(--hl-med) 50%,transparent);
  --text:#e0def4;--subtle:#908caa;--muted:#6e6a86;--soft:#b0adc8;
  --love:#eb6f92;--gold:#f6c177;--pine:#3e8fb0;--foam:#9ccfd8;--iris:#c4a7e7;
  --cfill:#45324b;--dfill:#2d3d58;--qfill:#393552;
@@ -89,7 +89,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .coi p{max-width:80ch}
 /* stage */
 .stage{position:relative;height:clamp(480px,calc(100svh - var(--tb) - 120px),860px);margin:6px auto 0;width:calc(100% - 2*max(3vw,16px));max-width:1480px;border:1px solid var(--line);border-radius:16px;overflow:hidden;
- background:var(--base) radial-gradient(circle at 1px 1px,var(--hl-med) 1px,transparent 1.2px) 0 0/22px 22px}
+ background:var(--base) radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 1.2px) 0 0/22px 22px}
 .tree{position:absolute;inset:0;overflow:auto}
 @media(pointer:fine){.tree{overflow:hidden}}
 .tree.pan{cursor:grab}.tree.grabbing{cursor:grabbing;user-select:none}
@@ -370,7 +370,7 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 #stage.ol #sheet{display:none}
 #outline{position:absolute;inset:0;width:auto;max-width:none;max-height:none;height:auto;border:0;border-radius:0;padding:0;background:var(--surface);z-index:9;overflow:hidden;display:flex;flex-direction:column}
 #outline[hidden]{display:none}
-#olmain{flex:1;min-height:0;position:relative;overflow:hidden}
+#olmain{flex:1;min-height:0;position:relative;overflow:hidden;background:var(--base) radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 1.2px) 0 0/22px 22px}
 #outline .pol-head{flex:none;display:flex;align-items:center;gap:6px;padding:8px 12px 8px 8px;border-bottom:1px solid var(--line);background:var(--surface)}
 #outline .pol-head .rbtn{flex:none}
 #outline .otitle{flex:1;min-width:0;display:flex;flex-direction:column}
