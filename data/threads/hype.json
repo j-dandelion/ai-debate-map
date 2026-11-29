@@ -55,7 +55,12 @@
     "hp1a"
    ],
    "checked": "2026-11",
-   "why": "Specific, checkable facts about who is worried and what they gain."
+   "why": "Specific, checkable facts about who is worried and what they gain.",
+   "body": [
+    "This reply answers the claim that AI doom talk is marketing. The parent says warnings that AI could end the world make the technology sound more powerful, help big labs argue only they can be trusted with it, and distract from harms happening now.",
+    "The reply says many of the worried have nothing to sell. It says Geoffrey Hinton left Google to speak freely about the risks, and that hundreds of scientists and public figures signed a 2025 call to ban superintelligence (AI far beyond human ability) until it can be made safe, which the heads of the biggest labs didn't sign.",
+    "The reply below says sincere worry can still serve big companies. It says researchers have documented how appeals to danger and national interest get used to justify rules that favor big companies, and that good intentions don't prevent that."
+   ]
   },
   {
    "id": "hp1a",

@@ -82,7 +82,12 @@
      "note": "Whether competition and open models spread power or only move it."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of whether the most powerful AI models should be open for anyone to download. The parent says that in 2026 a coalition of more than 270 companies argued that open-weight models (models whose trained settings, or weights, are released for anyone to download) are essential, and that Anthropic's CEO argued the most powerful ones carry risks that can't be undone once they're released.",
+    "The reply says closed models concentrate power. It says keeping the best AI behind a few companies' walls gives them enormous control, and that even Geoffrey Hinton, who has concerns, says the fight over open models is already lost.",
+    "The reply below says open models just move the power. It says Dario Amodei argues that releasing a model's weights for download shifts power to whoever has the most chips rather than spreading it out."
+   ]
   },
   {
    "id": "op2a",

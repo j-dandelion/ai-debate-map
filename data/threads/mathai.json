@@ -170,6 +170,11 @@
      "to": "ri2a",
      "note": "Whether AI can run whole research loops."
     }
+   ],
+   "body": [
+    "This reply answers the question of whether AI is now doing real research, or just looking impressive. The parent says that since late 2025 AI systems have been credited with solving open math problems, and that labs say they are automating parts of other research.",
+    "The reply says AI tools are finding results in computing and machine learning too. It says Google reports that its AlphaEvolve system found a scheduling trick that has recovered about 0.7% of Google's computing resources, and a faster way to multiply 4x4 complex matrices, the first improvement in that setting in 56 years, and that in 2025 an AI-written paper received passing reviewer scores at a conference workshop.",
+    "The reply below says it works where answers can be scored automatically. It says DeepMind describes AlphaEvolve as most useful where progress can be clearly and systematically measured, like math and computer science, and that the AI-written paper was one of three submitted to a workshop that accepted about 70% of papers, with humans picking the topic and the three papers, and it was withdrawn afterward."
    ]
   },
   {
