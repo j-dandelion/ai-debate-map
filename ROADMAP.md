@@ -10,7 +10,7 @@ Run `node scripts/check.js` for live numbers. At the end of this round:
 - Openings: 26 against AI, 20 for AI, 15 neutral questions
 - Last word: skeptical side 87, favorable side 97. In v1 it was 36 to 15.
 - Strong moves: skeptical side 68 of 256, favorable side 33 of 263
-- In-depth bodies: 214 of 534 moves (40%)
+- In-depth bodies: 260 of 534 moves (49%)
 - Cross-debate links: 120 debate pairs, 91 of them two-way
 - 30 perspectives tracked: 28 drafted, 2 partly covered, none signed off yet
 
