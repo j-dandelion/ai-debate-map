@@ -63,6 +63,13 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - Touch targets: `.mini` buttons, including "Show all", are 36px high (guideline 44px). `.ptog` is 36px wide.
 - Take text (`tk`) in some end points is first person ("This is where I land"). Existing copy, covered by the open first-person decision above.
 
+## "Fancy autocomplete" follow-ups (Nov 29, from the independent review)
+
+- The skeptic side of `auto` (au3a) cites no source. A source on benchmark gaming or reward hacking (the DeepSeek paper itself notes reward-hacking risk for tasks without checkable answers) would let it name a concrete failure.
+- The rhyme-planning claim is repeated in au1, au1a and au1a2, and "several words ahead" is a paraphrase (the Anthropic page says "many words ahead", on one model, Claude 3.5 Haiku, and says the method captures only part of the computation). Use one shared, caveated wording, and find an independent source on how these interpretability findings generalize.
+- A move on "these are the developers' own results" with independent replication or evaluation.
+- A move on "understanding" as a graded concept, with a philosophy or cognitive-science source.
+
 ## Parked
 
 - **Making the reasons on rating disputes private.** Readers' "why" text is visible to anyone with the public link. Changing the database rules is a privacy improvement; do it in a polish unit, check that nothing on the page reads other people's reasons, and log it.

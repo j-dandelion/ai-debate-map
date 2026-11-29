@@ -18,6 +18,7 @@
    "src": [],
    "n": [
     "au1",
+    "au3",
     "au2"
    ],
    "checked": "2026-11",
@@ -38,7 +39,7 @@
    "w": "d",
    "t": "Predicting well can require real modeling",
    "s": 3,
-   "x": "To predict well you have to keep track of what's going on. Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and top systems now reach gold-medal level on Math Olympiad problems.",
+   "x": "Predicting well often means keeping track of what's going on. Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and top systems now reach gold-medal level on Math Olympiad problems.",
    "src": [
     "tracing",
     "iasr_cap"
@@ -50,7 +51,7 @@
    "why": "Specific research findings that directly contradict 'just predicting the next word'. It doesn't claim understanding.",
    "body": [
     "This reply answers the claim that AI is just fancy autocomplete. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
-    "The reply says predicting well can require real modeling. It says that to predict well you have to keep track of what's going on, that Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and that top systems now reach gold-medal level on Math Olympiad problems.",
+    "The reply says predicting well can require real modeling. It says that predicting well often means keeping track of what's going on, that Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and that top systems now reach gold-medal level on Math Olympiad problems.",
     "The reply below says planning a rhyme isn't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure."
    ]
   },
@@ -64,7 +65,8 @@
     "halluc_bl"
    ],
    "n": [
-    "au1a1"
+    "au1a1",
+    "au1a2"
    ],
    "checked": "2026-11",
    "body": [
@@ -119,6 +121,59 @@
    "tk": "Both mistakes are costly: underrating it leaves people unprepared, and overrating it makes them trust it too much. I'd describe it plainly: very capable, and unreliable in specific ways.",
    "kind": "values",
    "checked": "2026-11"
+  },
+  {
+   "id": "au3",
+   "w": "d",
+   "t": "\"Autocomplete\" describes only the first stage of training",
+   "s": 2,
+   "x": "Chatbots begin as text predictors, then get more training. OpenAI's InstructGPT paper reports fine-tuning with human feedback, and a 2025 Nature paper from DeepSeek reports that reinforcement learning on problems with checkable answers produced strong reasoning without human-written examples. The label fits the start better than the finished systems.",
+   "src": [
+    "instructgpt",
+    "deepseek_r1"
+   ],
+   "n": [
+    "au3a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is just fancy autocomplete. It says the label describes how these systems start out, not how they end up, so it undersells what the finished systems are.",
+    "Language models are first trained to predict the next piece of text. Developers then train them further. OpenAI's 2022 InstructGPT paper describes fine-tuning with human feedback (training that rewards outputs people prefer), because predicting web text is a different goal from following instructions helpfully and safely. In OpenAI's own human evaluations, outputs from a 1.3 billion parameter InstructGPT model were preferred to outputs from the 175 billion parameter GPT-3, which is about 100 times larger. A 2025 Nature paper from DeepSeek describes a later stage, reinforcement learning on problems with checkable answers such as math and coding, and reports that reasoning emerged from reinforcement learning alone, without human-written reasoning examples, and that the resulting model outperformed models trained on human demonstrations. Both sets of results come from the developers' own papers.",
+    "The reply below says extra training changes how the system behaves, not what it is. Whether that counts as understanding depends on what the word is taken to mean, and the studies above measure behavior."
+   ]
+  },
+  {
+   "id": "au3a",
+   "w": "c",
+   "t": "More training changes behavior, not what it is",
+   "s": 2,
+   "x": "Fine-tuning and reinforcement learning shape what a text predictor outputs. They don't show it understands anything, and 'autocomplete' can still be a fair description of the core.",
+   "src": [],
+   "n": [],
+   "cx": "Whether more training on top of a text predictor changes what the system is, or only how it behaves, depends on what counts as understanding. The papers measure behavior and say little about the inside.",
+   "tk": "Judging by behavior is testable. Judging by internals is what interpretability research aims at. Neither settles the word.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "au1a2",
+   "w": "d",
+   "t": "Partial understanding still counts",
+   "s": 2,
+   "x": "Understanding comes in degrees. Even a partial, easily broken model of the world is some understanding, so mistakes don't show there is none.",
+   "src": [
+    "tracing"
+   ],
+   "n": [],
+   "cx": "Whether a patchy, easily broken model of the world counts as understanding depends on how much is required before the word applies. Both sides can accept the same evidence and still disagree about where that line sits.",
+   "tk": "Understanding looks like a matter of degree here. The more useful question is what a given system can and can't do, which varies by task.",
+   "kind": "values",
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that planning a rhyme isn't understanding the world. It says understanding is not all or nothing, and that a system doesn't need a complete or error-free picture of the world to have some picture of it.",
+    "Anthropic's interpretability research, which is the company's own work, reports that when one model (Claude 3.5 Haiku) wrote a rhyming couplet, it appeared to pick a rhyming word first and then write toward it. The authors note their method captures only part of what the model does. Supporters read this as a small piece of internal modeling, and add that people's understanding is partial too, so being wrong in odd places is not a reason to say there is none.",
+    "Skeptics reply that the same evidence also fits pattern matching, and that mistakes nobody who understood the topic would make show where the picture breaks. The disagreement is mostly about how much has to be present before the word 'understanding' applies."
+   ]
   }
  ]
 }

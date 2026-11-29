@@ -1578,5 +1578,13 @@
  "tao_nov20": {
   "title": "Terence Tao's blog: Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis (Nov 20, 2026)",
   "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+ },
+ "instructgpt": {
+  "title": "OpenAI researchers: Training language models to follow instructions with human feedback (2022)",
+  "url": "https://arxiv.org/abs/2203.02155"
+ },
+ "deepseek_r1": {
+  "title": "Nature: DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning (2025)",
+  "url": "https://www.nature.com/articles/s41586-025-09422-z"
  }
 }
