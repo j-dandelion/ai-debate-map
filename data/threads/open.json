@@ -46,7 +46,12 @@
      "note": "Whether a released model can be recalled, from the inevitability debate"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of whether the most powerful AI models should be open for anyone to download. The parent says that in 2026 a coalition of more than 270 companies argued that open-weight models (models whose trained settings are public) are essential, and that Anthropic's CEO argued the most powerful ones carry risks that can't be undone once they're released.",
+    "The reply says that once released, the safeguards can be stripped out. It says downloaded models can be modified to remove their safety training and used by anyone, including for cyberattacks or abuse imagery, and that a release can't be taken back.",
+    "The reply below says openness lets the world test and check. It says stripped-down models are the ones defenders most need to study, and they can only do that if the model's trained settings (its weights) are public, and that independent researchers can only verify safety claims they can examine. It adds that three providers handle about 88% of US business use of AI through their APIs (the connections businesses use to access the models), and that open models reduce that dependence."
+   ]
   },
   {
    "id": "op1a",

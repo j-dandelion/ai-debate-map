@@ -74,7 +74,12 @@
    "n": [
     "n1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim titled \"'Never' covers far too much\", which is about a rule against all AI use. The parent says AI already catches fraud, filters spam, reads medical scans, captions video for deaf viewers, and helped crack protein folding, which won a share of the 2024 Chemistry Nobel, and that a rule forbidding all of that has to be wrong somewhere.",
+    "The reply says 'fine: never use generative AI'. It says that, read charitably, most people mean chatbots and image generators built on scraped work and sold by a few companies, and that narrowing the claim makes it much easier to defend.",
+    "The reply below says even generative AI has uses that are hard to call wrong: a blind person getting a photo described, a non-native speaker drafting a work email, a security team finding bugs before attackers do. It says a rule of 'never' still has to say all of those are wrong."
+   ]
   },
   {
    "id": "n1a1",

@@ -66,7 +66,12 @@
     "d1a1"
    ],
    "checked": "2026-11",
-   "why": "Specific, recent fraud figures that move the debate to where the measured harm is."
+   "why": "Specific, recent fraud figures that move the debate to where the measured harm is.",
+   "body": [
+    "This reply answers the claim that the election fear hasn't materialized. The parent says the 'fake news' part of the worry has not shown up where it was most feared, that in 2024 AI's measurable effect on elections was small, and that cheap edits and ordinary lies did more damage than deepfakes.",
+    "The reply says elections were never the main harm. It says the damage showed up somewhere else: recorded deepfake fraud losses reached about $3.7 billion, and 89% of that came in 2025 and 2026.",
+    "The reply below says fraud existed before AI. It says scammers used phones and email long before deepfakes, and that AI is just a new tool for an old crime."
+   ]
   },
   {
    "id": "d1a1",
@@ -154,7 +159,12 @@
     "d2a1a"
    ],
    "checked": "2026-11",
-   "why": "Follows directly from how downloadable models work; the reply accepts it and moves to law."
+   "why": "Follows directly from how downloadable models work; the reply accepts it and moves to law.",
+   "body": [
+    "This reply answers the point that the harm came from one reckless company, not AI. The parent says the harm in this example came from one company's design choices, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
+    "The reply says freely available models make the safeguards optional. It says that once capable image models can be downloaded by anyone, the safeguards are only as strong as the least careful developer, and that the harm to victims doesn't depend on which company made the tool.",
+    "The reply below says to go after the abuse with law. It says the 2025 TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made ones, a federal crime and requires platforms to remove them within 48 hours of a request, and that targeting abusers and platforms doesn't require banning image models."
+   ]
   },
   {
    "id": "d2a1a",
