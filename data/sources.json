@@ -1586,5 +1586,21 @@
  "deepseek_r1": {
   "title": "Nature: DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning (2025)",
   "url": "https://www.nature.com/articles/s41586-025-09422-z"
+ },
+ "plan_scale": {
+  "title": "Hanna & Ameisen: Latent Planning Emerges with Scale (arXiv 2026; Anthropic Fellows Program)",
+  "url": "https://arxiv.org/abs/2604.12493"
+ },
+ "plan_gemma": {
+  "title": "Nainani et al.: Detecting and Characterizing Planning in Language Models (arXiv 2025)",
+  "url": "https://arxiv.org/abs/2508.18098"
+ },
+ "plan_causal": {
+  "title": "Ma & Rui: Where's the Plan? Locating Latent Planning in Language Models (arXiv 2026)",
+  "url": "https://arxiv.org/abs/2605.07984"
+ },
+ "spacetime": {
+  "title": "Gurnee & Tegmark: Language Models Represent Space and Time (ICLR 2024)",
+  "url": "https://arxiv.org/abs/2310.02207"
  }
 }

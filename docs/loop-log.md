@@ -161,3 +161,5 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Metrics:** 546 moves, 191 end points, 61 debates, 397 sources. Strong skeptical 68 of 261, strong favorable 34 of 270. Check script OK; Playwright errors []; axe total 0.
 
 - Phone map vertical centring: the map was top-aligned on phones and drew before the overlay had its final height. It now centres like desktop and redraws once layout settles. Small fix, self-reviewed (tests, axe and a measured 127px/133px gap).
+
+- Rhyme evidence refresh (au1, au1a, au1a2): the 2025 Claude 3.5 Haiku study was the only evidence for the planning claim. au1 now cites some open-model studies (Hanna & Ameisen 2026, Gurnee & Tegmark 2024) with a caveat on model size and an Anthropic-affiliated author. au1a2 adds mixed replications by other groups (Nainani et al. 2025, Ma & Rui 2026). au1a retitled "Internal representations aren't understanding the world". Independent reviewer: approved with fixes, all applied. Also reworded the n1a1a context line, which read as an either-or.

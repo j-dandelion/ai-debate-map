@@ -39,26 +39,27 @@
    "w": "d",
    "t": "Predicting well can require real modeling",
    "s": 3,
-   "x": "Predicting well often means keeping track of what's going on. Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and top systems now reach gold-medal level on Math Olympiad problems.",
+   "x": "Predicting well often means keeping track of what's going on. Some studies of open models find internal representations of places, dates and words not yet written, and top systems now reach gold-medal level on Math Olympiad problems.",
    "src": [
-    "tracing",
+    "spacetime",
+    "plan_scale",
     "iasr_cap"
    ],
    "n": [
     "au1a"
    ],
    "checked": "2026-11",
-   "why": "Specific research findings that directly contradict 'just predicting the next word'. It doesn't claim understanding.",
+   "why": "Specific research findings that sit badly with 'just predicting the next word'. They don't show understanding.",
    "body": [
     "This reply answers the claim that AI is just fancy autocomplete. The parent says language models predict the next word from patterns in text, that there is no understanding behind it, only statistics, and that talk of 'intelligence' is hype.",
-    "The reply says predicting well can require real modeling. It says that predicting well often means keeping track of what's going on, that Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and that top systems now reach gold-medal level on Math Olympiad problems.",
-    "The reply below says planning a rhyme isn't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure."
+    "The reply says predicting well can require real modeling. It says that predicting well often means keeping track of what's going on, that some studies of open models find internal representations of places, dates and words not yet written, and that top systems now reach gold-medal level on Math Olympiad problems. One caveat: the planning study has an Anthropic-affiliated author, and its main analyses cover models of 0.6 to 14 billion parameters, far smaller than current frontier systems.",
+    "The reply below says internal representations aren't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure."
    ]
   },
   {
    "id": "au1a",
    "w": "c",
-   "t": "Planning a rhyme isn't understanding the world",
+   "t": "Internal representations aren't understanding the world",
    "s": 2,
    "x": "Models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace. A model can learn to score well on a test without the skill the test is meant to measure.",
    "src": [
@@ -70,8 +71,8 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that predicting well can require real modeling. The parent says that to predict well you have to keep track of what's going on, that Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and that top systems now reach gold-medal level on Math Olympiad problems.",
-    "The reply says planning a rhyme isn't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure.",
+    "This reply answers the claim that predicting well can require real modeling. The parent says that to predict well you have to keep track of what's going on, that some studies of open models find internal representations of places, dates and words not yet written, and that top systems now reach gold-medal level on Math Olympiad problems.",
+    "The reply says internal representations aren't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure.",
     "The reply below says people also fail in odd ways. It says humans make predictable mistakes too, and we don't conclude they understand nothing, and that the useful question is what a system reliably does, not whether its insides work like ours."
    ]
   },
@@ -162,7 +163,9 @@
    "s": 2,
    "x": "Understanding comes in degrees. Even a partial, easily broken model of the world is some understanding, so mistakes don't show there is none.",
    "src": [
-    "tracing"
+    "tracing",
+    "plan_gemma",
+    "plan_causal"
    ],
    "n": [],
    "cx": "Whether a patchy, easily broken model of the world counts as understanding depends on how much is required before the word applies. Both sides can accept the same evidence and still disagree about where that line sits.",
@@ -170,9 +173,9 @@
    "kind": "values",
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that planning a rhyme isn't understanding the world. It says understanding is not all or nothing, and that a system doesn't need a complete or error-free picture of the world to have some picture of it.",
-    "Anthropic's interpretability research, which is the company's own work, reports that when one model (Claude 3.5 Haiku) wrote a rhyming couplet, it appeared to pick a rhyming word first and then write toward it. The authors note their method captures only part of what the model does. Supporters read this as a small piece of internal modeling, and add that people's understanding is partial too, so being wrong in odd places is not a reason to say there is none.",
-    "Skeptics reply that the same evidence also fits pattern matching, and that mistakes nobody who understood the topic would make show where the picture breaks. The disagreement is mostly about how much has to be present before the word 'understanding' applies."
+    "This reply answers the claim that internal representations aren't understanding the world. It says understanding is not all or nothing, and that a system doesn't need a complete or error-free picture of the world to have some picture of it.",
+    "Anthropic's interpretability research, which is the company's own work, reported in 2025 that one model (Claude 3.5 Haiku) appeared to pick a rhyming word first and then write toward it, and the authors note their method captures only part of what the model does. Tests by other groups on open models give a mixed picture: one study found Gemma-2-2B wrote the same poem without any sign of planning, and another found that across Qwen3, Gemma-3 and Llama-3 only one model, Gemma-3-27B, actually relied on its stored rhyme information. Supporters read the positive cases as a small piece of internal modeling, and add that people's understanding is partial too, so being wrong in odd places is not a reason to say there is none.",
+    "Skeptics reply that the evidence is patchy: it varies by model and task, and information that can be read out of a model is not always information the model uses. They add that mistakes nobody who understood the topic would make show where the picture breaks. The disagreement is mostly about how much has to be present before the word 'understanding' applies."
    ]
   }
  ]

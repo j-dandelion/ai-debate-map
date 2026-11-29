@@ -77,3 +77,5 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 ## Rejected
 
 (none yet)
+
+- Rhyme/planning evidence: no independent test on a current closed frontier model was found (Nov 2026). Open-model results are mixed and small-scale. Revisit if a lab-independent frontier-scale interpretability study appears. Ma & Rui (2605.07984) affiliations were not shown on the abstract page.
