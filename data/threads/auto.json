@@ -66,7 +66,12 @@
    "n": [
     "au1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that predicting well can require real modeling. The parent says that to predict well you have to keep track of what's going on, that Anthropic's interpretability research found a model planning a rhyme several words ahead before writing the line, and that top systems now reach gold-medal level on Math Olympiad problems.",
+    "The reply says planning a rhyme isn't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure.",
+    "The reply below says people also fail in odd ways. It says humans make predictable mistakes too, and we don't conclude they understand nothing, and that the useful question is what a system reliably does, not whether its insides work like ours."
+   ]
   },
   {
    "id": "au1a1",
