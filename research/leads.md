@@ -16,7 +16,7 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 - **Wealth wr1a1 source check.** Its Yahoo Finance source does not give the 'bottom half hold about 1% of stocks' or the 28% figure (the 28% is Gallup's under-$50K ownership rate, from the wr1a source). Verify the 1% figure against the Federal Reserve data it cites (FRED) or reword. Also: the Yahoo/CBS line 'Gallup: 87% of stock owners live in households earning $100,000+' misstates Gallup's 87% of $100K+ households own stock.
 - **Reverse links.** 30 one-way cross-debate pairs remain (check.js lists counts); the 17 added Nov 28 took two-way pairs from 74 to 91.
 - **Strong moves with no source** (12 listed in the queue). Add sources or downgrade.
-- **Mobile on a real phone.** Owner check of bottom-sheet drag and tap behavior (emulated 390px is done, commit 9b4f5fa).
+- **Mobile on a real phone.** Owner check of the phone reader: body scrolling, the reply footer, the whole-debate outline, and touch behavior (emulated 390px is done; the reader replaced the bottom sheet in the Nov 29 phone-reader unit).
 
 ## Coherence audit follow-ups (Nov 29)
 
@@ -52,6 +52,16 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - Treasury Secretary Bessent favors seeding "Trump accounts" for children with AI equity; Commerce Secretary Lutnick prefers a sovereign wealth fund (Economic Times via inkl, Jun 2026). For `wealth` wr4a1, or a new reply.
 - Norway's fund caps holdings at 10% of any company, against the 50% stake Sanders proposes (same source). A possible reply under wr4.
 - Sen. Mark Kelly's Make AI Work for Americans Act (Oct 2026) proposes three taxes; Bloomberg Tax argues it struggles to link the tax base to the harm. For `wealth` wr4b.
+
+## Phone reader follow-ups (Nov 29, from the independent review)
+
+- Touch devices are untested: scroll chaining from a touch drag, a drag that starts on the reader header, and `100svh` on iOS and Android.
+- Screen-reader order (VoiceOver, TalkBack) is untested. Only focus position was checked.
+- Scroll the current row into view when the outline opens, since "You are here" can sit below the fold in a 23-row debate.
+- Focus is lost to BODY after tapping a reply in the reader (the same pattern exists on desktop). The outline title is a `<b>`, not a heading, and the outline has no dialog role.
+- Dead code: `go()` has a "peek" branch that cannot run on phones (boot forces "full"), and the phone CSS still has `.sheet.peek` and `.grab` rules from the old bottom sheet.
+- Touch targets: `.mini` buttons, including "Show all", are 36px high (guideline 44px). `.ptog` is 36px wide.
+- Take text (`tk`) in some end points is first person ("This is where I land"). Existing copy, covered by the open first-person decision above.
 
 ## Parked
 

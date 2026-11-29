@@ -25,8 +25,25 @@ with sync_playwright() as p:
     pg.keyboard.press("/");pg.wait_for_timeout(300);pg.keyboard.type("water");pg.wait_for_timeout(300);print("results",pg.locator("#res button").count(),"marks",pg.locator("#res mark").count())
     pg.keyboard.press("ArrowDown");pg.keyboard.press("ArrowDown");pg.keyboard.press("Enter");pg.wait_for_timeout(600);print("after search",pg.evaluate("location.hash"),pg.locator("#nav.open").count())
     pg2=page(1024,800,"#gs2a");pg2.evaluate("document.getElementById('stage').scrollIntoView()");pg2.wait_for_timeout(500);pg2.screenshot(path=OUT+"/b_mid.png")
-    ph=page(390,844);ph.screenshot(path=OUT+"/b_ph_top.png");ph.click("[data-thread=never]");ph.wait_for_timeout(900);ph.screenshot(path=OUT+"/b_ph_map.png")
-    print("ph sw",ph.evaluate("document.documentElement.scrollWidth"))
-    ph.click("#grab");ph.wait_for_timeout(400);ph.screenshot(path=OUT+"/b_ph_full.png");print("state",ph.evaluate("document.getElementById('sheet').dataset.state"))
-    ph.click(".choice >> nth=0");ph.wait_for_timeout(500);ph.click("#grab");ph.wait_for_timeout(400);print("state2",ph.evaluate("document.getElementById('sheet').dataset.state"));ph.screenshot(path=OUT+"/b_ph_peek.png")
+    ph=page(390,844);ph.screenshot(path=OUT+"/b_ph_top.png");ph.click("[data-thread=never]");ph.wait_for_timeout(900);ph.screenshot(path=OUT+"/b_ph_reader.png")
+    print("ph sw",ph.evaluate("document.documentElement.scrollWidth"),"reader",ph.locator("#rhead").is_visible(),"footer",ph.locator("#rfoot").is_visible())
+    ph.evaluate("document.getElementById('sbody').scrollTop=1e6");ph.wait_for_timeout(300);print("progress",ph.evaluate("document.getElementById('rprogbar').style.width"));ph.screenshot(path=OUT+"/b_ph_bottom.png")
+    ph.click("#rhead [data-outline]");ph.wait_for_timeout(400);print("outline",ph.locator("#outline").is_visible(),ph.locator("#outline .pit").count());ph.screenshot(path=OUT+"/b_ph_outline.png")
+    ph.click("#outline .pit >> nth=0");ph.wait_for_timeout(500);print("after outline",ph.evaluate("location.hash"),"sheet",ph.locator("#sheet").is_visible(),"outline",ph.locator("#outline").is_visible())
+    if ph.locator("#rfoot .choice").count():
+        ph.click("#rfoot .choice >> nth=0");ph.wait_for_timeout(500);print("reply",ph.evaluate("location.hash"))
+    ph.goto(U+"#ab1");ph.wait_for_timeout(700);ph.evaluate("window.scrollTo(0,document.getElementById('stage').getBoundingClientRect().top+scrollY-52)");ph.wait_for_timeout(200)
+    ph.click("#sbody [data-xr]");ph.wait_for_timeout(400);ph.click("#rfoot [data-back]");ph.wait_for_timeout(400);print("xr back",ph.evaluate("location.hash"))
+    # Asserted phone checks: the reader, the footer, the outline and focus must behave, not just print.
+    ph2=page(390,844,"#m4a1a");ph2.evaluate("window.scrollTo(0,document.getElementById('stage').getBoundingClientRect().top+scrollY-52)");ph2.wait_for_timeout(200)
+    assert ph2.locator("#rhead").is_visible() and ph2.locator("#rfoot").is_visible(), "phone reader not shown"
+    assert ph2.locator("#sbody .who span").last.inner_text()=="Reply 4", "depth label"
+    assert ph2.evaluate("document.documentElement.scrollWidth")<=390, "phone page scrolls sideways"
+    ph2.click("#rhead [data-outline]");ph2.wait_for_timeout(300)
+    assert ph2.locator("#outline .here").count()==1, "You are here missing when outline opens"
+    ph2.click("#outline .ptog >> nth=0");ph2.wait_for_timeout(200)
+    ph2.click("#outline [data-reader]");ph2.wait_for_timeout(200)
+    ph2.click("#rhead [data-outline]");ph2.wait_for_timeout(300)
+    assert ph2.locator("#outline .here").count()==1, "You are here stays hidden after reopen"
+    assert ph2.evaluate("document.activeElement.textContent.trim()").startswith("Back to reading"), "focus on outline open"
     print("errors",errs);b.close()

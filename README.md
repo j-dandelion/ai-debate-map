@@ -14,7 +14,7 @@ Every end point names the core disagreement, tags it as a matter of **values**, 
 
 ## What's on the page
 
-- **A map-first layout** (Rosé Pine Moon colors): the debate's tree fills the screen, and the move you're on floats over it as a card (a bottom sheet on phones). Drag to pan, Ctrl+scroll or the buttons to zoom, Fit to see the whole debate, and arrow keys to move.
+- **A map-first layout** (Rosé Pine Moon colors): the debate's tree fills the screen, and the move you're on floats over it as a card. On phones the map is replaced by a full-screen reader for each move. Drag to pan, Ctrl+scroll or the buttons to zoom, Fit to see the whole debate, and arrow keys to move.
 - **A start screen** with three doors (starts against AI, for AI, or with a question), a short how-to-read guide, and the note on bias.
 - **A debate drawer** (☰, or "/" to search), grouped by opening, filterable by topic, with how much of each debate you've read.
 - **"Start from where you stand":** pick one of 30 perspectives to see the debates where that view comes in, with its side's moves outlined.
@@ -22,7 +22,7 @@ Every end point names the core disagreement, tags it as a matter of **values**, 
 - **Why this rating:** every move rated strong explains why, and "How ratings work" shows the rubric (`docs/rating-audit.md`).
 - **Your path:** every end point recaps the moves that led there, with "Copy path as text" for pasting into a discussion.
 - **The whole conversation:** an atlas of every debate grouped by topic, with lines where arguments continue from one debate into another.
-- **Phones:** the argument comes first, the tree folds behind "Show map", and a bottom bar steps back, tries the other reply, or opens the debate list.
+- **Phones:** each move fills the screen with its summary, its full text where one is written, and its sources at the end. Up to three replies are pinned at the bottom ("Show all" for the rest), with a "Back" to the parent move. "Whole debate" opens a full-screen outline with reply counts and "You are here".
 - **Read markers:** the moves you've already read are dotted (stored in your browser).
 - **"My view isn't here"** and **"I'd rate this differently"** on every move. These save to the page's database for viewers with Contributor access. Anyone else gets their note as text to copy and send.
 - **"Contested by N readers"** badges, which appear once two or more readers rate a move differently.

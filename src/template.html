@@ -152,6 +152,7 @@ h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacin
 .tw.c{color:var(--love)}.tw.d{color:var(--foam)}.tw.q{color:var(--subtle)}
 .sheet.min .trail{display:none}
 .sbody{flex:1;overflow:auto;padding:14px 16px 16px}
+#rhead,#rfoot{display:none}
 .card{animation:fade .15s ease-out}
 @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);flex-wrap:wrap}
@@ -335,6 +336,54 @@ footer li{break-inside:avoid;margin:0 0 6px}
  .heromore{margin-top:6px;gap:2px 18px}
  section{scroll-margin-top:calc(var(--tb) + 4px)}
 }
+@media(max-width:760px){
+#tree,#maphead{display:none}
+.stage{height:calc(100svh - var(--tb));margin:0;width:100%;max-width:none;border:0;border-radius:0}
+#sheet{position:absolute;inset:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;background:var(--surface)}
+#grab,#minbtn,#sheet .shead{display:none}
+#rhead{display:flex;flex-direction:column;flex:none;border-bottom:1px solid var(--line);background:var(--surface)}
+#rhead .rrow{display:flex;align-items:center;gap:6px;padding:8px 10px}
+.rbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 10px;border-radius:10px;background:none;border:1px solid transparent;color:var(--soft);cursor:pointer;font-size:14px;min-width:0}
+.rbtn:hover{border-color:var(--subtle)}
+.rbtn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.rbtn.back{flex:1 1 auto;min-width:0}
+.rbtn.list{flex:none;border-color:var(--line);color:var(--text)}
+.rprog{height:2px;background:var(--line)}
+.rprog i{display:block;height:2px;width:0;background:var(--text)}
+#sbody{padding:14px 16px 18px;overscroll-behavior:contain}
+#sbody .lead{font-size:16px;line-height:1.5}
+#sbody .pbody p{font-size:15px;line-height:1.65;margin:0 0 12px;color:var(--text)}
+#sbody .pshort{font-size:13px;color:var(--soft);margin:0 0 10px}
+#sbody .psrc{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+#sbody .psrc h4{margin:0 0 4px;font-size:13px;color:var(--soft);font-weight:600}
+#rfoot{display:block;flex:none;overscroll-behavior:contain;border-top:1px solid var(--line);padding:10px 14px 12px;background:var(--surface);max-height:42%;overflow:auto}
+#rfoot:empty{display:none}
+#rfoot .pnext h4{margin:0 0 8px;font-size:13px;color:var(--soft);font-weight:600}
+#rfoot .choice{min-height:0;padding:7px 11px;margin:0 0 6px}
+#rfoot .choice small{font-size:12px}
+#rfoot .mini{margin-top:2px}
+#rfoot .pacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#stage.ol #sheet{display:none}
+#outline{position:absolute;inset:0;width:auto;max-width:none;max-height:none;height:auto;border:0;border-radius:0;padding:0;background:var(--surface);z-index:9;overflow:auto}
+#outline .pol-head{position:sticky;top:0;z-index:1;display:flex;flex-direction:column;gap:2px;padding:8px 10px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
+#outline .pol-head .rbtn{align-self:flex-start;padding:6px 10px}
+#outline .pol-head b{font-size:16px;padding:4px 10px 0}
+#outline .pol-head .osub{font-size:12px;color:var(--soft);padding:0 10px}
+#outline .pol{list-style:none;margin:0;padding:8px 10px 28px;border:0}
+#outline .pol li{margin:0;padding-left:calc(var(--d) * 14px)}
+#outline .prow{display:flex;align-items:flex-start;gap:4px}
+#outline .ptog,#outline .pspace{flex:none;width:36px;height:40px;display:inline-flex;align-items:center;justify-content:center;padding:0;margin:0;background:none;border:0;color:var(--soft);cursor:pointer}
+#outline .pit{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:8px 10px;margin:2px 0;background:none;border:1px solid transparent;border-radius:10px;cursor:pointer;color:var(--text);font-size:14px;line-height:1.3}
+#outline .pit:hover{border-color:var(--subtle)}
+#outline .pit.on{background:var(--overlay);border-color:var(--line)}
+#outline .pt1{display:flex;gap:8px;align-items:flex-start}
+#outline .pdot{flex:none;width:8px;height:8px;margin-top:6px;border-radius:50%;background:var(--subtle)}
+#outline .pdot.c{background:var(--love)}
+#outline .pdot.d{background:var(--foam)}
+#outline .here{font-size:12px;color:var(--soft);padding-left:16px}
+#outline .ptags{display:flex;flex-wrap:wrap;gap:6px;padding-left:16px}
+#outline .ptag{font-size:11px;color:var(--soft);border:1px solid var(--hl-high);border-radius:99px;padding:0 7px}
+}
 @media(min-width:761px){.sheet.peek,.sheet.full{bottom:12px}}
 @media(min-width:761px){.stage::after{content:"";position:absolute;top:0;right:0;bottom:0;width:14px;background:var(--base);z-index:7;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}}
@@ -382,7 +431,9 @@ footer li{break-inside:avoid;margin:0 0 6px}
    <div class="srow"><button class="ccur" id="ccur"></button><span class="sp"></span><button class="mini" id="sb-back">Step<span class="lw"> back</span></button><button class="mini" id="sb-other">Other<span class="lw"> reply</span></button><button class="mini minbtn" id="minbtn" aria-expanded="true">Minimize</button></div>
    <div class="trail" id="trail"></div>
   </div>
+  <div class="rhead" id="rhead"></div>
   <div class="sbody" id="sbody"></div>
+  <div class="rfoot" id="rfoot"></div>
  </aside>
 </main>
 
@@ -551,10 +602,10 @@ function drawTree(){
  tr.scrollTo({left:SL,top:ST,behavior:reduce?"auto":"smooth"});
  if(outline)drawOutline();
 }
-function drawOutline(){const t=THR[cur];const li=id=>{const n=BY[id];return `<li><button data-id="${id}"><span class="w ${n.w}">${esc(side(n))}</span>${id===cur?"<b>":""}${esc(n.t)}${id===cur?"</b>":""}</button>${n.n.length?`<ul>${n.n.map(li).join("")}</ul>`:""}</li>`};const o=$("#outline"),u=usable();o.style.top=u.top+"px";o.style.right=isPhone()?"14px":(u.right-14)+"px";if(isPhone())o.style.bottom=(u.bottom)+"px";o.innerHTML=`<ul>${li(t.root)}</ul>`}
+function drawOutline(){if(isPhone()){drawPhoneOutline();return}const t=THR[cur];const li=id=>{const n=BY[id];return `<li><button data-id="${id}"><span class="w ${n.w}">${esc(side(n))}</span>${id===cur?"<b>":""}${esc(n.t)}${id===cur?"</b>":""}</button>${n.n.length?`<ul>${n.n.map(li).join("")}</ul>`:""}</li>`};const o=$("#outline"),u=usable();o.style.top=u.top+"px";o.style.right=isPhone()?"14px":(u.right-14)+"px";if(isPhone())o.style.bottom=(u.bottom)+"px";o.innerHTML=`<ul>${li(t.root)}</ul>`}
 let dragged=false;
 $("#canvas").addEventListener("click",e=>{if(dragged)return;const b=e.target.closest(".nd");if(b)go(b.dataset.id,{focusTree:true})});
-$("#outline").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
+$("#outline").addEventListener("click",e=>{const r=e.target.closest("[data-reader]");if(r){closeOutline();const rb=$("#rhead [data-outline]");if(rb)rb.focus({preventScroll:true});return}const tg=e.target.closest("[data-tog]");if(tg){const id=tg.dataset.tog,open=ocState.has(id)?ocState.get(id):pathTo(cur).includes(id);ocState.set(id,!open);drawPhoneOutline();const again=$("#outline [data-tog='"+id+"']");if(again)again.focus({preventScroll:true});return}const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
 const setZoom=z=>{zmode="manual";zoom=Math.max(.45,Math.min(1.6,+z.toFixed(2)));drawTree()};
 $("#zin").addEventListener("click",()=>setZoom(zoom+.15));
 $("#zout").addEventListener("click",()=>setZoom(zoom-.15));
@@ -593,7 +644,64 @@ function nextUp(id){
  if(same)out.push({id:same.root,lab:`Unread in ${AREANAME[t.area]}`,t:nm(same)});
  return out.slice(0,3);
 }
-function renderSheet(){
+/* ---------- phone reader and whole-debate outline ---------- */
+const ICO_BACK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>';const ICO_LIST='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>';const ICO_OPEN='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';const ICO_SHUT='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+let rall=false,ocThread=null,ocState=new Map();
+function updProg(){const pb=$("#rprogbar");if(!pb)return;const b=$("#sbody"),m=b.scrollHeight-b.clientHeight;pb.style.width=(m>0?Math.min(100,b.scrollTop/m*100):100)+"%"}
+$("#sbody").addEventListener("scroll",updProg,{passive:true});
+const choiceHTML=(n,c)=>{const k=BY[c],verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}${visited.has(c)?" · read":""}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`};
+function renderReader(){
+ const id=cur,n=BY[id],t=THR[id],p=PAR[id],path=pathTo(id),ms=mineSide(),cn=contested(n),maxD=Math.max(...TNODES[t.id].map(x=>pathTo(x).length));
+ $("#rhead").innerHTML=`<div class="rrow">${p?`<button class="rbtn back" data-id="${p}">${ICO_BACK}<span><span class="sr">Back to: </span>${esc(BY[p].t)}</span></button>`:`<button class="rbtn back" data-nav="1">${ICO_BACK}<span>All debates</span></button>`}<button class="rbtn list" data-outline="1">${ICO_LIST}<span>Whole debate</span></button></div><div class="rprog" aria-hidden="true"><i id="rprogbar"></i></div>`;
+ let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}<span>${path.length===1?"Opening":"Reply "+(path.length-1)}</span>${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3>${n.by?`<p class="by">Usually argued by ${esc(n.by.charAt(0).toLowerCase()+n.by.slice(1))}</p>`:""}<p class="lead">${esc(n.x)}</p>`;
+ if(n.body&&n.body.length)h+=`<div class="pbody">${n.body.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`;
+ else h+=`<p class="pshort">The full text for this move isn't written yet.</p>`;
+ if(!n.n.length){
+  const kd=KIND[n.kind]||KIND.values,nx=nextUp(id);
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call, not a fact.</small></div>${t.balance?`<p class="note">${esc(t.balance)}</p>`:""}</div>`;
+  if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==t?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
+  h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details>`;
+ }
+ if(months(n.checked)>6)h+=`<p class="stale">Evidence last checked ${esc(monthName(n.checked))}. It may be out of date.</p>`;
+ if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
+ if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
+ if(n.xr)h+=`<div class="xr">${n.xr.map(x=>`<button data-xr="${x.to}"><small>Related debate</small>${esc(nm(THR[x.to]))===esc(BY[x.to].t)?esc(nm(THR[x.to])):esc(nm(THR[x.to]))+": "+esc(BY[x.to].t)}${x.note?`<span class="xn">${esc(x.note)}</span>`:""}</button>`).join("")}</div>`;
+ h+=`<div class="cardacts"><button class="mini" data-act="copy">Copy link</button><button class="mini" data-act="missing">My view isn't here</button>${n.w!=="q"?`<button class="mini" data-act="rate">I'd rate this differently</button>`:""}</div>`;
+ if(n.src&&n.src.length)h+=`<div class="psrc"><h4>Sources</h4>${srcList(n.src)}</div>`;
+ h+=`</div>`;
+ const b=$("#sbody"),keep=b.dataset.move===id?b.scrollTop:0;b.innerHTML=h;b.dataset.move=id;b.scrollTop=keep;updProg();renderFoot();
+}
+function renderFoot(){
+ const id=cur,n=BY[id],t=THR[id];
+ let h="";
+ if(n.n.length){
+  const kids=rall?n.n:n.n.slice(0,3);
+  h+=`<div class="pnext"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${kids.map(c=>choiceHTML(n,c)).join("")}${n.n.length>3?`<button class="mini" data-showall="1">${rall?"Show fewer":`Show all ${n.n.length} replies`}</button>`:""}</div>`;
+ }
+ const acts=[];
+ if(hist.length)acts.push(`<button class="btn" data-back="1">Back to where you came from</button>`);
+ if(id!==t.root)acts.push(`<button class="btn" data-id="${t.root}">Back to the opening</button>`);
+ if(acts.length)h+=`<div class="pacts">${acts.join("")}</div>`;
+ $("#rfoot").innerHTML=h;
+}
+function drawPhoneOutline(){
+ const t=THR[cur],on=new Set(pathTo(cur));
+ if(ocThread!==t.id){ocThread=t.id;ocState=new Map()}
+ const rows=[];
+ const walk=(id,d)=>{const k=BY[id],has=k.n.length>0,open=has&&(ocState.has(id)?ocState.get(id):on.has(id)),here=id===cur;
+  const tags=[];
+  if(k.w!=="q"&&k.s===3)tags.push(`<span class="ptag">Strong</span>`);
+  if(!has)tags.push(`<span class="ptag">Last word</span>`);
+  if(has&&!open)tags.push(`<span class="ptag">${k.n.length} ${k.n.length===1?"reply":"replies"}</span>`);
+  rows.push(`<li style="--d:${d}"><div class="prow">${has?`<button class="ptog" data-tog="${id}" aria-expanded="${open}" aria-label="${open?"Collapse":"Expand"}: ${esc(k.t)}">${open?ICO_OPEN:ICO_SHUT}</button>`:`<span class="pspace" aria-hidden="true"></span>`}<button class="pit${here?" on":""}" data-id="${id}"${here?' aria-current="true"':""}><span class="pt1"><i class="pdot ${k.w}" aria-hidden="true"></i><span>${esc(k.t)}</span></span>${here?`<span class="here">You are here</span>`:""}${tags.length?`<span class="ptags">${tags.join("")}</span>`:""}</button></div></li>`);
+  if(open)k.n.forEach(c=>walk(c,d+1));
+ };
+ walk(t.root,0);
+ $("#outline").innerHTML=`<div class="pol-head"><button class="rbtn back" data-reader="1">${ICO_BACK}<span>Back to reading</span></button><b>Whole debate</b><span class="osub">${esc(nm(t))} · ${TNODES[t.id].length} moves</span></div><ul class="pol">${rows.join("")}</ul>`;
+}
+function openOutline(){outline=true;ocState=new Map();const o=$("#outline");o.removeAttribute("style");o.hidden=false;$("#stage").classList.add("ol");if(isPhone())drawPhoneOutline();o.scrollTop=0;const bk=$("#outline [data-reader]");if(bk)bk.focus({preventScroll:true})}
+function closeOutline(){if(!outline&&$("#outline").hidden)return;outline=false;$("#stage").classList.remove("ol");$("#outline").hidden=true;$("#view").textContent="Outline";$("#view").setAttribute("aria-pressed","false")}
+function renderSheet(){if(isPhone()){renderReader();return}
  const id=cur,n=BY[id],ms=mineSide(),cn=contested(n),path=pathTo(id);
  const p=PAR[id];$("#sb-back").hidden=!p;$("#sb-other").hidden=!p||BY[p].n.length<2;
  $("#ccur").innerHTML=`<b class="who"><span class="${n.w}">${esc(side(n))}</span></b><span>${esc(n.t)}</span>`;
@@ -619,7 +727,7 @@ function renderSheet(){
  h+=`<div class="acts">${hist.length?`<button class="btn" data-back="1">Back to where you came from</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div></div>`;
  const b=$("#sbody");b.innerHTML=h;b.scrollTop=0;
 }
-$("#sheet").addEventListener("click",e=>{
+$("#sheet").addEventListener("click",e=>{if(e.target.closest("[data-outline]")){openOutline();return}if(e.target.closest("[data-nav]")){openNav();return}if(e.target.closest("[data-showall]")){rall=!rall;renderFoot();const again=$("#rfoot [data-showall]");if(again)again.focus({preventScroll:true});return}
  const x=e.target.closest("[data-xr]");if(x){hist.push(cur);go(x.dataset.xr);return}
  const bk=e.target.closest("[data-back]");if(bk){go(hist.pop(),{keepHist:true});return}
  const a=e.target.closest("[data-act]");if(a){act(a.dataset.act);return}
@@ -631,7 +739,7 @@ $("#sheet").addEventListener("mouseleave",()=>document.querySelectorAll(".nd.pee
 $("#sb-back").addEventListener("click",()=>{if(PAR[cur])go(PAR[cur])});
 $("#sb-other").addEventListener("click",()=>{const p=PAR[cur];if(!p)return;const s=BY[p].n,i=s.indexOf(cur);go(s[(i+1)%s.length])});
 /* card states: wide open|min, phone peek|half|full */
-function setSheet(st){const s=$("#sheet");s.classList.remove("min","peek","full");if(st==="min"||st==="peek"||st==="full")s.classList.add(st);s.dataset.state=st;
+function setSheet(st){if(isPhone())st="full";const s=$("#sheet");s.classList.remove("min","peek","full");if(st==="min"||st==="peek"||st==="full")s.classList.add(st);s.dataset.state=st;
  $("#minbtn").textContent=st==="min"?"Expand":"Minimize";$("#minbtn").setAttribute("aria-expanded",st!=="min");requestAnimationFrame(()=>setTimeout(drawTree,isPhone()&&!reduce?220:0))}
 $("#minbtn").addEventListener("click",()=>setSheet($("#sheet").dataset.state==="min"?"open":"min"));
 {const g=$("#grab"),s=$("#sheet");let d=null;
@@ -640,11 +748,11 @@ $("#minbtn").addEventListener("click",()=>setSheet($("#sheet").dataset.state==="
  g.addEventListener("pointermove",e=>{if(!d)return;const dy=e.clientY-d.y;if(Math.abs(dy)>6)d.moved=true;if(d.moved)s.style.height=Math.max(120,Math.min(s.parentNode.clientHeight-10,d.h-dy))+"px"});
  g.addEventListener("pointerup",()=>{if(!d)return;s.classList.remove("dragging");if(d.moved){const h=s.offsetHeight,H0=s.parentNode.clientHeight;s.style.height="";setSheet(h<H0*.33?"peek":h<H0*.75?"half":"full");setTimeout(()=>d=null,0)}else d=null});
 }
-phoneQ.addEventListener("change",()=>setSheet(isPhone()?"half":"open"));
+phoneQ.addEventListener("change",()=>{closeOutline();setSheet(isPhone()?"full":"open");renderSheet()});
 
 function go(id,o={}){
  if(!BY[id])return;
- cur=id;visited.add(id);store.set("visited",[...visited].slice(-1500));
+ if(id!==cur)rall=false;if(isPhone())closeOutline();cur=id;visited.add(id);store.set("visited",[...visited].slice(-1500));
  renderNav();drawTree();renderSheet();markAtlas();
  if(o.focusTree){const b=document.querySelector(".nd.cur");if(b)b.focus({preventScroll:true})}
  if(o.outside||(booted&&isPhone()&&!o.keepHist&&stageOff()))toStage();

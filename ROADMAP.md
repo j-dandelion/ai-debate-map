@@ -117,6 +117,7 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 - [x] **Tree upgrades.** Column labels (Opening, Reply 1, Reply 2…), a stronger highlight on the path you took, and arrow-key navigation (← parent, → first reply, ↑↓ other replies).
 - [x] **Phone.** Put the argument first and fold the tree into a "Show map" toggle. Add a sticky bar with Step back / Other reply / Map.
 - [x] **"Your path" recap** at every end point: the moves you took, the kind of disagreement you landed on, and "Copy as text" for pasting into a discussion.
+- [x] **Phone reader and outline.** On phones each move fills the screen: summary, full text where it is written, sources last, replies pinned at the bottom (three, with Show all), and a full-screen "Whole debate" outline with reply counts, Strong and Last word tags, and "You are here". The map is hidden on phones; desktop is unchanged.
 - [x] **Thumbnail** for the gallery card and link previews.
 
 ## Phase 8: Show how ratings are made
@@ -150,7 +151,7 @@ See `docs/plan-round3.md` for the plan, the review and the layout options.
 - [x] Fit and readable default zoom, drag to pan, arrow keys, and reply-to-map highlighting
 - [x] "Where to next" at end points
 - [x] Accessibility audit: 0 axe-core violations
-- [ ] Owner review of the new layout on a real phone (touch drag on the sheet and pinch behavior)
+- [ ] Owner review of the phone reader on a real phone (reader scrolling, the reply footer, and the whole-debate outline)
 
 # Ongoing: depth (started Nov 28, 2026)
 
