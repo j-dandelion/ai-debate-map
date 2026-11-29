@@ -314,7 +314,12 @@
      "note": "The adoption gap between richer and poorer countries."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that democracies must build AI before authoritarian rivals do. The parent says that if democracies slow down, China sets the terms, and that Chinese models are only months behind US ones.",
+    "The reply says the argument pictures a US-China contest, but many other countries use and buy AI. In Microsoft's data the United Arab Emirates had the highest adoption at the end of 2025, with 64.0% of working-age people using AI, ahead of Singapore at 60.9% and well above the US at 28.3%. On this view, those buyers' choices help decide which models spread.",
+    "The reply below says computing power and the best models sit mostly in two countries. It cites Microsoft's November 2025 report, which said the US and China together host 86% of the world's data-center capacity, and notes that the report does not state how either figure was measured."
+   ]
   },
   {
    "id": "rc6a",

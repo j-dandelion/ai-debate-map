@@ -58,7 +58,12 @@
    "n": [
     "w1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that per prompt, it's about five drops of water. The parent says Google measured 0.26 mL per typical prompt, and that worldwide, data-center water use is small next to farming or manufacturing.",
+    "The reply says that leaves out the power plant's water. It cites researcher Shaolei Ren, who points out that Google counts on-site cooling but not the water used off-site to generate the electricity, which can be a large share. It adds that global totals also hide strain on particular towns.",
+    "The reply below says that makes it a question of where data centers are built. It says national totals are manageable and the problem is particular sites in the wrong places, and that some newer facilities use closed-loop or recycled-water cooling that consumes almost nothing."
+   ]
   },
   {
    "id": "w1a1",

@@ -186,7 +186,12 @@
    "n": [
     "e3a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is bad for the environment. The parent says AI's footprint goes beyond electricity to include rising company emissions, new gas plants, local air pollution and electronic waste, and that data-center electricity use is set to more than double by 2030, with AI the main driver.",
+    "The reply says AI is one of many energy uses. Streaming, gaming, crypto, air conditioning and holiday lights all use energy too, so singling out AI needs a reason.",
+    "The reply below gives a reason: new demand gets extra scrutiny because there's still time to choose how it's built, and the IEA expects data-center use to grow more than four times faster than electricity use in every other sector."
+   ]
   },
   {
    "id": "e3a",
@@ -218,7 +223,12 @@
    "n": [
     "e4a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is bad for the environment. The parent points to rising company emissions, new gas plants, local air pollution and electronic waste, and says data-center electricity use is set to more than double by 2030.",
+    "The reply says the Clean Energy Buyers Association reports that tech companies bought record amounts of clean energy in 2024 and 2025. It adds that Google says its Mesa, Arizona data center is powered by 86% clean electricity, a company-reported figure for a single site, and that solar, wind, geothermal, hydro and nuclear deals are being signed to power the build-out.",
+    "The reply below says their emissions are still rising. Google reported an 18% rise in 2025 on its own count, which it calls 'ambition-based', and Microsoft reported a 25% rise in its 2025 fiscal year. All of these are company-reported figures."
+   ]
   },
   {
    "id": "e4a",

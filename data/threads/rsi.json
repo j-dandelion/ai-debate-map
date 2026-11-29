@@ -179,7 +179,12 @@
    ],
    "checked": "2026-11",
    "s": 2,
-   "by": "Forecasters, economists and some lab leaders"
+   "by": "Forecasters, economists and some lab leaders",
+   "body": [
+    "This reply answers the claim that faster coding isn't faster progress. The parent says AI can speed up one step in research while other steps become the bottleneck, such as human review, deciding what to try, and the computing needed to run experiments.",
+    "The reply says bottlenecks in one step don't settle that progress stays slow. It cites a 2026 analysis of automated AI research which found that diminishing returns wouldn't by themselves rule out a runaway speed-up in AI progress (an 'intelligence explosion'), though the analysis rests on limited data and simplified assumptions.",
+    "The reply below says compute for experiments may be the hard limit. It says the same analysis finds a software-driven runaway speed-up isn't possible if experiments need proportionally more computing as frontier training runs grow, and that it's unclear whether they do."
+   ]
   },
   {
    "id": "ri2b1",

@@ -103,6 +103,11 @@
      "to": "c2a",
      "note": "Whether AI substitutes for the creators it learned from."
     }
+   ],
+   "body": [
+    "This reply answers the claim that most AI-written web content never gets seen. The parent says about half of new English-language web articles are now mostly AI-written, but Graphite found 86% of articles that rank in Google Search were written by people.",
+    "The reply says hiding the junk isn't the whole story, because even where rankings favor human writing, AI summaries cut the clicks that reach it. In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
+    "The reply below says people get answers faster, and that's the point: if a summary answers a question in seconds, the reader is better off, even if a website loses a visit."
    ]
   },
   {
@@ -115,7 +120,12 @@
     "sp2a1"
    ],
    "checked": "2026-11",
-   "s": 2
+   "s": 2,
+   "body": [
+    "This reply answers the claim that even the human-written sites that rank are losing readers. The parent cites Pew's tracking, in which Google users clicked a result on 8% of visits when an AI summary appeared versus 15% without one, and Wikipedia's human pageviews falling about 8% in 2025.",
+    "The reply says search exists to answer questions. It says that if a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
+    "The reply below says that if the sources wither, the answers get worse. It says AI answers depend on sites people write, and cites a 2024 study in Nature finding that models trained again and again on AI-made text degrade, losing rare details first."
+   ]
   },
   {
    "id": "sp2a1",
