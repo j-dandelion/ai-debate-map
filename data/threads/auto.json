@@ -67,7 +67,8 @@
    ],
    "n": [
     "au1a1",
-    "au1a2"
+    "au1a2",
+    "au1a3"
    ],
    "checked": "2026-11",
    "body": [
@@ -82,12 +83,20 @@
    "t": "People also fail in odd ways",
    "s": 2,
    "x": "Humans make predictable mistakes too, and we don't conclude they understand nothing. The useful question is what a system reliably does, not whether its insides work like ours.",
-   "src": [],
+   "src": [
+    "mitchell_understanding"
+   ],
    "n": [],
-   "cx": "Whether 'understanding' is about what a system does or how it does it.",
+   "cx": "Whether 'understanding' means what a system reliably does, what it represents inside, or whether it has any experience at all. The evidence here speaks to the first two. Experience is a separate question.",
    "tk": "I think this mostly comes down to definitions. Whatever you call it, today's models do things 'autocomplete' doesn't describe. They also fail in ways that should stop anyone from trusting them blindly.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "cn0",
+     "note": "The experience question, taken up in the consciousness debate."
+    }
+   ]
   },
   {
    "id": "au2",
@@ -176,6 +185,44 @@
     "This reply answers the claim that internal representations aren't understanding the world. It says understanding is not all or nothing, and that a system doesn't need a complete or error-free picture of the world to have some picture of it.",
     "Anthropic's interpretability research, which is the company's own work, reported in 2025 that one model (Claude 3.5 Haiku) appeared to pick a rhyming word first and then write toward it, and the authors note their method captures only part of what the model does. Tests by other groups on open models give a mixed picture: one study found Gemma-2-2B wrote the same poem without any sign of planning, and another found that across Qwen3, Gemma-3 and Llama-3 only one model, Gemma-3-27B, actually relied on its stored rhyme information. Supporters read the positive cases as a small piece of internal modeling, and add that people's understanding is partial too, so being wrong in odd places is not a reason to say there is none.",
     "Skeptics reply that the evidence is patchy: it varies by model and task, and information that can be read out of a model is not always information the model uses. They add that mistakes nobody who understood the topic would make show where the picture breaks. The disagreement is mostly about how much has to be present before the word 'understanding' applies."
+   ]
+  },
+  {
+   "id": "au1a3",
+   "w": "d",
+   "t": "Capability doesn't need human-like understanding",
+   "s": 2,
+   "x": "A system can be useful, or risky, without understanding the way a person does. 'Human-like' can mean the same mechanism, or only a comparable result, and the practical questions only need the second.",
+   "src": [
+    "mitchell_understanding"
+   ],
+   "n": [
+    "au1a3a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that internal representations aren't understanding the world. It says the practical questions about AI don't depend on whether a system understands the way a person does, and that 'human-like' needs pinning down: it can mean working by the same mechanism as a person, or only reaching a result a person could reach.",
+    "Supporters say usefulness and risk follow from what a system can do, not from whether it passes a test of understanding. Researchers surveying the debate also argue it may need a wider frame: a science that compares different modes of understanding and their strengths and limits, instead of treating the human case as the only standard.",
+    "The reply below says different mechanisms can fail differently. It says that if a system works differently from a person, a good result on one task doesn't promise the same on a slightly different one, and it cites tests where small changes to math questions made models do worse."
+   ]
+  },
+  {
+   "id": "au1a3a",
+   "w": "c",
+   "t": "Different mechanisms can fail differently",
+   "s": 2,
+   "x": "If a system reaches answers by a different route than a person, success on one task doesn't promise success on a slightly different one. In one 2024 study of 25 models, changing numbers in math questions lowered every model's average score, though for a few the drop was small.",
+   "src": [
+    "gsm_symbolic"
+   ],
+   "n": [],
+   "cx": "Whether fragility on altered test questions is a lasting feature of how these systems work, or a gap that newer models have closed.",
+   "tk": "Robustness on altered tasks can be tested model by model. That is more informative than either assuming or denying general competence.",
+   "kind": "facts",
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that capability doesn't need human-like understanding. It says that if a system reaches answers by a different route than a person, success on one task doesn't predict success on a slightly different one, so the route matters for how far it can be trusted.",
+    "It points to a study that rewrote grade-school math questions with new names and numbers. Across the 25 models tested, average scores fell. The drop was large for some and negligible for a few, such as GPT-4o. Adding one clause that looked relevant but changed nothing cut accuracy by up to 65% in the worst case (a small model) and by about 18 points in the best (o1-preview). The authors suggest the models copy reasoning steps from their training data instead of reasoning logically. That explanation is a hypothesis, and the models tested were from 2024 or earlier, so newer models may do better. Supporters of the parent reply that a result on a changed test measures robustness, not whether understanding is present."
    ]
   }
  ]

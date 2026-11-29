@@ -1602,5 +1602,13 @@
  "spacetime": {
   "title": "Gurnee & Tegmark: Language Models Represent Space and Time (ICLR 2024)",
   "url": "https://arxiv.org/abs/2310.02207"
+ },
+ "mitchell_understanding": {
+  "title": "Mitchell & Krakauer: The Debate Over Understanding in AI's Large Language Models (PNAS 2023)",
+  "url": "https://arxiv.org/abs/2210.13966"
+ },
+ "gsm_symbolic": {
+  "title": "Mirzadeh et al.: GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models (ICLR 2025)",
+  "url": "https://arxiv.org/abs/2410.05229"
  }
 }
