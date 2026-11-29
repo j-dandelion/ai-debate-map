@@ -54,3 +54,7 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 ## 2026-11-28: link review applied (loop run, 18:21 start)
 - **Independent review of the 83 new links:** 8 removed (misleading or redundant: fa4>hl0, hl0>tr0, sl2>ri3, x1a1a>ri3, rc1>ri3, p0>sv0, rc2>sv0, ab2>wr1), 5 re-pointed to better moves (bn3a>tu1, cn2>ps0, wr5>gs1a, op2>k1, wr2>j2a1), 26 notes rewritten. 33 reverse links added. Now 111 debate pairs, 58 two-way (was 29).
 - **Strong moves with no source:** 11 handled (6 sourced, 4 marked reasoning-only with `lg`, 1 lowered); see docs/rating-audit.md.
+
+## 2026-11-28: race follow-ups and atlas links panel (loop run)
+- **Race debate:** rc3a1a (defender reply on which models spread), rc6 and rc6a (other countries versus capacity in two). Independent review applied (title and wording fixes; the reviewer could not open the Microsoft pages, so the figures were checked against the fetched pages by the author). 2 sources added. Race now has 17 moves; last words 4 defender, 2 critic.
+- **Atlas:** line thickness now shows how many moves link two debates (key added), and pointing at a debate lists what it connects to and why in a panel pinned to the bottom of the screen (hidden on phones and touch screens). Checked at 1280, 1000 and 390px: `errors []`, axe 0.

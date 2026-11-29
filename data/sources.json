@@ -1310,5 +1310,13 @@
  "smithsonian_streets": {
   "title": "Smithsonian Magazine: When pedestrians ruled the streets",
   "url": "https://www.smithsonianmag.com/innovation/when-pedestrians-ruled-streets-180953396/"
+ },
+ "ms_diffusion_jan2026": {
+  "title": "Microsoft: Global AI adoption in 2025, a widening digital divide (Jan 2026)",
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/01/08/global-ai-adoption-in-2025/"
+ },
+ "ms_diffusion_nov2025": {
+  "title": "Microsoft: AI Diffusion Report, mapping global AI adoption and innovation (Nov 2025)",
+  "url": "https://news.microsoft.com/source/emea/features/ai-diffusion-report-mapping-global-ai-adoption-and-innovation-3/"
  }
 }

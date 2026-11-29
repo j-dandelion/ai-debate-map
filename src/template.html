@@ -242,11 +242,17 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .akey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--soft);margin:-8px 0 14px}
 .akey span{display:inline-flex;align-items:center;gap:6px}
 .akey .bar{display:inline-block;width:22px;height:4px;border-radius:2px;background:var(--subtle)}
+.akey .wire{display:inline-block;width:22px;height:0;border-top:3px solid var(--subtle)}
+.alinks{pointer-events:none;position:sticky;bottom:10px;z-index:6;margin-top:12px;min-height:6.4em;font-size:14px;color:var(--soft);columns:2;column-gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(10,8,20,.4)}
+.alinks p{margin:0 0 6px;break-inside:avoid}
+.alinks b{color:var(--text);font-weight:600}
+@media(max-width:900px){.alinks{columns:1;min-height:0}}
+@media(max-width:760px),(hover:none){.alinks{display:none}}
 .atlas{position:relative}
 .atlas svg{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:1}
-.atlas svg path{fill:none;stroke:var(--wire);stroke-width:1.4;opacity:0;transition:stroke .15s,opacity .15s}
+.atlas svg path{fill:none;stroke:var(--wire);stroke-width:var(--w,1.4);opacity:0;transition:stroke .15s,opacity .15s}
 .atlas.hov svg path{opacity:.12}
-.atlas.hov svg path.lit{opacity:1;stroke:var(--text);stroke-width:2.2}
+.atlas.hov svg path.lit{opacity:1;stroke:var(--text);stroke-width:calc(var(--w,1.4) + 1px)}
 @media (hover:none){.atlas svg path{opacity:.45}.atlas.hov svg path{opacity:.12}.atlas.hov svg path.lit{opacity:1}}
 .agrid{columns:250px;column-gap:14px}
 .acard{break-inside:avoid;margin:0 0 14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 12px 8px}
@@ -401,8 +407,9 @@ footer li{break-inside:avoid;margin:0 0 6px}
  <div class="wrap">
   <h2 id="ah" class="h2">The whole conversation</h2>
   <p class="verdict">Every debate on the map, grouped by topic. Color shows which way it opens. Lines show where one debate's arguments connect to another's. Point at a debate to reveal its links, and click to open it.</p>
-  <div class="akey"><span><i class="sw c"></i>Starts against AI</span><span><i class="sw d"></i>Starts for AI</span><span><i class="sw q"></i>Starts with a question</span><span><i class="bar"></i>Longer bar: more moves</span></div>
+  <div class="akey"><span><i class="sw c"></i>Starts against AI</span><span><i class="sw d"></i>Starts for AI</span><span><i class="sw q"></i>Starts with a question</span><span><i class="bar"></i>Longer bar: more moves</span><span><i class="wire"></i>Thicker line: more links</span></div>
   <div class="atlas" id="atlas"><svg id="alines" aria-hidden="true"></svg><div class="agrid" id="agrid"></div></div>
+  <div class="alinks" id="alinks"></div>
  </div>
 </section>
 
@@ -763,7 +770,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-rubric]"))openM
  <div class="acts"><button class="btn" data-close>Got it</button></div>`)});
 
 /* ---------- atlas ---------- */
-const LINKS=[];{const seen=new Set();NODES.forEach(n=>(n.xr||[]).forEach(x=>{const a=THR[n.id].id,b=THR[x.to].id;if(a===b)return;const k=[a,b].sort().join("|");if(!seen.has(k)){seen.add(k);LINKS.push([a,b])}}))}
+const LINKS=[],OUTN={},INN={};{const seen={};NODES.forEach(n=>(n.xr||[]).forEach(x=>{const a=THR[n.id].id,b=THR[x.to].id;if(a===b)return;const k=[a,b].sort().join("|");if(!seen[k]){seen[k]=[a,b,0];LINKS.push(seen[k])}seen[k][2]++;(OUTN[a]=OUTN[a]||[]).push({to:b,note:x.note});(INN[b]=INN[b]||[]).push({from:a,mv:n.t})}))}
 var NB={};LINKS.forEach(([a,b])=>{(NB[a]=NB[a]||new Set()).add(b);(NB[b]=NB[b]||new Set()).add(a)});
 const maxSize=Math.max(...THREADS.map(t=>TNODES[t.id].length));
 $("#agrid").innerHTML=AREAS.map(a=>{const ts=THREADS.filter(t=>t.area===a.id);if(!ts.length)return"";return `<div class="acard"><h3>${esc(a.name)}</h3>${ts.map(t=>`<button class="apill ${{against:"c",for:"d",question:"q"}[t.open]}" data-t="${t.id}">${esc(nm(t))}${NB[t.id]?`<small>· ${NB[t.id].size} link${NB[t.id].size>1?"s":""}</small>`:""}<span class="len" style="width:${Math.max(12,TNODES[t.id].length/maxSize*100)}%"></span></button>`).join("")}</div>`}).join("");
@@ -771,12 +778,19 @@ function drawAtlasLines(){
  const svg=$("#alines"),box=$("#atlas").getBoundingClientRect();if(isPhone()){svg.innerHTML="";return}
  const P={};document.querySelectorAll(".apill").forEach(p=>{const r=p.getBoundingClientRect();P[p.dataset.t]={l:r.left-box.left,r:r.right-box.left,y:r.top-box.top+r.height/2,cx:r.left-box.left+r.width/2}});
  svg.setAttribute("viewBox",`0 0 ${box.width} ${box.height}`);
- svg.innerHTML=LINKS.map(([a,b])=>{let A=P[a],B=P[b];if(!A||!B)return"";if(A.cx>B.cx)[A,B,a,b]=[B,A,b,a];
+ svg.innerHTML=LINKS.map(([a,b,c])=>{let A=P[a],B=P[b];if(!A||!B)return"";if(A.cx>B.cx)[A,B,a,b]=[B,A,b,a];
   let d;if(Math.abs(A.cx-B.cx)<40){const x=A.r+2,bow=Math.min(70,26+Math.abs(A.y-B.y)/6);d=`M${x} ${A.y}C${x+bow} ${A.y} ${x+bow} ${B.y} ${B.r+2} ${B.y}`}
   else{const x1=A.r,x2=B.l,mx=(x1+x2)/2;d=`M${x1} ${A.y}C${mx} ${A.y} ${mx} ${B.y} ${x2} ${B.y}`}
-  return `<path data-a="${a}" data-b="${b}" d="${d}"/>`}).join("");
+  return `<path data-a="${a}" data-b="${b}" style="--w:${[1.1,1.9,2.6,3.2][Math.min(c,4)-1]}" d="${d}"/>`}).join("");
 }
-function lightAtlas(id){const at=$("#atlas");if(!id){at.classList.remove("hov");return}at.classList.add("hov");const nb=NB[id]||new Set();
+const ALDEF="Thicker lines mean more links between two debates. Point at a debate to see what it connects to.";
+function listAtlas(id){const el=$("#alinks");if(!id){el.textContent=ALDEF;return}
+ const cnt={};LINKS.forEach(([a,b,c])=>{if(a===id)cnt[b]=c;if(b===id)cnt[a]=c});
+ const ids=Object.keys(cnt).sort((x,y)=>cnt[y]-cnt[x]||readOf(TBYID[x])-readOf(TBYID[y]));
+ const row=o=>{const t=TBYID[o];const out=(OUTN[id]||[]).find(z=>z.to===o);const inn=(INN[id]||[]).find(z=>z.from===o);
+  return `<p><b>${esc(nm(t))}</b> ${out?esc(out.note||""):inn?"links here from “"+esc(inn.mv)+"”":""}</p>`};
+ el.innerHTML=ids.slice(0,6).map(row).join("")+(ids.length>6?`<p>and ${ids.length-6} more</p>`:"")}
+function lightAtlas(id){const at=$("#atlas");listAtlas(id);if(!id){at.classList.remove("hov");return}at.classList.add("hov");const nb=NB[id]||new Set();
  document.querySelectorAll(".apill").forEach(p=>p.classList.toggle("lit",p.dataset.t===id||nb.has(p.dataset.t)));
  document.querySelectorAll("#alines path").forEach(p=>p.classList.toggle("lit",p.dataset.a===id||p.dataset.b===id))}
 $("#agrid").addEventListener("mouseover",e=>{const p=e.target.closest(".apill");if(p)lightAtlas(p.dataset.t)});
@@ -798,7 +812,7 @@ const h0=(location.hash||"").slice(1);
 go(BY[h0]?h0:"n0",{noHash:true});booted=true;
 addEventListener("hashchange",()=>{const k=location.hash.slice(1);if(BY[k]&&k!==cur)go(k,{noHash:true})});
 let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{drawTree();drawAtlasLines()},120)});
-drawAtlasLines();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{drawTree();drawAtlasLines()});
+drawAtlasLines();listAtlas(null);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{drawTree();drawAtlasLines()});
 if(window.ResizeObserver)new ResizeObserver(()=>drawAtlasLines()).observe($("#agrid"));
 }
 </script>

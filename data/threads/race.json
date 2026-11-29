@@ -23,7 +23,8 @@
     "rc2",
     "rc3",
     "rc4",
-    "rc5"
+    "rc5",
+    "rc6"
    ],
    "checked": "2026-11",
    "xr": [
@@ -160,10 +161,9 @@
    "src": [
     "stimson_burrows"
    ],
-   "n": [],
-   "cx": "Whether democratic values are better protected by being first or by how carefully AI is built and used.",
-   "tk": "Both sides can agree the political systems differ. They disagree about whether speed or careful deployment does more to protect democratic values.",
-   "kind": "values",
+   "n": [
+    "rc3a1a"
+   ],
    "checked": "2026-11"
   },
   {
@@ -264,6 +264,59 @@
    "cx": "Whether a channel for incidents can grow into limits that each side can check.",
    "tk": "The talks exist, and the nuclear hotline shows such channels can grow, but today's channel carries no limits on building AI and no announced way to check them.",
    "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc3a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Models that spread widely set the defaults abroad",
+   "x": "Speed matters because the model that spreads widest sets the defaults. Microsoft, a US company, reported in January 2026 that DeepSeek, an open-source Chinese model, is gaining popularity in Africa, helped by partnerships with firms such as Huawei, and has its strongest adoption in China, Russia, Iran, Cuba and Belarus. Supporters of the race argument say countries tend to adopt models that are cheap, capable and easy to get, so the makers of those models shape the defaults, including rules on speech and data.",
+   "by": "Supporters of the race argument",
+   "src": [
+    "ms_diffusion_jan2026"
+   ],
+   "n": [],
+   "cx": "Whether the models that spread widest carry their makers' rules and values with them.",
+   "tk": "Defenders say the contest is decided by which models other countries adopt. The evidence shows Chinese open models spreading, but not what that does to rules and values where they are used. Critics reply that speed is not the only way to protect those values.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc6",
+   "w": "c",
+   "s": 2,
+   "t": "It isn't just two countries",
+   "x": "The argument pictures a US-China contest, but many other countries use and buy AI. In Microsoft's data the United Arab Emirates had the highest adoption at the end of 2025, with 64.0% of working-age people using AI, ahead of Singapore at 60.9% and well above the US at 28.3%. On this view, those buyers' choices help decide which models spread.",
+   "by": "Critics of the two-country framing; analysts of AI adoption",
+   "src": [
+    "ms_diffusion_jan2026"
+   ],
+   "n": [
+    "rc6a"
+   ],
+   "xr": [
+    {
+     "to": "gs1a",
+     "note": "The adoption gap between richer and poorer countries."
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "rc6a",
+   "w": "d",
+   "s": 2,
+   "t": "Computing power and the best models sit mostly in two countries",
+   "x": "Microsoft's November 2025 report said the US and China together host 86% of the world's data-center capacity, and that the US remains at the frontier with China trailing by less than six months. The article does not state how either figure was measured. On this view many countries use AI, but few can build the most capable systems, so the terms are set in two places.",
+   "by": "Supporters of the race argument",
+   "src": [
+    "ms_diffusion_nov2025"
+   ],
+   "n": [],
+   "cx": "Whether using AI gives other countries a real say in how it is built.",
+   "tk": "Adoption is spread widely, but the ability to build the most capable systems sits in two countries. The disagreement is whether using AI gives other countries real influence.",
+   "kind": "values",
    "checked": "2026-11"
   }
  ]
