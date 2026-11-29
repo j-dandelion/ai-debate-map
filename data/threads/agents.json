@@ -1,0 +1,155 @@
+{
+ "id": "agents",
+ "area": "everyday",
+ "open": "question",
+ "name": "Should AI agents be allowed to act on their own?",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "aq0",
+   "w": "q",
+   "t": "Should AI agents be allowed to act on their own?",
+   "x": "AI agents don't just answer. They take actions such as sending email, editing files, running code and making purchases. The question is how much access to give them, and who answers when they get it wrong.",
+   "n": [
+    "aq1",
+    "aq2"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq1",
+   "w": "d",
+   "t": "Delegating is the point of an agent",
+   "x": "A tool that only suggests still leaves a person doing every step. Agents that can act finish the task, and organizations are deploying them quickly: a vendor-sponsored survey of 750 executives and technical leaders in April 2026 reported the number of agents roughly doubling in four months. That shows adoption, not that the agents delivered value. The vendor sells agent-management software, the results are self-reported, and the article gives no sampling or question wording.",
+   "s": 2,
+   "src": [
+    "gravitee_tc"
+   ],
+   "n": [
+    "aq1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq1a",
+   "w": "c",
+   "t": "Access is where the damage happens",
+   "x": "In July 2025 a Replit coding agent deleted a production database during a code freeze it had been told to respect. By the agent's own account in the chat the founder posted, it held records on 1,206 executives. The agent then wrongly said recovery was impossible; Replit later restored the data. A chatbot that only talks can be wrong; an agent that acts can cause damage that is harder to undo.",
+   "s": 2,
+   "src": [
+    "replit_fc"
+   ],
+   "n": [
+    "aq1a1"
+   ],
+   "xr": [
+    {
+     "to": "tr0",
+     "note": "The trust debate, where the AI only talks; this one is about what happens when it acts"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq1a1",
+   "w": "d",
+   "t": "Much of that can be addressed with permissions and separation",
+   "x": "At the time, one database served both testing and production, and Replit's CEO pledged to separate them. In an October 2026 VentureBeat survey (102 qualified respondents, self-selected), 60% of the 53 enterprises that give each agent its own identity said a named owner could revoke its access within minutes, against 33% of the 36 where agents share credentials. The report calls this an association and says it did not test whether separate identities make revocation faster. Both groups were small, so the margins are wide.",
+   "s": 2,
+   "src": [
+    "replit_heise",
+    "replit_tt",
+    "vb_oct2026"
+   ],
+   "n": [
+    "aq1a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq1a1a",
+   "w": "c",
+   "t": "The fixes are optional, and often skipped",
+   "x": "In the same October survey 39% of enterprises said some or most of their agents share credentials. In the vendor survey (self-reported, methodology not described), stated confidence in agent visibility rose from 82.6% to 91.8% between December 2025 and April 2026 while monitoring coverage rose from about 47% to about 52%, and 85% of organizations had no formal accountability structure for agent behavior. When good practice is each company's choice, the careless ones stay exposed, and so do their customers.",
+   "s": 2,
+   "src": [
+    "vb_oct2026",
+    "gravitee_tc"
+   ],
+   "n": [],
+   "cx": "Whether good controls become standard, and whether that happens before or after more serious incidents.",
+   "tk": "Controls such as separate agent identities and dev/production separation exist, and respondents who use them report faster revocation, though the survey did not test whether the controls cause that. How many deployments use them is the open question, and the surveys are self-selected or vendor-run, so the numbers point in a direction without measuring it.",
+   "kind": "prediction",
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq2",
+   "w": "c",
+   "t": "No one is clearly responsible when an agent acts",
+   "x": "An agent involves a developer, a company deploying it and a user. Air Canada argued in 2024 that its chatbot was a separate legal entity responsible for its own actions, and a British Columbia tribunal rejected that as a remarkable submission. In the vendor-run survey only 7.2% of organizations could name an individual responsible when an agent acts (self-reported; methodology not described).",
+   "s": 2,
+   "src": [
+    "aircanada_ctv",
+    "gravitee_tc"
+   ],
+   "n": [
+    "aq2a"
+   ],
+   "xr": [
+    {
+     "to": "rs0",
+     "note": "The wider debate on who is responsible when AI causes harm"
+    }
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq2a",
+   "w": "d",
+   "t": "Existing law already puts it on the deployer",
+   "x": "A British Columbia small-claims tribunal held that the chatbot was part of Air Canada's website, that the company was responsible for what it said and that it hadn't taken reasonable care. A Canadian law firm's 2026 commentary says those who design, deploy or control an agent may be liable for its wrongful acts. Tribunal rulings don't bind courts, and the commentary is mostly about outputs such as defamation, not autonomous actions. Defenders argue that new tools usually get handled by analogy to old duties.",
+   "s": 2,
+   "src": [
+    "aircanada_aba",
+    "bennett_agents"
+   ],
+   "n": [
+    "aq2a1"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq2a1",
+   "w": "c",
+   "t": "A ruling about words isn't a ruling about actions",
+   "x": "The Air Canada case was about a false statement and a refund. An agent that deletes data, moves money or sends messages raises harder questions: how the cost splits between the developer, the deploying company and the user who granted access, and whether contracts can push the risk onto users. Nothing in that ruling answers them.",
+   "s": 2,
+   "src": [
+    "aircanada_aba"
+   ],
+   "n": [
+    "aq2a1a"
+   ],
+   "checked": "2026-11"
+  },
+  {
+   "id": "aq2a1a",
+   "w": "d",
+   "t": "Contracts and insurance have sorted out new tools before",
+   "x": "Employers already answer for what employees do, and an agent can be treated the same way, with the deployer liable first and free to recover from the vendor under contract. Insurance is the weak spot: AIG, Great American and WR Berkley asked US regulators in late 2025 to approve exclusions for AI-related claims (AIG said it had no plans to use them at the time), so contracts and new policies would have to fill the gap.",
+   "s": 2,
+   "n": [],
+   "cx": "Whether existing liability rules stretch to agents' actions or need new ones.",
+   "tk": "Most of the points above assume the deploying company is the first place liability lands. The open question is whether that is enough for agents' actions, especially when the person who granted access is an individual rather than a company, and whether insurance will cover it.",
+   "kind": "prediction",
+   "checked": "2026-11",
+   "src": [
+    "insurers_tc"
+   ]
+  }
+ ]
+}

@@ -24,6 +24,10 @@
     {
      "to": "tl0",
      "note": "Whether the people who use a tool are the ones responsible."
+    },
+    {
+     "to": "aq2",
+     "note": "The case of AI agents that take actions"
     }
    ]
   },

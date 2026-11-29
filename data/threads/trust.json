@@ -24,7 +24,13 @@
     "tr2"
    ],
    "checked": "2026-11",
-   "why": "Well documented in court records, at large and growing scale."
+   "why": "Well documented in court records, at large and growing scale.",
+   "xr": [
+    {
+     "to": "aq1a",
+     "note": "What happens when the AI is allowed to act, not just answer"
+    }
+   ]
   },
   {
    "id": "tr1",

@@ -1354,5 +1354,41 @@
  "eu_ai_first_rules": {
   "title": "European Commission: First rules of the AI Act are now applicable (Feb 2025)",
   "url": "https://digital-strategy.ec.europa.eu/en/news/first-rules-artificial-intelligence-act-are-now-applicable"
+ },
+ "gravitee_tc": {
+  "title": "Gravitee, sponsored content on TechCrunch: AI agents just doubled inside the enterprise (2026; vendor survey)",
+  "url": "https://techcrunch.com/sponsor/gravitee/ai-agents-just-doubled-inside-the-enterprise-confidence-rose-faster-than-control-did/"
+ },
+ "replit_fc": {
+  "title": "Fast Company: Replit CEO on what happened when its AI agent wiped Jason Lemkin's database (Jul 2025)",
+  "url": "https://www.fastcompany.com/91372483/"
+ },
+ "replit_tt": {
+  "title": "TechTarget: Replit AI agent snafu, a shot across the bow for vibe coding (Jul 2025)",
+  "url": "https://www.techtarget.com/it-infrastructure/news/366627829/Replit-AI-agent-snafu-shot-across-the-bow-for-vibe-coding"
+ },
+ "replit_heise": {
+  "title": "heise: Vibe coding service Replit deletes production database (Jul 2025)",
+  "url": "https://heise.de/-10499597"
+ },
+ "vb_oct2026": {
+  "title": "VentureBeat Pulse: Agentic security and identity report (Oct 2026; self-selected sample of 102)",
+  "url": "https://venturebeat.com/vb-pulse-agentic-security-and-identity-report-october-2026"
+ },
+ "aircanada_aba": {
+  "title": "American Bar Association: BC tribunal confirms companies remain liable for information provided by an AI chatbot (Feb 2024)",
+  "url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/"
+ },
+ "aircanada_ctv": {
+  "title": "CTV News: Air Canada chatbot decision a reminder of company liability (Feb 2024)",
+  "url": "https://ctvnews.ca/business/air-canada-chatbot-decision-a-reminder-of-company-liability-experts-1.6770729"
+ },
+ "bennett_agents": {
+  "title": "Bennett Jones: When AI speaks for itself, how AI is reshaping defamation risk (Mar 2026)",
+  "url": "https://www.bennettjones.com/insights/blogs/2026/03/when-ai-speaks-for-itself-how-ai-is-reshaping-defamation-risk"
+ },
+ "insurers_tc": {
+  "title": "TechCrunch: AI is too risky to insure, say people whose job is insuring risk (Nov 2025, citing the Financial Times)",
+  "url": "https://techcrunch.com/2025/11/23/ai-is-too-risky-to-insure-say-people-whose-job-is-insuring-risk/"
  }
 }

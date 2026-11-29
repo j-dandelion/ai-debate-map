@@ -122,7 +122,12 @@
    "n": [
     "in2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The critic's best example is the ozone layer. In 1987 governments signed the Montreal Protocol, which now regulates nearly 100 man-made chemicals. A UN-backed panel reported in 2023 that nearly 99% of the banned ozone-depleting substances had been phased out, and that the ozone layer was on track to recover to 1980 levels by about 2040 over most of the world, if current policies hold.",
+    "The point is that 'it can't be stopped' is a prediction about politics, not physics. A technology that is widely used can still be replaced when enough governments decide the costs are too high and agree to act together. If that happened once at global scale, an argument from sheer popularity doesn't settle the question for AI.",
+    "What this move does and doesn't claim: it shows that wide use doesn't make something unstoppable. It doesn't show that AI is like those chemicals. The reply is that a published model is a file anyone can copy, and the counter-reply is that the largest systems depend on a few chokepoints."
+   ]
   },
   {
    "id": "in2a",
