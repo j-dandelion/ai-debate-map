@@ -42,7 +42,12 @@
    "n": [
     "tr1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that you cannot trust what AI says by changing the standard. People do not trust coworkers blindly either, and the reply says you check a coworker's work too. The comparison treats AI as a useful colleague whose output needs review.",
+    "The reply gives conditions: used to draft, explain and brainstorm, with the key facts checked, AI is very useful. It treats AI as something that makes mistakes and says the key facts should be checked.",
+    "The reply below questions whether people do check. It says the lawyers sanctioned for fake citations knew they should verify them, and cites 'automation bias', a documented pattern of trusting machine output without checking."
+   ]
   },
   {
    "id": "tr1a",

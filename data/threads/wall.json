@@ -102,7 +102,12 @@
    "n": [
     "wl2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI progress is hitting a wall by pointing to what happened when one method slowed. When plain scaling, making models bigger, paid off less, reasoning models and agents took over. The reply says that so far a wall for one technique has meant a detour for the field, not a stop.",
+    "The argument is from track record: when plain scaling slowed, other methods took its place, so the reply treats a limit on one technique as a detour, not a stop.",
+    "The reply below says this reasoning has a history on the other side: earlier AI booms in the 1970s and 1980s ended in 'AI winters' when promises outran results, and confidence that a new trick will always turn up is not itself evidence."
+   ]
   },
   {
    "id": "wl2a",
@@ -115,7 +120,12 @@
    "cx": "Whether the last few years predict the next few.",
    "tk": "Nobody knows. I'd weight recent trends heavily without treating them as guaranteed, especially with this much money riding on them.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the argument that new methods keep taking over by pointing to earlier cycles. AI booms in the 1970s and 1980s ended in what became known as 'AI winters', when promises outran results, and the reply says that confidence that a new trick will always turn up is not evidence.",
+    "The argument is about what the record shows: the reply says earlier booms ended in 'AI winters' when promises outran results, and that confidence a new trick will turn up is not evidence.",
+    "The reply does not say the wall is here. It says confidence in new methods is not evidence they will keep appearing."
+   ]
   },
   {
    "id": "wl3",

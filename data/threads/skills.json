@@ -48,7 +48,12 @@
    "n": [
     "s1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that relying on AI weakens people's thinking by pointing to past tools. The reply says people hand skills off to tools all the time and spend their attention elsewhere, and that calculators and GPS did not make us dumber.",
+    "On this view, handing off writing or problem-solving is the same kind of trade as handing off arithmetic or navigation.",
+    "The reply below says writing and reasoning are not like arithmetic: writing is how people figure out what they think. It cites an MIT study that measured brain activity, in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report, which notes early evidence that relying on AI weakens critical thinking."
+   ]
   },
   {
    "id": "s1a",
@@ -91,7 +96,7 @@
    "w": "c",
    "t": "In practice many students use it as a substitute",
    "s": 2,
-   "x": "In practice, many students use AI as a substitute, not as support. Students hand in AI-written work, teachers can't reliably tell, and grades and degrees lose their meaning.",
+   "x": "In practice, many students use AI as a substitute, not as support. Students hand in AI-written work, teachers can't reliably tell, and grades become a weaker signal of what students know.",
    "src": [],
    "n": [
     "s2a"

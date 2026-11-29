@@ -87,7 +87,7 @@
    "id": "sp2",
    "w": "c",
    "t": "Even the human-written sites that rank are losing readers",
-   "x": "Ranking may favor human writing, but AI summaries cut the clicks that reach it. In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
+   "x": "Hiding the junk isn't the whole story: even where rankings favor human writing, AI summaries cut the clicks that reach it. In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
    "src": [
     "pew_aio",
     "wiki_traffic"

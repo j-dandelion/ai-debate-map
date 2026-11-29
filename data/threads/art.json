@@ -135,7 +135,12 @@
    "n": [
     "a3a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is gutting creative livelihoods by pointing to a general feature of markets. Jobs have always come and gone as technology and demand change, and the reply says nobody guaranteed typesetters or elevator operators their jobs either. On this view, losing paid work to a cheaper method is a familiar kind of change.",
+    "The reply does not say the illustrators, writers, translators and voice actors named in the parent are not losing work. It says only that nobody was guaranteed these jobs, as with typesetters and elevator operators.",
+    "The reply below asks whether people would still accept 'nobody's owed a job' if it applied to programmers, analysts and most office work, and so to their own job."
+   ]
   },
   {
    "id": "a3a",
@@ -154,6 +159,11 @@
      "to": "j0",
      "note": "Whether the argument reaches every job."
     }
+   ],
+   "body": [
+    "This reply takes the parent's principle, that nobody is owed a career, and extends it. If AI keeps improving, the work at risk is not limited to creative jobs: the reply names programmers, analysts and eventually most office work.",
+    "The point is a test of consistency. The reply suggests checking whether you would still accept the principle when it applies to your own job.",
+    "The reply does not say the principle is false. It says the principle is worth checking against your own job."
    ]
   }
  ],
