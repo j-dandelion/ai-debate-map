@@ -105,3 +105,10 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - **Review:** small text fix, careful self-review instead of a reviewer subagent. Checked that `sm1a` is a strong move with no reply and that its text matches its node.
 - **Open:** the verdict still says "I rated", which is first person (owner decision on first-person text still pending, leads.md).
 - **Publish:** artifact version 1795950553-9293. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
+
+## 2026-11-29: Verdict opening removed (about 04:20)
+- **Request:** delete the two opening sentences of the "Stress-testing both sides" verdict (the blanket-claims lines) and keep the generated counts.
+- **Changed:** `src/template.html` verdict now starts "Across N debates...". The counts are generated from the data and match the owner's figures: 61 debates (26 against, 20 for, 15 open), 68 of 260 and 34 of 268 strong moves, 88 and 101 last words, 189 end points (98 values, 27 facts, 64 predictions).
+- **Review:** small text removal, careful self-review instead of a reviewer subagent. Checked the counts against the data.
+- **Open:** the generated sentence still says "I rated", which is first person (owner decision on first-person text still pending, leads.md).
+- **Publish:** artifact version 1795950940-21f5. `check.js` OK, `interact.py` errors [], `axe.py` total 0.
