@@ -52,7 +52,12 @@
      "note": "How design and open access shape misuse."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI is just a tool and the people who use it are responsible. The parent says a hammer can build a house or hurt someone, and that blame belongs on people who misuse AI, not on the technology or the people who use it well.",
+    "The reply says how a tool is designed shapes how it's used. It says Grok's image tool produced sexualized images of real women and girls at scale because of how it was built and released, and that the people who make a tool decide what's easy to do with it.",
+    "The reply below says to hold reckless companies accountable. It says the fix is liability for careless design, which courts and regulators are starting to apply, not blaming the whole technology."
+   ]
   },
   {
    "id": "tl1a",
