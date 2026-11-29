@@ -1,0 +1,8 @@
+import json
+f='data/threads/jobs.json'; t=json.load(open(f)); D={n['id']:n for n in t['nodes']}
+print(D['j3']['n'], [ (c,D[c]['t']) for c in D['j3']['n']])
+D['j3']['body']=[
+ "The evidence is an August 2026 update of 'Canaries in the Coal Mine?' by Erik Brynjolfsson, Bharat Chandar and Ruyu Chen of the Stanford Digital Economy Lab, which uses ADP payroll data through June 2026. The authors say they do not see widespread, economy-wide job displacement associated with AI. They also find that declines are concentrated in occupations where AI use tends to automate tasks, while in occupations where AI is used more to complement workers, employment is flat or rising, especially for experienced workers.",
+ "The same update cuts the other way for one group. Employment for workers aged 22 to 25 in highly AI-exposed occupations is about 19% below its counterfactual, relative to similarly aged workers in less-exposed occupations (it was 15% at the July 2025 data). The adjustment appears to come mainly from reduced hiring of young workers, not from more separations, and experienced workers show no comparable gap. So the finding supports 'helps more than it replaces' for people already in a job and is less comfortable for people trying to enter one.",
+ "The authors state that the results are descriptive, not causal: the data alone can't establish how much of the divergence generative AI caused, the gaps shrink when education is accounted for, and some differential trends appear before widespread generative AI use. They don't view the paper as definitive evidence on the broader economy."]
+json.dump(t,open(f,'w'),indent=1,ensure_ascii=False); open(f,'a').write('\n')
