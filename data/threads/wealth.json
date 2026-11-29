@@ -120,7 +120,12 @@
    "n": [
     "wr1b1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The defender's point is historical: each wave of automation raised fears that machines would take the income, and over the long run the fears were not borne out in aggregate. The supporting evidence is the Autor, Chin, Salomons and Seegmiller study of US census data from 1940 to 2018, which found that roughly 60% of the jobs people hold today did not exist as occupations in 1940, and that there has been no period without some new work being created.",
+    "That is evidence about jobs, not directly about wages or about who captured the gains, and the same research reports that on net, particularly since 1980, technology has replaced more US jobs than it has generated and has widened the wage gap. So the study supports the long-run pattern the defender describes and also the qualification the critic adds in reply. The MIT News articles don't state that wages rose with productivity; that part of the claim needs its own source.",
+    "The reply from the critic's side is that the long run can take a lifetime, and that since 1980 the workers displaced by automation have seen their relative wages fall."
+   ]
   },
   {
    "id": "wr1b1",
@@ -142,7 +147,12 @@
    "cx": "Whether this time follows the long-run pattern, and how long the wait would be.",
    "tk": "History backs both sides here: wages did eventually rise, and 'eventually' was long enough to cover whole working lives.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The post-1980 part of this reply rests on an NBER working paper, 'Tasks, Automation, and the Rise in US Wage Inequality' by Daron Acemoglu and Pascual Restrepo (June 2021; later published in Econometrica in 2022). Its abstract reports that between 50% and 70% of changes in the US wage structure over four decades are linked to relative wage declines of worker groups specialized in routine tasks in industries with rapid automation. It says models including task displacement explain much of the change in education differentials between 1980 and 2016.",
+    "The authors argue that rising market power, markups and deunionization do not appear to play a major role in US wage inequality, and that large changes in wage inequality can occur alongside only modest productivity gains. These are the paper's own claims, and the abstract concerns relative wages, not whether living standards rose.",
+    "The claim about Britain's industrial revolution, where wages lagged output for decades, and the claim that gains were shared where workers and voters forced it, rest on the cited MIT Shaping Work page and were not rechecked for this write-up."
+   ]
   },
   {
    "id": "wr2",
