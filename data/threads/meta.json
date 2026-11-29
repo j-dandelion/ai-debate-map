@@ -32,6 +32,11 @@
      "to": "n5",
      "note": "The identity-and-fear claim."
     }
+   ],
+   "body": [
+    "The claim is that a total refusal is out of proportion. People accept trade-offs on cars, meat, phones, fast fashion and social media, so the reaction to AI looks like fear and aversion more than a weighing of costs and benefits.",
+    "Two sources are cited. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, but among those who did, most said their views would not change even if AI proved beneficial, which the authors read as moral intuition. A Pew survey of 3,488 US adults in June 2026 found 52% more concerned than excited about AI in daily life, up from 37% in 2021, and 55% of 18-to-29-year-olds, the first time a majority of that group said so. Pew measures concern, not how it is reasoned, so it shows the size of the mood and not its cause.",
+    "What the claim doesn't say is that the concern is wrong. The replies ask whether emotion and reason are opposites, whether AI differs from the other examples, whether inconsistency matters, and whether the same description fits enthusiasts."
    ]
   },
   {
@@ -48,7 +53,12 @@
     "m1a",
     "m1b"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The reply says a gut reaction can be an early, correct signal: people sometimes sense a wrong before they can state the reason. The evidence offered is from AI art. Researchers at ETH Zurich (Ionela Bara and colleagues) ran three experiments of 100 participants each. In the first, people who read a short explanation of how an image generator is trained and works judged its images less morally acceptable than people who saw them with no context, especially where money or acclaim was involved. Their aesthetic ratings did not change.",
+    "The important caveat is that knowledge was manipulated, not measured: participants were given an explanation, so the study shows that learning how the system works shifted judgments, not that people who already know more object more. It also used one artist's style and one image generator, and the article lists no formal limitations. The authors note that transparency about how AI art is made may invite criticism, though they suggest it could also build credibility.",
+    "So the finding supports the narrower point that resistance isn't simply ignorance. It doesn't show the resistance is correct."
+   ]
   },
   {
    "id": "m1a",
@@ -219,7 +229,12 @@
    ],
    "checked": "2026-11",
    "why": "Sound logic: inconsistency is a point about the person, not about the claim.",
-   "lg": true
+   "lg": true,
+   "body": [
+    "This reply separates two questions: whether a person is consistent, and whether their conclusion is right. Someone who eats factory-farmed meat but objects to AI may be inconsistent, and that is a fact about them. It says nothing about whether the objection to AI is sound, because an argument stands or falls on its premises and not on the arguer's record.",
+    "It also shows that inconsistency can be resolved in either direction. The person could object to meat as well, or drop the objection to AI. Which way is better depends on the reasons for each, so pointing out the inconsistency doesn't settle the matter.",
+    "This is pure reasoning and needs no source. The defender's reply is that if someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI, so the inconsistency shows the real motive."
+   ]
   },
   {
    "id": "m3a",
@@ -272,7 +287,12 @@
    "n": [
     "m4a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The claim is symmetrical: being anti-AI is part of identity for some groups, such as certain artist and online communities, and being pro-AI is part of identity for others, such as tech, investing and 'accelerate' circles. If both sides get an emotional payoff from their position, then an identity explanation applies to both and can't be used against only one.",
+    "On the data side, Pew's June 2026 survey shows concern about AI rising, to 52% of US adults and 55% of 18-to-29-year-olds, but the Pew page used here gives no breakdown by party, so the claim that views are splitting along party lines isn't supported by it and needs a separate source. Pew also notes that concern among adults 30 and older rose mainly in the first two years, while concern among under-30s kept climbing.",
+    "The follow-up reply from the defender's side is that pro-AI views at least come from using the tools, since enthusiasts tend to be heavy users and many critics have never seriously tried them."
+   ]
   },
   {
    "id": "m4a",
