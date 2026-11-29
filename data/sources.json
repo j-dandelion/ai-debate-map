@@ -1490,5 +1490,13 @@
  "collingridge_wiki": {
   "title": "Wikipedia: Collingridge dilemma",
   "url": "https://en.wikipedia.org/wiki/Collingridge_dilemma"
+ },
+ "aiweekly_appeal": {
+  "title": "AI Weekly (summary of Bloomberg): DOJ appeals court ruling that lifted federal-agency ban on Anthropic (Oct 2026)",
+  "url": "https://aiweekly.co/alerts/doj-appeals-court-ruling-that-lifted-trump-administrations-federal-agency-ban"
+ },
+ "aichatdaily_appeal": {
+  "title": "AI Chat Daily: Justice Department appeals ruling that lifted federal ban on Anthropic AI (Oct 2026)",
+  "url": "https://www.aichatdaily.com/ai-security/justice-department-appeals-ruling-lifted-federal-ban-anthropic"
  }
 }
