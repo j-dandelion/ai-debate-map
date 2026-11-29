@@ -101,7 +101,12 @@
      "note": "Whether present and future risks compete for attention."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI doom talk is marketing. The parent says warnings that AI could end the world make the technology sound more powerful, help big labs argue only they can be trusted with it, and distract from harms happening now.",
+    "The reply says present and future risks aren't rivals. It says testing, audits and liability help with both today's harms and tomorrow's, and that real incidents, like a state-backed group using an AI agent for cyber-espionage, show the capabilities are already dangerous.",
+    "The reply below says to regulate the harms we can see. It says concrete harms like fraud and deepfakes can be handled with existing law, and that speculative extinction scenarios are a poor basis for sweeping rules."
+   ]
   },
   {
    "id": "hp2a",

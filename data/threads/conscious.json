@@ -83,7 +83,12 @@
      "note": "People who come to believe a chatbot has feelings."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of whether AI could be conscious and whether it would matter. The parent says that if an AI could have experiences, how we build and use it would become a moral question about the AI itself, not just about us.",
+    "The reply says treating AI as conscious has its own risks. It says research finds the public increasingly willing to credit AI with feelings, even as the science leans the other way, and that this can deepen emotional dependence on AI and be exploited by companies.",
+    "The reply below says dismissing it has risks too: if some future systems can suffer, it says building them carelessly at enormous scale would be a moral disaster we'd struggle to notice."
+   ]
   },
   {
    "id": "cn2a",
