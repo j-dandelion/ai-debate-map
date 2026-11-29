@@ -380,7 +380,12 @@
    "cx": "Whether AI leapfrogs the way mobile phones did, or follows wealth the way computing power has.",
    "tk": "The mobile-phone story is real, but phones were cheap to run. AI depends on data centers, power and chips concentrated in a few countries, which makes me less sure this one leapfrogs.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "The defender's argument is by analogy: technologies such as mobile phones and mobile money reached many low-income regions faster than landlines and bank branches did, so cheap AI delivered over phones could reach places with too few teachers and doctors. The analogy itself is not what the cited Microsoft report measures; the report covers current AI use.",
+    "What the Microsoft report (Q2 2026, with the headline figure from June) shows: generative AI was used by 28.8% of the working-age population (ages 15 to 64) in the Global North and 16.2% in the Global South, and Microsoft says the gap continued to widen, though the article gives no earlier figures for comparison. Worldwide use was 18.8%. Consumer Copilot data shows a higher share of education and learning use in the Global South, which is the kind of use the argument points to. The figures come from aggregated, anonymized Microsoft telemetry adjusted for operating system and device market share, internet penetration and population, and the authors say no single metric is perfect.",
+    "So the evidence cuts both ways. The usage gap is widening, which is the worry behind the critic's side of the debate. The report says open-weight models could lower access costs and allow adaptation to local languages and needs, but that barriers of infrastructure, connectivity and skills remain. Whether cheap access turns into the gains the argument describes, such as better teaching or medical advice, is a prediction the source does not test."
+   ]
   }
  ]
 }
