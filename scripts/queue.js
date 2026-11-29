@@ -19,7 +19,7 @@ const rankT = id => { const i = FIRST.indexOf(id); return i < 0 ? FIRST.length +
 const line = n => `  ${tOf[n.id].padEnd(13)} ${n.id.padEnd(10)} ${n.w}${n.s || " "} ${n.t}`;
 
 const stale = NODES.filter(n => age(n) > (FAST.has(tOf[n.id]) ? 3 : 6)).sort((a, b) => age(b) - age(a));
-const unsourced = NODES.filter(n => n.s === 3 && !(n.src || []).length);
+const unsourced = NODES.filter(n => n.s === 3 && !n.lg && !(n.src || []).length); // lg: true marks a strong move that is pure reasoning and needs no source
 const noBody = NODES.filter(n => !words(n));
 const tier = n => depth[n.id] <= 1 ? 0 : n.s === 3 ? 1 : 2;
 const depthQ = noBody.sort((a, b) => tier(a) - tier(b) || rankT(tOf[a.id]) - rankT(tOf[b.id]) || depth[a.id] - depth[b.id]);

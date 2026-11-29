@@ -62,7 +62,12 @@
    "t": "Agreed, and some of them do stand",
    "s": 3,
    "x": "Several hold up under scrutiny: the collapse in entry-level hiring, harm concentrated on local communities, pirated books in some training data, and nonconsensual deepfakes. A fair test sorts the arguments one by one and doesn't judge the whole movement by its weakest voices.",
-   "src": [],
+   "src": [
+    "canaries",
+    "bartz",
+    "grok_ca",
+    "unpaid_toll"
+   ],
    "n": [],
    "cx": "Whether you judge the critics by their average argument or by their best one.",
    "tk": "Your instinct is right about the weak arguments. 'No real meat' doesn't survive the strong ones, though. To test your view properly, look at the moves rated Strong on the critic side.",
@@ -116,14 +121,15 @@
    "id": "m2a",
    "w": "d",
    "t": "Accepted technologies had all four too",
-   "s": 3,
+   "s": 2,
    "x": "Cars brought pollution and road deaths on people who didn't choose them, spread fast, wiped out the carriage trades and were dominated by a few firms. We regulated cars instead of refusing them.",
-   "src": [],
+   "src": [
+    "smithsonian_streets"
+   ],
    "n": [
     "m2a1"
    ],
-   "checked": "2026-11",
-   "why": "The historical parallel is well known and fits all four features; the reply agrees rather than rebutting it."
+   "checked": "2026-11"
   },
   {
    "id": "m2a1",
@@ -202,7 +208,8 @@
     "m3a"
    ],
    "checked": "2026-11",
-   "why": "Sound logic: inconsistency is a point about the person, not about the claim."
+   "why": "Sound logic: inconsistency is a point about the person, not about the claim.",
+   "lg": true
   },
   {
    "id": "m3a",

@@ -72,3 +72,11 @@ A reader pointed out that "It's science fiction, and today's AI is autocomplete"
 ## Depth pass, November 28, 2026
 
 - pv0 "Refusing AI is a privilege": raised from solid back to strong. The audit had lowered it because its summary used the rise in self-represented filings as if AI caused it. The new in-depth body states that the data can't show cause, and it rests on four independent lines of evidence. Writing full bodies can change a rating in either direction, so each one gets a fresh rating check.
+
+## Unsourced strong moves, November 28, 2026
+
+Eleven strong moves had no source. Result:
+
+- **Sourced (6):** ne2 (EEA "Late lessons" on leaded petrol and tobacco), hy1a (Stanford transparency index: company transparency fell in 2025), d1a1a (FTC warning on voice-clone scams, via NPR), d2a1 (study of downloadable deepfake models; preprint), a1a (training-data lawsuits, freelance-market studies), m1a1 (hiring, pirated-books, deepfake and health-cost sources already on the map).
+- **Marked reasoning-only, `lg` (4):** n2, n4a1, n5a, m3. Their strength comes from logic that needs no facts (the rubric's first test), so the queue no longer lists them. Each `why` already says so.
+- **Lowered from strong to solid (1):** m2a "Accepted technologies had all four too". The Smithsonian source supports the road-death and regulation parts of the cars parallel, but nothing here sources the other features (displaced trades, a few dominant firms), so "strong" claimed more than the evidence shows. Raise it again if those are sourced.

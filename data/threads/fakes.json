@@ -82,7 +82,10 @@
    "t": "Making a crime cheaper matters",
    "s": 3,
    "x": "A convincing clone of your boss's or your child's voice used to be out of reach for small-time scammers. Making a harm cheap and easy to scale is a real moral responsibility for whoever makes the tool.",
-   "src": [],
+   "src": [
+    "ftc_voice_npr",
+    "deepfake"
+   ],
    "n": [],
    "cx": "How much responsibility toolmakers carry for misuse they can predict.",
    "tk": "I think toolmakers carry real responsibility here. 'Crime is old' is true, and it isn't much of a defense.",
@@ -130,7 +133,9 @@
    "t": "Freely available models make the safeguards optional",
    "s": 3,
    "x": "Once capable image models can be downloaded by anyone, the safeguards are only as strong as the least careful developer. The harm to victims doesn't depend on which company made the tool.",
-   "src": [],
+   "src": [
+    "deepfakes_demand"
+   ],
    "n": [
     "d2a1a"
    ],

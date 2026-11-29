@@ -113,7 +113,9 @@
     "The concerns about AI aren't one claim. They're many separate ones, each with its own evidence: power demand and local water use, hiring for young workers, bias in hiring and policing tools, privacy, pirated training data, deepfakes. Each has its own debate on this map, and in each one the skeptical side has at least one move rated strong.",
     "So the burden is concrete. To hold 'no real concerns,' you'd need a good answer in every one of those debates, not a general sense that critics overreact."
    ],
-   "src": [],
+   "src": [
+    "eea_late_lessons"
+   ],
    "n": [
     "ne2a"
    ],

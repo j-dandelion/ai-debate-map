@@ -55,7 +55,9 @@
    "t": "That logic justifies anything",
    "s": 3,
    "x": "Every lab believes it's the careful one, and the result is a race. Safety claims are hard to check from the outside.",
-   "src": [],
+   "src": [
+    "fmti_2025"
+   ],
    "n": [],
    "xr": [
     {

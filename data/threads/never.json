@@ -110,7 +110,8 @@
     "n2b"
    ],
    "checked": "2026-11",
-   "why": "A fair challenge: it asks for the specific harm that justifies 'never', and the replies each name only one candidate."
+   "why": "A fair challenge: it asks for the specific harm that justifies 'never', and the replies each name only one candidate.",
+   "lg": true
   },
   {
    "id": "n2a",
@@ -278,7 +279,8 @@
    "tk": "This is where I land on the absolutist claim. As a personal commitment, it's respectable. As a rule for everyone, with users treated as wrongdoers, I don't think the arguments carry it.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Sound logic: separates a personal commitment, which needs little defense, from a universal rule, which needs much more."
+   "why": "Sound logic: separates a personal commitment, which needs little defense, from a universal rule, which needs much more.",
+   "lg": true
   },
   {
    "id": "n5",
@@ -312,7 +314,8 @@
    "tk": "Your read on the loud version is often accurate. But you'll test your own view better against the boycott version than against the fear.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "A basic point of reasoning: where a belief comes from doesn't decide whether it's true. It cuts against both sides equally."
+   "why": "A basic point of reasoning: where a belief comes from doesn't decide whether it's true. It cuts against both sides equally.",
+   "lg": true
   },
   {
    "id": "n6",

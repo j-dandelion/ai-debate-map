@@ -1290,5 +1290,25 @@
  "beraja_yang": {
   "title": "Beraja, Yang and Yuchtman: Data-intensive innovation and the state, evidence from AI firms in China (Review of Economic Studies, 2023)",
   "url": "https://doi.org/10.1093/restud/rdac056"
+ },
+ "eea_late_lessons": {
+  "title": "European Environment Agency: Late lessons from early warnings II, lead in petrol (2013)",
+  "url": "https://www.eea.europa.eu/publications/late-lessons-2/late-lessons-chapters/late-lessons-ii-chapter-3"
+ },
+ "fmti_2025": {
+  "title": "Stanford CRFM and partners: The 2025 Foundation Model Transparency Index (Dec 2025)",
+  "url": "https://crfm.stanford.edu/fmti/December-2025"
+ },
+ "ftc_voice_npr": {
+  "title": "NPR: A panicky call from a relative could be a thief using a voice clone, FTC warns (Mar 2023)",
+  "url": "https://www.npr.org/2023/03/22/1165448073/that-panicky-call-from-a-relative-it-could-be-a-thief-using-a-voice-clone-ftc-warns"
+ },
+ "deepfakes_demand": {
+  "title": "Deepfakes on Demand: the rise of accessible non-consensual deepfake image generators (arXiv preprint, 2025)",
+  "url": "https://arxiv.org/abs/2505.03859"
+ },
+ "smithsonian_streets": {
+  "title": "Smithsonian Magazine: When pedestrians ruled the streets",
+  "url": "https://www.smithsonianmag.com/innovation/when-pedestrians-ruled-streets-180953396/"
  }
 }

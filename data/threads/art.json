@@ -46,7 +46,10 @@
    "t": "The speed and the price are different",
    "s": 3,
    "x": "Photography took decades to spread and still needed a skilled operator. Generative tools turn out passable work in seconds for almost nothing, and they were trained on the work of the same artists they now compete with.",
-   "src": [],
+   "src": [
+    "lawsuits",
+    "mgmtsci"
+   ],
    "n": [
     "a1a1"
    ],

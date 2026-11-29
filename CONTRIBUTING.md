@@ -43,6 +43,7 @@ Add an optional `"by"` to a move to say which camp usually makes it, for example
 - **Short:** 1–3 sentences in the main text. Put detail in `dp`.
 - **Sourced:** any figure or event needs a source, and figures carry their date.
 - **Rated honestly:** 3 means it holds up well against the best reply. 2 means it's reasonable but has real gaps. 1 means it's common but weak.
+- **Reasoning-only strong moves:** a strong move whose strength comes from logic that needs no facts (for example "where a belief comes from doesn't decide whether it's true") can set `lg: true` and skip the source. Its `why` must say that it is reasoning. Any move that makes a factual claim needs a source.
 - **Fair endings:** a branch ends where the other side has no strong reply left, not where the writer stopped. If one side keeps getting the last word, add a `balance` note to the debate explaining why.
 - **Plain language:** no jargon without a short explanation.
 
