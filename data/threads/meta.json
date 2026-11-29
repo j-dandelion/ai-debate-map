@@ -71,7 +71,12 @@
    "n": [
     "m1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that emotion is not the opposite of reason. The parent says gut reactions often pick up real wrongs before people can explain them, and that resistance to AI art grows as people learn how it is made.",
+    "The reply says that if the reaction is informed, the arguments have to stand on their own. It says many popular arguments, such as a bottle of water per prompt or 'AI art is legally theft', are weaker than they sound.",
+    "The reply below agrees that the arguments should be judged one by one, and says several of them hold up: the collapse in entry-level hiring, harm concentrated on local communities, pirated books in some training data, and nonconsensual deepfakes."
+   ]
   },
   {
    "id": "m1a1",
@@ -229,9 +234,9 @@
   {
    "id": "m3",
    "w": "c",
-   "t": "Inconsistency doesn't refute anything",
+   "t": "Treating AI differently doesn't show it's emotion",
    "s": 3,
-   "x": "Someone who eats factory-farmed meat but objects to AI may be inconsistent. That's a point about them, not about AI. The fix might be to care more about meat, not less about AI.",
+   "x": "Accepting trade-offs on cars or meat but refusing AI isn't evidence of fear, because the objection may rest on reasons specific to AI. Someone who eats factory-farmed meat but objects to AI may be inconsistent, but that's a point about them, not about AI. The fix might be to care more about meat, not less about AI.",
    "dp": "Answering an argument by pointing at the arguer's hypocrisy is the tu quoque ('you too') fallacy. It can show that someone hasn't thought a principle through. It can't show the principle is wrong.",
    "src": [],
    "n": [
@@ -241,9 +246,9 @@
    "why": "Sound logic: inconsistency is a point about the person, not about the claim.",
    "lg": true,
    "body": [
-    "This reply separates two questions: whether a person is consistent, and whether their conclusion is right. Someone who eats factory-farmed meat but objects to AI may be inconsistent, and that is a fact about them. It says nothing about whether the objection to AI is sound, because an argument stands or falls on its premises and not on the arguer's record.",
-    "It also shows that inconsistency can be resolved in either direction. The person could object to meat as well, or drop the objection to AI. Which way is better depends on the reasons for each, so pointing out the inconsistency doesn't settle the matter.",
-    "This is pure reasoning and needs no source. The defender's reply is that if someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI, so the inconsistency shows the real motive."
+    "This reply answers the parent's reading of a total refusal of AI, set beside accepted trade-offs on other technologies, as fear and aversion. It says that treating AI differently from cars or meat isn't evidence of fear, because the objection may rest on reasons specific to AI.",
+    "It says someone who eats factory-farmed meat but objects to AI may be inconsistent, but that is a point about them, not about AI. It adds that the fix might be to care more about meat, not less about AI.",
+    "The reply below says that if someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI, so the inconsistency points to a different motive."
    ]
   },
   {
@@ -314,7 +319,12 @@
    "n": [
     "m4a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that identity drives both sides. The parent says that for some people being anti-AI is part of their group identity, for others being pro-AI is, and that both sides get an emotional payoff.",
+    "The reply says pro-AI views at least come from using the tools: enthusiasts tend to be heavy users who have seen the benefits firsthand, while many critics have never seriously tried the tools.",
+    "The reply below says users overrate it too. In METR's controlled trial, experienced developers believed AI had made them about 20% faster, and it had actually made them 19% slower, so firsthand experience comes with its own bias."
+   ]
   },
   {
    "id": "m4a1",

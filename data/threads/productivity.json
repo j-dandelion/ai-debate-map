@@ -63,7 +63,11 @@
    "cx": "Who benefits most from AI help, and whether it's good for them long term.",
    "tk": "I think the evidence supports 'big gains for some tasks and people, little for others.' Blanket claims in either direction go too far.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that the gains from AI vary a lot. The parent says experienced workers saw little benefit in that study, and that in METR's trial experienced developers were slowed down while believing they had been sped up.",
+    "The reply considers the case where AI helps beginners and routine work most, and says that case would still be a big deal, because that is where most people start and where training is expensive. Its title puts the point as using AI where it helps. The parent's evidence concerns experienced workers, while the reply's case concerns beginners and routine tasks."
+   ]
   },
   {
    "id": "pd2",
