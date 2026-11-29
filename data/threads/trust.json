@@ -99,7 +99,7 @@
    "w": "d",
    "s": 2,
    "t": "The fix is known: reward 'I don't know'",
-   "x": "OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. On one hard quiz, a model trained to hold back declined 52% of questions instead of guessing; an older one declined 1%. Checking is being trained in, not just bolted on.",
+   "x": "Confident wrong answers, citations included, are partly a training problem. OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. On one hard quiz, a model trained to hold back declined 52% of questions instead of guessing; an older one declined 1%. Checking is being trained in, not just bolted on.",
    "by": "AI companies and researchers working on reliability",
    "src": [
     "openai_halluc"

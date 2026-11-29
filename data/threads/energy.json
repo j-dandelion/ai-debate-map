@@ -144,9 +144,9 @@
   {
    "id": "e2",
    "w": "d",
-   "t": "AI will help solve climate change",
+   "t": "AI could help cut emissions elsewhere",
    "s": 1,
-   "x": "Grid optimization, discovering new materials, better weather forecasts.",
+   "x": "AI could help cut emissions elsewhere, offsetting some of its own footprint: grid optimization, discovering new materials, better weather forecasts.",
    "src": [],
    "n": [
     "e2a"
@@ -177,7 +177,7 @@
    "w": "d",
    "t": "Lots of things use energy, so why single out AI?",
    "s": 2,
-   "x": "Streaming, gaming, crypto, air conditioning and holiday lights all use energy too.",
+   "x": "AI is one of many energy uses, and its electricity draw isn't unusual: streaming, gaming, crypto, air conditioning and holiday lights all use energy too.",
    "src": [],
    "n": [
     "e3a"
@@ -273,7 +273,7 @@
    "w": "c",
    "s": 2,
    "t": "The health costs are real, uneven and mostly unpriced",
-   "x": "An MIT study estimated that extra air pollution from the electricity US data centers used in 2023 caused about 650 premature deaths, many of them far from the sites. A Caltech and UC Riverside preprint projects a US public health cost of more than $20 billion in 2028 in a high-growth scenario, and says some low-income communities, partly because they sit near power plants and backup generators, bear a disproportionate share.",
+   "x": "Cleaner power and generator rules would help, but the harm from today's grid is already measurable. An MIT study estimated that extra air pollution from the electricity US data centers used in 2023 caused about 650 premature deaths, many of them far from the sites. A Caltech and UC Riverside preprint projects a US public health cost of more than $20 billion in 2028 in a high-growth scenario, and says some low-income communities, partly because they sit near power plants and backup generators, bear a disproportionate share.",
    "by": "Public health researchers; environmental justice groups",
    "src": [
     "mit_aq",

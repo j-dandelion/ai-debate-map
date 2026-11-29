@@ -190,7 +190,7 @@
    "w": "c",
    "s": 2,
    "t": "The framing is not neutral",
-   "x": "'Adopt now or be left behind' is useful to companies that profit from adoption. One opinion piece on IE University's IE Insights argues that the framing also lets companies present voluntary slowdowns as responsibility and strengthens their role in defining AI governance, while the public is excluded from the debate about the technology we want.",
+   "x": "The claim that AI will spread whatever anyone does is useful to companies that profit from adoption, so it deserves scrutiny. One opinion piece on IE University's IE Insights argues that the framing also lets companies present voluntary slowdowns as responsibility and strengthens their role in defining AI governance, while the public is excluded from the debate about the technology we want.",
    "src": [
     "ie_inevit"
    ],
@@ -221,8 +221,8 @@
    "id": "in3a1",
    "w": "c",
    "s": 2,
-   "t": "Then check it: most people haven't used it",
-   "x": "By Microsoft's estimate about one in six people used generative AI in the second half of 2025, so five in six hadn't in that period, and the share rose 1.2 percentage points on the first half (Microsoft calls it continued growth). Two researchers argue that the claim that AI will profoundly transform society carries a heavy burden of proof, partly because long-run technology predictions are unreliable. That is a claim about transformation, not about how many people use it.",
+   "t": "Then check it: forecasts like this are unreliable",
+   "x": "Two researchers argue that the claim that AI will profoundly transform society carries a heavy burden of proof, partly because long-run technology predictions are unreliable. Today's use is a snapshot, not a trajectory: by Microsoft's estimate about one in six people used generative AI in the second half of 2025, up 1.2 percentage points on the first half (Microsoft calls it continued growth).",
    "src": [
     "ms_diffusion_jan2026",
     "fisher_arxiv"
@@ -258,7 +258,7 @@
    "w": "d",
    "s": 2,
    "t": "The two biggest hosts are rivals",
-   "x": "Rules on frontier systems would need the US and China, which host most of the capacity, to bind themselves at the same moment while racing each other. A limit that only one side accepts is the situation the race debate describes, and it does nothing about models already published.",
+   "x": "Rules on frontier systems would need the US and China, which host most of the capacity, to bind themselves at the same moment while racing each other. A limit that only one side accepts leaves that side behind in an arms race, and it does nothing about models already published.",
    "n": [],
    "cx": "Whether the US and China would agree to limit frontier systems.",
    "tk": "Rules on the biggest systems are easier to enforce than rules on everyday ones, if governments choose to act. It would take the US and China acting together, and it does little about models already published. Which matters more depends on whether the main risks come from the frontier or from the wide spread of ordinary tools.",

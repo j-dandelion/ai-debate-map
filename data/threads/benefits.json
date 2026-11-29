@@ -29,10 +29,6 @@
     "wb_nigeria"
    ],
    "n": [
-    "bn1",
-    "bn2",
-    "bn3",
-    "bn4",
     "bn5",
     "bn6"
    ],
@@ -43,7 +39,7 @@
    "w": "d",
    "s": 3,
    "t": "It's already changing science",
-   "x": "AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. Since February 2025, Europe's main weather center has run an AI forecast model that beats its physics-based model on most measures, using about 1,000 times less energy per forecast.",
+   "x": "These are measured results, not potential. AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. Since February 2025, Europe's main weather center has run an AI forecast model that beats its physics-based model on most measures, using about 1,000 times less energy per forecast.",
    "by": "Scientists and research institutions",
    "why": "Both results are confirmed by outside bodies (the Nobel committee, and the forecaster's own daily checks against real weather), and the move claims only what has already happened.",
    "body": [
@@ -73,7 +69,7 @@
    "w": "c",
    "s": 2,
    "t": "Some headline discoveries didn't hold up",
-   "x": "Google DeepMind announced 2.2 million new crystals found by its GNoME tool. Chemists who sampled them found no strikingly novel compounds, and a robot lab's claim of dozens of new materials was disputed. Big announcements need checking before they count.",
+   "x": "Beyond AlphaFold and weather models, headline claims have not always held up. Google DeepMind announced 2.2 million new crystals found by its GNoME tool. Chemists who sampled them found no strikingly novel compounds, and a robot lab's claim of dozens of new materials was disputed. Big announcements need checking before they count.",
    "src": [
     "gnome_critique",
     "gnome_404",
@@ -117,7 +113,7 @@
    "w": "d",
    "s": 3,
    "t": "Medicine: earlier diagnoses and new drugs",
-   "x": "In a Swedish trial of over 100,000 women, AI-supported screening found more cancers without more false alarms. AI-discovered drug candidates pass early safety trials 80% to 90% of the time, against a historical 40% to 65%, and one entered final-stage trials in 2026.",
+   "x": "Also measured, not potential. In a Swedish trial of over 100,000 women, AI-supported screening found more cancers without more false alarms. AI-discovered drug candidates pass early safety trials 80% to 90% of the time, against a historical 40% to 65%, and one entered final-stage trials in 2026.",
    "by": "Doctors, medical researchers and patient advocates",
    "why": "The screening result comes from a large randomized trial and the drug figures from a peer-reviewed pipeline analysis. The move doesn't claim cures that haven't happened. The early-trial edge rests on a small sample of a few dozen molecules, so it's a strong signal rather than proof.",
    "body": [
@@ -192,7 +188,7 @@
    "w": "d",
    "s": 2,
    "t": "Expert help for people who never had it",
-   "x": "In a World Bank trial in Nigeria, six weeks of AI-assisted tutoring produced gains worth 1.5 to 2 years of normal schooling. Blind users read mail and labels with AI on demand. For people who can't afford a tutor, a lawyer or a consultant, a rough version is now free.",
+   "x": "It isn't limited to a handful of specialized projects: it reaches people who never had expert help. In a World Bank trial in Nigeria, six weeks of AI-assisted tutoring produced gains worth 1.5 to 2 years of normal schooling. Blind users read mail and labels with AI on demand. For people who can't afford a tutor, a lawyer or a consultant, a rough version is now free.",
    "by": "Development economists, accessibility advocates and everyday users",
    "body": [
     "Expertise has always been rationed by money and geography. A good tutor, a specialist doctor or a lawyer who explains your lease is easy to find if you're well off and live in a rich city, and hard to find otherwise. AI makes a rough version of that expertise nearly free.",
@@ -254,7 +250,7 @@
    "w": "d",
    "s": 2,
    "t": "Safer roads and safer software",
-   "x": "Waymo's driverless cars had 82% fewer injury crashes than human drivers in the same cities, and the insurer-funded IIHS reached a similar finding. An AI security project run by Anthropic reported over 10,000 serious software vulnerabilities in about a month.",
+   "x": "Also measured, not potential. Waymo's driverless cars had 82% fewer injury crashes than human drivers in the same cities, and the insurer-funded IIHS reached a similar finding. An AI security project run by Anthropic reported over 10,000 serious software vulnerabilities in about a month.",
    "by": "Safety researchers and technologists",
    "body": [
     "Some of AI's benefits show up as harms that don't happen.",
@@ -316,7 +312,11 @@
     "acemoglu"
    ],
    "n": [
-    "bn5a"
+    "bn5a",
+    "bn1",
+    "bn2",
+    "bn3",
+    "bn4"
    ],
    "xr": [
     {
@@ -379,7 +379,7 @@
    "w": "c",
    "s": 2,
    "t": "Benefits don't cancel harms",
-   "x": "Big promises are often used to wave away present costs like job losses, deepfakes and energy use. Many of the biggest gains come from specialized science tools, not the consumer products that carry most of the harms. The real question is how to get the benefits without the harms.",
+   "x": "Even if the upside rivals electricity, 'most beneficial' is a net claim, and costs count. Big promises are often used to wave away present costs like job losses, deepfakes and energy use. Many of the biggest gains come from specialized science tools, not the consumer products that carry most of the harms. The real question is how to get the benefits without the harms.",
    "by": "Critics of the AI industry, including many who support AI in science",
    "body": [
     "Nobody serious opposes AlphaFold. The worry is how talk of future benefits gets used. When critics raise job losses, nonconsensual deepfakes or data centers' energy use, the answer is often a reminder that AI might cure cancer. Both can be true, and one doesn't cancel the other.",

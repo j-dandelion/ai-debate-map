@@ -20,8 +20,7 @@
     "nhpredict_2025"
    ],
    "n": [
-    "hl1",
-    "hl2"
+    "hl1"
    ],
    "checked": "2026-11"
   },
@@ -30,12 +29,13 @@
    "w": "d",
    "t": "AI catches cancers doctors miss",
    "s": 3,
-   "x": "In a Swedish trial of more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
+   "x": "Where AI supports clinicians rather than overriding them it can help patients, so one insurer's alleged misuse is a case for oversight, not a ban. In a Swedish trial of more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
    "src": [
     "masai"
    ],
    "n": [
-    "hl1a"
+    "hl1a",
+    "hl2"
    ],
    "checked": "2026-11",
    "why": "A large randomized trial with clear results.",
@@ -67,7 +67,7 @@
    "w": "c",
    "t": "Mental-health chatbots can do harm",
    "s": 2,
-   "x": "In 2025, Illinois banned AI from providing therapy, following restrictions in Nevada and Utah, citing harmful advice given to vulnerable people.",
+   "x": "Outside doctor-supervised screening, health AI can do harm. In 2025, Illinois banned AI from providing therapy, following restrictions in Nevada and Utah, citing harmful advice given to vulnerable people.",
    "src": [
     "illinois"
    ],

@@ -51,7 +51,8 @@
    ],
    "n": [
     "m1a",
-    "m1b"
+    "m1b",
+    "m2b"
    ],
    "checked": "2026-11",
    "body": [
@@ -128,8 +129,7 @@
     "conc"
    ],
    "n": [
-    "m2a",
-    "m2b"
+    "m2a"
    ],
    "checked": "2026-11",
    "body": [
@@ -172,7 +172,7 @@
    "w": "d",
    "t": "Refusing doesn't change anything anyway",
    "s": 2,
-   "x": "AI is already built into search, email, maps and phones. Personal boycotts can't stop it, so the hard line is purely symbolic.",
+   "x": "Even an informed hard line changes little. AI is already built into search, email, maps and phones. Personal boycotts can't stop it, so the hard line is purely symbolic.",
    "src": [
     "boycott"
    ],

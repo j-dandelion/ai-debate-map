@@ -53,7 +53,7 @@
    "w": "d",
    "t": "Openness lets the world test and check",
    "s": 3,
-   "x": "Independent researchers can only verify safety claims they can examine. Three providers handle about 88% of US business use of AI through their APIs, and open models reduce that dependence.",
+   "x": "Researchers can only study and defend against stripped-down models if they can examine the weights. Independent researchers can only verify safety claims they can examine. Three providers handle about 88% of US business use of AI through their APIs, and open models reduce that dependence.",
    "src": [
     "open_wef"
    ],

@@ -191,9 +191,9 @@
   {
    "id": "c2a1",
    "w": "d",
-   "t": "Style was never protected",
+   "t": "Competition isn't copying",
    "s": 2,
-   "x": "Copyright protects specific works, not styles. Imitating a style is how genres form.",
+   "x": "A cheaper competing supply of work isn't itself infringement. Copyright protects specific works, not styles. Imitating a style is how genres form.",
    "src": [],
    "n": [],
    "cx": "Whether copyright's old lines fit a tool that can mass-produce a style.",
@@ -204,9 +204,9 @@
   {
    "id": "c3",
    "w": "d",
-   "t": "Licensing deals are spreading",
+   "t": "The dispute is being settled by deals, not treated as theft",
    "s": 2,
-   "x": "Publishers, record labels and stock-image sites are signing deals with AI companies, and settlements and partnerships were the big trend in 2025.",
+   "x": "Publishers, record labels and stock-image sites are signing deals with AI companies, and settlements and partnerships were the big trend in 2025. That suggests the question is being resolved through contracts rather than treated as plain theft.",
    "src": [
     "lawsuits",
     "bartz"
@@ -244,8 +244,8 @@
    "id": "c4",
    "w": "d",
    "s": 2,
-   "t": "Models can be built without the disputed material",
-   "x": "Researchers trained 7-billion-parameter models only on public-domain and openly licensed text, and they were competitive with older models trained on unlicensed text. That suggests the disputed works matter less to what these models can do than critics assume.",
+   "t": "The disputed works matter less than 'built on stolen work' implies",
+   "x": "'Built on stolen work' overstates how much the disputed material matters to what these models can do. Researchers trained 7-billion-parameter models only on public-domain and openly licensed text, and they were competitive with older models trained on unlicensed text.",
    "src": [
     "common_pile"
    ],

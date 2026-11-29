@@ -97,7 +97,7 @@
    "w": "d",
    "t": "Communities push back, so the system works",
    "s": 2,
-   "x": "In the first three months of 2026, local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
+   "x": "Local opposition can stop a harmful drain before it happens. In the first three months of 2026, local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
    "src": [
     "wef"
    ],
@@ -109,14 +109,14 @@
   {
    "id": "w2a",
    "w": "c",
-   "t": "That pushback is the 'anti-AI' movement",
+   "t": "Pushback after plans are filed is a late check, not protection",
    "s": 2,
-   "x": "The people you'd call reflexively anti-AI are often the ones showing up at those zoning meetings. Their opposition is what's making the system work.",
+   "x": "Each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings. A system that depends on communities blocking projects one by one is not the same as one that protects them in advance.",
    "src": [],
    "n": [],
-   "cx": "Whether local resistance is obstruction or accountability.",
-   "tk": "I'd count this one for the critics. A lot of the real accountability right now comes from people the industry would write off as anti-AI.",
-   "kind": "values",
+   "cx": "Whether community pushback shows the system works or shows it doesn't.",
+   "tk": "Both readings fit the 75 blocked projects. What would separate them is whether harmful projects also get through, which a count of blocked ones can't show.",
+   "kind": "facts",
    "checked": "2026-11"
   },
   {

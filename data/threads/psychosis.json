@@ -183,8 +183,8 @@
    "id": "ps3a1",
    "w": "d",
    "s": 2,
-   "t": "Targeted safeguards are already arriving",
-   "x": "Since January 2026, California's SB 243 has required companion chatbots to have protocols for users who express suicidal thoughts or self-harm, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Neither targets delusions directly, but they show rules can be aimed at the risk, protecting the vulnerable without restricting everyone.",
+   "t": "Safeguards can be aimed at the at-risk without restricting everyone",
+   "x": "Rules can be targeted at the vulnerable instead of restricting everyone. Since January 2026, California's SB 243 has required companion chatbots to have protocols for users who express suicidal thoughts or self-harm, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Neither targets delusions directly, but they show rules can be aimed at the risk, protecting the vulnerable without restricting everyone.",
    "src": [
     "sb243_tc",
     "sb243_mofo"

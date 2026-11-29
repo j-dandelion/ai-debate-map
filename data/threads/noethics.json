@@ -14,7 +14,7 @@
    "w": "d",
    "s": 1,
    "t": "AI is completely fine, there are no real ethical concerns",
-   "x": "The common hard-line version from the other direction: AI is a tool like any other, the worries are a moral panic, and using it raises no ethical questions at all.",
+   "x": "AI is a tool like any other, the worries are a moral panic, and using it raises no ethical questions at all. This is the common hard-line version from the other direction.",
    "by": "Some AI enthusiasts and accelerationists, often in tech and online AI communities",
    "body": [
     "This is the mirror image of 'AI should never be used.' Where that position treats every use as tainted, this one treats every concern as noise: AI is software, software is a tool, and tools aren't moral agents. What matters is what people do with them.",
@@ -80,7 +80,7 @@
    "w": "c",
    "s": 2,
    "t": "Ordinary use still raises ordinary questions",
-   "x": "'Not catastrophic' isn't the same as 'no concerns.' Everyday use still raises everyday questions: whose work trained the tool, where your data goes, whether to tell people you used it.",
+   "x": "'The wrong belongs to abusers and lawmakers' isn't the same as 'no concerns.' Everyday use still raises everyday questions: whose work trained the tool, where your data goes, whether to tell people you used it.",
    "xr": [
     {
      "to": "o0",

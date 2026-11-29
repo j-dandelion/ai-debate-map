@@ -22,8 +22,6 @@
    ],
    "n": [
     "fa3",
-    "fa4",
-    "fa5",
     "fa2",
     "fa1"
    ],
@@ -75,7 +73,7 @@
    "id": "fa3a1",
    "w": "d",
    "t": "Then replace the structure, not the job",
-   "x": "Income and security can be provided other ways. In Finland's national basic-income trial, recipients were more satisfied with their lives and felt less mental strain than the control group.",
+   "x": "Income and security can be provided other ways, which covers part of the harm; structure and status would have to be rebuilt elsewhere. In Finland's national basic-income trial, recipients were more satisfied with their lives and felt less mental strain than the control group.",
    "src": [
     "finland_bi"
    ],
@@ -109,8 +107,8 @@
   {
    "id": "fa4",
    "w": "c",
-   "t": "Care needs a person on the other end",
-   "x": "Japan has pushed care robots for two decades. An ethnography of one care home found the robots added work for staff and cut into the hands-on contact that made the job meaningful.",
+   "t": "Care robots added work and cost hands-on contact",
+   "x": "Taking drudgery out of care isn't always a relief. Japan has pushed care robots for two decades. An ethnography of one care home found the robots added work for staff and cut into the hands-on contact that made the job meaningful.",
    "src": [
     "mittr_japan"
    ],
@@ -140,8 +138,8 @@
   {
    "id": "fa5",
    "w": "c",
-   "t": "Skills fade when machines do the work",
-   "x": "After an AI polyp detector came into four Polish clinics, experienced doctors found fewer precancerous growths in exams done without it, about 22% instead of 28%. Craft that isn't practiced is lost.",
+   "t": "Offloading tedious work can erode the skill behind it",
+   "x": "Even routine mental work can be where expertise is maintained. After an AI polyp detector came into four Polish clinics, experienced doctors found fewer precancerous growths in exams done without it, about 22% instead of 28%. Craft that isn't practiced is lost.",
    "src": [
     "lancet_deskill"
    ],
@@ -180,7 +178,9 @@
    "x": "Machines took over backbreaking and repetitive labor before. If AI does the same for tedious mental work, people get more time for relationships and meaningful work.",
    "src": [],
    "n": [
-    "fa2a"
+    "fa2a",
+    "fa4",
+    "fa5"
    ],
    "checked": "2026-11"
   },
@@ -206,9 +206,9 @@
   {
    "id": "fa1",
    "w": "d",
-   "t": "The Church isn't rejecting AI",
+   "t": "The encyclical asks for guardrails, not a rejection",
    "s": 1,
-   "x": "The encyclical calls for regulation and for AI to serve the common good, not for a ban. The Vatican even hosted an Anthropic co-founder at its launch.",
+   "x": "The encyclical calls for regulation and for AI to serve the common good, a narrower claim than that AI inherently degrades work, and not a ban. The Vatican even hosted an Anthropic co-founder at its launch.",
    "src": [
     "pope"
    ],

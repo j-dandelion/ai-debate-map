@@ -111,7 +111,7 @@
    "w": "d",
    "s": 2,
    "t": "We've heard this before, and wages rose",
-   "x": "Every wave of automation, from mechanical looms to computers, brought fears that machines would take the income. Over the long run, wages rose with productivity, and most work today is in jobs that didn't exist in 1940.",
+   "x": "A record-low labor share today doesn't show a permanent shift. Every wave of automation, from mechanical looms to computers, brought fears that machines would take the income. Over the long run, wages rose with productivity, and most work today is in jobs that didn't exist in 1940.",
    "by": "Mainstream economists and technology optimists",
    "src": [
     "autor_net",
@@ -370,8 +370,8 @@
    "id": "wr5a",
    "w": "d",
    "s": 2,
-   "t": "Poorer countries can skip steps",
-   "x": "Mobile phones and mobile money spread across Africa faster than landlines and bank branches ever did. AI tutors and medical advice on a cheap phone could reach places with too few teachers and doctors.",
+   "t": "An early usage gap can close fast",
+   "x": "An early adoption gap needn't last. Mobile phones and mobile money spread across Africa faster than landlines and bank branches ever did. AI tutors and medical advice on a cheap phone could reach places with too few teachers and doctors.",
    "src": [
     "ms_q2_2026"
    ],

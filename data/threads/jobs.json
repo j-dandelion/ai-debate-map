@@ -71,7 +71,7 @@
    "w": "c",
    "t": "Not lately, and not for the same people",
    "s": 3,
-   "x": "The same research finds that since 1980, automation has wiped out more jobs than new work has created. The new jobs went to high-paid professionals and low-paid service workers, which hollowed out the middle.",
+   "x": "The research behind that 1940 figure also finds that since 1980, automation has wiped out more jobs than new work has created. The new jobs went to high-paid professionals and low-paid service workers, which hollowed out the middle.",
    "src": [
     "autor_net"
    ],
@@ -92,7 +92,7 @@
    "w": "d",
    "t": "Overall employment is fine so far",
    "s": 2,
-   "x": "Yale's Budget Lab found the mix of US jobs stable for 33 months after ChatGPT came out. Stanford finds no sign of job loss across the whole economy.",
+   "x": "So far, the AI era hasn't repeated that pattern. Yale's Budget Lab found the mix of US jobs stable for 33 months after ChatGPT came out. Stanford finds no sign of job loss across the whole economy.",
    "src": [
     "yale",
     "canaries"
@@ -171,9 +171,9 @@
   {
    "id": "j2",
    "w": "d",
-   "t": "Productivity makes everyone richer",
+   "t": "Productivity creates demand for work elsewhere",
    "s": 2,
-   "x": "Cheaper services, new products and more output over all.",
+   "x": "Productivity gains raise demand for labor elsewhere: cheaper services, new products and more output overall mean total jobs need not fall even if some tasks are automated.",
    "src": [],
    "n": [
     "j2a"
@@ -257,7 +257,7 @@
    "w": "c",
    "t": "Then it depends which jobs",
    "s": 2,
-   "x": "The same data shows declines concentrated where AI takes over tasks. Whether AI assists or replaces is a design and business choice, and pressure to cut costs pushes toward replacing.",
+   "x": "Studies that find flat or rising employment where AI assists also find declines concentrated where AI takes over tasks. Whether AI assists or replaces is a design and business choice, and pressure to cut costs pushes toward replacing.",
    "src": [
     "canaries"
    ],

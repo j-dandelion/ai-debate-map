@@ -48,9 +48,9 @@
   {
    "id": "x1",
    "w": "d",
-   "t": "Today's AI is just autocomplete",
+   "t": "Smarter-than-us is a leap from today's systems",
    "s": 1,
-   "x": "Chatbots predict the next word. Systems that still fail at simple tasks aren't about to take over the world, and extinction talk makes them sound more powerful than they are.",
+   "x": "Chatbots predict the next word and still fail at simple tasks, so nothing yet shows a path to the goal-driven, smarter-than-human systems this scenario supposes. Extinction talk also makes them sound more powerful than they are.",
    "src": [],
    "n": [
     "x1a"
@@ -190,7 +190,7 @@
    "w": "d",
    "t": "Experts are split on how likely it is",
    "s": 2,
-   "x": "Half of the surveyed researchers put the chance of extinction or permanent disempowerment at 5% or more, so estimates are spread out, and many prominent researchers think extinction talk is overblown.",
+   "x": "Estimates are spread out, and many prominent researchers think extinction talk is overblown. In one survey, half of the researchers put the chance of extinction or permanent disempowerment at 5% or more.",
    "src": [
     "espai_crit"
    ],
@@ -278,9 +278,9 @@
   {
    "id": "x3",
    "w": "d",
-   "t": "If we stop, someone else builds it",
+   "t": "Even if the risk is real, going alone won't remove it",
    "s": 2,
-   "x": "Holding back on our own just hands the lead to less careful developers or countries.",
+   "x": "Granting that loss of control is possible, holding back on our own wouldn't prevent it, because less careful developers or countries would build it anyway.",
    "src": [],
    "n": [
     "x3a"
@@ -319,9 +319,9 @@
   {
    "id": "x3a1",
    "w": "d",
-   "t": "Coordination is unrealistic",
+   "t": "A ban nobody can verify doesn't slow the race",
    "s": 2,
-   "x": "There's no way to enforce a ban, so it would just hold back the careful developers.",
+   "x": "A ban can't be enforced against rival states or labs that don't sign, so in practice it would bind only the careful developers.",
    "src": [],
    "n": [],
    "cx": "Whether countries can coordinate on AI the way they partly did on nuclear weapons.",
@@ -343,9 +343,9 @@
   {
    "id": "x4",
    "w": "d",
-   "t": "Focus on real harms now, not science fiction",
+   "t": "The takeover scenario is speculative next to harms we can see",
    "s": 2,
-   "x": "Extinction talk distracts from bias, labor and deepfakes, and conveniently makes AI sound more powerful than it is.",
+   "x": "Unlike bias, labor disruption and deepfakes, extinction rests on untested assumptions about future systems having goals of their own, and talking it up conveniently makes AI sound more powerful than it is.",
    "src": [],
    "n": [
     "x4a"

@@ -19,8 +19,7 @@
     "chatbot_laws"
    ],
    "n": [
-    "h1",
-    "h2"
+    "h1"
    ],
    "checked": "2026-11"
   },
@@ -74,37 +73,6 @@
    "n": [],
    "cx": "Whether businesses that profit from engagement can be trusted with products built on emotional attachment.",
    "tk": "An AI shouldn't be anyone's main relationship, and products built to maximize attachment are a real worry. Any assistant's own account of this deserves a discount, since it can't judge its own pull.",
-   "kind": "values",
-   "checked": "2026-11"
-  },
-  {
-   "id": "h2",
-   "w": "c",
-   "t": "AI content is hollow 'slop'",
-   "s": 2,
-   "x": "Feeds, search results and bookstores are filling up with low-effort generated content.",
-   "src": [],
-   "n": [
-    "h2a"
-   ],
-   "checked": "2026-11",
-   "xr": [
-    {
-     "to": "sp0",
-     "note": "The 'hollow content' argument itself."
-    }
-   ]
-  },
-  {
-   "id": "h2a",
-   "w": "d",
-   "t": "Quality filters will sort it out",
-   "s": 1,
-   "x": "Bad content always existed. Curation and reputation adapt.",
-   "src": [],
-   "n": [],
-   "cx": "Whether readers should have to bear the cost of filtering.",
-   "tk": "Slop is a real tax on everyone's attention. I don't find 'the filters will fix it' convincing yet.",
    "kind": "values",
    "checked": "2026-11"
   }

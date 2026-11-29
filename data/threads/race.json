@@ -45,9 +45,9 @@
   {
    "id": "rc1",
    "w": "c",
-   "t": "Racing is how safety gets skipped",
+   "t": "Racing pressure pushes safety aside",
    "s": 2,
-   "x": "'They'll do it anyway' justifies cutting corners on testing. Arms-race thinking has led to dangerous outcomes before.",
+   "x": "The case for building first rests on a rival being close behind, and that same pressure justifies cutting corners on testing. Arms-race thinking has led to dangerous outcomes before.",
    "src": [],
    "n": [
     "rc1a"
@@ -65,7 +65,7 @@
    "w": "d",
    "t": "You can compete and stay careful",
    "s": 2,
-   "x": "US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs. Experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
+   "x": "Competing doesn't require cutting safety: US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs. Experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
    "src": [
     "cfr_ds4"
    ],
@@ -316,7 +316,7 @@
    "w": "d",
    "s": 2,
    "t": "Computing power and the best models sit mostly in two countries",
-   "x": "Microsoft's November 2025 report said the US and China together host 86% of the world's data-center capacity, and that the US remains at the frontier with China trailing by less than six months. The article does not state how either figure was measured. On this view many countries use AI, but few can build the most capable systems, so the terms are set in two places.",
+   "x": "Microsoft's November 2025 report said the US and China together host 86% of the world's data-center capacity, and that the US remains at the frontier with China trailing by less than six months. Microsoft's report does not state how either figure was measured. On this view many countries use AI, but few can build the most capable systems, so the terms are set in two places.",
    "by": "Supporters of the race argument",
    "src": [
     "ms_diffusion_nov2025"

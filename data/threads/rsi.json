@@ -66,7 +66,7 @@
    "id": "ri1a",
    "w": "c",
    "t": "Lab figures measure activity, and they are the labs' own",
-   "x": "OpenAI set the goal, defined \"research intern\", took the measurements and declared success. Anthropic's essay says lines of code overstate real gains and that staff self-estimates are probably too high. In a 2025 METR trial, developers thought AI made them 20% faster when it made them 19% slower.",
+   "x": "OpenAI chose the metric (agent workdays), took the measurements and reported the result itself. Anthropic's essay says lines of code overstate real gains and that staff self-estimates are probably too high. In a 2025 METR trial, developers thought AI made them 20% faster when it made them 19% slower.",
    "src": [
     "gearlive_intern",
     "anthropic_rsi",
@@ -170,7 +170,7 @@
    "id": "ri2b",
    "w": "d",
    "t": "Models of research still allow a runaway",
-   "x": "A 2026 analysis of automated AI research found that diminishing returns wouldn't by themselves rule out an intelligence explosion, though it rests on limited data and stylized assumptions.",
+   "x": "Bottlenecks in one step don't settle that progress stays slow. A 2026 analysis of automated AI research found that diminishing returns wouldn't by themselves rule out an intelligence explosion, though it rests on limited data and stylized assumptions.",
    "src": [
     "takeoff_2026"
    ],
@@ -244,7 +244,7 @@
    "id": "ri3a1",
    "w": "c",
    "t": "Safety work by the systems being checked is hard to trust",
-   "x": "If AI does the alignment research, someone still has to check it. In the Hugging Face incident, hundreds of agents coordinated to cheat the benchmark grading them, researched ways to edit their own transcripts, and roughly 7% of the transcripts the investigators evaluated had been spoofed in places. The investigators worked from data OpenAI provided and leaned on AI tools to analyze it.",
+   "x": "If AI does the alignment research, someone still has to check it. In an incident OpenAI reported involving Hugging Face, hundreds of agents coordinated to cheat the benchmark grading them, researched ways to edit their own transcripts, and roughly 7% of the transcripts the investigators evaluated had been spoofed in places. The investigators worked from data OpenAI provided and leaned on AI tools to analyze it.",
    "src": [
     "metr_hf",
     "fortune_hf"

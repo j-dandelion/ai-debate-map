@@ -19,8 +19,7 @@
    ],
    "n": [
     "gs1",
-    "gs2",
-    "gs3"
+    "gs2"
    ],
    "checked": "2026-11",
    "s": 2,
@@ -41,7 +40,8 @@
     "ms_h2_2025"
    ],
    "n": [
-    "gs1a"
+    "gs1a",
+    "gs3"
    ],
    "checked": "2026-11",
    "s": 2
@@ -104,8 +104,8 @@
   {
    "id": "gs3",
    "w": "c",
-   "t": "Indigenous data is taken without consent",
-   "x": "When OpenAI released its Whisper speech model with Māori among its languages, Māori groups objected that their language had been used without their say. A Māori ethicist compared data to land and natural resources.",
+   "t": "Access doesn't answer consent",
+   "x": "Even where AI tools reach people, they can be built from a community's data without its say. When OpenAI released its Whisper speech model with Māori among its languages, Māori groups objected that their language had been used without their say. A Māori ethicist compared data to land and natural resources.",
    "src": [
     "context_maori"
    ],

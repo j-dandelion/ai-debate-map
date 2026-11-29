@@ -20,8 +20,7 @@
     "iasr_sum"
    ],
    "n": [
-    "s1",
-    "s2"
+    "s1"
    ],
    "checked": "2026-11",
    "xr": [
@@ -82,18 +81,17 @@
    "src": [
     "mit_brain"
    ],
-   "n": [],
-   "cx": "Whether most people will use AI the healthy way.",
-   "tk": "I agree with the defender on how it works and the critic on what people will actually do: the easy path is to hand everything off. Students and beginners are most at risk.",
-   "kind": "prediction",
+   "n": [
+    "s2"
+   ],
    "checked": "2026-11"
   },
   {
    "id": "s2",
    "w": "c",
-   "t": "Cheating is wrecking education",
+   "t": "In practice many students use it as a substitute",
    "s": 2,
-   "x": "Students hand in AI-written work, teachers can't reliably tell, and grades and degrees lose their meaning.",
+   "x": "In practice, many students use AI as a substitute, not as support. Students hand in AI-written work, teachers can't reliably tell, and grades and degrees lose their meaning.",
    "src": [],
    "n": [
     "s2a"

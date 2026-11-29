@@ -119,8 +119,8 @@
   {
    "id": "mr2a",
    "w": "d",
-   "t": "The unit distance proof was improved and reused within weeks",
-   "x": "After OpenAI's unit distance result, human mathematicians substantially improved it within weeks and used related techniques within days to solve other problems. The construction brought in ideas from a distant branch of mathematics. This is a different case from the Navier-Stokes proof, which is still being digested.",
+   "t": "Early opacity doesn't last: the unit distance proof was improved within weeks",
+   "x": "A proof that teaches little at first can teach a lot once humans digest it. After OpenAI's unit distance result, human mathematicians substantially improved it within weeks and used related techniques within days to solve other problems. The construction brought in ideas from a distant branch of mathematics. This is a different case from the Navier-Stokes proof, which is still being digested.",
    "src": [
     "quanta_erdos"
    ],
@@ -134,8 +134,8 @@
   {
    "id": "mr3",
    "w": "c",
-   "t": "The Navier-Stokes announcement became a credit dispute",
-   "x": "Tristan Buckmaster, who had been working on Navier-Stokes, told NPR he believes OpenAI was tipped off to his team's approach; OpenAI says its investigation found his Codex prompts could not have influenced its system. Twenty-five Fields Medalists issued a statement decrying 'misaligned goals' between AI companies and mathematicians. OpenAI then announced an advisory group that will advise on reviewing and sharing results but not on how fast OpenAI pursues them.",
+   "t": "The Navier-Stokes claim is clouded by a credit dispute",
+   "x": "Whether the result is genuinely independent AI discovery is contested. Tristan Buckmaster, who had been working on Navier-Stokes, told NPR he believes OpenAI was tipped off to his team's approach; OpenAI says its investigation found his Codex prompts could not have influenced its system. Twenty-five Fields Medalists issued a statement decrying 'misaligned goals' between AI companies and mathematicians. OpenAI then announced an advisory group that will advise on reviewing and sharing results but not on how fast OpenAI pursues them.",
    "src": [
     "npr_ns",
     "gpb_ns",

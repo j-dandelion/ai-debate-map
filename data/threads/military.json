@@ -31,7 +31,7 @@
    "w": "d",
    "t": "AI can make strikes more precise",
    "s": 2,
-   "x": "Better targeting can mean less harm to civilians. In Ukraine, AI navigation that keeps drones on course against signal jamming makes strikes three to four times more likely to succeed.",
+   "x": "A ban on autonomy could itself cost lives. Better targeting can mean less harm to civilians. In Ukraine, AI navigation that keeps drones on course against signal jamming makes strikes three to four times more likely to succeed.",
    "src": [
     "ukraine_csis"
    ],
@@ -43,7 +43,7 @@
   {
    "id": "ml1a",
    "w": "c",
-   "t": "Precision doesn't make it legitimate",
+   "t": "Precision isn't the same as choosing the right target",
    "s": 2,
    "x": "A machine can hit its target precisely and still hit the wrong target. Ukrainian defense-industry sources have claimed the first soldiers killed by fully autonomous weapons, and no official policy governs them.",
    "src": [

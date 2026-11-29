@@ -165,9 +165,9 @@
   {
    "id": "n2a1a",
    "w": "c",
-   "t": "Those wrongs aren't still happening",
+   "t": "Unlike those cases, the scraping is still going on",
    "s": 2,
-   "x": "The scraping is ongoing, most creators haven't been paid, and the companies are still racing to collect more. It's easier to justify 'never' against a harm that's still going on than against one in the past.",
+   "x": "Unlike medicine's past experiments or old land seizures, the scraping is ongoing: most creators haven't been paid, and the companies are still racing to collect more. It's easier to justify 'never' against a harm that's still going on than against one in the past.",
    "src": [
     "lawsuits"
    ],
@@ -312,7 +312,7 @@
   {
    "id": "n5",
    "w": "d",
-   "t": "It's mostly identity and fear",
+   "t": "It's mostly identity, not reasons",
    "s": 2,
    "x": "In many online spaces, 'never use AI' signals which group you belong to. In one study, most people who opposed AI said their view wouldn't change even if AI proved beneficial.",
    "src": [
@@ -339,7 +339,7 @@
    "w": "c",
    "t": "Explaining a belief doesn't disprove it",
    "s": 3,
-   "x": "Identity explains why someone holds a view, not whether the view is wrong, and pro-AI identity runs just as hot. Calling it fear also lets you skip the strongest version of the argument, which is the boycott one.",
+   "x": "Identity explains why someone holds a view, not whether the view is wrong, and pro-AI identity runs just as hot. Calling it identity also lets you skip the strongest version of the argument, which is the boycott one.",
    "src": [],
    "n": [],
    "cx": "Whether to answer the strongest version of the hard line or the loudest one.",

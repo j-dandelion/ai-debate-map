@@ -17,9 +17,7 @@
    "x": "If millions of people draft, design and compose with the same few models, their work starts to converge on the same styles and ideas.",
    "src": [],
    "n": [
-    "sm1",
-    "sm2",
-    "sm3"
+    "sm1"
    ],
    "checked": "2026-11"
   },
@@ -28,12 +26,14 @@
    "w": "d",
    "t": "It helps people create more",
    "s": 2,
-   "x": "In an experiment published in Science Advances, writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
+   "x": "AI can lift individual creativity, so sameness isn't a given. In an experiment published in Science Advances, writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
    "src": [
     "doshi"
    ],
    "n": [
-    "sm1a"
+    "sm1a",
+    "sm2",
+    "sm3"
    ],
    "checked": "2026-11"
   },
@@ -56,9 +56,9 @@
   {
    "id": "sm2",
    "w": "c",
-   "t": "Smaller languages and cultures get left out",
+   "t": "The gains don't reach speakers of smaller languages",
    "s": 2,
-   "x": "Models perform much worse in many African and other less-documented languages, so their speakers get worse tools, and online content tilts further toward English.",
+   "x": "The gains aren't evenly shared. Models perform much worse in many African and other less-documented languages, so their speakers get worse tools, and online content tilts further toward English.",
    "src": [
     "afrobench"
    ],
@@ -85,9 +85,9 @@
   {
    "id": "sm3",
    "w": "c",
-   "t": "The flood crowds out human work",
+   "t": "AI volume competes with human creators for attention",
    "s": 2,
-   "x": "More than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day.",
+   "x": "More than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day. Human work now competes with machine volume for attention.",
    "src": [
     "deezer"
    ],
