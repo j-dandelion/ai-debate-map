@@ -69,7 +69,12 @@
     "wl1a1"
    ],
    "checked": "2026-11",
-   "why": "A careful, repeated measurement with a clear trend. The reply questions its scope, not its accuracy."
+   "why": "A careful, repeated measurement with a clear trend. The reply questions its scope, not its accuracy.",
+   "body": [
+    "This reply answers the claim that scaling is running out of steam. The parent says bigger models are paying off less, good training text is running out, and some big releases, like GPT-5 in 2025, brought only modest gains on benchmarks, and that Yoshua Bengio has warned the field could hit a wall nobody foresees.",
+    "The reply says the length of tasks AI can finish keeps doubling. It says a group called METR measures how long a task, in human working time, AI agents can complete on their own, and that its 2026 update found that length doubling about every four months since 2024, faster than the earlier seven-month trend.",
+    "The reply below says one benchmark isn't the world. It says benchmarks (standardized tests of AI ability) max out and can be gamed, that METR's tasks are mostly software, and that real-world adoption lags far behind, with most company AI pilots still showing no measurable effect on profits."
+   ]
   },
   {
    "id": "wl1a1",

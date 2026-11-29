@@ -100,7 +100,12 @@
    "n": [
     "b2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI bakes in discrimination. The parent says models trained on human data repeat human bias in hiring, lending and policing.",
+    "The reply says models have gotten much better. It says labs test for bias now, and that newer models do better on those tests.",
+    "The reply below says they're better on the tests they're trained for. It says standard tests catch obvious bias, that subtler bias in one specific use, like a particular employer's screening process, only shows up when you test in that setting, and that every model in one 2025 benchmark showed some bias."
+   ]
   },
   {
    "id": "b2a",

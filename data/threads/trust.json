@@ -117,7 +117,12 @@
    "n": [
     "tr2a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that links can be wrong too. The parent says models sometimes cite real pages that don't say what they claim, and that in a 2025 test of eight AI search tools more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation.",
+    "The reply says the fix is known: reward 'I don't know'. It says confident wrong answers, citations included, are partly a training problem, and that OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. It says that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%.",
+    "The reply below says models are better on tests but still wrong in the wild. It says that on a 2026 benchmark of hard real-world questions, the best setup tested, Claude Opus 4.5 with web search, still got about 30% wrong, and about 60% without search, and that court filings with invented citations kept rising into 2026."
+   ]
   },
   {
    "id": "tr2a1a",

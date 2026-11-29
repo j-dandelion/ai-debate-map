@@ -70,7 +70,12 @@
    "n": [
     "e1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that per use, AI is tiny. The parent says Google measured a typical Gemini text prompt at 0.24 watt-hours of electricity, less than nine seconds of TV, that Google says it cut that 33-fold in a year, and that chatting is a rounding error next to driving or heating your home.",
+    "The reply says a typical text prompt isn't the whole picture. It says reasoning models, image and video generation and agents running for hours use far more, and that per-prompt figures leave out training and the huge total number of prompts.",
+    "The reply below says the total is still small worldwide. It says that even in 2030, data centers come to just under 3% of the world's electricity, and that the International Energy Agency calls the emissions increase small for the energy sector and says it could be offset by efficiency gains that AI makes possible."
+   ]
   },
   {
    "id": "e1a1",
