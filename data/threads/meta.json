@@ -35,7 +35,7 @@
    ],
    "body": [
     "The claim is that a total refusal is out of proportion. People accept trade-offs on cars, meat, phones, fast fashion and social media, so the reaction to AI looks like fear and aversion more than a weighing of costs and benefits.",
-    "Two sources are cited. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, but among those who did, most said their views would not change even if AI proved beneficial, which the authors read as moral intuition. A Pew survey of 3,488 US adults in June 2026 found 52% more concerned than excited about AI in daily life, up from 37% in 2021, and 55% of 18-to-29-year-olds, the first time a majority of that group said so. Pew measures concern, not how it is reasoned, so it shows the size of the mood and not its cause.",
+    "Two sources are cited. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, but among those who did, most said their views would not change even if AI proved beneficial, which the authors read as moral intuition, which is not the same thing as fear. A Pew survey of 3,488 US adults in June 2026 found 52% more concerned than excited about AI in daily life, up from 37% in 2021, and 55% of 18-to-29-year-olds, the first time a majority of that group said so. Pew measures concern, not how it is reasoned, so it shows the size of the mood and not its cause.",
     "What the claim doesn't say is that the concern is wrong. The replies ask whether emotion and reason are opposites, whether AI differs from the other examples, whether inconsistency matters, and whether the same description fits enthusiasts."
    ]
   },
@@ -55,8 +55,8 @@
    ],
    "checked": "2026-11",
    "body": [
-    "The reply says a gut reaction can be an early, correct signal: people sometimes sense a wrong before they can state the reason. The evidence offered is from AI art. Researchers at ETH Zurich (Ionela Bara and colleagues) ran three experiments of 100 participants each. In the first, people who read a short explanation of how an image generator is trained and works judged its images less morally acceptable than people who saw them with no context, especially where money or acclaim was involved. Their aesthetic ratings did not change.",
-    "The important caveat is that knowledge was manipulated, not measured: participants were given an explanation, so the study shows that learning how the system works shifted judgments, not that people who already know more object more. It also used one artist's style and one image generator, and the article lists no formal limitations. The authors note that transparency about how AI art is made may invite criticism, though they suggest it could also build credibility.",
+    "The reply says a gut reaction can be an early, correct signal: people sometimes sense a wrong before they can state the reason. The evidence offered is from AI art, as described in a Scientific American piece by the researcher Ionela Bara, not independent reporting. Researchers at ETH Zurich ran three experiments of 100 participants each. In the first, people rated 40 Impressionist-style images made with DALL-E 3. Those who read a short explanation of how an image generator is trained and works judged it less morally acceptable to make and profit from such images than people who saw them with no context, especially where money or acclaim was involved. Their aesthetic ratings did not change.",
+    "The important caveat is that knowledge was manipulated, not measured: participants were given an explanation, so the study shows that learning how the system works shifted judgments, not that people who already know more object more. It also used one artist's style and one image generator, and the article lists no formal limitations. The author suggests that transparency about how AI art is made may invite criticism but could also build credibility.",
     "So the finding supports the narrower point that resistance isn't simply ignorance. It doesn't show the resistance is correct."
    ]
   },
@@ -295,7 +295,7 @@
    "checked": "2026-11",
    "body": [
     "The claim is symmetrical: being anti-AI is part of identity for some groups, such as certain artist and online communities, and being pro-AI is part of identity for others, such as tech, investing and 'accelerate' circles. If both sides get an emotional payoff from their position, then an identity explanation applies to both and can't be used against only one.",
-    "On the data side, Pew's June 2026 survey shows concern about AI rising, to 52% of US adults and 55% of 18-to-29-year-olds, but the Pew page used here gives no breakdown by party, so the claim that views are splitting along party lines isn't supported by it and needs a separate source. Pew also notes that concern among adults 30 and older rose mainly in the first two years, while concern among under-30s kept climbing.",
+    "On the data side, Pew's June 2026 survey shows concern about AI rising, to 52% of US adults and 55% of 18-to-29-year-olds, but the Pew page used here gives no breakdown by party, so the claim that views are splitting along party lines isn't supported by what was checked here. Pew's page links to a separate Pew report on Democrats and Republicans and jobs, which was not checked. Pew also notes that concern among adults 30 and older rose mainly in the first two years, while concern among under-30s kept climbing.",
     "The follow-up reply from the defender's side is that pro-AI views at least come from using the tools, since enthusiasts tend to be heavy users and many critics have never seriously tried them."
    ]
   },
