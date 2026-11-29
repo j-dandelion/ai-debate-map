@@ -160,9 +160,9 @@
    "x": "Fine-tuning and reinforcement learning shape what a text predictor outputs. They don't show it understands anything, and 'autocomplete' can still be a fair description of the core.",
    "src": [],
    "n": [],
-   "cx": "Whether more training on top of a text predictor changes what the system is, or only how it behaves, depends on what counts as understanding. The papers measure behavior and say little about the inside.",
+   "cx": "Whether post-training changes what the system does internally or only what it outputs. What counts as 'what it is' also shapes how any answer is read. The training papers measure behavior and say little about the inside.",
    "tk": "Judging by behavior is testable. Judging by internals is what interpretability research aims at. Neither settles the word.",
-   "kind": "values",
+   "kind": "facts",
    "checked": "2026-11"
   },
   {
