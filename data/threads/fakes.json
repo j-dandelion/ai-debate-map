@@ -134,6 +134,11 @@
      "to": "rs1",
      "note": "Whether makers are responsible for misuse."
     }
+   ],
+   "body": [
+    "This reply answers the point that debunking doesn't undo nonconsensual sexual deepfakes. The parent says debunking helps when the harm is being believed, but here the harm is the image itself, and it cites Grok being used in January 2026 to make sexualized images of real women and girls at huge scale, with California and the EU opening investigations.",
+    "The reply says that's one reckless company, not AI. It says the harm in this example came from one company's design choices, not from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
+    "The reply below says freely available models make the safeguards optional. Once capable image models can be downloaded by anyone, it says the safeguards are only as strong as the least careful developer, and that the harm to victims doesn't depend on which company made the tool."
    ]
   },
   {

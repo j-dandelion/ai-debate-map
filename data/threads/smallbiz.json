@@ -73,6 +73,11 @@
      "to": "ab2b1",
      "note": "Cheap tools, concentrated ownership."
     }
+   ],
+   "body": [
+    "This reply answers the claim that AI lets anyone start a business. The parent says one person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
+    "The reply says the platforms take the gains. It says small businesses that depend on a few AI and cloud providers are renting their capabilities, that those providers can raise prices or change terms, and that three providers handle about 88% of US business use of AI through their APIs, the connections that let other companies' software call their AI models.",
+    "The reply below says open models are the way out: open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider."
    ]
   },
   {
