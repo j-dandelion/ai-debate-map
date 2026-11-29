@@ -13,6 +13,7 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 - **Jobs j0 node text.** Done Nov 28: reworded to the Pew and Challenger figures it can source.
 - **Milcos watch.** D.C. Circuit en banc petition (filed Oct 13) and the government's Ninth Circuit appeal (notice Oct 26) are pending; recheck in Q1 2027. Also an OpenAI-contract critique reply.
 - **Agents follow-ups.** A sourced benefit figure for the defender side; insurer exclusions status; METR time horizon 1.1 doubling time (not confirmed from METR sources).
+- **Wealth wr1a1 source check.** Its Yahoo Finance source does not give the 'bottom half hold about 1% of stocks' or the 28% figure (the 28% is Gallup's under-$50K ownership rate, from the wr1a source). Verify the 1% figure against the Federal Reserve data it cites (FRED) or reword. Also: the Yahoo/CBS line 'Gallup: 87% of stock owners live in households earning $100,000+' misstates Gallup's 87% of $100K+ households own stock.
 - **Reverse links.** 30 one-way cross-debate pairs remain (check.js lists counts); the 17 added Nov 28 took two-way pairs from 74 to 91.
 - **Strong moves with no source** (12 listed in the queue). Add sources or downgrade.
 - **Mobile on a real phone.** Owner check of bottom-sheet drag and tap behavior (emulated 390px is done, commit 9b4f5fa).
