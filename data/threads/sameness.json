@@ -75,7 +75,12 @@
    "n": [
     "sm2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI can lift individual creativity. The parent cites an experiment published in Science Advances in which writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
+    "The reply says the gains don't reach speakers of smaller languages. It says the gains aren't evenly shared, that models perform much worse in many African and other less-documented languages, so their speakers get worse tools, and that online content tilts further toward English.",
+    "The reply below says that gap is closing. It says researchers are building test sets and data for dozens of African languages and newer models do better on them, though still well behind English."
+   ]
   },
   {
    "id": "sm2a",

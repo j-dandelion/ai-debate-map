@@ -58,6 +58,11 @@
      "to": "d2a",
      "note": "A case of makers' responsibility for misuse: image tools"
     }
+   ],
+   "body": [
+    "This reply answers the question of who's responsible when AI causes harm. The parent lists the person who used it, the company that built it, the company that deployed it, or nobody.",
+    "The reply says the companies that build and sell it. It says courts are starting to treat chatbots as products, that a federal judge let a wrongful-death suit against Character.AI go forward, saying the company hadn't explained why chatbot output counts as protected speech, and that senators have proposed applying product-liability law to AI.",
+    "The reply below says too much liability freezes useful tools. It says that if makers are liable for every misuse, they'll lock their tools down for everyone, and that some argue chatbot output deserves free-speech protection, like books or video games."
    ]
   },
   {
@@ -87,7 +92,12 @@
    "n": [
     "rs2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of who's responsible when AI causes harm. The parent lists the person who used it, the company that built it, the company that deployed it, or nobody.",
+    "The reply says the people who use it. It says lawyers who file fake citations get sanctioned, not the chatbot maker, and that professionals who use tools are responsible for their own work.",
+    "The reply below says users can't see inside the tool. It says that when a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook."
+   ]
   },
   {
    "id": "rs2a",

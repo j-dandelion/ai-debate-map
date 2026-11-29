@@ -50,7 +50,12 @@
      "note": "Whether users overrate the gains they feel."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI makes workers much more productive. The parent cites a study of more than 5,000 customer-support agents, in which AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
+    "The reply says the gains vary a lot. It says experienced workers saw little benefit in that study, and that in METR's trial experienced developers were actually slowed down while believing they'd been sped up.",
+    "The reply below says to use it where it helps. It considers the case where AI helps beginners and routine work most, and says that would still be a big deal; it says that is where most people start and where training is expensive."
+   ]
   },
   {
    "id": "pd1a",
@@ -66,7 +71,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that the gains from AI vary a lot. The parent says experienced workers saw little benefit in that study, and that in METR's trial experienced developers were slowed down while believing they had been sped up.",
-    "The reply considers the case where AI helps beginners and routine work most, and says that case would still be a big deal, because that is where most people start and where training is expensive. Its title puts the point as using AI where it helps. The parent's evidence concerns experienced workers, while the reply's case concerns beginners and routine tasks."
+    "The reply considers the case where AI helps beginners and routine work most, and says that would still be a big deal; it says that is where most people start and where training is expensive. Its title puts the point as using AI where it helps. The parent's evidence concerns experienced workers, while the reply's case concerns beginners and routine tasks."
    ]
   },
   {

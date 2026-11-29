@@ -44,7 +44,12 @@
    "n": [
     "p1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI collects your private data. The parent says chats, documents and scraped personal information become training data and can be kept for years.",
+    "The reply says you can opt out, and business data is excluded. It says a setting lets you turn training off, and that business and developer data isn't used for training.",
+    "The reply below says defaults decide what most people do. It says that when sharing is on by default, most people end up sharing, and that court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI."
+   ]
   },
   {
    "id": "p1a",
