@@ -25,7 +25,7 @@ Applied 43 fixes (self-report caveats, paraphrase fixes, title fixes, copyright 
 - **OpenAI paused training again Sept 20 to Oct 1** (Reuters, OpenAI post of Oct 23). ri3a1a now says "paused some training for weeks"; consider a node on whether the pauses were short.
 - **Anthropic's April system card** said acceleration was "well short of a sustained, AI-attributable doubling" (via METR notes). METR's October figure is about 2x. Worth a line.
 - **Reply needed:** ri1a1 (Anthropic's redactions) and mr3 (OpenAI's denial) end where the other side has a strong reply.
-- **mathai gaps:** Bloom's Oct 6 move to remove open/solved labels; OpenAI's Oct 6 batch of Erdős claims; Tao's "proof indigestion" essay (Aug 2026); the Leiden Declaration; the Fields statement endorsements; an unverified Nov 20 claim of a Riemann hypothesis proof (secondary reports only).
+- **mathai gaps:** Bloom's Oct 6 move to remove open/solved labels; OpenAI's Oct 6 batch of Erdős claims; Tao's "proof indigestion" essay (Aug 2026); the Leiden Declaration; the Fields statement endorsements; the Nov 20 Riemann hypothesis result (now sourced to primaries, with a proposed branch: see lefttosolve_and_riemann.md).
 - **Unchecked:** `consc_state` (arXiv 2605.06965) cited in cn0; the ri2b1 claim about compute (the paper says the compute evidence is "mixed").
 - **Disclosure:** Anthropic is a source for the rsi self-reports and the defendant in the copyright branch; consider a one-line neutrality note in the about page.
 
