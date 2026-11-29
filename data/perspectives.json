@@ -137,7 +137,8 @@
   "side": "skeptical",
   "threads": [
    "privacy",
-   "surveil"
+   "surveil",
+   "milcos"
   ],
   "status": "drafted",
   "signoff": false
@@ -311,7 +312,8 @@
   "threads": [
    "race",
    "military",
-   "rsi"
+   "rsi",
+   "milcos"
   ],
   "status": "drafted",
   "signoff": false
@@ -367,7 +369,8 @@
    "noethics",
    "wealth",
    "psychosis",
-   "agents"
+   "agents",
+   "milcos"
   ],
   "status": "drafted",
   "signoff": false

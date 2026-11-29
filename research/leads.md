@@ -23,8 +23,8 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 ## Gaps
 
 - ~~**"AI is inevitable" (inevitabilism).**~~ **Used (Nov 28):** became the `inevit` debate. Open follow-ups: in-depth bodies; a defender reply on competitive/coordination pressure beyond the race debate; the Collingridge "control dilemma" (easy to steer early, hard later) as a critic move; check whether OpenAI/others' own weekly-user figures belong as a "people choose it" reply.
-- **AI agents acting on their own.** One example: a coding agent that wiped a user's drive (reported by Tom's Hardware via a Reddit post). There's no debate about agents yet: autonomy, who's responsible, whether to grant access. Check overlap with `responsible` and `trust` first.
-- **Anthropic and defense contracts.** Debated on Reddit in January 2026. Check what `military` and `hypocrisy` already cover. Disclose the conflict of interest.
+- ~~**AI agents acting on their own.**~~ **Used (Nov 28):** became the `agents` debate. Follow-ups: a sourced benefit figure for the defender side (adoption is the only evidence now); prompt injection as a critic branch; insurer exclusions status (CSO Online reports carriers moving ahead).
+- ~~**Anthropic and defense contracts.**~~ **Used (Nov 28):** became the `milcos` debate, with a disclosure note. Follow-ups: check appeals status after the Sept 2026 D.C. Circuit ruling; add OpenAI's agreement and the 'politically motivated' critique as a reply; second review in Q1 2027.
 - **Anti-AI sentiment as a social identity.** Seen on Tildes and Substack: some people avoid using AI in front of peers for fear of being seen as "one of them." `meta` has "Identity drives both sides"; this could deepen it.
 - **"What follows" layer for other question-opened debates,** like the one in `bubble` (why it matters, and the consequences): `okay`, `conscious`, `open`, `responsible`, `wealth`.
 - **`by` lines where camps cross,** in `hype`, `agi`, `wall`, `slowing` and `open`.

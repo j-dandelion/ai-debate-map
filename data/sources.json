@@ -1390,5 +1390,73 @@
  "insurers_tc": {
   "title": "TechCrunch: AI is too risky to insure, say people whose job is insuring risk (Nov 2025, citing the Financial Times)",
   "url": "https://techcrunch.com/2025/11/23/ai-is-too-risky-to-insure-say-people-whose-job-is-insuring-risk/"
+ },
+ "tc_pentagon": {
+  "title": "TechCrunch: Anthropic vs. the Pentagon, what's actually at stake (Feb 27, 2026)",
+  "url": "https://techcrunch.com/2026/02/27/anthropic-vs-the-pentagon-whats-actually-at-stake"
+ },
+ "rosen_ox": {
+  "title": "Brianna Rosen, University of Oxford (opinion): the Pentagon and Anthropic dispute (Mar 2026)",
+  "url": "https://www.ox.ac.uk/node/8796230"
+ },
+ "npr_lin_aug": {
+  "title": "NPR: Judge says Pentagon's measures against Anthropic were illegal and baseless (Aug 28, 2026)",
+  "url": "https://npr.org/2026/08/28/nx-s1-5947761/judge-pentagon-anthropic-illegal"
+ },
+ "taft_lin": {
+  "title": "Taft: Federal court rules the Anthropic supply chain designation was unlawful retaliation (Aug 2026)",
+  "url": "https://www.taftlaw.com/news-events/law-bulletins/federal-court-rules-governments-anthropic-supply-chain-designation-was-unlawful-retaliation-what-government-contractors-need-to-know/"
+ },
+ "fastco_dc": {
+  "title": "Fast Company: Federal court allows the US government to label Anthropic a supply chain risk (Sep 2026)",
+  "url": "https://fastcompany.com/91613459/anthropic-supply-chain-risk-lawsuit-pentagon"
+ },
+ "techspot_lin": {
+  "title": "TechSpot: Judge strikes down Anthropic blacklist (Aug 2026)",
+  "url": "https://www.techspot.com/news/113655-judge-strikes-down-anthropic-blacklist-government-retaliated-over.html"
+ },
+ "aljaz_lin": {
+  "title": "Al Jazeera: US judge blocks Pentagon blacklisting of AI firm Anthropic (Aug 28, 2026)",
+  "url": "https://www.aljazeera.com/amp/news/2026/8/28/us-judge-blocks-pentagon-blacklisting-of-ai-firm-anthropic"
+ },
+ "aol_phaseout": {
+  "title": "The Hill via AOL: Pentagon reaches deal with OpenAI amid Anthropic dispute (Feb 28, 2026)",
+  "url": "https://www.aol.com/articles/pentagon-reaches-deal-openai-amid-165134148.html"
+ },
+ "axios_openai_mar1": {
+  "title": "Axios: OpenAI-Pentagon deal faces the same safety concerns that plagued Anthropic talks (Mar 1, 2026)",
+  "url": "https://www.axios.com/2026/03/01/openai-pentagon-anthropic-safety"
+ },
+ "axios_woke": {
+  "title": "Axios: OpenAI reaches agreement with Pentagon to use AI models (Feb 27, 2026)",
+  "url": "https://axios.com/2026/02/27/pentagon-openai-safety-red-lines-anthropic"
+ },
+ "openai_dow": {
+  "title": "OpenAI: Our agreement with the Department of War (Feb 2026)",
+  "url": "https://openai.com/index/our-agreement-with-the-department-of-war/"
+ },
+ "nbc_openai_alter": {
+  "title": "NBC News: OpenAI alters deal with Pentagon as critics sound alarm over surveillance (Mar 2026)",
+  "url": "https://www.nbcnews.com/tech/tech-news/openai-alters-deal-pentagon-critics-sound-alarm-surveillance-rcna261357"
+ },
+ "ctv_dc": {
+  "title": "CTV News (AP): Federal court says Pentagon can label Anthropic a supply chain risk (Sep 2026)",
+  "url": "https://www.ctvnews.ca/world/article/federal-court-says-pentagon-can-label-anthropic-a-supply-chain-risk/"
+ },
+ "hill_dc": {
+  "title": "The Hill: DC Circuit upholds Anthropic blacklist (Sep 2026)",
+  "url": "https://thehill.com/policy/technology/6111414-dc-circuit-upholds-anthropic-blacklist/amp"
+ },
+ "cn_dc": {
+  "title": "Courthouse News: DC Circuit finds Pentagon justified in labeling Anthropic a supply chain risk (Sep 2026)",
+  "url": "https://courthousenews.com/dc-circuit-finds-pentagon-justified-in-labeling-anthropic-supply-chain-risk/"
+ },
+ "abc_dc": {
+  "title": "ABC News: Federal appeals court upholds Pentagon designation of Anthropic (Sep 25, 2026)",
+  "url": "https://abcnews.com/Business/anth%E2%80%A6REDACTED/story?id=136755690"
+ },
+ "lawfare_rehear": {
+  "title": "Lawfare: Why Anthropic is asking for a rehearing en banc (Oct 2026, opinion)",
+  "url": "https://www.lawfaremedia.org/article/why-anthropic-is-asking-for-a-rehearing-en-banc"
  }
 }

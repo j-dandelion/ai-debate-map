@@ -35,6 +35,11 @@
      "to": "ne0",
      "note": "The opposite hard line: no ethical concerns."
     }
+   ],
+   "body": [
+    "As stated, this is the broadest claim on the map: any use of AI is wrong. Read literally, 'AI' includes spam filters, fraud detection, translation, medical imaging and protein folding. Most people who say it mean generative AI, the chatbots and image generators.",
+    "People who hold the view usually point to three things: what the systems were built on (scraped and, in some cases, pirated work), what they cost (energy, water, labor) and what they enable (fakes, surveillance, displaced workers). The rest of this debate takes the strongest version of each in turn and asks whether it supports 'never' or something narrower.",
+    "What this move does and doesn't claim: it says no use is acceptable, not that every use is equally harmful. Rated weak as stated because the literal claim has clear counterexamples. Narrower versions, aimed at particular uses or companies, do much better."
    ]
   },
   {
@@ -44,13 +49,20 @@
    "s": 3,
    "x": "AI already catches fraud, filters spam, reads medical scans, captions video for deaf viewers, and helped crack protein folding, which won a share of the 2024 Chemistry Nobel. A rule that forbids all of that has to be wrong somewhere.",
    "src": [
-    "nobel"
+    "nobel",
+    "masai",
+    "insilico"
    ],
    "n": [
     "n1a"
    ],
    "checked": "2026-11",
-   "why": "Every example is a documented, everyday use; the rule it attacks is absolute, so one clear counterexample is enough."
+   "why": "Every example is a documented, everyday use; the rule it attacks is absolute, so one clear counterexample is enough.",
+   "body": [
+    "'Never' is a universal claim, so one clear counterexample is enough to break it, and counterexamples are easy to find. In Sweden's MASAI trial, which covered more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, and fewer cancers turned up between screenings. Radiologists still made the calls.",
+    "AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel, and Insilico Medicine's rentosertib, for a fatal lung disease and found with AI, began its final-stage trial in July 2026. Less visible uses are older still: spam filters, fraud detection, captions for deaf viewers.",
+    "What this move does and doesn't claim: it defeats 'never' read literally. It doesn't touch the narrower claim that generative AI products built on scraped work should be avoided, which is why the reply narrows the position and the next move tests the narrower version."
+   ]
   },
   {
    "id": "n1a",
@@ -111,7 +123,12 @@
    ],
    "checked": "2026-11",
    "why": "A fair challenge: it asks for the specific harm that justifies 'never', and the replies each name only one candidate.",
-   "lg": true
+   "lg": true,
+   "body": [
+    "The argument lists the harms critics raise (energy, water, bias, job loss, deepfakes) and notes that each has a remedy that stops short of never using AI: pricing, siting rules, audits, liability, and help for displaced workers. If every harm can be addressed that way, the harms support rules, not abstention.",
+    "The test is whether any harm survives all of its fixes. Critics name two candidates: harms they say can't be undone afterward, such as training on pirated work, and catastrophic risk. The branches below test both.",
+    "What this move does and doesn't claim: it doesn't say the harms are imaginary. It says they are the kind that policy can reduce, and that 'never' needs a harm policy can't reach."
+   ]
   },
   {
    "id": "n2a",

@@ -249,6 +249,10 @@
     {
      "to": "x3a1",
      "note": "Whether coordination between rivals is realistic."
+    },
+    {
+     "to": "mc2",
+     "note": "A concrete case of how racing and company limits collide"
     }
    ],
    "checked": "2026-11"
