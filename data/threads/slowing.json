@@ -76,7 +76,12 @@
      "note": "Whether deep uncertainty is itself a reason for caution."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that slowing AI costs lives by adding a cost on the other side. If there is even a small chance of a catastrophe, then multiplying that chance by a very large loss can make the cost of the catastrophe outweigh the benefits of moving fast.",
+    "The reply also points to an asymmetry: a delay postpones benefits, while a catastrophe could not be undone. Some people argue that when one mistake can be reversed and the other cannot, it is reasonable to accept the slower path even if the catastrophe is unlikely, though the parent notes that delay also costs lives.",
+    "How likely a catastrophe is cannot be pinned down precisely, and the next reply argues that reasoning from tiny chances of huge harms can justify almost anything."
+   ]
   },
   {
    "id": "sl2a",
@@ -89,7 +94,12 @@
    "cx": "How to weigh certain benefits against uncertain catastrophes.",
    "tk": "This is the deepest disagreement on the map. I'd avoid both extremes: invest heavily in safety without stopping beneficial uses.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply targets the method in the parent, not the conclusion. It says that if a tiny chance of extinction can override large, certain benefits, the same reasoning could be used against almost any activity, since nearly anything could cause some imaginable disaster.",
+    "A small chance can never be proven to be zero, so the reply argues there is no clear point at which to stop worrying, and calls the result paralysis. The reply does not argue that the risk is nil; it argues that the method of reasoning is the problem.",
+    "The parent's side holds that the chance of a catastrophe is not negligible and that the harm could not be undone. The replies differ on whether such estimates are firm enough to act on."
+   ]
   }
  ]
 }

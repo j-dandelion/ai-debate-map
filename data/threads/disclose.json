@@ -80,7 +80,12 @@
    "n": [
     "ds2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply says writing aids such as spellcheck have not usually been mentioned, so labeling everything AI touched would produce so many labels that they stop being useful. On this view, a label carries information only if it is used selectively. The worry is that a label on every AI-touched text would be noise, so that the label stops telling readers anything.",
+    "The reply below says fixing typos is different from generating content, and cites EU rules that require some AI-generated content to be labeled. The spellcheck comparison relies on tools that fix or polish writing being an old and accepted practice, which the reply says was never disclosed.",
+    "The replies differ on where a writing aid ends and generating content begins."
+   ]
   },
   {
    "id": "ds2a",

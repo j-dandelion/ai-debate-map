@@ -26,6 +26,11 @@
      "to": "x1",
      "note": "The same dismissal, argued in the risk debate."
     }
+   ],
+   "body": [
+    "This opening says language models only predict the next word from patterns in text, and that nothing resembling understanding sits behind that, so talk of 'intelligence' is hype. The claim is partly about how the systems work and partly about how they should be described.",
+    "Language models are first trained to predict the next piece of text, and supporters treat that as the whole story. They say statistics alone cannot amount to understanding, and that words like 'reasoning' and 'intelligence' mislead the public.",
+    "The two replies take different routes. One says that to predict well a system may have to keep track of what is going on, so the training goal does not settle what it does internally. The other says that whatever the label, working code, real security bugs found and passed exams do not change what the systems do to jobs, science or safety."
    ]
   },
   {

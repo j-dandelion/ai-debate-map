@@ -110,7 +110,12 @@
      "note": "Whether AI-assisted art is real art."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply says the answer depends on what you want from the work. If art matters to you as your own expression, handing the making to AI may remove the thing you care about, however good the output looks.",
+    "It adds a second consideration: many artists object to how the models were trained, so some people may decide against using the tools for reasons that go beyond their own expression.",
+    "The reply does not say using AI for art is wrong. It says the right choice differs by person and purpose. The reply below notes that some artists use AI as one tool among several, for reference, mockups or brainstorming, and do the final work themselves. Because the opening question calls this a personal choice, the reply answers from the person's own values."
+   ]
   },
   {
    "id": "ok3a",

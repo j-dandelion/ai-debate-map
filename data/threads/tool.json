@@ -26,6 +26,11 @@
      "to": "rs0",
      "note": "Who is responsible for how a tool is used."
     }
+   ],
+   "body": [
+    "This opening says responsibility belongs to the people who use a technology, not to the technology itself. The hammer example makes the point: the same object can build a house or injure someone, and we judge the person. On this view, the people who misuse AI should be blamed, not the technology or the people who use it well.",
+    "The claim has a practical side. If misuse is the problem, the remedy is to catch and punish misusers, and to leave ordinary users and builders alone. Supporters see it as keeping responsibility with whoever made the choice.",
+    "The replies add to the picture rather than replace it. One says the people who design and release a tool shape what others can easily do with it. The other says AI agents can act on their own for hours at a time, which a hammer cannot."
    ]
   },
   {
