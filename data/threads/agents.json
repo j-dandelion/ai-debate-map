@@ -173,7 +173,7 @@
    "w": "d",
    "s": 2,
    "t": "Scams get managed without being eliminated, and people still use the web",
-   "x": "Phishing and fraud are never fully solved either, and people still use email and online banking. OpenAI describes layered safeguards: an automated attacker that probes its own agent, a rapid-response loop for patching, a logged-out mode, and advice to give agents specific instructions and to keep their access narrow. It says its aim is to materially reduce real-world risk over time and raise the cost of exploitation. The argument is that the goal is a risk smaller than the benefit rather than zero risk.",
+   "x": "Phishing and fraud are never fully solved either, and people still use email and online banking. OpenAI describes layered safeguards: an automated attacker that probes its own agent, a rapid-response loop for patching, a logged-out mode, and advice to give agents specific instructions instead of broad access. It says its aim is to materially reduce real-world risk over time and raise the cost of exploitation. The argument is that the goal is a risk smaller than the benefit rather than zero risk.",
    "src": [
     "openai_atlas",
     "tc_openai_inj",

@@ -141,7 +141,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that internal representations aren't understanding the world. It says the practical questions about AI don't depend on whether a system understands the way a person does, and that 'human-like' needs pinning down: it can mean working by the same mechanism as a person, or only reaching a result a person could reach.",
-    "Supporters say usefulness and risk follow from what a system can do, regardless of whether it passes a test of understanding. Researchers surveying the debate also argue it may need a wider frame: a science that compares different modes of understanding and their strengths and limits, with the human case as one standard among others.",
+    "Supporters say usefulness and risk follow from what a system can do, regardless of whether it passes a test of understanding. Researchers surveying the debate also argue it may need a wider frame: a science that compares different modes of understanding and their strengths and limits, instead of treating the human case as the only standard.",
     "The reply below says different mechanisms can fail differently. It says that if a system works differently from a person, a good result on one task doesn't promise the same on a slightly different one, and it cites tests where small changes to math questions made models do worse."
    ]
   },
@@ -161,7 +161,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that capability doesn't need human-like understanding. It says that if a system reaches answers by a different route than a person, success on one task doesn't predict success on a slightly different one, so the route matters for how far it can be trusted.",
-    "It points to a study that rewrote grade-school math questions with new names and numbers. Across the 25 models tested, average scores fell. The drop was large for some and negligible for a few, such as GPT-4o. Adding one clause that looked relevant but changed nothing cut accuracy by up to 65% in the worst case (a small model) and by about 18 points in the best (o1-preview). The authors suggest the models copy reasoning steps from their training data, and do not reason logically. That explanation is a hypothesis, and the models tested were from 2024 or earlier, so newer models may do better. Supporters of the parent reply that a result on a changed test measures robustness, and that this does not show whether understanding is present."
+    "It points to a study that rewrote grade-school math questions with new names and numbers. Across the 25 models tested, average scores fell. The drop was large for some and negligible for a few, such as GPT-4o. Adding one clause that looked relevant but changed nothing cut accuracy by up to 65% in the worst case (a small model) and by about 18 points in the best (o1-preview). The authors suggest the models copy reasoning steps from their training data instead of reasoning logically. That explanation is a hypothesis, and the models tested were from 2024 or earlier, so newer models may do better. Supporters of the parent reply that a result on a changed test measures robustness instead of whether understanding is present."
    ]
   },
   {
@@ -247,7 +247,7 @@
   {
    "id": "au3a",
    "w": "c",
-   "t": "More training changes behavior, but its nature stays the same",
+   "t": "More training changes behavior rather than what it is",
    "s": 2,
    "x": "Fine-tuning and reinforcement learning shape what a text predictor outputs. They don't show it understands anything, and 'autocomplete' can still be a fair description of the core.",
    "src": [],
