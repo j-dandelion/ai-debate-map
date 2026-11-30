@@ -139,14 +139,14 @@
    "body": [
     "This reply answers the question 'Abundance for whom?'. The parent says industrialization did raise living standards, but only after decades of upheaval and political fights over wages and hours, and that without similar policies AI's gains could pool with the people who own it.",
     "The reply says abundance breaks up power instead of feeding it. When a capability gets cheap, it stops being a moat: the price of a given level of AI performance has fallen about 13 times a year, and open models anyone can download trail the best closed ones by about four months. It says power built on scarce expertise erodes when expertise is nearly free.",
-    "The reply below says cheap tools can still come with concentrated ownership. The internet made information nearly free and a few platforms still came to dominate it, running the newest, most capable AI models is getting more expensive rather than cheaper, and historians of technology find that gains were shared only where workers and voters forced it."
+    "The reply below says cheap tools can still come with concentrated ownership. The internet made information nearly free and a few platforms still came to dominate it. Running the newest, most capable AI models is getting more expensive. Historians of technology find that gains were shared only where workers and voters forced it."
    ]
   },
   {
    "id": "ab2b1",
    "w": "c",
    "t": "Cheap tools, concentrated ownership",
-   "x": "The internet made information nearly free, and a few platforms still came to dominate it. Running the newest frontier models is getting more expensive instead of cheaper, and historians of technology find that gains were shared only where workers and voters forced it.",
+   "x": "The internet made information nearly free, and a few platforms still came to dominate it. Running the newest frontier models is getting more expensive. Historians of technology find that gains were shared only where workers and voters forced it.",
    "src": [
     "gundlach",
     "power_progress"
@@ -158,7 +158,7 @@
    "s": 2,
    "body": [
     "This reply answers the claim that abundance breaks up power instead of feeding it. The parent says that when a capability gets cheap, it stops giving its owner a lasting advantage, that the price of a given level of AI performance has fallen about 13 times a year, and that open models anyone can download trail the best closed ones by about four months.",
-    "The reply says cheap tools can still come with concentrated ownership. It says the internet made information nearly free and a few platforms still came to dominate it, that running the newest leading AI models is getting more expensive rather than cheaper, and that historians of technology find gains were shared only where workers and voters forced it.",
+    "The reply says cheap tools can still come with concentrated ownership. It says the internet made information nearly free and a few platforms still came to dominate it. It says running the newest leading AI models is getting more expensive. It also says historians of technology find gains were shared only where workers and voters forced it.",
     "The reply below says open models keep up, so no one owns the frontier for long. It says open models have held roughly the same four-month gap behind the newest leading models, and that once a capable model is released, anyone can run it, adapt it and build on it, permanently."
    ],
    "xr": [

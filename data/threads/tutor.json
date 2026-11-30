@@ -59,7 +59,7 @@
    "body": [
     "This reply answers the claim that AI tutors could transform education. The parent says one-on-one tutoring is one of the most effective ways to teach and has always been expensive, and that AI could give every student a patient tutor.",
     "The reply says many students use it to do the work rather than to learn from it. About 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of their schoolwork with AI's help, so it says a patient tutor is not what a sizable share is using.",
-    "The reply below says design matters: tools built to ask questions instead of handing over answers, and assignments that use AI openly, can steer students toward learning."
+    "The reply below says design matters: tools built to ask questions and hold back answers, and assignments that use AI openly, can steer students toward learning."
    ]
   },
   {
@@ -67,11 +67,11 @@
    "w": "d",
    "t": "Design matters",
    "s": 2,
-   "x": "Tools built to ask questions instead of handing over answers, and assignments that use AI openly, can steer students toward learning.",
+   "x": "Tools built to ask questions with answers held back, and assignments that use AI openly, can steer students toward learning.",
    "src": [],
    "n": [],
    "cx": "Whether schools can shape how students use AI.",
-   "tk": "I think the tutoring potential is real and mostly unrealized. Ordinary chatbots are built to answer questions rather than to teach.",
+   "tk": "I think the tutoring potential is real and mostly unrealized. Ordinary chatbots are built to answer questions, and teaching is not their aim.",
    "kind": "prediction",
    "checked": "2026-11"
   },
@@ -97,7 +97,7 @@
    "body": [
     "This reply answers the claim that AI tutors could transform education. The parent says one-on-one tutoring is one of the most effective ways to teach and has always been expensive, and that AI could give every student a patient tutor.",
     "The reply says learning needs struggle. It says early research suggests leaning heavily on AI weakens memory and engagement, and that in one study students who started with AI remembered less of their own work.",
-    "The reply below says good tutors manage the struggle: a tutor that gives hints instead of answers keeps the useful struggle and takes away the hopeless kind."
+    "The reply below says good tutors manage the struggle: a tutor that gives hints and holds back answers keeps the useful struggle and takes away the hopeless kind."
    ]
   },
   {
@@ -105,7 +105,7 @@
    "w": "d",
    "t": "Good tutors manage the struggle",
    "s": 2,
-   "x": "A tutor that gives hints instead of answers keeps the useful struggle and takes away the hopeless kind.",
+   "x": "A tutor that offers hints, with answers left out, keeps the useful struggle and takes away the hopeless kind.",
    "src": [],
    "n": [],
    "cx": "Whether AI tutors will be built for learning or for engagement.",

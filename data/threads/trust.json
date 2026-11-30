@@ -75,7 +75,7 @@
    "w": "d",
    "t": "It's getting better at checking itself",
    "s": 2,
-   "x": "Newer systems search the web, link their sources and reason before answering. Invented answers have become less common on many tests, and some models now say 'I don't know' instead of guessing.",
+   "x": "Newer systems search the web, link their sources and reason before answering. Invented answers have become less common on many tests, and some models now say 'I don't know' when they would otherwise guess.",
    "src": [
     "openai_halluc"
    ],
@@ -86,7 +86,7 @@
    "by": "AI companies and many regular users",
    "body": [
     "This reply answers the claim that you can't trust what AI says. The parent says AI states false things with confidence, that courts worldwide have issued about 700 decisions dealing with AI-invented citations, most of them in 2025, and that more than 220 US federal cases involving them appeared in the first three months of 2026 alone.",
-    "The reply says it's getting better at checking itself. It says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' instead of guessing.",
+    "The reply says it's getting better at checking itself. It says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' and do not guess.",
     "The reply below says links can be wrong too. It says models sometimes cite real pages that don't say what they claim, and that in a 2025 test of eight AI search tools, more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation."
    ]
   },
@@ -104,7 +104,7 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that AI is getting better at checking itself. The parent says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' instead of guessing.",
+    "This reply answers the claim that AI is getting better at checking itself. The parent says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' and skip the guess.",
     "The reply says links can be wrong too. Models sometimes cite real pages that don't say what they claim: in a 2025 test of eight AI search tools, more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation. It says a link creates false confidence if nobody opens it.",
     "The reply below says the fix is known: reward 'I don't know'. It says OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty, and that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%."
    ]
@@ -114,7 +114,7 @@
    "w": "d",
    "s": 2,
    "t": "The fix is known: reward 'I don't know'",
-   "x": "Confident wrong answers, citations included, are partly a training problem. OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. On one hard quiz, a model trained to hold back declined 52% of questions instead of guessing; an older one declined 1%. Checking is being trained in, not just bolted on.",
+   "x": "Confident wrong answers, citations included, are partly a training problem. OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. On one hard quiz, a model trained to hold back declined 52% of questions, skipping the guess; an older one declined 1%. Checking is being trained in, not just bolted on.",
    "by": "AI companies and researchers working on reliability",
    "src": [
     "openai_halluc"
@@ -125,7 +125,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the point that links can be wrong too. The parent says models sometimes cite real pages that don't say what they claim, and that in a 2025 test of eight AI search tools more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation.",
-    "The reply says the fix is known: reward 'I don't know'. It says confident wrong answers, citations included, are partly a training problem, and that OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. It says that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%.",
+    "The reply says the fix is known: reward 'I don't know'. It says confident wrong answers, citations included, are partly a training problem, and that OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. It says that on one hard quiz a model trained to hold back declined 52% of questions and did not guess, while an older one declined 1%.",
     "The reply below says models are better on tests but still wrong in the wild. It says that on a 2026 benchmark of hard real-world questions, the best setup tested, Claude Opus 4.5 with web search, still got about 30% wrong, and about 60% without search, and that court filings with invented citations kept rising into 2026."
    ]
   },

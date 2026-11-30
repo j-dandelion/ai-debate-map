@@ -53,7 +53,7 @@
    "body": [
     "This reply answers the claim that AI-assisted art is real art. The parent says art has always used new tools, from photography to Photoshop, that what makes something art is the human choices behind it, and that directing an AI involves choices.",
     "The reply says the law says the machine's part isn't yours. It says that on the law's test, choosing among outputs isn't the same as making the work, that US copyright requires a human author, and that courts refused to register an image an AI made on its own, with the Supreme Court declining to hear the appeal in 2026.",
-    "The reply below says work a human directs still counts. It says the Copyright Office registers AI-assisted works case by case when human authorship is clear, and that the law draws its line at AI working on its own rather than at using AI."
+    "The reply below says work a human directs still counts. It says the Copyright Office registers AI-assisted works case by case when human authorship is clear, and that the law draws its line at AI working on its own and leaves using AI alone."
    ]
   },
   {
@@ -61,7 +61,7 @@
    "w": "d",
    "t": "Work a human directs still counts",
    "s": 2,
-   "x": "A film director doesn't compose the score, act in the scenes or build the effects, yet the film is still widely credited to them. The Copyright Office's test is similar in spirit: AI-assisted work can be protected where a human determines the expressive elements. It draws its line at work where a human doesn't control the expression, which includes prompting alone, rather than at using AI.",
+   "x": "A film director doesn't compose the score, act in the scenes or build the effects, yet the film is still widely credited to them. The Copyright Office's test is similar in spirit: AI-assisted work can be protected where a human determines the expressive elements. It draws its line at work where a human doesn't control the expression, which includes prompting alone, and leaves using AI outside that line.",
    "src": [
     "thaler_reed",
     "usco_part2"
@@ -72,7 +72,7 @@
    ],
    "checked": "2026-11",
    "body": [
-    "Most art is collaborative. A film director may not compose the music, act in a scene, record the sound effects or build the visual effects, and the film is still commonly credited to the director, a cultural convention rather than a legal rule. The reason is that the director decides what the whole thing is: the script, the casting, which takes to keep and how the pieces fit together. On this view, authorship has never meant making every part by hand. It means deciding what the work expresses and answering for the result.",
+    "Most art is collaborative. A film director may not compose the music, act in a scene, record the sound effects or build the visual effects, yet the film is still commonly credited to the director. That credit is a cultural convention. It is not a legal rule. The reason is that the director decides what the whole thing is: the script, the casting, which takes to keep and how the pieces fit together. On this view, authorship has never meant making every part by hand. It means deciding what the work expresses and answering for the result.",
     "The Copyright Office's test overlaps with this idea. In its January 2025 report, the US Copyright Office said that using AI to help make a work does not bar copyright, and that AI output can be protected where a human has determined enough of its expressive elements, for example by arranging or modifying it. Human-made material that shows up in the output also stays protected. What the Office excluded was work an AI makes on its own, and the mere provision of prompts.",
     "So the question becomes how much of a work's expressive character a person decided instead of how many steps the person did personally. The replies test whether directing an AI gives a person that kind of control, and whether credit should work here the way it does on a film."
    ]
@@ -167,13 +167,13 @@
    "body": [
     "This reply answers the claim that AI-assisted art is real art. The parent says art has always used new tools, from photography to Photoshop, that what makes something art is the human choices behind it, and that directing an AI involves choices.",
     "The reply says the 'human choices' still lean on artists who weren't asked. It says the choices made when directing an AI are choices among outputs from tools trained on work by artists who didn't consent and weren't paid, so the work isn't wholly the human's own, and it adds that the tools now compete with those same artists.",
-    "The reply below says to fix the training rather than the art form. It says models trained only on licensed or opted-in work exist and more are coming, and that whether AI-assisted work can be art is a separate question from how today's models were trained."
+    "The reply below says to fix the training and leave the art form alone. It says models trained only on licensed or opted-in work exist and more are coming, and that whether AI-assisted work can be art is a separate question from how today's models were trained."
    ]
   },
   {
    "id": "ar2a",
    "w": "d",
-   "t": "Then fix the training instead of the art form",
+   "t": "Then fix the training, and spare the art form",
    "s": 2,
    "x": "Models trained only on licensed or opted-in work exist, and more are coming. Whether AI-assisted work can be art is a separate question from how today's models were trained.",
    "src": [],

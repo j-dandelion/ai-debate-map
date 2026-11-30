@@ -151,7 +151,7 @@
    "w": "d",
    "t": "Humans learn from other people's work too",
    "s": 2,
-   "x": "Every artist studied other artists. Models learn patterns instead of copies.",
+   "x": "Every artist studied other artists. Models learn patterns, storing no copies.",
    "src": [],
    "n": [
     "c2a"
@@ -164,8 +164,8 @@
     }
    ],
    "body": [
-    "The analogy is that every artist studied other artists, and that a model, like a person, learns patterns and styles from what it sees instead of storing copies. On this view, being influenced by existing work is how creative fields have always developed, and treating training as copying would make ordinary learning suspect.",
-    "The analogy depends on what 'learning' means for a model. The claim that models learn patterns instead of copies is the defender's description; courts have treated the question as part of the fair-use analysis, and the two June 2025 district-court rulings found training on lawfully obtained books transformative, while another court rejected fair use in a different case involving an AI legal-research tool. The rulings turn on specific facts. The analogy itself does not decide them.",
+    "The analogy is that every artist studied other artists, and that a model, like a person, learns patterns and styles from what it sees and keeps no copies. On this view, being influenced by existing work is how creative fields have always developed, and treating training as copying would make ordinary learning suspect.",
+    "The analogy depends on what 'learning' means for a model. The claim that models learn patterns and keep no copies is the defender's description; courts have treated the question as part of the fair-use analysis, and the two June 2025 district-court rulings found training on lawfully obtained books transformative, while another court rejected fair use in a different case involving an AI legal-research tool. The rulings turn on specific facts. The analogy itself does not decide them.",
     "The critic's reply is that scale and replacement change things: an artist influenced by many others doesn't compete with all of them at once, for free and on demand in each one's own style, and fair-use law itself weighs harm to the original's market."
    ]
   },
@@ -236,7 +236,7 @@
   {
    "id": "c3a",
    "w": "c",
-   "t": "The deals go to big rights-holders instead of individuals",
+   "t": "Big rights-holders get the deals, and individuals do not",
    "s": 2,
    "x": "A record label or stock agency gets paid. The independent illustrator or blogger whose work was scraped doesn't. And opting out after the fact isn't consent.",
    "src": [],
@@ -263,7 +263,7 @@
    "body": [
     "The evidence is the Common Pile v0.1, an 8 TB collection of openly licensed text drawn from 30 sources, described in an arXiv paper. The authors trained two 7-billion-parameter models on it, Comma v0.1-1T (1 trillion tokens) and Comma v0.1-2T (2 trillion tokens), and report that both reach competitive performance with models trained on unlicensed text under similar computing budgets, naming Llama 1 and 2 7B as examples.",
     "The inference drawn is that the disputed works matter less to what such models can do than critics assume. Two cautions follow from the paper's own framing: the comparison models are older, 7-billion-parameter ones, so the result doesn't show that the largest current models could be built the same way, and 'competitive' is the authors' description, which the abstract doesn't quantify. The abstract also presents earlier openly licensed datasets as too small or low quality, so the work is as much a demonstration of what careful collection can do as a claim about necessity.",
-    "The critic's reply is that if openly licensed text is enough for decent models, taking disputed works was a choice rather than a necessity, citing the pirated-library downloads in Bartz v. Anthropic and the later purchase and scanning of print books."
+    "The critic's reply is that if openly licensed text is enough for decent models, taking disputed works was a choice, which was never a necessity, citing the pirated-library downloads in Bartz v. Anthropic and the later purchase and scanning of print books."
    ]
   },
   {
