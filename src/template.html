@@ -275,13 +275,11 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .pt{display:block;width:100%;text-align:left;background:var(--overlay);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
 .pt:hover{border-color:var(--text)}
 .pt b{display:block}.pt span{color:var(--soft);font-size:14px}
-.vdrawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--surface);border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(10,8,20,.5);z-index:70;overflow:auto;padding:20px 22px}
+.vdrawer{position:fixed;inset:0;background:var(--base);z-index:70;overflow:auto;padding:24px 20px 48px}
 .vdrawer[hidden]{display:none}
-.vdrawer .cov{grid-template-columns:minmax(0,1fr)}
-.vhead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.vdrawer>*{max-width:1100px;margin-left:auto;margin-right:auto}
+.vhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
 .vhead .h2{margin:0}
-#vscrim{position:fixed;inset:0;background:rgba(18,16,30,.6);z-index:65;display:none}
-#vscrim.on{display:block}
 .cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .cov h3{font-size:16px;margin:0 0 8px}
 .pc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
@@ -509,7 +507,6 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
  <p class="verdict" id="covnote"></p>
  <div class="cov" id="cov"></div>
 </aside>
-<div id="vscrim"></div>
 
 <footer class="band">
  <div class="wrap">
@@ -868,10 +865,10 @@ $("#verdict").innerHTML=`Across ${THREADS.length} debates (${cnt("against")} ope
 const pt=a=>`<button class="pt" data-id="${a[2]}"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></button>`;
 $("#exposed").innerHTML=SUMMARY.exposed.map(pt).join("");$("#weak").innerHTML=SUMMARY.weak.map(pt).join("");
 
-function openViews(){$("#views").hidden=false;$("#vscrim").classList.add("on");$("#closeviews").focus()}
-function closeViews(){if($("#views").hidden)return;$("#views").hidden=true;$("#vscrim").classList.remove("on")}
+function openViews(){$("#views").hidden=false;document.documentElement.style.overflow="hidden";$("#views").scrollTop=0;$("#closeviews").focus()}
+function closeViews(){if($("#views").hidden)return;$("#views").hidden=true;document.documentElement.style.overflow=""}
 document.addEventListener("click",e=>{const a=e.target.closest('a[href="#views"]');if(a){e.preventDefault();closeNav();openViews()}});
-$("#closeviews").addEventListener("click",closeViews);$("#vscrim").addEventListener("click",closeViews);
+$("#closeviews").addEventListener("click",closeViews);
 addEventListener("keydown",e=>{if(e.key==="Escape")closeViews()});
 if(location.hash==="#views")openViews();
 const jump=e=>{const b=e.target.closest("[data-id]");if(!b)return;closeViews();hist=[];go(b.dataset.id,{outside:true})};

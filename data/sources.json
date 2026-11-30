@@ -1650,5 +1650,21 @@
  "vb_nov": {
   "title": "VentureBeat: AI is collapsing centuries of math and science research into days (Nov 27, 2026)",
   "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us"
+ },
+ "usco_part2": {
+  "title": "U.S. Copyright Office: Report on Copyright and AI, Part 2, Copyrightability (Jan 2025)",
+  "url": "https://www.copyright.gov/newsnet/2025/1060.html"
+ },
+ "usco_sidley": {
+  "title": "Sidley: U.S. Copyright Office issues report on AI and copyrightability (Feb 2025)",
+  "url": "https://www.sidley.com/en/insights/newsupdates/2025/02/us-copyright-office-issues-report-on-artificial-intelligence-and-copyrightability"
+ },
+ "copyrightalliance": {
+  "title": "Copyright Alliance: Summary of the USCO Copyright and AI Report, Part 2 (Feb 2025)",
+  "url": "https://copyrightalliance.org/ai-report-part-2-copyrightability/"
+ },
+ "anthropic_aar": {
+  "title": "Anthropic: Automated Alignment Researchers (Apr 2026)",
+  "url": "https://www.anthropic.com/research/automated-alignment-researchers"
  }
 }

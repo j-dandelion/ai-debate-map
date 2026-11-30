@@ -61,13 +61,86 @@
    "w": "d",
    "t": "Work a human directs still counts",
    "s": 2,
-   "x": "The Copyright Office registers AI-assisted works case by case when human authorship is clear. The law draws its line at AI working on its own, not at using AI.",
+   "x": "A film director doesn't compose the score, act in the scenes or build the effects, yet the film is still widely credited to them. The Copyright Office's test is similar in spirit: AI-assisted work can be protected where a human determines the expressive elements. It draws its line at work where a human doesn't control the expression, which includes prompting alone, not at using AI.",
    "src": [
-    "thaler_reed"
+    "thaler_reed",
+    "usco_part2"
+   ],
+   "n": [
+    "ar1a1",
+    "ar1a2"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "Most art is collaborative. A film director may not compose the music, act in a scene, record the sound effects or build the visual effects, and the film is still commonly credited to the director, a cultural convention rather than a legal rule. The reason is that the director decides what the whole thing is: the script, the casting, which takes to keep and how the pieces fit together. On this view, authorship has never meant making every part by hand. It means deciding what the work expresses and answering for the result.",
+    "The Copyright Office's test overlaps with this idea. In its January 2025 report, the US Copyright Office said that using AI to help make a work does not bar copyright, and that AI output can be protected where a human has determined enough of its expressive elements, for example by arranging or modifying it. Human-made material that shows up in the output also stays protected. What the Office excluded was work an AI makes on its own, and the mere provision of prompts.",
+    "So the question becomes how much of a work's expressive character a person decided, not how many steps the person did personally. The replies test whether directing an AI gives a person that kind of control, and whether credit should work here the way it does on a film."
+   ]
+  },
+  {
+   "id": "ar1a1",
+   "w": "c",
+   "t": "A director's control is tighter than a prompt's",
+   "s": 2,
+   "x": "Critics note that a director works through people who can ask what was meant and redo a take until it matches. The Copyright Office found that prompts alone don't give that control, because models don't consistently follow them. Revising and resubmitting prompts didn't change its view.",
+   "src": [
+    "usco_sidley",
+    "copyrightalliance"
+   ],
+   "n": [
+    "ar1a1a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "The film comparison has a gap. A director works through people who understand the instructions, can ask what was meant and will redo a take until it matches what the director sees. The Copyright Office's January 2025 report concluded that prompting does not give a person that kind of control. Models do not consistently follow prompts, so the person cannot determine how an idea ends up expressed. The Office also said that revising and resubmitting prompts did not change the degree of control.",
+    "On this view, a closer comparison is a client who commissions a work and picks from what comes back. Choosing is real judgment, but selecting is not the same as controlling how the work is made. The Office added that its conclusion reflects today's tools and that further advances might change the answer."
+   ]
+  },
+  {
+   "id": "ar1a1a",
+   "w": "d",
+   "t": "Directing includes revising and combining",
+   "s": 2,
+   "x": "Some AI-assisted works involve more than a prompt: editing parts of an image, combining outputs and mixing them with hand-made work. The Copyright Office says a human's creative arrangement or modification of AI output can be protected, as can human-made material that appears in it.",
+   "src": [
+    "usco_part2",
+    "copyrightalliance"
    ],
    "n": [],
-   "cx": "How much human control makes a work yours.",
-   "tk": "I think the defender reads the law better, and the critic makes the better point about effort: writing a prompt is a smaller act of authorship than painting a picture.",
+   "cx": "Whether revising and combining AI output gives a person enough control to count as its author.",
+   "tk": "The rule can be described, but how much control is enough is a judgment call, and the law asks for at least minimally creative arrangement or modification. The more a person changes and combines, the stronger the claim.",
+   "kind": "values",
+   "checked": "2026-11"
+  },
+  {
+   "id": "ar1a2",
+   "w": "d",
+   "t": "Even if control is limited, credit doesn't need every step by hand",
+   "s": 2,
+   "x": "Credit in the arts has often followed responsibility for the whole, not labor on each part. Architects don't lay bricks, conductors don't play every instrument and directors don't act in every scene. By that standard, an artist who directs AI needs to answer for the result, not to have made each element.",
+   "src": [],
+   "n": [
+    "ar1a2a"
+   ],
+   "checked": "2026-11",
+   "body": [
+    "A separate question is whether an artist has to do every step personally to claim a work as theirs. Credit in the arts has often not worked that way. Architects don't lay the bricks, a conductor doesn't play every instrument, a director doesn't act in the scenes, and some painters through history, such as Rubens and Rembrandt, ran workshops where assistants painted parts of a work. In each case the person is credited because they chose the vision, made the key decisions and answer for the result.",
+    "On this view, a rule that credit requires doing everything by hand would disqualify much of what is already called art. The better test is how much creative control and responsibility the person has over the finished work. A person can pass that test while delegating the execution of parts, whether to people, tools or an AI.",
+    "The reply asks what this standard does for everyone else who contributed to the work."
+   ]
+  },
+  {
+   "id": "ar1a2a",
+   "w": "c",
+   "t": "Film contributors are named and paid; here they aren't",
+   "s": 2,
+   "x": "On a film, the composer, actors and effects artists are usually named, hired and paid. Many of the artists whose work trained these models say they weren't asked or paid, so delegating to a model isn't the same as delegating to collaborators.",
+   "src": [
+    "lawsuits"
+   ],
+   "n": [],
+   "cx": "Whether delegating to a model counts like delegating to collaborators when the people behind it weren't asked or paid.",
+   "tk": "The film comparison holds for who makes the decisions and breaks on consent and pay. Whether unpaid contribution changes who the author is, or only whether the process was fair, is the open disagreement.",
    "kind": "values",
    "checked": "2026-11"
   },

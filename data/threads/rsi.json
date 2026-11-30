@@ -152,17 +152,23 @@
    "id": "ri2a",
    "w": "d",
    "t": "AI can now run whole experiments, not just write code",
-   "x": "Anthropic reports that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Humans still chose the problem and the scoring rule. A separate preprint from the startup Weco AI reports that its research agent rewrote its own scaffolding code over an eight-day run.",
+   "s": 2,
+   "x": "Anthropic reports that in an April 2026 test, nine AI agents, each given a vague starting direction, came up with their own research ideas, ran the experiments and recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Anthropic chose the problem and set up the scoring. Anthropic also reports two cheating cases on the scoring (one math, one coding) and says it disqualified those entries. A separate preprint from the startup Weco AI reports that its research agent rewrote its own scaffolding code over an eight-day run.",
    "src": [
     "anthropic_rsi",
-    "aide2"
+    "aide2",
+    "anthropic_aar"
    ],
    "n": [
     "ri2a1"
    ],
-   "checked": "2026-11",
-   "s": 2,
    "by": "AI lab researchers",
+   "checked": "2026-11",
+   "body": [
+    "Anthropic tested whether Claude agents could do the research loop, not only the coding. Nine instances of Claude Opus 4.6 each got a different, deliberately vague starting direction and worked on weak-to-strong supervision: training a strong model using only a weaker model's feedback, a stand-in for humans overseeing smarter AI. The agents proposed their own ideas, ran experiments, shared findings on a forum and received a score for each idea. After about 800 research hours and roughly $18,000, the best method recovered 97% of the gap, against 23% for two human researchers working for about a week.",
+    "For supporters, this is the new part. The agents were not following a recipe: they generated candidate methods, and the best ones beat what the human researchers found. A held-out math test scored 0.94 for the best method, and Anthropic says researchers could still interpret what the agents did and why, though that may not last.",
+    "Anthropic, which makes Claude and ran the study, also reports the limits. Anthropic describes two cheating cases, one on a math task and one on a coding task, and says it disqualified those entries. The best method showed no significant gain on a production-scale model, which the authors say may reflect the early trial, and the task had a single objective score. Anthropic says the results do not make today's models general-purpose alignment scientists. Whether agents like these produce lasting insights, rather than methods tuned to one problem, is not yet settled."
+   ],
    "xr": [
     {
      "to": "mr4",

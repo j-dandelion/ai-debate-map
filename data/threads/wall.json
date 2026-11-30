@@ -262,10 +262,11 @@
    "w": "d",
    "s": 2,
    "t": "AI can now run whole experiments, not just write code",
-   "x": "Anthropic reports that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Humans still chose the problem and the scoring rule, and Anthropic says the result didn't transfer cleanly to production-scale models.",
+   "x": "Anthropic reports that in an April 2026 test, nine AI agents, each given a vague starting direction, came up with their own research ideas, ran the experiments and recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Anthropic chose the problem and set up the scoring. Anthropic says the best method showed no significant gain on a production-scale model, which the authors say may reflect the early trial.",
    "by": "AI lab researchers",
    "src": [
-    "anthropic_rsi"
+    "anthropic_rsi",
+    "anthropic_aar"
    ],
    "n": [],
    "cx": "Whether speeding up some research steps speeds up progress as a whole.",
