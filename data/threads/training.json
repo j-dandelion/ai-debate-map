@@ -24,6 +24,12 @@
     "This opening compares training a model to the way people learn. A person reads books, looks at art and picks up styles without paying every author or artist whose work shaped them, and people do not usually call that theft. On this view, a model that learns patterns from many works is doing the same kind of thing at a different speed.",
     "The comparison matters because it frames training as learning, not copying. If it holds, the objection that models were 'built on stolen work' loses much of its force, because defenders hold that ideas and styles are not something anyone owns.",
     "Critics accept that people learn from others' work and argue the comparison breaks down when the learner can absorb millions of works and then turn out competing work on demand. The reply raises the difference in scale and the harm to the original creators' market, which fair-use law also weighs."
+   ],
+   "xr": [
+    {
+     "to": "c2",
+     "note": "“Humans learn from other people's work too”, in the “\"AI was built on stolen work\"” debate."
+    }
    ]
   },
   {

@@ -159,7 +159,13 @@
    "tk": "This seems like the honest resolution to me. The critic is right about the build-out and wrong to conclude 'never use AI.' Pricing and siting rules are where the leverage is.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "A concrete policy path with a real regulatory action behind it."
+   "why": "A concrete policy path with a real regulatory action behind it.",
+   "xr": [
+    {
+     "to": "bb3c",
+     "note": "“Ratepayers are getting protections”, in the “Is AI a financial bubble, and what happens if it pops?” debate."
+    }
+   ]
   },
   {
    "id": "e2",

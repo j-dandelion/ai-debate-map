@@ -53,6 +53,7 @@ for (const t of THREADS) {
   for (const n of NODES) for (const x of n.xr || []) { const a = home[n.id], b = home[x.to]; if (a === b) continue; dir.add(a + ">" + b); deg[a] = (deg[a] || 0) + 1; deg[b] = (deg[b] || 0) + 1; }
   const pairs = new Set([...dir].map(k => k.split(">").sort().join("|")));
   const oneWay = [...pairs].filter(k => { const [a, b] = k.split("|"); return !(dir.has(a + ">" + b) && dir.has(b + ">" + a)); }).length;
+  for (const n of NODES) for (const x of n.xr || []) { if (home[n.id] !== home[x.to] && !(by[x.to].xr || []).some(y => y.to === n.id)) err.push(`cross-link ${n.id} -> ${x.to} has no link back from ${x.to} (links between debates must run both ways)`); }
   for (const t of THREADS) if (!deg[t.id]) warn.push(`${t.id}: no links to other debates`);
   console.log(`\ncross-debate links: ${pairs.size} (${pairs.size - oneWay} two-way, ${oneWay} one-way)`);
 }

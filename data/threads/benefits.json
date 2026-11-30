@@ -32,7 +32,17 @@
     "bn5",
     "bn6"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "o1",
+     "note": "“Refusing AI means refusing its benefits too”, in the “\"Using AI makes you complicit\"” debate."
+    },
+    {
+     "to": "ne3a",
+     "note": "“Every technology has losers; what counts is the net effect”, in the “\"AI is completely fine, there are no real ethical concerns\"” debate."
+    }
+   ]
   },
   {
    "id": "bn1",
@@ -61,6 +71,10 @@
     {
      "to": "mr0",
      "note": "The newest results on AI doing math and research."
+    },
+    {
+     "to": "e2",
+     "note": "“AI could help cut emissions elsewhere”, in the “\"AI is bad for the environment\"” debate."
     }
    ]
   },
@@ -135,6 +149,10 @@
     {
      "to": "hl1",
      "note": "The same Swedish screening trial, with more detail."
+    },
+    {
+     "to": "sl1",
+     "note": "“Most of the risk isn't from medical AI”, in the “\"Slowing AI down costs lives\"” debate."
     }
    ],
    "checked": "2026-11"

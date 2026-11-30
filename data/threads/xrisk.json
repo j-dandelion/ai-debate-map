@@ -42,6 +42,10 @@
     {
      "to": "ri3",
      "note": "The labs' own statement that safe self-improvement is unsolved."
+    },
+    {
+     "to": "hp0",
+     "note": "“AI doom talk is marketing”, in the “\"AI doom talk is marketing\"” debate."
     }
    ]
   },
@@ -82,6 +86,10 @@
     {
      "to": "au0",
      "note": "The 'just autocomplete' counter-claim."
+    },
+    {
+     "to": "ag2a",
+     "note": "“Independent researchers report fast progress too”, in the “\"Human-level AI is only a few years away\"” debate."
     }
    ],
    "cx": "How capable today's AI really is, and how fast that is changing.",
@@ -256,7 +264,13 @@
    ],
    "checked": "2026-11",
    "why": "Sound logic, backed by a large international expert report.",
-   "by": "People worried about extinction risk"
+   "by": "People worried about extinction risk",
+   "xr": [
+    {
+     "to": "sl2",
+     "note": "“Lives lost in a catastrophe count too”, in the “\"Slowing AI down costs lives\"” debate."
+    }
+   ]
   },
   {
    "id": "x2a1a1",
@@ -323,6 +337,10 @@
     {
      "to": "hy1a",
      "note": "A critique of 'if we don't, someone worse will'."
+    },
+    {
+     "to": "rc1",
+     "note": "“Racing pressure pushes safety aside”, in the “\"We must build it before authoritarian rivals do\"” debate."
     }
    ]
   },
@@ -394,7 +412,13 @@
    "kind": "values",
    "checked": "2026-11",
    "why": "Shows the same oversight helps with both, with a real misuse incident.",
-   "by": "People worried about extinction risk"
+   "by": "People worried about extinction risk",
+   "xr": [
+    {
+     "to": "hp2",
+     "note": "“Present and future risks aren't rivals”, in the “\"AI doom talk is marketing\"” debate."
+    }
+   ]
   },
   {
    "checked": "2026-11",

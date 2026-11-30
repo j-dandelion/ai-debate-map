@@ -33,6 +33,10 @@
     {
      "to": "fa0",
      "note": "The dignity and meaning-of-work version of the jobs argument."
+    },
+    {
+     "to": "a3a",
+     "note": "“Soon that applies to everyone”, in the “\"AI is gutting creative livelihoods\"” debate."
     }
    ],
    "body": [
@@ -125,6 +129,10 @@
     {
      "to": "a1a1a",
      "note": "The same problem for young artists."
+    },
+    {
+     "to": "cr1",
+     "note": "“Ways into many careers are shrinking”, in the “Will AI take my job? Should I still learn skills like coding?” debate."
     }
    ],
    "body": [
@@ -165,6 +173,12 @@
     "This reply answers the point about automation: the parent says the research behind a 1940 figure also finds that since 1980 automation has displaced work faster than new work has been added, and that the new jobs went to high-paid professionals and low-paid service workers, which hollowed out the middle.",
     "The reply says job loss is a policy problem. It says retraining, wage insurance and a safety net are the answer, and that the technology isn't the villain.",
     "The reply below says the policy isn't showing up. It says there's still no significant federal AI law and that federal effort has gone into blocking state AI rules instead, and that saying 'policy will handle it' while no policy is coming is an empty promise."
+   ],
+   "xr": [
+    {
+     "to": "fa3a",
+     "note": "“Losing work hurts far more than losing pay”, in the “\"AI threatens human dignity and the meaning of work\"” debate."
+    }
    ]
   },
   {
@@ -223,6 +237,10 @@
     {
      "to": "wr1",
      "note": "Continues in the wealth debate"
+    },
+    {
+     "to": "ab2",
+     "note": "“Abundance for whom?”, in the “\"AI will create abundance for everyone\"” debate."
     }
    ],
    "body": [
@@ -244,6 +262,14 @@
     {
      "to": "pv0",
      "note": "Continues in the 'Refusing AI is a privilege' debate"
+    },
+    {
+     "to": "wr2",
+     "note": "“AI helps the least experienced workers most”, in the “Will AI spread wealth around, or concentrate it?” debate."
+    },
+    {
+     "to": "wr3",
+     "note": "“Cheap AI spreads the gains as lower prices”, in the “Will AI spread wealth around, or concentrate it?” debate."
     }
    ],
    "cx": "Whether access to cheap help offsets profits flowing to owners.",

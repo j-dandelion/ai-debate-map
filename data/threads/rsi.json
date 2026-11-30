@@ -37,6 +37,14 @@
     {
      "to": "ag0",
      "note": "Whether human-level AI is close."
+    },
+    {
+     "to": "wl3",
+     "note": "“AI is now helping build the next AI”, in the “Is AI progress hitting a wall?” debate."
+    },
+    {
+     "to": "rc4a",
+     "note": "“The frontier is where a lasting lead would come from”, in the “\"We must build it before authoritarian rivals do\"” debate."
     }
    ]
   },
@@ -104,7 +112,13 @@
    "s": 2,
    "cx": "Whether a roughly 2x rise on well-specified benchmarks reflects real research progress, and whether a report that Anthropic partly redacted can show it.",
    "tk": "This is the best independent evidence so far, and it is hedged on every side: one company, Anthropic redacted most of the evidence METR found most informative, and the error bars are wide. It supports 'something real is happening' more than it supports any particular speed.",
-   "kind": "facts"
+   "kind": "facts",
+   "xr": [
+    {
+     "to": "ag2a",
+     "note": "“Independent researchers report fast progress too”, in the “\"Human-level AI is only a few years away\"” debate."
+    }
+   ]
   },
   {
    "id": "ri2",
@@ -126,6 +140,12 @@
     "Speeding up one step of a process only helps so much when the other steps stay slow. If writing code gets ten times faster but reviewing it, choosing what to build and running the experiments don't, the whole process speeds up by much less. Anthropic's essay lists these limits itself: humans may become the bottleneck for review, idea triage and coordination, and research taste is a human strength it isn't sure current methods can reproduce.",
     "It also sketches a scenario in which the trend stalls. Epoch AI, which studies AI trends, argues that research can't be split across unlimited workers, so even fully automated research may not take off as fast as simple models suggest.",
     "On this view, a lab producing eight times the code is not a lab producing eight times the progress."
+   ],
+   "xr": [
+    {
+     "to": "wl3a",
+     "note": "“Faster coding isn't faster progress”, in the “Is AI progress hitting a wall?” debate."
+    }
    ]
   },
   {
@@ -147,6 +167,10 @@
     {
      "to": "mr4",
      "note": "AI tools finding new results in computing and math."
+    },
+    {
+     "to": "wl3a1",
+     "note": "“AI can now run whole experiments, not just write code”, in the “Is AI progress hitting a wall?” debate."
     }
    ]
   },

@@ -84,6 +84,10 @@
     {
      "to": "ps0",
      "note": "The debate over chatbots and delusions."
+    },
+    {
+     "to": "p2a",
+     "note": "“People tell chatbots more”, in the “\"AI collects your private data\"” debate."
     }
    ],
    "body": [
@@ -103,7 +107,13 @@
    "cx": "Whether imperfect support is better than none for mental health.",
    "tk": "For mental health I'm more cautious than for legal help, because the stakes for vulnerable people are high. Clear limits and a handoff to a human in a crisis matter more than either a ban or no rules.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "ps3",
+     "note": "“Most people use it fine, and some are helped”, in the “\"Chatbots are pushing people into delusions\"” debate."
+    }
+   ]
   }
  ]
 }

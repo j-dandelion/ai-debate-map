@@ -24,7 +24,13 @@
     "ml2"
    ],
    "checked": "2026-11",
-   "why": "A clear moral argument backed by broad international support. The replies don't address the core claim."
+   "why": "A clear moral argument backed by broad international support. The replies don't address the core claim.",
+   "xr": [
+    {
+     "to": "mc1",
+     "note": "“Makers know the limits of what they built”, in the “Should AI companies be able to limit how the military uses their models?” debate."
+    }
+   ]
   },
   {
    "id": "ml1",

@@ -28,6 +28,14 @@
     {
      "to": "sb2",
      "note": "Platforms taking the gains."
+    },
+    {
+     "to": "mr5a",
+     "note": "“No human yet understands the proof”, in the “Is AI now doing real research, or just looking impressive?” debate."
+    },
+    {
+     "to": "bb2a",
+     "note": "“Demand is concentrated and partly circular”, in the “Is AI a financial bubble, and what happens if it pops?” debate."
     }
    ]
   },
@@ -72,7 +80,13 @@
     "k1a1"
    ],
    "checked": "2026-11",
-   "why": "Sourced on both the cost of building top models and the push against state laws."
+   "why": "Sourced on both the cost of building top models and the push against state laws.",
+   "xr": [
+    {
+     "to": "cp1",
+     "note": "“No rules locks them in too”, in the “\"Regulating AI now would lock in the big companies\"” debate."
+    }
+   ]
   },
   {
    "id": "k1a1",

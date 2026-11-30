@@ -298,7 +298,13 @@
    "cx": "Whether 'never' is a moral verdict or a negotiating position.",
    "tk": "Mostly a negotiating position, I think, with real moral feeling behind it. Read that way, it's coherent. Read as a universal moral rule, it doesn't hold up. The fair response is to engage the demands, not the slogan.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "et1",
+     "note": "“Consent and payment for training data”, in the “What would make an AI product ethical enough to use?” debate."
+    }
+   ]
   },
   {
    "id": "n4",

@@ -120,6 +120,10 @@
     {
      "to": "ps2a",
      "note": "The same self-grading problem in chatbot-psychosis fixes."
+    },
+    {
+     "to": "b1a",
+     "note": "“It could be audited, but mostly isn't”, in the “\"AI bakes in discrimination\"” debate."
     }
    ]
   }

@@ -25,6 +25,10 @@
     {
      "to": "n0",
      "note": "The 'never' position behind this claim."
+    },
+    {
+     "to": "ne1a1",
+     "note": "“Ordinary use still raises ordinary questions”, in the “\"AI is completely fine, there are no real ethical concerns\"” debate."
     }
    ],
    "body": [
@@ -76,6 +80,12 @@
     "This reply answers the claim that refusing AI means refusing its benefits too. The parent says AlphaFold won a share of the 2024 Chemistry Nobel, that an Anthropic-run AI security project reported over 10,000 serious software vulnerabilities in about a month, and that treating all AI use as complicity means turning those down as well.",
     "The reply says those benefits don't come from your chatbot use. Protein folding and security scanning don't depend on anyone generating images, and it says a critic can support AI for science and still object to consumer uses that carry the harms without the big payoffs.",
     "The reply below says consumer use pays for the research: money from everyday products funds the computing power and the labs that produce the breakthroughs."
+   ],
+   "xr": [
+    {
+     "to": "bn6",
+     "note": "“Benefits don't cancel harms”, in the “\"AI could be one of the most beneficial technologies ever\"” debate."
+    }
    ]
   },
   {
@@ -106,6 +116,12 @@
     "The reply says one person's use is a rounding error next to the energy, data and revenue involved, so, on this view, one person's refusal would barely change how much harm occurs.",
     "This argument does not need to deny the harms; it claims only that a single user's choice makes almost no difference to how much of them occurs.",
     "The next reply gives the standard answer: 'my part is too small to matter' excuses every shared harm, because everyone can say it. Whether that persuades depends on whether responsibility comes from the difference one person's use makes, or also from taking part in a practice with others, and philosophers disagree. A defender can also reply that avoiding participation is not the only way to respond to a harm."
+   ],
+   "xr": [
+    {
+     "to": "m2b",
+     "note": "“Refusing changes little in practice”, in the “\"The hard line against AI is mostly emotion\"” debate."
+    }
    ]
   },
   {

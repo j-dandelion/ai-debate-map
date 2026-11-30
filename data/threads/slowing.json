@@ -23,7 +23,13 @@
     "sl1",
     "sl2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "x2a1a1",
+     "note": "“Caution has a body count too”, in the “\"Advanced AI could take over and kill us all\"” debate."
+    }
+   ]
   },
   {
    "id": "sl1",
@@ -63,7 +69,13 @@
    "cx": "Whether the benefits and the risks can be separated.",
    "tk": "Partly. Many medical tools are narrow and low-risk, and some benefits do depend on the most advanced models. Oversight targeted at the most powerful systems seems better than either a pause or no brakes at all.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "bn6a",
+     "note": "“The same kinds of model now reach into science too”, in the “\"AI could be one of the most beneficial technologies ever\"” debate."
+    }
+   ]
   },
   {
    "id": "sl2",

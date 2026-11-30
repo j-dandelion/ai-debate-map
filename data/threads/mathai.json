@@ -31,6 +31,14 @@
     {
      "to": "bn1",
      "note": "The case that AI is already changing science."
+    },
+    {
+     "to": "wl0",
+     "note": "“Is AI progress hitting a wall?”, in the “Is AI progress hitting a wall?” debate."
+    },
+    {
+     "to": "wl4",
+     "note": "“AI is now producing new math and proofs”, in the “Is AI progress hitting a wall?” debate."
     }
    ],
    "body": [
@@ -82,6 +90,12 @@
     "Many 'new' results turned out to be rediscoveries. Kevin Barreto, a student who used GPT-5.2 Pro on Erdős problems, posted a 'solution' to Problem 333 on Christmas Day 2025. Hours later another user pointed out that a 1977 paper by Erdős and Donald Newman already settled it. Barreto said he had fallen for this twice and asked other contributors to focus on literature searches. DeepMind's own sweep of 700 problems labeled 'open' found that for nine, old solutions already existed.",
     "Checking is the other bottleneck. A contributor who got an AI solution to a problem said he lacks the background to verify it and relies on other mathematicians. Bloom warns that non-mathematicians are posting papers of 100 to 200 pages that no human has read or may ever read.",
     "On this view, the genuine results are real but sit inside a larger pile of rediscoveries and unchecked claims."
+   ],
+   "xr": [
+    {
+     "to": "wl4a",
+     "note": "“Checkable math says little about messy fields”, in the “Is AI progress hitting a wall?” debate."
+    }
    ]
   },
   {
@@ -388,6 +402,10 @@
     {
      "to": "mr3",
      "note": "Another dispute about how an AI-made result was announced."
+    },
+    {
+     "to": "wl4a",
+     "note": "“Checkable math says little about messy fields”, in the “Is AI progress hitting a wall?” debate."
     }
    ],
    "checked": "2026-11",

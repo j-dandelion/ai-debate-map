@@ -80,6 +80,12 @@
     "This reply answers the claim that AI can lift individual creativity. The parent cites an experiment published in Science Advances in which writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
     "The reply says the gains don't reach speakers of smaller languages. It says the gains aren't evenly shared, that models perform much worse in many African and other less-documented languages, so their speakers get worse tools, and that online content tilts further toward English.",
     "The reply below says that gap is closing. It says researchers are building test sets and data for dozens of African languages and newer models do better on them, though still well behind English."
+   ],
+   "xr": [
+    {
+     "to": "gs3",
+     "note": "“Access doesn't answer consent”, in the “\"AI is built on the Global South, for the Global North\"” debate."
+    }
    ]
   },
   {
@@ -130,7 +136,13 @@
    "tk": "It's reassuring that audiences filter it out, but the flood still costs platforms, artists who share the royalty pool, and anyone searching for music.",
    "kind": "facts",
    "checked": "2026-11",
-   "why": "Platform data that directly measures what listeners actually play."
+   "why": "Platform data that directly measures what listeners actually play.",
+   "xr": [
+    {
+     "to": "sp1",
+     "note": "“Most of it never gets seen”, in the “\"AI slop is ruining the internet\"” debate."
+    }
+   ]
   }
  ]
 }

@@ -22,7 +22,17 @@
     "op1",
     "op2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "in2a",
+     "note": "“A model is a file that can be copied”, in the “\"AI is inevitable, so resisting it is pointless\"” debate."
+    },
+    {
+     "to": "sb2a",
+     "note": "“Open models are the way out”, in the “\"AI lets anyone start a business\"” debate."
+    }
+   ]
   },
   {
    "id": "op1",

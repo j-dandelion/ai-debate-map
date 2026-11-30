@@ -169,6 +169,16 @@
     "This reply answers the point that the harm came from one reckless company, not AI. The parent says the harm in this example came from one company's design choices, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
     "The reply says freely available models make the safeguards optional. It says that once capable image models can be downloaded by anyone, the safeguards are only as strong as the least careful developer, and that the harm to victims doesn't depend on which company made the tool.",
     "The reply below says to go after the abuse with law. It says the 2025 TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made ones, a federal crime and requires platforms to remove them within 48 hours of a request, and that targeting abusers and platforms doesn't require banning image models."
+   ],
+   "xr": [
+    {
+     "to": "tl1",
+     "note": "“How a tool is designed shapes how it's used”, in the “\"AI is just a tool; the people who use it are responsible\"” debate."
+    },
+    {
+     "to": "op1",
+     "note": "“Once released, the safeguards can be stripped out”, in the “Should the most powerful AI models be open for anyone to download?” debate."
+    }
    ]
   },
   {
@@ -185,7 +195,13 @@
    "n": [],
    "kind": "values",
    "checked": "2026-11",
-   "why": "A real federal law that targets the abuse directly."
+   "why": "A real federal law that targets the abuse directly.",
+   "xr": [
+    {
+     "to": "cp2",
+     "note": "“Some harms need rules regardless”, in the “\"Regulating AI now would lock in the big companies\"” debate."
+    }
+   ]
   },
   {
    "id": "d3",

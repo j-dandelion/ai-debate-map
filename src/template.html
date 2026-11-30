@@ -245,6 +245,7 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .akey .bar{display:inline-block;width:22px;height:4px;border-radius:2px;background:var(--subtle)}
 .akey .wire{display:inline-block;width:22px;height:0;border-top:3px solid var(--subtle)}
 .alinks{pointer-events:none;position:sticky;bottom:10px;z-index:6;margin-top:12px;min-height:6.4em;font-size:14px;color:var(--soft);columns:2;column-gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(10,8,20,.4)}
+.alinks.one{columns:1}
 .alinks p{margin:0 0 6px;break-inside:avoid}
 .alinks b{color:var(--text);font-weight:600}
 @media(max-width:900px){.alinks{columns:1;min-height:0}}
@@ -274,6 +275,13 @@ nav.list select,nav.list input{width:100%;font-size:16px;padding:8px 10px;border
 .pt{display:block;width:100%;text-align:left;background:var(--overlay);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
 .pt:hover{border-color:var(--text)}
 .pt b{display:block}.pt span{color:var(--soft);font-size:14px}
+.vdrawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--surface);border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(10,8,20,.5);z-index:70;overflow:auto;padding:20px 22px}
+.vdrawer[hidden]{display:none}
+.vdrawer .cov{grid-template-columns:minmax(0,1fr)}
+.vhead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.vhead .h2{margin:0}
+#vscrim{position:fixed;inset:0;background:rgba(18,16,30,.6);z-index:65;display:none}
+#vscrim.on{display:block}
 .cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .cov h3{font-size:16px;margin:0 0 8px}
 .pc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
@@ -496,13 +504,12 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
  </div>
 </section>
 
-<section class="band" id="views" aria-labelledby="ch">
- <div class="wrap">
-  <h2 id="ch" class="h2">Whose views are on the map</h2>
-  <p class="verdict" id="covnote"></p>
-  <div class="cov" id="cov"></div>
- </div>
-</section>
+<aside class="vdrawer" id="views" role="dialog" aria-modal="true" aria-labelledby="ch" hidden>
+ <div class="vhead"><h2 id="ch" class="h2">Whose views are on the map</h2><button class="mini" id="closeviews" aria-label="Close">Close</button></div>
+ <p class="verdict" id="covnote"></p>
+ <div class="cov" id="cov"></div>
+</aside>
+<div id="vscrim"></div>
 
 <footer class="band">
  <div class="wrap">
@@ -723,7 +730,6 @@ function renderSheet(){if(isPhone()){renderReader();return}
  if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
  if(n.dp)h+=`<details><summary>Go deeper</summary><p>${esc(n.dp)}</p></details>`;
  h+=srcList(n.src);
- if(n.xr)h+=`<div class="xr">${n.xr.map(x=>`<button data-xr="${x.to}"><small>Related debate</small>${esc(nm(THR[x.to]))===esc(BY[x.to].t)?esc(nm(THR[x.to])):esc(nm(THR[x.to]))+": "+esc(BY[x.to].t)}${x.note?`<span class="xn">${esc(x.note)}</span>`:""}</button>`).join("")}</div>`;
  h+=`<div class="cardacts"><button class="mini" data-act="copy">Copy link</button><button class="mini" data-act="missing">My view isn't here</button>${n.w!=="q"?`<button class="mini" data-act="rate">I'd rate this differently</button>`:""}</div>`;
  if(n.n.length){
   h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}${visited.has(c)?" · read":""}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
@@ -734,6 +740,7 @@ function renderSheet(){if(isPhone()){renderReader();return}
   if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==THR[id]?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
   h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details></div>`;
  }
+ if(n.xr)h+=`<div class="xr">${n.xr.map(x=>`<button data-xr="${x.to}"><small>Related debate</small>${esc(nm(THR[x.to]))===esc(BY[x.to].t)?esc(nm(THR[x.to])):esc(nm(THR[x.to]))+": "+esc(BY[x.to].t)}${x.note?`<span class="xn">${esc(x.note)}</span>`:""}</button>`).join("")}</div>`;
  h+=`<div class="acts">${hist.length?`<button class="btn" data-back="1">Back to where you came from</button>`:""}${id!==THR[id].root?`<button class="btn" data-id="${THR[id].root}">Back to the opening</button>`:""}</div></div>`;
  const b=$("#sbody");b.innerHTML=h;b.scrollTop=0;
 }
@@ -860,7 +867,14 @@ const cnt=o=>THREADS.filter(t=>t.open===o).length;
 $("#verdict").innerHTML=`Across ${THREADS.length} debates (${cnt("against")} opening against AI, ${cnt("for")} for it, ${cnt("question")} as open questions), I rated <b>${crit.filter(n=>n.s===3).length} of ${crit.length}</b> skeptical moves and <b>${fav.filter(n=>n.s===3).length} of ${fav.length}</b> favorable moves as strong. The last word goes to the skeptical side in ${ends.filter(n=>n.w==="c").length} branches and the favorable side in ${ends.filter(n=>n.w==="d").length}. Of the ${ends.length} places debates bottom out, ${ends.filter(n=>n.kind==="values").length} are disagreements about values, ${ends.filter(n=>n.kind==="facts").length} could be settled by better evidence, and ${ends.filter(n=>n.kind==="prediction").length} are bets about the future.`;
 const pt=a=>`<button class="pt" data-id="${a[2]}"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></button>`;
 $("#exposed").innerHTML=SUMMARY.exposed.map(pt).join("");$("#weak").innerHTML=SUMMARY.weak.map(pt).join("");
-const jump=e=>{const b=e.target.closest("[data-id]");if(!b)return;hist=[];go(b.dataset.id,{outside:true})};
+
+function openViews(){$("#views").hidden=false;$("#vscrim").classList.add("on");$("#closeviews").focus()}
+function closeViews(){if($("#views").hidden)return;$("#views").hidden=true;$("#vscrim").classList.remove("on")}
+document.addEventListener("click",e=>{const a=e.target.closest('a[href="#views"]');if(a){e.preventDefault();closeNav();openViews()}});
+$("#closeviews").addEventListener("click",closeViews);$("#vscrim").addEventListener("click",closeViews);
+addEventListener("keydown",e=>{if(e.key==="Escape")closeViews()});
+if(location.hash==="#views")openViews();
+const jump=e=>{const b=e.target.closest("[data-id]");if(!b)return;closeViews();hist=[];go(b.dataset.id,{outside:true})};
 ["#exposed","#weak","#tally","#cov"].forEach(s=>$(s).addEventListener("click",jump));
 const per=THREADS.map(t=>{const ids=[];const w=id=>{ids.push(BY[id]);BY[id].n.forEach(w)};w(t.root);const e=ids.filter(n=>!n.n.length);return {t,sc:ids.filter(n=>n.w==="c"&&n.s===3).length,sd:ids.filter(n=>n.w==="d"&&n.s===3).length,lc:e.filter(n=>n.w==="c").length,ld:e.filter(n=>n.w==="d").length}});
 const mx=Math.max(...per.map(p=>p.sc+p.sd),1);
@@ -903,7 +917,7 @@ function drawAtlasLines(){
   return `<path data-a="${a}" data-b="${b}" style="--w:${[1.1,1.9,2.6,3.2][Math.min(c,4)-1]}" d="${d}"/>`}).join("");
 }
 const ALDEF="Thicker lines mean more links between two debates. Point at a debate to see what it connects to.";
-function listAtlas(id){const el=$("#alinks");if(!id){el.textContent=ALDEF;return}
+function listAtlas(id){const el=$("#alinks");el.classList.toggle("one",!id);if(!id){el.textContent=ALDEF;return}
  const cnt={};LINKS.forEach(([a,b,c])=>{if(a===id)cnt[b]=c;if(b===id)cnt[a]=c});
  const ids=Object.keys(cnt).sort((x,y)=>cnt[y]-cnt[x]||readOf(TBYID[x])-readOf(TBYID[y]));
  const row=o=>{const t=TBYID[o];const out=(OUTN[id]||[]).find(z=>z.to===o);const inn=(INN[id]||[]).find(z=>z.from===o);

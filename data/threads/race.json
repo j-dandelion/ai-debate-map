@@ -39,6 +39,14 @@
     {
      "to": "in0",
      "note": "Whether \"inevitable\" is a fact or a way of ending the argument"
+    },
+    {
+     "to": "in2a1a",
+     "note": "“The two biggest hosts are rivals”, in the “\"AI is inevitable, so resisting it is pointless\"” debate."
+    },
+    {
+     "to": "ml2",
+     "note": "“A country under attack can't afford to wait”, in the “\"Machines must never decide to kill\"” debate."
     }
    ]
   },
@@ -345,7 +353,13 @@
    "cx": "Whether using AI gives other countries a real say in how it is built.",
    "tk": "Adoption is spread widely, but the ability to build the most capable systems sits in two countries. The disagreement is whether using AI gives other countries real influence.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "in2a1",
+     "note": "“The costliest systems do have chokepoints”, in the “\"AI is inevitable, so resisting it is pointless\"” debate."
+    }
+   ]
   }
  ]
 }

@@ -14,7 +14,7 @@ You have web search. Use web search only; if you try web fetch and it asks for p
 4. **Self-reporting.** If a company in the evidence (including Anthropic, OpenAI or Google) is the source of its own figures, does the text say so? Does any text speak in the voice of an AI or refer to its maker?
 5. **Copyright.** Are there quotes over 15 words, more than one quote from a single source, or close paraphrase that mirrors a source's sentences?
 6. **Writing.** Is it plain language, with short sentences and no unexplained jargon? Is each body 120 to 300 words, in 2 to 4 paragraphs? Does any title promise more than its move says?
-7. **Structure.** Does each reply actually answer its parent? Are any moves bundled two-in-one? Does the end point's crux name the real disagreement?
+7. **Structure.** Does each reply actually answer its parent? Are any moves bundled two-in-one? Does the end point's crux name the real disagreement? Does every cross-debate link run both ways, from the exact move to the exact move (`node scripts/check.js` enforces this)?
 
 Answer in this format:
 

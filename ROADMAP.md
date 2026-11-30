@@ -11,7 +11,7 @@ Run `node scripts/check.js` for live numbers. At the end of this round:
 - Last word: skeptical side 87, favorable side 97. In v1 it was 36 to 15.
 - Strong moves: skeptical side 68 of 256, favorable side 33 of 263
 - In-depth bodies: 304 of 559 moves (54%)
-- Cross-debate links: 121 debate pairs, 91 of them two-way
+- Cross-debate links: 122 debate pairs, all two-way, and every link runs both ways between the exact moves (enforced by `node scripts/check.js`). Standing rule.
 - 30 perspectives tracked: 28 drafted, 2 partly covered, none signed off yet
 
 **Known open issue:** the skeptical side still has twice as many moves rated strong. It may be honest (critics often make narrow, well-evidenced points, while defenders make broad ones), or it may be leftover overcorrection by Claude. Only an outside re-rating can tell (see Phase 1).

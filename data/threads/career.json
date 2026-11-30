@@ -19,7 +19,13 @@
     "cr1",
     "cr2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "xr": [
+    {
+     "to": "j0",
+     "note": "“AI will take people's jobs”, in the “\"AI will take people's jobs\"” debate."
+    }
+   ]
   },
   {
    "id": "cr1",
@@ -82,6 +88,12 @@
     "This reply answers the opening question, 'Will AI take my job, and should I still learn skills like coding?' It says most jobs are bundles of tasks, and that AI usually takes over some of the tasks in a job, not the whole job.",
     "It adds that where AI works alongside people, employment is flat or rising.",
     "The reply below says losing the easy tasks can still cost jobs. If AI does the routine half of five people's work, a company may only need three of them, and thinking task by task can hide job cuts."
+   ],
+   "xr": [
+    {
+     "to": "j3a",
+     "note": "“Then it depends which jobs”, in the “\"AI will take people's jobs\"” debate."
+    }
    ]
   },
   {
