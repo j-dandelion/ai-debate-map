@@ -99,7 +99,7 @@
    "w": "d",
    "t": "Demand keeps outrunning supply",
    "s": 2,
-   "x": "Cloud providers say they're limited by power and chips, not by customers, and AI revenue is growing fast.",
+   "x": "Cloud providers say they're limited by power and chips rather than by customers, and AI revenue is growing fast.",
    "src": [
     "bubble_tnw"
    ],
@@ -109,7 +109,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the question of whether AI is a financial bubble and what happens if it pops. The parent says Big Tech's 2026 capital spending runs to hundreds of billions of dollars, that in early November 2026 a sharp sell-off pulled the Nasdaq into correction territory, and that some AI chip and power stocks were down 20% to 60% from their 2026 peaks.",
-    "The reply says demand keeps outrunning supply. It says cloud providers say they're limited by power and chips, not by customers, and that AI revenue is growing fast.",
+    "The reply says demand keeps outrunning supply. It says cloud providers say they're limited by power and chips rather than by customers, and that AI revenue is growing fast.",
     "The reply below says demand is concentrated and partly circular. It says a small number of AI labs account for much of the demand, often paid for with money from the same suppliers, and that if a few of them stumble, that demand can disappear quickly."
    ]
   },
@@ -124,7 +124,7 @@
    ],
    "n": [],
    "cx": "How fragile demand is when it rests on a few customers.",
-   "tk": "This is the risk I'd watch. It doesn't mean a crash is coming, but demand concentrated in a few customers makes one more likely.",
+   "tk": "This is the risk I'd watch. Demand concentrated in a few customers makes a crash more likely, though that does not mean one is coming.",
    "kind": "prediction",
    "checked": "2026-11",
    "xr": [
@@ -156,7 +156,7 @@
    "body": [
     "This reply answers the question of whether AI is a financial bubble and what happens if it pops. The parent says Big Tech's 2026 capital spending runs to hundreds of billions of dollars, that in early November 2026 a sharp sell-off pulled the Nasdaq into correction territory, and that some AI chip and power stocks were down 20% to 60% from their 2026 peaks.",
     "The reply says that if it pops, people who never bet on AI pay too. It says the biggest cloud companies were set to spend about $800 billion in 2026, that one estimate puts tech investment at around a third of US economic growth this year, that tech stocks are a huge share of the index funds in retirement accounts, and that utilities are building power for data centers that may never come.",
-    "Three replies below respond to it. One says busts leave useful infrastructure behind, one says it's mostly paid for with profits, not debt, and one says ratepayers are getting protections."
+    "Three replies below respond to it. One says busts leave useful infrastructure behind, one says it's mostly paid for with profits instead of debt, and one says ratepayers are getting protections."
    ]
   },
   {
@@ -218,7 +218,7 @@
    "id": "bb3b",
    "w": "d",
    "s": 2,
-   "t": "It's mostly paid for with profits, not debt",
+   "t": "It's mostly paid for with profits instead of debt",
    "x": "Unlike 2008, a pop wouldn't cascade through lenders. The 2008 crash spread through borrowed money. The biggest AI spenders are among the most profitable companies in history, paying mostly from their own cash flow.",
    "src": [
     "bubble_tnw"
@@ -228,7 +228,7 @@
    ],
    "body": [
     "This reply answers the claim that if it pops, people who never bet on AI pay too. The parent says tech stocks are a huge share of the index funds in retirement accounts and that utilities are building power for data centers that may never come.",
-    "The reply says it's mostly paid for with profits, not debt. Unlike 2008, it says a pop wouldn't cascade through lenders. It says the 2008 crash spread through borrowed money, while the biggest AI spenders are among the most profitable companies in history and pay mostly from their own cash flow.",
+    "The reply says it's mostly paid for with profits instead of debt. Unlike 2008, it says a pop wouldn't cascade through lenders. It says the 2008 crash spread through borrowed money, while the biggest AI spenders are among the most profitable companies in history and pay mostly from their own cash flow.",
     "The reply below says the borrowing is growing fast. Bond issuance by the biggest cloud companies jumped from about $20 billion in 2024 to $109 billion in 2025, and more is going through off-balance-sheet deals (borrowing arranged so it stays off the companies' own books) with private credit funds, which the Bank for International Settlements has called 'shadow borrowing'."
    ]
   },
@@ -248,9 +248,9 @@
    ],
    "why": "Precise figures from bond-market data and the Bank for International Settlements, and it claims only that borrowing is rising, not that a crisis is coming.",
    "body": [
-    "This reply answers the claim that it's mostly paid for with profits, not debt. The parent says that unlike 2008, a pop wouldn't cascade through lenders, and that the biggest AI spenders are among the most profitable companies in history, paying mostly from their own cash flow.",
+    "This reply answers the claim that it's mostly paid for with profits instead of debt. The parent says that unlike 2008, a pop wouldn't cascade through lenders, and that the biggest AI spenders are among the most profitable companies in history, paying mostly from their own cash flow.",
     "The reply says the borrowing is growing fast. It says bond issuance by the biggest cloud companies jumped from about $20 billion in 2024 to $109 billion in 2025, and that more is going through off-balance-sheet deals (borrowing arranged so it stays off the companies' own books) with private credit funds, which the Bank for International Settlements has called 'shadow borrowing'.",
-    "The reply below says these are some of the safest borrowers there are. It says the big spenders mostly carry A to AA credit ratings (high ratings that mean lenders see little risk of default), so the bond part of this borrowing is mostly rated low-risk, not the shaky lending that brought down banks in 2008, and that off-balance-sheet private-credit deals are not covered by those ratings."
+    "The reply below says these are some of the safest borrowers there are. It says the big spenders mostly carry A to AA credit ratings (high ratings that mean lenders see little risk of default), so the bond part of this borrowing is mostly rated low-risk, unlike the shaky lending that brought down banks in 2008, and that off-balance-sheet private-credit deals are not covered by those ratings."
    ]
   },
   {
@@ -259,7 +259,7 @@
    "w": "d",
    "s": 2,
    "t": "These are some of the safest borrowers there are",
-   "x": "The big spenders mostly carry A to AA credit ratings, so the bond part of this borrowing is mostly investment-grade, not the kind of shaky lending that brought down banks in 2008. Off-balance-sheet private-credit deals are not covered by those ratings.",
+   "x": "The big spenders mostly carry A to AA credit ratings, so the bond part of this borrowing is mostly investment-grade, unlike the kind of shaky lending that brought down banks in 2008. Off-balance-sheet private-credit deals are not covered by those ratings.",
    "src": [
     "iese_debt"
    ],

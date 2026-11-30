@@ -153,13 +153,13 @@
    "body": [
     "This reply answers the point that people get answers faster, and that's the point. The parent says search exists to answer questions, and that if a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
     "The reply says that if the sources wither, the answers get worse. It says AI answers depend on sites people write, and that a 2024 study in Nature found that models trained again and again on AI-made text degrade, losing rare details first.",
-    "The reply below says the decline in quality comes from replacing human data with AI-made data, not from adding to it. It says follow-up work found the decline doesn't happen when AI-made data is added alongside the original human data instead of replacing it, and that the real question is whether new human writing keeps getting made and paid for."
+    "The reply below says the decline in quality comes from replacing human data with AI-made data, and that adding to it is not the cause. It says follow-up work found the decline doesn't happen when AI-made data is added alongside the original human data instead of replacing it, and that the real question is whether new human writing keeps getting made and paid for."
    ]
   },
   {
    "id": "sp2a1a",
    "w": "d",
-   "t": "Collapse comes from replacing human data, not adding to it",
+   "t": "Replacing human data causes collapse, and adding to it does not",
    "x": "Follow-up work found the decline doesn't happen when AI-made data is added alongside the original human data instead of replacing it. The real question is whether new human writing keeps getting made and paid for.",
    "src": [
     "gerstgrasser",

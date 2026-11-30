@@ -39,7 +39,7 @@
    "t": "The gains go to capital, and capital is concentrated",
    "x": "Workers' share of US income fell to 52.8% in mid-2026, the lowest since records began in 1947. The richest 10% of households own about 87% of stocks, so when AI lifts company values, most of the gain lands with them.",
    "by": "Labor economists, unions and progressive policymakers",
-   "why": "Both figures are official statistics, and the move only claims where gains are going now, not where they must go forever.",
+   "why": "Both figures are official statistics, and the move only claims where gains are going now, without claiming where they must go forever.",
    "body": [
     "AI is capital-heavy. Building it takes chips, data centers and power, paid for by a few very large companies, and running it takes far fewer workers than the work it replaces. When a company swaps payroll for software, the savings show up as profit, and profit goes to whoever owns the shares.",
     "That is already the direction of travel. The share of US income going to workers' pay and benefits fell to 52.8% in the second quarter of 2026, the lowest since 1947, while corporate profits' share rose from about 7% in 1980 to nearly 12%. Ownership is lopsided too: Federal Reserve data show the top 10% of households hold about 87% of stocks.",
@@ -85,7 +85,7 @@
    "body": [
     "The defender's point is that the gains from AI don't flow only to a small group of owners, because many households own stock, mostly indirectly. Gallup's April 2025 reading is that 62% of US adults own stock, matching 2024 and up from 61% in 2023. Gallup counts individual stocks plus stocks held through a mutual fund or a retirement account such as a 401(k) or IRA, so much of that ownership is through funds.",
     "The same page shows who is left out. Ownership is 87% in households earning $100,000 or more, 71% in middle-income households ($50,000 to $99,999) and 28% in households earning under $50,000. By age it is 44% for 18-to-29-year-olds, 65% for 30 to 49, 72% for 50 to 64 and 61% for 65 and over. It was 62% on average from 2001 to 2007, mostly below 60% after the 2008 financial crisis (with lows of 52% in 2013 and 2016), and back above 60% in 2023.",
-    "Gallup surveys by telephone and reports a combined sample of 2,007 US adults across the 2024 and 2025 readings, with a margin of sampling error of plus or minus four percentage points. The figure says how many people own some stock, not how much they own, which is the critic's reply: ownership is broad but shallow."
+    "Gallup surveys by telephone and reports a combined sample of 2,007 US adults across the 2024 and 2025 readings, with a margin of sampling error of plus or minus four percentage points. The figure counts how many people own some stock and says nothing about how much they own, which is the critic's reply: ownership is broad but shallow."
    ]
   },
   {
@@ -123,7 +123,7 @@
    "checked": "2026-11",
    "body": [
     "The defender's point is historical: each wave of automation raised fears that machines would take the income, and over the long run the fears were not borne out in aggregate. The supporting evidence is the Autor, Chin, Salomons and Seegmiller study of US census data from 1940 to 2018, which found that roughly 60% of the jobs people hold today did not exist as occupations in 1940, and that there has been no period without some new work being created.",
-    "That is evidence about jobs, not directly about wages or about who captured the gains, and the same research reports that on net, particularly since 1980, technology has replaced more US jobs than it has generated and has widened the wage gap. So the study supports the long-run pattern the defender describes and also the qualification the critic adds in reply. The MIT News articles don't state that wages rose with productivity; that part of the claim needs its own source.",
+    "That is evidence about jobs. It does not speak directly to wages or to who captured the gains, and the same research reports that on net, particularly since 1980, technology has replaced more US jobs than it has generated and has widened the wage gap. So the study supports the long-run pattern the defender describes and also the qualification the critic adds in reply. The MIT News articles don't state that wages rose with productivity; that part of the claim needs its own source.",
     "The reply from the critic's side is that the long run can take a lifetime, and that since 1980 the workers displaced by automation have seen their relative wages fall."
    ]
   },
@@ -150,7 +150,7 @@
    "checked": "2026-11",
    "body": [
     "The post-1980 part of this reply rests on an NBER working paper, 'Tasks, Automation, and the Rise in US Wage Inequality' by Daron Acemoglu and Pascual Restrepo (June 2021; later published in Econometrica in 2022). Its abstract reports that between 50% and 70% of changes in the US wage structure over four decades are linked to relative wage declines of worker groups specialized in routine tasks in industries with rapid automation. It says models including task displacement explain much of the change in education differentials between 1980 and 2016.",
-    "The authors argue that rising market power, markups and deunionization do not appear to play a major role in US wage inequality, and that large changes in wage inequality can occur alongside only modest productivity gains. These are the paper's own claims, and the abstract concerns relative wages, not whether living standards rose.",
+    "The authors argue that rising market power, markups and deunionization do not appear to play a major role in US wage inequality, and that large changes in wage inequality can occur alongside only modest productivity gains. These are the paper's own claims, and the abstract concerns relative wages. Whether living standards rose is a separate question.",
     "The claim about Britain's industrial revolution, where wages lagged output for decades, and the claim that gains were shared where workers and voters forced it, rest on the cited MIT Shaping Work page and were not rechecked for this write-up."
    ]
   },
@@ -198,7 +198,7 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "The reply makes two points. The first is a reasoning point: if AI lets novices do a veteran's work, employers may need fewer veterans or pay less for skill, so narrowing the gap between workers doesn't by itself raise anyone's pay. The data in the cited sources doesn't address that, so it is an argument, not a finding. For context, the study that the previous move relies on (Brynjolfsson, Li and Raymond, NBER Working Paper 31161) covered 5,179 customer-support agents, found a 14% average rise in issues resolved per hour and 34% for novice and low-skilled workers, found minimal impact for experienced workers, and reports higher employee retention.",
+    "The reply makes two points. The first is a reasoning point: if AI lets novices do a veteran's work, employers may need fewer veterans or pay less for skill, so narrowing the gap between workers doesn't by itself raise anyone's pay. The data in the cited sources doesn't address that, so it is only an argument. For context, the study that the previous move relies on (Brynjolfsson, Li and Raymond, NBER Working Paper 31161) covered 5,179 customer-support agents, found a 14% average rise in issues resolved per hour and 34% for novice and low-skilled workers, found minimal impact for experienced workers, and reports higher employee retention.",
     "The second point is that the leveling doesn't always happen, and the evidence is a five-month randomized controlled trial of 640 Kenyan entrepreneurs, run by researchers at Berkeley Haas and Harvard Business School. Participants received either a standard business guide or a GPT-4-powered AI mentor on WhatsApp. There was no evidence of a positive average effect on business performance. Entrepreneurs who started above the median saw profits or revenue rise 15%, and those below the median saw revenues fall 8%.",
     "The researchers say both groups asked a similar number of questions of similar general quality, but the lower performers asked about harder problems, such as stiff competition, a drought or needing capital to survive, which would be difficult for AI or even humans to solve. They say the benefits depended on which tasks entrepreneurs brought to the AI, and that in open-ended settings entrepreneurs would likely need complementary skills training and financial resources. One of the researchers described the intervention as positive for a subset of participants and 'not a one-size-fits-all solution'. The two studies differ in setting, tool and worker type, so neither settles the other."
    ]
@@ -244,7 +244,7 @@
    "src": [],
    "n": [],
    "cx": "Whether cheaper goods and services make up for a smaller share of income.",
-   "tk": "I think cheap AI is one of the most real benefits on this map, but it's a benefit, not a share. Calling it redistribution mixes up the two.",
+   "tk": "I think cheap AI is one of the most real benefits on this map, but a benefit is a different thing from a share. Calling it redistribution mixes up the two.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -314,7 +314,7 @@
    ],
    "n": [],
    "cx": "Whether governments will choose to share AI's gains, and in what form.",
-   "tk": "This is a political choice, not a technical one, so I can't predict it. The technology doesn't decide who gets the money; laws do.",
+   "tk": "This is a political choice rather than a technical one, so I can't predict it. The technology doesn't decide who gets the money; laws do.",
    "kind": "prediction",
    "checked": "2026-11"
   },
@@ -336,14 +336,14 @@
    "body": [
     "This reply answers the claim that governments can share the gains on purpose. The parent says that in 2026 Congress saw a token tax, a robot tax, data center taxes, and a bill to put half the stock of the biggest AI firms into a public fund paying every American about $1,000 a year, and that Alaska has paid oil dividends to residents for decades.",
     "The reply says taxing AI is harder than it sounds. It asks what counts as one robot or one token, says payroll taxes bring in about $1.8 trillion a year against about $404 billion from corporate taxes, so replacing workers can shrink the tax base faster than AI profits refill it, and adds that free-market critics say AI taxes would slow the gains they're meant to share.",
-    "The reply below says to tax capital, not robots. It says some economists, including authors at Brookings, suggest changing how capital is taxed in general, such as corporate profits and capital gains, instead of trying to define 'AI' in the tax code, which sidesteps the definition problem."
+    "The reply below says to tax capital instead of robots. It says some economists, including authors at Brookings, suggest changing how capital is taxed in general, such as corporate profits and capital gains, instead of trying to define 'AI' in the tax code, which sidesteps the definition problem."
    ]
   },
   {
    "id": "wr4b1",
    "w": "d",
    "s": 2,
-   "t": "Then tax capital, not robots",
+   "t": "Then tax capital and leave robots alone",
    "x": "Some economists, including authors at Brookings, suggest changing how capital is taxed in general, such as corporate profits and capital gains, instead of trying to define 'AI' in the tax code. That sidesteps the definition problem.",
    "src": [
     "tr_aitax"

@@ -77,7 +77,7 @@
    "body": [
     "This reply answers the claim that humans are biased too, and AI can be audited. The parent says you can test a model on thousands of cases and fix it, and that you can't audit a hiring manager's gut.",
     "The reply says it could be audited, but mostly isn't. It says that apart from one New York City law, there's no requirement for independent audits of hiring AI, and that in one study people given an AI's recommendations copied its biases.",
-    "The reply below says to require audits: it says the fix is rules, not giving up a tool that could end up fairer than people."
+    "The reply below says to require audits. It says the fix is rules, without giving up a tool that could end up fairer than people."
    ]
   },
   {
@@ -85,11 +85,11 @@
    "w": "d",
    "t": "Then require audits",
    "s": 2,
-   "x": "The fix is rules, not giving up a tool that could end up fairer than people.",
+   "x": "The fix is rules, without giving up a tool that could end up fairer than people.",
    "src": [],
    "n": [],
    "cx": "Whether to use it now and fix it later, or require proof of fairness first.",
-   "tk": "I agree with the defender on direction and the critic on timing. High-stakes decisions about people should require testing before use, not after the harm.",
+   "tk": "I agree with the defender on direction and the critic on timing. High-stakes decisions about people should require testing before use, instead of after the harm.",
    "kind": "values",
    "checked": "2026-11",
    "xr": [

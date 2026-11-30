@@ -66,6 +66,8 @@ console.log(`last word: c ${ends.filter(n => n.w === "c").length}, d ${ends.filt
 const deep = NODES.filter(n => n.body), words = n => (n.body || []).join(" ").split(/\s+/).length;
 const firstTwo = NODES.filter(n => !par[n.id] || !par[par[n.id]]);
 console.log(`depth: ${deep.length}/${NODES.length} moves have an in-depth body (${Math.round(deep.length / NODES.length * 100)}%); openings and first replies: ${firstTwo.filter(n => n.body).length}/${firstTwo.length}`);
+const contrast = deep.filter(n => (n.body.join(" ").match(/[a-z')], not (?!only|just|merely|yet|all |every|always|even|necessarily|until|because|a lot|that )/g) || []).length > 2);
+if (contrast.length) warn.push(`${contrast.length} bodies use "X, not Y" more than twice (reads as machine-written): ${contrast.map(n => n.id).join(", ")}`);
 const thin = deep.filter(n => words(n) < 80);
 if (thin.length) warn.push(`${thin.length} in-depth bodies are under 80 words: ${thin.map(n => n.id).join(", ")}`);
 const full = THREADS.filter(t => Object.keys(home).filter(i => home[i] === t.id).every(i => by[i].body)).map(t => t.id);

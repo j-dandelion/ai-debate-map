@@ -29,7 +29,7 @@
    "w": "d",
    "t": "AI-supported screening finds more cancers",
    "s": 3,
-   "x": "Where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight, not a ban. In a Swedish trial of more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
+   "x": "Where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight instead of a ban. In a Swedish trial of more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
    "src": [
     "masai"
    ],
@@ -47,7 +47,7 @@
    ],
    "body": [
     "This reply answers the claim that AI shouldn't make health decisions. The parent says a class action alleges that UnitedHealth used an algorithm to cut off rehab care for elderly patients and that about 90% of appealed denials got reversed, and that a judge let parts of the case go forward in 2025.",
-    "The reply says that where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight, not a ban, and it cites a Swedish trial of more than 100,000 women in which mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
+    "The reply says that where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight instead of a ban, and it cites a Swedish trial of more than 100,000 women in which mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
     "Two replies below respond to it. One says supporting doctors isn't deciding for them: radiologists still reviewed the scans in that trial, and its authors say it doesn't support replacing doctors. The other says mental-health chatbots can do harm."
    ]
   },
@@ -91,7 +91,7 @@
     }
    ],
    "body": [
-    "This reply answers the claim that AI catches cancers doctors miss. The parent says that where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight, not a ban, and it cites a Swedish trial of more than 100,000 women in which mammograms read with AI support found more cancers without more false alarms.",
+    "This reply answers the claim that AI catches cancers doctors miss. The parent says that where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight and doesn't call for a ban, and it cites a Swedish trial of more than 100,000 women in which mammograms read with AI support found more cancers without more false alarms.",
     "The reply says mental-health chatbots can do harm. It says outside doctor-supervised screening there is often no such oversight, and health AI can do harm, citing Illinois's 2025 ban on AI providing therapy, following restrictions in Nevada and Utah, over harmful advice given to vulnerable people.",
     "The reply below says many people have no therapist at all. With long waitlists and high costs, some people find chatbots helpful between sessions or in place of them, and it says bans don't create more therapists."
    ]

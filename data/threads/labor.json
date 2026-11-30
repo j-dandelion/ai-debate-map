@@ -55,13 +55,13 @@
    "body": [
     "This reply answers the claim that labeling and content moderation are outsourced to places like Kenya. The parent says labeling and content moderation are outsourced to places like Kenya, and that a Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
     "The reply says those wages are good locally. It says many young people seek out these jobs because unemployment is high, and that the pay can beat local alternatives.",
-    "The reply below says the issue is trauma and protection, not pay rates. Workers describe lasting psychological harm, weak mental-health support, sudden layoffs and retaliation for organizing, and it says Kenya has no law regulating data-labeling work and workers have formed unions such as the Data Labelers Association."
+    "The reply below says the issue is trauma and protection, rather than pay rates. Workers describe lasting psychological harm, weak mental-health support, sudden layoffs and retaliation for organizing, and it says Kenya has no law regulating data-labeling work and workers have formed unions such as the Data Labelers Association."
    ]
   },
   {
    "id": "l1a",
    "w": "c",
-   "t": "The issue is trauma and protection, not pay rates",
+   "t": "The issue is trauma and protection rather than pay rates",
    "s": 3,
    "x": "Workers describe lasting psychological harm, weak mental-health support, sudden layoffs and retaliation for organizing. Kenya has no law regulating data-labeling work, and workers have formed unions such as the Data Labelers Association to push back.",
    "src": [
@@ -81,7 +81,7 @@
    "w": "d",
    "t": "Every supply chain has this problem",
    "s": 2,
-   "x": "Low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules, not something peculiar to AI.",
+   "x": "Low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules instead of anything peculiar to AI.",
    "src": [],
    "n": [
     "l2a"
@@ -89,7 +89,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI runs on exploited workers. The parent says labeling and content moderation are outsourced to places like Kenya, and that a Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
-    "The reply says every supply chain has this problem. It says low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules, not something peculiar to AI.",
+    "The reply says every supply chain has this problem. It says low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules instead of anything peculiar to AI.",
     "The reply below says to agree and push on all of them. It says the consistent position is to demand standards across every supply chain, and that AI companies are among the richest in the world and paying their moderators fairly would cost them little."
    ]
   },

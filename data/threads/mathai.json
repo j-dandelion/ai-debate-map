@@ -64,10 +64,10 @@
    "checked": "2026-11",
    "s": 3,
    "by": "AI researchers and many mathematicians who have reviewed the results",
-   "why": "Mathematicians outside OpenAI, invited by OpenAI, checked the unit distance result, and the DeepMind proofs were machine-checked. The replies question how often this happens and how it is reported, not whether it happened.",
+   "why": "Mathematicians outside OpenAI, invited by OpenAI, checked the unit distance result, and the DeepMind proofs were machine-checked. The replies question how often this happens and how it is reported, and do not dispute that it happened.",
    "body": [
     "The unit distance result is the clearest case. Erdős asked in 1946 how many pairs among n points on a plane can be exactly one unit apart, and conjectured a limit on how fast that number can grow. An OpenAI model found arrangements that beat the limit, using an unexpected link to deep results in algebra. Gowers, a Fields medalist, wrote that if a human had submitted the paper to Annals of Mathematics he would have recommended acceptance, and Noga Alon wrote that AI tools may change mathematical research in a dramatic way. OpenAI chose the outside mathematicians who checked and commented on the proof.",
-    "It isn't only one lab. A DeepMind team reported an agent that autonomously solved 9 of 353 open Erdős problems at a reported cost of a few hundred dollars each, not counting the many failed attempts, with proofs written in Lean, a language a computer can check. Amateurs and students using public models also solved some problems earlier in the year.",
+    "It isn't only one lab. A DeepMind team reported an agent that autonomously solved 9 of 353 open Erdős problems at a reported cost of a few hundred dollars each, excluding the many failed attempts, with proofs written in Lean, a language a computer can check. Amateurs and students using public models also solved some problems earlier in the year.",
     "On this view, the question of whether AI can produce real new mathematics has been answered. The debate is now about how often, at what cost and with what credit."
    ]
   },
@@ -110,7 +110,7 @@
    "checked": "2026-11",
    "s": 2,
    "cx": "Whether results that can be machine-checked are enough to count as discoveries, or whether people need to understand them too.",
-   "tk": "Checking and understanding are different bars: verification settles whether a proof is right, not whether anyone learns from it.",
+   "tk": "Checking and understanding are different bars: verification settles whether a proof is right and says nothing about whether anyone learns from it.",
    "kind": "values"
   },
   {
@@ -360,7 +360,7 @@
   {
    "id": "mr5b1",
    "w": "d",
-   "t": "Here the checked statement came from Mathlib, not from the proof",
+   "t": "Here the checked statement came from Mathlib instead of from the proof",
    "x": "The Lean FRO and Mathlib statement says the theorem proved was compared with Mathlib's existing definition of the Riemann hypothesis by two independent tools, and that the exported proof was checked by Lean's official checker and several others, including two that come with a formal proof, relative to set theory, that they cannot accept a false proof. The checks ran on a frozen export of the proof, out of reach of hypothetical malicious code in the Lean sources. The current definition includes the s ≠ 1 condition.",
    "s": 2,
    "src": [
@@ -434,7 +434,7 @@
    "body": [
     "This reply answers the claim that AI results arrive faster than people can vet them. The parent gives the case of an AI 'solution' that Erdős had already proved in 1977, and warns of long AI-assisted papers that no human has read. A sibling reply says computer-checked proofs address the checking problem.",
     "The reply says AI also helps with vetting. It cites Ravi Vakil, who posted a 940-page manuscript by Alessandro Masullo claiming a proof of the generalized Riemann hypothesis, described by Vakil as all human, with no AI. Vakil wrote that about eight hours later several people had contacted him to report problems in the proof, identified with the assistance of different AI models, and that all issues would need to be resolved to the community's satisfaction before the proof would be accepted as true.",
-    "The reply offers this as one example, in which reviewers used AI models to find problems quickly in a proof that Vakil describes as written without AI. It speaks to how fast problems were found, not to how many claims there are."
+    "The reply offers this as one example, in which reviewers used AI models to find problems quickly in a proof that Vakil describes as written without AI. It speaks to how fast problems were found. How many claims there are is a separate question."
    ]
   },
   {

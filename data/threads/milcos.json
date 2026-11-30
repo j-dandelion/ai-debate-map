@@ -43,7 +43,7 @@
   {
    "id": "mc1a",
    "w": "d",
-   "t": "Elected officials, not vendors, decide how the military operates",
+   "t": "Elected officials decide how the military operates; vendors don't",
    "x": "Even if the model has limits, managing them is an operational judgment that elected officials and the chain of command answer for. Defense Secretary Hegseth argued the Pentagon shouldn't be limited by a vendor's rules and should be able to use the technology for any lawful use. A Pentagon spokesperson said the department had no interest in mass domestic surveillance or autonomous weapons, and that it would not let any company dictate how it makes operational decisions. According to Axios, the Pentagon also publicly called Anthropic's limits 'philosophical' and 'woke', and a senior official said the dispute 'was never personal for us'; Axios also reported that Trump called Anthropic 'radical leftists' and that the Pentagon's lead AI negotiator, Emil Michael, called Amodei a 'liar'. Anthropic describes its limits as safety limits tied to current model reliability.",
    "s": 2,
    "src": [
@@ -154,7 +154,7 @@
    "id": "mc2a1",
    "w": "c",
    "t": "A judge found little basis for the claimed security risk",
-   "x": "The California judge called the evidence that Anthropic was a national-security risk slim, according to NPR, and found that its public statements were a substantial motivating factor in the designation. She also found the Pentagon's continued pursuit of a deal after designating the company inconsistent with a genuine fear of sabotage. Anthropic won four of its five claims. Anthropic says its objections concerned how its models would be used, not a security flaw; the D.C. Circuit majority treated enforcement of those limits as the risk.",
+   "x": "The California judge called the evidence that Anthropic was a national-security risk slim, according to NPR, and found that its public statements were a substantial motivating factor in the designation. She also found the Pentagon's continued pursuit of a deal after designating the company inconsistent with a genuine fear of sabotage. Anthropic won four of its five claims. Anthropic says its objections were about how its models would be used and did not involve a security flaw; the D.C. Circuit majority treated enforcement of those limits as the risk.",
    "s": 2,
    "src": [
     "npr_lin_aug",
@@ -169,8 +169,8 @@
    "id": "mc2a1a",
    "w": "d",
    "s": 2,
-   "t": "A divided appeals court said the test is what a vendor does, not why",
-   "x": "On September 25 a divided D.C. Circuit panel upheld a separate designation under a 2018 supply-chain law. The majority said the question turns on what Anthropic does, not why it does it, and cited instances where Claude's restrictions stopped it from performing tasks requested by government users, leaving the department uncertain whether Claude would perform as needed in an ongoing operation. It held the First Amendment claim failed because Anthropic was excluded over refusing a contract term the department deemed essential, not for advocating regulation. It said it had no reason to doubt Anthropic's good intentions and distinguished the California ruling, which concerned a different statute; Anthropic and The Hill describe the two rulings as in conflict on the First Amendment. Judge Henderson dissented, arguing the government read the statute too broadly and that a risk finding should require a 'significant risk', and warned that any replacement contractor would face the same choice between accepting the department's terms and being designated. Anthropic filed for rehearing en banc on October 13; no ruling was found as of this check.",
+   "t": "A divided appeals court said the test is what a vendor does, regardless of why",
+   "x": "On September 25 a divided D.C. Circuit panel upheld a separate designation under a 2018 supply-chain law. The majority said the question turns on what Anthropic does regardless of why it does it, and cited instances where Claude's restrictions stopped it from performing tasks requested by government users, leaving the department uncertain whether Claude would perform as needed in an ongoing operation. It held the First Amendment claim failed because Anthropic was excluded over refusing a contract term the department deemed essential, rather than for advocating regulation. It said it had no reason to doubt Anthropic's good intentions and distinguished the California ruling, which concerned a different statute; Anthropic and The Hill describe the two rulings as in conflict on the First Amendment. Judge Henderson dissented, arguing the government read the statute too broadly and that a risk finding should require a 'significant risk', and warned that any replacement contractor would face the same choice between accepting the department's terms and being designated. Anthropic filed for rehearing en banc on October 13; no ruling was found as of this check.",
    "src": [
     "ctv_dc",
     "hill_dc",
@@ -179,7 +179,7 @@
    ],
    "n": [],
    "cx": "Whether a government can brand a domestic supplier a security risk because of the limits it sets.",
-   "tk": "Two courts have so far split by statute and by reasoning: one found the designation illegal retaliation, the other allowed a separate designation and rejected a retaliation theory for it. The D.C. ruling covers defense work, not the whole federal government. Anthropic's rehearing petition at the D.C. Circuit and the government's Ninth Circuit appeal of the California ruling were both pending in the sources found as of late November 2026.",
+   "tk": "Two courts have so far split by statute and by reasoning: one found the designation illegal retaliation, the other allowed a separate designation and rejected a retaliation theory for it. The D.C. ruling covers defense work and doesn't extend to the whole federal government. Anthropic's rehearing petition at the D.C. Circuit and the government's Ninth Circuit appeal of the California ruling were both pending in the sources found as of late November 2026.",
    "kind": "facts",
    "checked": "2026-11"
   }

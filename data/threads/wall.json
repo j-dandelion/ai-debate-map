@@ -126,7 +126,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that scaling is running out of steam. It says the newest measurements show no slowdown yet, and that the pace may even be rising.",
-    "On Nov 5, 2026, METR, an evaluator that took no payment from Anthropic (though Anthropic provided free tokens for the work), published an assessment estimating that the growth rate of Anthropic's version of Epoch's capability index has been 1.9 times its earlier rate since October 2025, with a 95% range of 1.5 to 2.8 times. METR's staff estimate that about 80% of the current acceleration is due to AI being used in AI research, with substantial uncertainty. Two things limit how much weight this carries. Anthropic supplied the scores and held redaction rights, and removed most of the evidence METR found most informative. METR also says the evidence leans on tasks that are easy to grade automatically, so it may overstate real-world impact. And it is a trend, not a law.",
+    "On Nov 5, 2026, METR, an evaluator that took no payment from Anthropic (though Anthropic provided free tokens for the work), published an assessment estimating that the growth rate of Anthropic's version of Epoch's capability index has been 1.9 times its earlier rate since October 2025, with a 95% range of 1.5 to 2.8 times. METR's staff estimate that about 80% of the current acceleration is due to AI being used in AI research, with substantial uncertainty. Two things limit how much weight this carries. Anthropic supplied the scores and held redaction rights, and removed most of the evidence METR found most informative. METR also says the evidence leans on tasks that are easy to grade automatically, so it may overstate real-world impact. And it is only a trend.",
     "The reply below says the instruments may run out before the progress does."
    ]
   },
@@ -161,7 +161,7 @@
    ],
    "n": [],
    "cx": "Whether a trend measured on benchmarks that are nearly maxed out can be trusted about what comes next.",
-   "tk": "The robustness check answers the worry about the past estimate, not the question of what the next stretch of benchmarks can measure.",
+   "tk": "The robustness check answers the worry about the past estimate and leaves aside the question of what the next stretch of benchmarks can measure.",
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
@@ -174,15 +174,15 @@
    "w": "d",
    "t": "New methods keep taking over",
    "s": 2,
-   "x": "When plain scaling slowed, reasoning models and agents took over. So far, a wall for one technique has meant a detour for the field, not a stop.",
+   "x": "When plain scaling slowed, reasoning models and agents took over. So far, a wall for one technique has sent the field on a detour without stopping it.",
    "src": [],
    "n": [
     "wl2a"
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that AI progress is hitting a wall by pointing to what happened when one method slowed. When plain scaling, making models bigger, paid off less, reasoning models and agents took over. The reply says that so far a wall for one technique has meant a detour for the field, not a stop.",
-    "The argument is from track record: when plain scaling slowed, other methods took its place, so the reply treats a limit on one technique as a detour, not a stop.",
+    "This reply answers the claim that AI progress is hitting a wall by pointing to what happened when one method slowed. When plain scaling, making models bigger, paid off less, reasoning models and agents took over. The reply says that so far a wall for one technique has sent the field on a detour without stopping it.",
+    "The argument is from track record: when plain scaling slowed, other methods took its place, so the reply treats a limit on one technique as a detour the field routes around.",
     "The reply below says this reasoning has a history on the other side: earlier AI booms in the 1970s and 1980s ended in 'AI winters' when promises outran results, and confidence that a new trick will always turn up is not itself evidence."
    ]
   },
@@ -345,7 +345,7 @@
   {
    "id": "wl5",
    "w": "c",
-   "t": "The limit may be money, not physics",
+   "t": "The limit may be money rather than physics",
    "s": 2,
    "x": "The physical inputs for bigger training runs look available, but money may not be. Training compute has grown about 5 times a year since 2020 and costs about 3.5 times a year. Epoch's 2024 analysis found runs about 10,000 times GPT-4's likely feasible by 2030, and noted that building them depends on a willingness to invest hundreds of billions of dollars.",
    "src": [
@@ -359,9 +359,9 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "This reply answers the question of whether AI progress is hitting a wall. It says the limit that matters may be money, not physics: the physical inputs for bigger training runs look available, but paying for them is a choice that can stop.",
+    "This reply answers the question of whether AI progress is hitting a wall. It says the limit that matters may be money. The physical inputs for bigger training runs look available, but paying for them is a choice that can stop.",
     "Epoch AI finds that training compute for frontier language models has grown about 5 times a year since 2020, with training costs rising about 3.5 times a year. Its 2024 analysis found that training runs of about 2e29 FLOP, roughly 10,000 times GPT-4's, are likely feasible by 2030, with power the constraint most likely to bind first. The International AI Safety Report 2026 reaches a similar view for the period to 2030, while noting that experts disagree about what happens after. Epoch adds that whether those runs happen depends on developers' willingness to invest hundreds of billions of dollars.",
-    "Skeptics say further spending is a bet on future returns, not a measurement. Supporters of the 'no wall' view reply that spending has so far followed results."
+    "Skeptics say further spending is a bet on future returns rather than a measurement. Supporters of the 'no wall' view reply that spending has so far followed results."
    ]
   }
  ]

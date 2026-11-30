@@ -29,14 +29,14 @@
    ],
    "body": [
     "This opening starts from a long-standing observation: one-on-one tutoring is widely described as one of the most effective ways to teach, and its cost has kept it out of reach for most students. If AI can supply a patient tutor to every student, the cost barrier falls.",
-    "The argument is about potential, not current use. It says the means to deliver individual attention at scale now exists.",
-    "The replies ask whether that potential is what is actually happening. One says a sizable share of students use chatbots to get the work done, not to learn from it; about 1 in 10 teens say they do all or most schoolwork with AI's help. The other says learning needs struggle, and that tools which remove it may weaken memory and engagement."
+    "The argument is about potential, and leaves current use aside. It says the means to deliver individual attention at scale now exists.",
+    "The replies ask whether that potential is what is actually happening. One says a sizable share of students use chatbots to get the work done rather than to learn from it; about 1 in 10 teens say they do all or most schoolwork with AI's help. The other says learning needs struggle, and that tools which remove it may weaken memory and engagement."
    ]
   },
   {
    "id": "tu1",
    "w": "c",
-   "t": "Many students use it to do the work, not learn from it",
+   "t": "Many students use it to do the work rather than to learn from it",
    "s": 2,
    "x": "About 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of their schoolwork with AI's help. So a patient tutor is not what a sizable share is using.",
    "src": [
@@ -58,7 +58,7 @@
    ],
    "body": [
     "This reply answers the claim that AI tutors could transform education. The parent says one-on-one tutoring is one of the most effective ways to teach and has always been expensive, and that AI could give every student a patient tutor.",
-    "The reply says many students use it to do the work, not learn from it. About 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of their schoolwork with AI's help, so it says a patient tutor is not what a sizable share is using.",
+    "The reply says many students use it to do the work rather than to learn from it. About 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of their schoolwork with AI's help, so it says a patient tutor is not what a sizable share is using.",
     "The reply below says design matters: tools built to ask questions instead of handing over answers, and assignments that use AI openly, can steer students toward learning."
    ]
   },
@@ -71,7 +71,7 @@
    "src": [],
    "n": [],
    "cx": "Whether schools can shape how students use AI.",
-   "tk": "I think the tutoring potential is real and mostly unrealized. Ordinary chatbots are built to answer questions, not to teach.",
+   "tk": "I think the tutoring potential is real and mostly unrealized. Ordinary chatbots are built to answer questions rather than to teach.",
    "kind": "prediction",
    "checked": "2026-11"
   },

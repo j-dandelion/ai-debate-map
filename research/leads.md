@@ -88,3 +88,5 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 
 - Art-direction replies: film credit (US work-for-hire vs EU co-authorship) and workshop-assistant claims have no source yet; add an art-history or guild reference. Consider a move on the Copyright Office's own note that future tools might change the answer. The back-link notes added Nov 30 are templated; hand-polish them.
 - Mathai unit (pending): primary pages for the Nov 23 VP vs VNP claims. Fortnow's and Aaronson's blogs are readable (Aaronson: bounds exp(Ω(log^{4/3} n)) Anthropic and exp(Ω(log^{5/4} n)) OpenAI, outside characteristic 2, he has not checked them). The Anthropic GitHub README is blocked by robots and OpenAI's history page fetched stale, so README statements about checking rest on one secondary page (vibemathlab).
+
+- Style follow-up: thin out "rather than" / "instead of" (about 80 each after the contrast pass) with plain two-sentence splits or the positive half alone. Some rewrites dropped a negative half (e.g. su3, gs1); check them if a debate gets a deeper pass. wr3a and wr4a1 `tk` lines still use first person.

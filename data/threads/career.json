@@ -76,7 +76,7 @@
    "w": "d",
    "t": "Most jobs are bundles of tasks",
    "s": 2,
-   "x": "AI usually takes over some of the tasks in a job, not the whole job. Where AI works alongside people, employment is flat or rising.",
+   "x": "AI usually takes over only some of the tasks in a job. Where AI works alongside people, employment is flat or rising.",
    "src": [
     "canaries"
    ],
@@ -85,7 +85,7 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the opening question, 'Will AI take my job, and should I still learn skills like coding?' It says most jobs are bundles of tasks, and that AI usually takes over some of the tasks in a job, not the whole job.",
+    "This reply answers the opening question, 'Will AI take my job, and should I still learn skills like coding?' It says most jobs are bundles of tasks, and that AI usually takes over only some of the tasks in a job.",
     "It adds that where AI works alongside people, employment is flat or rising.",
     "The reply below says losing the easy tasks can still cost jobs. If AI does the routine half of five people's work, a company may only need three of them, and thinking task by task can hide job cuts."
    ],

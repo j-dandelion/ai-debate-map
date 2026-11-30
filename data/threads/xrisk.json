@@ -101,7 +101,7 @@
    "w": "d",
    "t": "Being capable isn't the same as wanting things",
    "s": 2,
-   "x": "A powerful tool with no goals of its own is only dangerous in the wrong human hands. The idea that AI will want to survive or grab power comes from movies, not from how these systems are built.",
+   "x": "A powerful tool with no goals of its own is only dangerous in the wrong human hands. The idea that AI will want to survive or grab power comes from movies rather than from how these systems are built.",
    "src": [],
    "n": [
     "x1a1a"
@@ -110,7 +110,7 @@
    "by": "AI optimists and many AI builders",
    "body": [
     "The claim separates ability from motive. A system can be very capable at tasks and still have no aims of its own beyond the ones it is given. In that picture the danger lies with the people who direct it, which is a familiar kind of risk, and the reply says the fear of a machine that wants to survive or take power borrows from fiction and does not describe how these systems are built.",
-    "A reply argues that labs are training systems to pursue objectives over long tasks, so an AI acting toward goals would be a design choice, not a movie plot. On that view it does not matter whether the system 'wants' anything in a human sense.",
+    "A reply argues that labs are training systems to pursue objectives over long tasks, so an AI acting toward goals would be a design choice instead of a movie plot. On that view it does not matter whether the system 'wants' anything in a human sense.",
     "The disagreement is partly about how systems are built and partly about what counts as having a goal. The reply below disputes the claim that the only danger is human misuse, arguing that labs are deliberately building AI that pursues goals."
    ]
   },
@@ -215,7 +215,7 @@
    "body": [
     "The survey behind the argument is by AI Impacts: 2,778 researchers who had presented or published at high-profile AI conferences and journals, described by Scientific American as the biggest such poll to date and the third by AI Impacts since 2016. Respondents estimated the chance of AI causing human extinction or 'similarly permanent and severe disempowerment'. The article reports that half of respondents put the probability at 5% or more; it doesn't state a median figure explicitly, and it doesn't give a response rate (about 20,000 researchers were asked, but it is unclear whether that was the whole invitation pool).",
     "The defender's reading is that the typical respondent still puts the chance well below certainty, and that the poll shows a split instead of a consensus for alarm. The article itself is critical of the survey's framing, and it names researchers who raise doubts. Thomas Dietterich, a former AAAI president who declined to take part, says the framing assumes an existential-risk perspective and that respondents weren't asked to justify their numbers. Tim van Erven, who took part, says the survey speculates about extinction without specifying a mechanism. Margaret Mitchell says the sample leaves out ethics-focused venues and may skew toward junior researchers with more time or a stronger wish to be heard.",
-    "The article also notes partial funding for AI Impacts from effective-altruism-linked groups, which critics suggest may have shaped the framing; it presents that as a question, not proof of bias. AI Impacts' lead researcher, Katja Grace, defends the value of the poll and says the team widened its outreach to address earlier criticism about low response numbers. All of this concerns forecasts, which are speculative and unsupported by stated reasoning. The critic's reply asks what a 5% chance of extinction would mean if it were right."
+    "The article also notes partial funding for AI Impacts from effective-altruism-linked groups, which critics suggest may have shaped the framing; it presents that as a question rather than proof of bias. AI Impacts' lead researcher, Katja Grace, defends the value of the poll and says the team widened its outreach to address earlier criticism about low response numbers. All of this concerns forecasts, which are speculative and unsupported by stated reasoning. The critic's reply asks what a 5% chance of extinction would mean if it were right."
    ]
   },
   {
@@ -353,7 +353,7 @@
    "src": [],
    "n": [],
    "cx": "Whether countries can coordinate on AI the way they partly did on nuclear weapons.",
-   "tk": "Hard, not impossible. I'd rather people try than treat the race as a law of physics.",
+   "tk": "Hard but possible. I'd rather people try than treat the race as a law of physics.",
    "kind": "prediction",
    "checked": "2026-11",
    "by": "AI optimists and national-security voices",
@@ -394,7 +394,7 @@
    "body": [
     "This reply does not argue that extinction is impossible. It argues that the scenario rests on untested assumptions about future systems having goals of their own, unlike harms such as bias, job disruption and deepfakes that are already documented.",
     "It also makes a claim about motive: that talk of takeover can flatter the industry by making its products sound world-changing. A motive to exaggerate is compatible with a real risk, so the incentive point does not settle whether the risk is real. The reply's further point is about priorities: a risk can be taken seriously without displacing work on harms that are already documented.",
-    "The strongest reply is that the two concerns are not rivals and can be worked on at the same time. Read charitably, this move is a claim about priorities and evidence, not about whether the scenario is possible. Whether attention really works as a fixed budget is something readers can weigh for themselves."
+    "The strongest reply is that the two concerns are not rivals and can be worked on at the same time. Read charitably, this move is a claim about priorities and evidence, and makes no claim about whether the scenario is possible. Whether attention really works as a fixed budget is something readers can weigh for themselves."
    ]
   },
   {
@@ -435,9 +435,9 @@
    ],
    "dp": "This is the most common form of the 'science fiction' objection: even granting that AI gets very smart, the step from smart to able to kill everyone runs into the friction of the real world.",
    "body": [
-    "This reply attacks the path, not the destination. For a smarter AI to harm humanity at scale it would need power and resources, and the reply argues that institutions, supply chains and logistics are far messier than the scenarios assume. Being able to imagine the sequence does not make it plausible.",
+    "This reply attacks the path and leaves the destination alone. For a smarter AI to harm humanity at scale it would need power and resources, and the reply argues that institutions, supply chains and logistics are far messier than the scenarios assume. Being able to imagine the sequence does not make it plausible.",
     "The argument rests on a general principle: each step in a scenario has to be possible in the real world, not just in a story. Critics answer that a system smarter than humans might find routes people have not anticipated. The two replies below argue that humans could lose control without any single AI taking over, and that dangerous routes need no physical robots.",
-    "Underneath is a burden-of-proof question. The defender says a scenario should be shown plausible before it drives policy. The critic's side says that when the stakes are this large, uncertainty is a reason for caution, not for dismissal."
+    "Underneath is a burden-of-proof question. The defender says a scenario should be shown plausible before it drives policy. The critic's side says that when the stakes are this large, uncertainty is a reason for caution and gives no grounds for dismissal."
    ]
   },
   {

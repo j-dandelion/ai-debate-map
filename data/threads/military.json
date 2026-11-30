@@ -57,7 +57,7 @@
    ],
    "n": [],
    "cx": "Whether a human must make each decision to use lethal force.",
-   "tk": "I think a human should be accountable for every decision to kill. Precision is a reason to use AI to help with targeting, not a reason to take the human out.",
+   "tk": "I think a human should be accountable for every decision to kill. Precision is a reason to use AI to help with targeting. It is no reason to take the human out.",
    "kind": "values",
    "checked": "2026-11"
   },

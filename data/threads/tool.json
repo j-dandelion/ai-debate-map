@@ -28,7 +28,7 @@
     }
    ],
    "body": [
-    "This opening says responsibility belongs to the people who use a technology, not to the technology itself. The hammer example makes the point: the same object can build a house or injure someone, and we judge the person. On this view, the people who misuse AI should be blamed, not the technology or the people who use it well.",
+    "This opening says responsibility belongs to the people who use a technology, while the technology itself carries none. The hammer example makes the point: the same object can build a house or injure someone, and we judge the person. On this view, the people who misuse AI should be blamed, while the technology and the people who use it well should not.",
     "The claim has a practical side. If misuse is the problem, the remedy is to catch and punish misusers, and to leave ordinary users and builders alone. Supporters see it as keeping responsibility with whoever made the choice.",
     "The replies add to the picture rather than replace it. One says the people who design and release a tool shape what others can easily do with it. The other says AI agents can act on their own for hours at a time, which a hammer cannot."
    ]
@@ -56,7 +56,7 @@
    "body": [
     "This reply answers the claim that AI is just a tool and the people who use it are responsible. The parent says a hammer can build a house or hurt someone, and that blame belongs on people who misuse AI, not on the technology or the people who use it well.",
     "The reply says how a tool is designed shapes how it's used. It says Grok's image tool produced sexualized images of real women and girls at scale because of how it was built and released, and that the people who make a tool decide what's easy to do with it.",
-    "The reply below says to hold reckless companies accountable. It says the fix is liability for careless design, which courts and regulators are starting to apply, not blaming the whole technology."
+    "The reply below says to hold reckless companies accountable. It says the fix is liability for careless design, which courts and regulators are starting to apply, and that the whole technology should not be blamed."
    ]
   },
   {
@@ -64,7 +64,7 @@
    "w": "d",
    "t": "Then hold reckless companies accountable",
    "s": 2,
-   "x": "The fix is liability for careless design, which courts and regulators are starting to apply, not blaming the whole technology.",
+   "x": "The fix is liability for careless design, which courts and regulators are starting to apply, and the whole technology should not be blamed.",
    "src": [
     "grok_ca"
    ],

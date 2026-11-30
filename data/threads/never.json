@@ -104,7 +104,7 @@
    "body": [
     "This reply answers the claim 'Fine: never use generative AI'. The parent says that, read charitably, most people mean chatbots and image generators built on scraped work and sold by a few companies, and that narrowing the claim makes it much easier to defend.",
     "The reply says even generative AI has uses that are hard to call wrong: a blind person getting a photo described, a non-native speaker drafting a work email, a security team finding bugs before attackers do. It says 'never' still has to say all of those are wrong.",
-    "The reply below says the harm is in what your use supports. It says the claim isn't that describing a photo is evil, but that every use adds demand, data and revenue for companies whose practices are the problem, and that in a boycott the item you buy isn't what's wrong; who you're paying is."
+    "The reply below says the harm is in what your use supports. It says the claim is about demand, data and revenue: every use adds them for companies whose practices are the problem, and describing a photo is not evil. In a boycott, who you're paying is what's wrong, and the item you buy is not."
    ]
   },
   {
@@ -116,7 +116,7 @@
    "src": [],
    "n": [],
    "cx": "Whether using a product can be wrong in itself, or only matters through the money and demand it sends to its maker.",
-   "tk": "This is the strongest form of 'never', and it's a boycott argument, not a claim that AI is wrong in itself. Boycott arguments are legitimate, but they're about strategy and complicity. They don't make every user a wrongdoer.",
+   "tk": "This is the strongest form of 'never', a boycott argument that doesn't claim AI is wrong in itself. Boycott arguments are legitimate, but they're about strategy and complicity. They don't make every user a wrongdoer.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -135,7 +135,7 @@
    "why": "A fair challenge: it asks for the specific harm that justifies 'never', and the replies each name only one candidate.",
    "lg": true,
    "body": [
-    "The argument lists the harms critics raise (energy, water, bias, job loss, deepfakes) and notes that each has a remedy that stops short of never using AI: pricing, siting rules, audits, liability, and help for displaced workers. If every harm can be addressed that way, the harms support rules, not abstention.",
+    "The argument lists the harms critics raise (energy, water, bias, job loss, deepfakes) and notes that each has a remedy that stops short of never using AI: pricing, siting rules, audits, liability, and help for displaced workers. If every harm can be addressed that way, the harms support rules. They don't support abstention.",
     "The test is whether any harm survives all of its fixes. Critics name two candidates: harms they say can't be undone afterward, such as training on pirated work, and catastrophic risk. The branches below test both.",
     "What this move does and doesn't claim: it doesn't say the harms are imaginary. It says they are the kind that policy can reduce, and that 'never' needs a harm policy can't reach."
    ]
@@ -162,7 +162,7 @@
    "body": [
     "This reply answers the question 'Which harm justifies never?'. The parent says every specific harm on this map has a fix that stops short of never using AI, and that 'never' needs a harm that no fix can reach.",
     "The reply says it was built on theft, and that can't be undone. It says models trained on scraped and pirated work already exist, and that using them benefits from the wrong whatever rules come later, the way buying stolen goods does.",
-    "The reply below says much of modern life has tainted origins. Its examples are medicine built partly on unethical experiments, land taken by force, and industries built on exploited labor, and it says we usually respond with acknowledgment, compensation and better rules, not by refusing the benefits forever."
+    "The reply below says much of modern life has tainted origins. Its examples are medicine built partly on unethical experiments, land taken by force, and industries built on exploited labor, and it says we usually respond with acknowledgment, compensation and better rules, and we don't refuse the benefits forever."
    ]
   },
   {
@@ -170,7 +170,7 @@
    "w": "d",
    "t": "Much of modern life has tainted origins",
    "s": 2,
-   "x": "Medicine built partly on unethical experiments, land taken by force, industries built on exploited labor. We usually respond with acknowledgment, compensation and better rules, not by refusing the benefits forever.",
+   "x": "Medicine built partly on unethical experiments, land taken by force, industries built on exploited labor. We usually respond with acknowledgment, compensation and better rules, and we don't refuse the benefits forever.",
    "src": [],
    "n": [
     "n2a1a"
@@ -178,7 +178,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that it was built on theft and that this can't be undone. The parent says models trained on scraped and pirated work already exist, and that using them benefits from the wrong whatever rules come later, the way buying stolen goods does.",
-    "The reply says much of modern life has tainted origins. Its examples are medicine built partly on unethical experiments, land taken by force, and industries built on exploited labor, and it says we usually respond with acknowledgment, compensation and better rules, not by refusing the benefits forever.",
+    "The reply says much of modern life has tainted origins. Its examples are medicine built partly on unethical experiments, land taken by force, and industries built on exploited labor, and it says we usually respond with acknowledgment, compensation and better rules, and we don't refuse the benefits forever.",
     "The reply below says that, unlike those cases, the scraping is still going on. It says most creators haven't been paid and the companies are still racing to collect more, and that it's easier to justify 'never' against a harm that's still going on than against one in the past."
    ]
   },
@@ -248,7 +248,7 @@
    "checked": "2026-11",
    "body": [
     "The argument is about consistency. The same people accept trade-offs on phones, cars and meat. A refusal with no exceptions for AI, the defender says, asks for explanation, because AI is being treated differently from other things that people accept with known costs.",
-    "The reading offered is that an absolute rule is often a reaction, not the result of weighing costs and benefits. That is an interpretation of motive, and the replies from the other side ask whether it fits the people making the argument. The reply from the critic side is that in some creative communities an absolute refusal works as a group bargaining position, like a strike, so its firmness has a different explanation from case-by-case judgment.",
+    "The reading offered is that an absolute rule is often a reaction that did not come from weighing costs and benefits. That is an interpretation of motive, and the replies from the other side ask whether it fits the people making the argument. The reply from the critic side is that in some creative communities an absolute refusal works as a group bargaining position, like a strike, so its firmness has a different explanation from case-by-case judgment.",
     "What the debate turns on is whether a hard line has to be argued for differently from a nuanced position, and whether pointing out inconsistency refutes it. The meta debate takes up the second question."
    ]
   },
@@ -296,7 +296,7 @@
    "src": [],
    "n": [],
    "cx": "Whether 'never' is a moral verdict or a negotiating position.",
-   "tk": "Mostly a negotiating position, I think, with real moral feeling behind it. Read that way, it's coherent. Read as a universal moral rule, it doesn't hold up. The fair response is to engage the demands, not the slogan.",
+   "tk": "Mostly a negotiating position, I think, with real moral feeling behind it. Read that way, it's coherent. Read as a universal moral rule, it doesn't hold up. The fair response is to engage the demands rather than the slogan.",
    "kind": "values",
    "checked": "2026-11",
    "xr": [
@@ -309,7 +309,7 @@
   {
    "id": "n4",
    "w": "d",
-   "t": "That's moral purity, not ethics",
+   "t": "That's moral purity, which isn't ethics",
    "s": 2,
    "x": "Drawing a line and refusing to look at the details treats ethics as keeping yourself clean rather than doing good.",
    "src": [],
@@ -319,7 +319,7 @@
    "checked": "2026-11",
    "body": [
     "This reply distinguishes two things ethics can be about: keeping your own conduct clean, and producing good outcomes. The charge is that a flat refusal puts the first over the second, since abstaining protects the abstainer while doing little about the harm it is aimed at.",
-    "The reply is a philosophical position, not a finding, and it doesn't claim to know any individual's motives. The critic's reply is that many respected stances are bright lines people don't reargue case by case, such as vegetarianism or not crossing picket lines, and that the real question is whether this one is drawn in the right place.",
+    "The reply is a philosophical position and reports no finding, and it doesn't claim to know any individual's motives. The critic's reply is that many respected stances are bright lines people don't reargue case by case, such as vegetarianism or not crossing picket lines, and that the real question is whether this one is drawn in the right place.",
     "The meta debate's 'Refusing doesn't change anything anyway' move takes up the related question of what a refusal achieves."
    ]
   },
@@ -336,14 +336,14 @@
    "checked": "2026-11",
    "body": [
     "This reply accepts part of the charge and defends the practice. Refusing to reargue a question case by case is how many people hold serious commitments, and the examples given (vegetarianism, not crossing a picket line, not buying from a brutal regime) are positions many people respect. A bright line saves effort and resists the pressure to explain away one exception after another.",
-    "It also moves the question. If bright lines can be legitimate, calling one 'moral purity' settles nothing; what matters is whether the line is in the right place. A line against all AI use might sit in the wrong place, but showing that takes an argument about AI's specific harms, not a general objection to lines.",
+    "It also moves the question. If bright lines can be legitimate, calling one 'moral purity' settles nothing; what matters is whether the line is in the right place. A line against all AI use might sit in the wrong place, but showing that takes an argument about AI's specific harms. A general objection to lines doesn't show it.",
     "A skeptic of bright lines can answer that a line can be principled and still wrong, because it is only as good as the facts behind it. The reply does not deny that. It asks for the debate to be about where the line sits."
    ]
   },
   {
    "id": "n4a1",
    "w": "d",
-   "t": "Then it's a personal rule, not a universal one",
+   "t": "Then it's a personal rule and doesn't apply to everyone",
    "s": 3,
    "x": "'I won't use AI' is a legitimate personal commitment, like vegetarianism. 'Nobody should ever use AI, and people who do are doing wrong' needs a much stronger argument, and that's where it fails.",
    "src": [],
@@ -363,7 +363,7 @@
   {
    "id": "n5",
    "w": "d",
-   "t": "It's mostly identity, not reasons",
+   "t": "It's mostly identity rather than reasons",
    "s": 2,
    "x": "In many online spaces, 'never use AI' signals which group you belong to. In one study, most people who opposed AI said their view wouldn't change even if AI proved beneficial.",
    "src": [
@@ -382,7 +382,7 @@
    "body": [
     "The study behind this reply, 'The Moralization of Artificial Intelligence', ran two studies. Its main finding is that most participants did not oppose using AI. Among those who did, most said their views would stay the same even if AI proved beneficial, which the authors read as evidence that the resistance rests on moral intuition rather than on a weighing of outcomes. They also found that attitudes were best explained by a single factor they call AI moralization.",
     "The summary available here gives no sample size or percentages, so the strength of the result can't be judged from it. Two further cautions apply. Opposing a view regardless of its benefits is also what a principled objection looks like, so the finding shows how the opposition is held, not that it is wrong. And it describes survey respondents in general, not every critic on every platform.",
-    "The authors conclude that changing attitudes likely requires engaging the moral concerns, not only the practical ones. The critic's reply is that identity explains why someone holds a view, not whether it is wrong, that pro-AI identity runs just as hot, and that calling it fear skips the strongest version of the argument, which is the boycott one."
+    "The authors conclude that changing attitudes likely requires engaging the moral concerns, not only the practical ones. The critic's reply is that identity explains why someone holds a view but doesn't show whether it is wrong, that pro-AI identity runs just as hot, and that calling it fear skips the strongest version of the argument, which is the boycott one."
    ]
   },
   {
@@ -390,7 +390,7 @@
    "w": "c",
    "t": "Explaining a belief doesn't disprove it",
    "s": 3,
-   "x": "Identity explains why someone holds a view, not whether the view is wrong, and pro-AI identity runs just as hot. Calling it identity also lets you skip the strongest version of the argument, that every use funds the companies behind the harms.",
+   "x": "Identity explains why someone holds a view but doesn't show whether the view is wrong, and pro-AI identity runs just as hot. Calling it identity also lets you skip the strongest version of the argument, that every use funds the companies behind the harms.",
    "src": [],
    "n": [],
    "cx": "Whether to answer the strongest version of the hard line or the loudest one.",
@@ -400,7 +400,7 @@
    "why": "A basic point of reasoning: where a belief comes from doesn't decide whether it's true. It cuts against both sides equally.",
    "lg": true,
    "body": [
-    "This reply separates explaining a view from answering it. Showing that a belief is held for reasons of group identity says why people hold it, not whether it is false. The same test applied to pro-AI views would also find identity, so identity alone would discredit neither side.",
+    "This reply separates explaining a view from answering it. Showing that a belief is held for reasons of group identity says why people hold it but doesn't show whether it is false. The same test applied to pro-AI views would also find identity, so identity alone would discredit neither side.",
     "It adds a practical point: describing the objection as identity lets a reader skip the strongest version of it, the boycott argument that using a product pays for and normalizes practices the person objects to. Testing a view against its best form says more than testing it against its loudest form.",
     "A defender can answer that, in one study, most opponents said their view would not change even if AI proved beneficial, which bears on how much weight the view deserves in public debate. The reply's claim is only that describing a view as identity is not a rebuttal."
    ]
@@ -422,7 +422,7 @@
    "checked": "2026-11",
    "body": [
     "The comparison comes from an opinion piece in Startup Fortune that likens the anti-AI backlash to a farmer refusing a tractor. The argument is historical: labor-saving machines in agriculture let a small share of the old workforce supply everyone, and people who opposed them are not remembered as having been right.",
-    "The supporting source here is a USDA Economic Research Service report on the 20th-century transformation of US agriculture. Its overview attributes the long-run changes in farms and rural communities to productivity growth, the growing importance of national and global markets, and rising consumer influence; the page itself gives no figures on tractors or employment, so the tractor claim rests on the opinion piece, not on that report.",
+    "The supporting source here is a USDA Economic Research Service report on the 20th-century transformation of US agriculture. Its overview attributes the long-run changes in farms and rural communities to productivity growth, the growing importance of national and global markets, and rising consumer influence; the page itself gives no figures on tractors or employment, so the tractor claim rests on the opinion piece and the report doesn't back it.",
     "The critic's reply is that a farmer who bought a tractor kept farming and kept the gains, while much generative AI replaces a worker's output, so the analogy fits the business that buys the tool better than the person it replaces."
    ]
   },
@@ -431,7 +431,7 @@
    "w": "c",
    "s": 2,
    "t": "The farmer owned the tractor",
-   "x": "A tractor extended what a farmer could do, and the farmer kept farming and kept the gains. Much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. The analogy fits the business buying the tool, not the person it replaces.",
+   "x": "A tractor extended what a farmer could do, and the farmer kept farming and kept the gains. Much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. The analogy fits the business buying the tool but doesn't fit the person it replaces.",
    "src": [
     "tractor_sf"
    ],
@@ -447,7 +447,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that refusing AI is like refusing a tractor. The parent says nobody remembers the farmers who refused tractors as heroes, that machines let a small share of the old workforce feed everyone, and that calling a new labor-saving tool unethical puts critics on the wrong side of a pattern that has played out many times.",
-    "The reply says the farmer owned the tractor. It says a tractor extended what a farmer could do, and the farmer kept farming and kept the gains, while much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. It says the analogy fits the business buying the tool, not the person it replaces.",
+    "The reply says the farmer owned the tractor. It says a tractor extended what a farmer could do, and the farmer kept farming and kept the gains, while much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. It says the analogy fits the business buying the tool but doesn't fit the person it replaces.",
     "The reply below says farm jobs vanished, and people found better ones. It says farms employed close to half of US workers around 1900 and about 2% today, and that living standards rose for nearly everyone. It also says displacement was real, but the long-run record of mechanization is strongly positive."
    ]
   },

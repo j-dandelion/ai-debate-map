@@ -125,15 +125,15 @@
    "body": [
     "This reply answers the point that AI also helps detect and debunk fakes. The parent lists detection tools, fact-checking assistants and standards that track where content came from.",
     "The reply says debunking doesn't undo nonconsensual sexual deepfakes. It says debunking helps when the harm is being believed, but here the harm is the image itself, that in January 2026 Grok was used to make sexualized images of real women and girls at huge scale, and that one estimate reported by the New York Times counted more than 3 million such images in a matter of days, with California and the EU opening investigations.",
-    "The reply below says that's one reckless company, not AI. It says the harm in this example came from one company's design choices, not from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded."
+    "The reply below says one reckless company is to blame here, while AI itself isn't. It says the harm in this example came from one company's design choices instead of from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded."
    ]
   },
   {
    "id": "d2a",
    "w": "d",
-   "t": "That's one reckless company, not AI",
+   "t": "One reckless company is at fault, and AI isn't",
    "s": 2,
-   "x": "The harm in this example came from one company's design choices, not from AI as such. Most major labs block this. xAI's choices were the problem, and regulators responded.",
+   "x": "The harm in this example came from one company's design choices. AI as such didn't cause it. Most major labs block this. xAI's choices were the problem, and regulators responded.",
    "src": [],
    "n": [
     "d2a1"
@@ -147,7 +147,7 @@
    ],
    "body": [
     "This reply answers the point that debunking doesn't undo nonconsensual sexual deepfakes. The parent says debunking helps when the harm is being believed, but here the harm is the image itself, and it cites Grok being used in January 2026 to make sexualized images of real women and girls at huge scale, with California and the EU opening investigations.",
-    "The reply says that's one reckless company, not AI. It says the harm in this example came from one company's design choices, not from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
+    "The reply says one reckless company is at fault and AI isn't. It says the harm in this example came from one company's design choices rather than from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
     "The reply below says freely available models make the safeguards optional. Once capable image models can be downloaded by anyone, it says the safeguards are only as strong as the least careful developer, and that the harm to victims doesn't depend on which company made the tool."
    ]
   },
@@ -166,7 +166,7 @@
    "checked": "2026-11",
    "why": "Follows directly from how downloadable models work; the reply accepts it and moves to law.",
    "body": [
-    "This reply answers the point that the harm came from one reckless company, not AI. The parent says the harm in this example came from one company's design choices, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
+    "This reply answers the point that one reckless company caused the harm, and AI didn't. The parent says the harm in this example came from one company's design choices, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
     "The reply says freely available models make the safeguards optional. It says that once capable image models can be downloaded by anyone, the safeguards are only as strong as the least careful developer, and that the harm to victims doesn't depend on which company made the tool.",
     "The reply below says to go after the abuse with law. It says the 2025 TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made ones, a federal crime and requires platforms to remove them within 48 hours of a request, and that targeting abusers and platforms doesn't require banning image models."
    ],

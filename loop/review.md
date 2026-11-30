@@ -1,5 +1,7 @@
 # Reviewer prompt
 
+Owner preference (Nov 30, 2026): run reviewer and other subagents on Haiku (`model: haiku`) to limit usage, and keep the number of parallel agents small.
+
 Copy everything below the line into a fresh subagent. Append the unit's `git diff` and the list of source URLs it cites. Don't include the author's reasoning: the reviewer judges the change on its own.
 
 ---

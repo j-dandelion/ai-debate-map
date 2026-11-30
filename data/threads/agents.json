@@ -25,7 +25,7 @@
    "id": "aq1",
    "w": "d",
    "t": "Delegating is the point of an agent",
-   "x": "A tool that only suggests still leaves a person doing every step. Agents that can act finish the task, and organizations are deploying them quickly: a vendor-sponsored survey of 750 executives and technical leaders in April 2026 reported the number of agents roughly doubling in four months. That shows adoption, not that the agents delivered value. The vendor sells agent-management software, the results are self-reported, and the article gives no sampling or question wording. Measured capability is rising too: in METR's March 2025 analysis, the length of software tasks agents can complete at 50% reliability, measured by how long humans take, had doubled about every seven months since 2019 (METR's own page now says this reflects the data at publication and points to a newer task suite). That is a measure of task difficulty, not of how long an agent works unattended, and 50% reliability means failing half the time.",
+   "x": "A tool that only suggests still leaves a person doing every step. Agents that can act finish the task, and organizations are deploying them quickly: a vendor-sponsored survey of 750 executives and technical leaders in April 2026 reported the number of agents roughly doubling in four months. That shows adoption, not that the agents delivered value. The vendor sells agent-management software, the results are self-reported, and the article gives no sampling or question wording. Measured capability is rising too: in METR's March 2025 analysis, the length of software tasks agents can complete at 50% reliability, measured by how long humans take, had doubled about every seven months since 2019 (METR's own page now says this reflects the data at publication and points to a newer task suite). That measures task difficulty. It doesn't tell how long an agent works unattended, and 50% reliability means failing half the time.",
    "s": 2,
    "src": [
     "gravitee_tc",
@@ -113,7 +113,7 @@
    "id": "aq2a",
    "w": "d",
    "t": "Existing law already puts it on the deployer",
-   "x": "A British Columbia small-claims tribunal held that the chatbot was part of Air Canada's website, that the company was responsible for what it said and that it hadn't taken reasonable care. A Canadian law firm's 2026 commentary says those who design, deploy or control an agent may be liable for its wrongful acts. Tribunal rulings don't bind courts, and the commentary is mostly about outputs such as defamation, not autonomous actions. Defenders argue that new tools usually get handled by analogy to old duties.",
+   "x": "A British Columbia small-claims tribunal held that the chatbot was part of Air Canada's website, that the company was responsible for what it said and that it hadn't taken reasonable care. A Canadian law firm's 2026 commentary says those who design, deploy or control an agent may be liable for its wrongful acts. Tribunal rulings don't bind courts, and the commentary is mostly about outputs such as defamation rather than autonomous actions. Defenders argue that new tools usually get handled by analogy to old duties.",
    "s": 2,
    "src": [
     "aircanada_aba",
@@ -172,8 +172,8 @@
    "id": "aq3a",
    "w": "d",
    "s": 2,
-   "t": "Scams are managed, not eliminated, and people still use the web",
-   "x": "Phishing and fraud are never fully solved either, and people still use email and online banking. OpenAI describes layered safeguards: an automated attacker that probes its own agent, a rapid-response loop for patching, a logged-out mode, and advice to give agents specific instructions instead of broad access. It says its aim is to materially reduce real-world risk over time and raise the cost of exploitation. The argument is that the goal is a risk smaller than the benefit, not zero.",
+   "t": "Scams get managed without being eliminated, and people still use the web",
+   "x": "Phishing and fraud are never fully solved either, and people still use email and online banking. OpenAI describes layered safeguards: an automated attacker that probes its own agent, a rapid-response loop for patching, a logged-out mode, and advice to give agents specific instructions instead of broad access. It says its aim is to materially reduce real-world risk over time and raise the cost of exploitation. The argument is that the goal is a risk smaller than the benefit rather than zero risk.",
    "src": [
     "openai_atlas",
     "tc_openai_inj",
@@ -189,7 +189,7 @@
    "w": "c",
    "s": 2,
    "t": "The safe settings remove much of the point",
-   "x": "OpenAI says wide latitude makes it easier for hidden or malicious content to influence an agent. Its own advice is to limit access, avoid vague 'do whatever is needed' instructions and use logged-out modes. One summary of that guidance (Unite.AI) says following it reduces the product's appeal, though OpenAI also says narrow tasks make attacks harder, not impossible. The more an agent can do, the more one hidden instruction can cost.",
+   "x": "OpenAI says wide latitude makes it easier for hidden or malicious content to influence an agent. Its own advice is to limit access, avoid vague 'do whatever is needed' instructions and use logged-out modes. One summary of that guidance (Unite.AI) says following it reduces the product's appeal, though OpenAI also says narrow tasks make attacks harder without making them impossible. The more an agent can do, the more one hidden instruction can cost.",
    "src": [
     "openai_atlas",
     "aol_inj",

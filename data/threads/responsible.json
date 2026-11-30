@@ -89,7 +89,7 @@
    "w": "d",
    "t": "The people who use it",
    "s": 2,
-   "x": "Lawyers who file fake citations get sanctioned, not the chatbot maker. Professionals who use tools are responsible for their own work.",
+   "x": "Lawyers who file fake citations get sanctioned, and the chatbot maker does not. Professionals who use tools are responsible for their own work.",
    "src": [
     "halluc_bl"
    ],
@@ -99,7 +99,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the question of who's responsible when AI causes harm. The parent lists the person who used it, the company that built it, the company that deployed it, or nobody.",
-    "The reply says the people who use it. It says lawyers who file fake citations get sanctioned, not the chatbot maker, and that professionals who use tools are responsible for their own work.",
+    "The reply says the people who use it. It says lawyers who file fake citations get sanctioned while the chatbot maker does not, and that professionals who use tools are responsible for their own work.",
     "The reply below says users can't see inside the tool. It says that when a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook."
    ]
   },

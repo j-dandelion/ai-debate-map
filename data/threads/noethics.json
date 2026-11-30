@@ -62,8 +62,8 @@
    "id": "ne1a",
    "w": "d",
    "s": 2,
-   "t": "Those are misuse and policy problems, not reasons to avoid it",
-   "x": "Deepfake abuse and piracy are wrongs committed by specific people and companies. Using AI to summarize a report or debug code doesn't commit them, so the ethics belong to the abusers and the lawmakers, not to ordinary users.",
+   "t": "Those are misuse and policy problems that don't justify avoiding it",
+   "x": "Deepfake abuse and piracy are wrongs committed by specific people and companies. Using AI to summarize a report or debug code doesn't commit them, so the ethics belong to the abusers and the lawmakers, and ordinary users carry none of it.",
    "src": [],
    "n": [
     "ne1a1"
@@ -106,12 +106,12 @@
    "w": "c",
    "s": 3,
    "t": "Which concern doesn't count?",
-   "x": "Each specific concern, like energy, jobs, bias, privacy or copyright, has its own evidence. Waving away all of them takes an argument against each one, not a label like 'moral panic.'",
+   "x": "Each specific concern, like energy, jobs, bias, privacy or copyright, has its own evidence. Waving away all of them takes an argument against each one, and a label like 'moral panic' won't do.",
    "why": "A fair challenge: calling something a panic isn't evidence, and every concern on this map has its own data that would need answering.",
    "body": [
-    "'Moral panic' is a description of how people react, not a finding about whether they're right. Some past panics were overblown. Others, like worries about leaded gasoline or tobacco, turned out to be understated.",
+    "'Moral panic' is a description of how people react. It doesn't show whether they're right. Some past panics were overblown. Others, like worries about leaded gasoline or tobacco, turned out to be understated.",
     "The concerns about AI aren't one claim. They're many separate ones, each with its own evidence: power demand and local water use, hiring for young workers, bias in hiring and policing tools, privacy, pirated training data, deepfakes. Each has its own debate on this map, and in each one the skeptical side has at least one move rated strong.",
-    "So the burden is concrete. To hold 'no real concerns,' you'd need a good answer in every one of those debates, not a general sense that critics overreact."
+    "So the burden is concrete. To hold 'no real concerns,' you'd need a good answer in every one of those debates, and a general sense that critics overreact wouldn't be enough."
    ],
    "src": [
     "eea_late_lessons"
@@ -138,7 +138,7 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This is the most serious version of the 'no concerns' position: not that critics are hysterical, but that each specific worry turns out smaller when you check the numbers.",
+    "This is the most serious version of the 'no concerns' position. It doesn't say critics are hysterical. It says each specific worry turns out smaller when you check the numbers.",
     "Energy is the clearest example. Google reported in 2025 that a median text prompt to its Gemini assistant uses about 0.24 watt-hours, roughly what a TV uses in under nine seconds. Jobs are another. Yale's Budget Lab found the overall mix of US jobs stable for 33 months after ChatGPT launched, and Stanford researchers who track young workers still find overall employment growing.",
     "Bias, defenders argue, is easier to catch in software than in people. Researchers can send the same résumé to a model thousands of times with only the name changed, which is exactly how University of Washington researchers caught AI ranking tools favoring some names. Doing the same audit on human hiring managers is far harder.",
     "On this view, the concerns are worth checking, and checking them mostly shrinks them."

@@ -14,7 +14,7 @@
    "w": "d",
    "s": 2,
    "t": "AI will keep spreading whatever any of us does",
-   "x": "About one in six people worldwide used a generative AI tool in the second half of 2025, by Microsoft's estimate. The cost of a given level of capability keeps falling, and downloadable models trail the best ones by only months, so no single company, country or person can stop it. The useful question is how to shape it, not whether.",
+   "x": "About one in six people worldwide used a generative AI tool in the second half of 2025, by Microsoft's estimate. The cost of a given level of capability keeps falling, and downloadable models trail the best ones by only months, so no single company, country or person can stop it. The useful question is how to shape it rather than whether.",
    "src": [
     "ms_diffusion_jan2026",
     "epoch_price",
@@ -39,9 +39,9 @@
    ],
    "checked": "2026-11",
    "body": [
-    "The strongest form of this argument is about incentives, not destiny. Generative AI reached about one in six people worldwide by the second half of 2025, by Microsoft's estimate, and the cost of reaching a given level of capability keeps falling. Models anyone can download trail the best closed ones by about four months, so what one lab builds is available to everyone else not long after.",
+    "The strongest form of this argument is about incentives. It doesn't appeal to destiny. Generative AI reached about one in six people worldwide by the second half of 2025, by Microsoft's estimate, and the cost of reaching a given level of capability keeps falling. Models anyone can download trail the best closed ones by about four months, so what one lab builds is available to everyone else not long after.",
     "That makes unilateral restraint expensive and often pointless. A company that holds back loses customers to one that doesn't. A country that holds back can buy the same tools from abroad. A person who abstains still meets AI inside search, email, maps and the software they use at work. On this view the realistic fights are over rules, standards and who gets the gains, and time spent on whether AI should exist is time not spent on those.",
-    "What the argument does and doesn't claim: it's about whether AI as a whole can be stopped, not about whether any particular use is good. The replies that follow ask whether 'inevitable' hides choices, whether it serves the people selling AI, and whether past technologies were really stopped."
+    "What the argument does and doesn't claim: it's about whether AI as a whole can be stopped. It says nothing about whether any particular use is good. The replies that follow ask whether 'inevitable' hides choices, whether it serves the people selling AI, and whether past technologies were really stopped."
    ]
   },
   {
@@ -67,7 +67,7 @@
    "id": "in1a",
    "w": "d",
    "s": 2,
-   "t": "Then the effort belongs in rules, not refusal",
+   "t": "Then the effort belongs in rules instead of refusal",
    "x": "Granting that, the practical choice is between working on how AI is governed and abstaining from it. Someone who learns AI and pushes for limits plausibly has more say in how it's used at work, at school or in their field than someone who stays out.",
    "n": [
     "in1a1"
@@ -100,7 +100,7 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that the effort belongs in rules, not refusal. The parent says the practical choice is between working on how AI is governed and abstaining from it, and that someone who learns AI and pushes for limits plausibly has more say in how it's used at work, at school or in their field than someone who stays out.",
+    "This reply answers the claim that the effort belongs in rules rather than refusal. The parent says the practical choice is between working on how AI is governed and abstaining from it, and that someone who learns AI and pushes for limits plausibly has more say in how it's used at work, at school or in their field than someone who stays out.",
     "The reply says collective action, strikes included, is how some rules got made. Hollywood writers struck for 148 days in 2023, mainly over pay and payments for reuse of their work (residuals), with AI one of the issues. It says the contract that ended the strike treats AI-generated material as not a writer's work or source material, so it can't cut a writer's credit or pay, and that a studio can't require a writer to use AI software.",
     "The reply below says few workers have a union's leverage. Just 10.0% of US wage and salary workers belonged to a union in 2025, and 5.9% in the private sector, and it says a strike works when a group can stop production, which most people who refuse AI at work or school can't."
    ]
@@ -141,7 +141,7 @@
    "checked": "2026-11",
    "body": [
     "The critic's best example is the ozone layer. In 1987 governments signed the Montreal Protocol, which now regulates nearly 100 man-made chemicals. A UN-backed panel reported in 2023 that nearly 99% of the banned ozone-depleting substances had been phased out, and that the ozone layer was on track to recover to 1980 levels by about 2040 over most of the world, if current policies hold.",
-    "The point is that 'it can't be stopped' is a prediction about politics, not physics. A technology that is widely used can still be replaced when enough governments decide the costs are too high and agree to act together. If that happened once at global scale, an argument from sheer popularity doesn't settle the question for AI.",
+    "The point is that 'it can't be stopped' is a prediction about politics, and physics doesn't come into it. A technology that is widely used can still be replaced when enough governments decide the costs are too high and agree to act together. If that happened once at global scale, an argument from sheer popularity doesn't settle the question for AI.",
     "What this move does and doesn't claim: it shows that wide use doesn't make something unstoppable. It doesn't show that AI is like those chemicals. The reply is that a published model is a file anyone can copy, and the counter-reply is that the largest systems depend on a few chokepoints."
    ]
   },
@@ -150,7 +150,7 @@
    "w": "d",
    "s": 2,
    "t": "A model is a file that can be copied",
-   "x": "Phasing out a class of chemicals meant changing what factories made, and it had ready substitutes and a limited set of producers (reasoning, not a sourced figure). Model weights are files: once published they can't be recalled, and downloadable models trail the best closed ones by about four months.",
+   "x": "Phasing out a class of chemicals meant changing what factories made, and it had ready substitutes and a limited set of producers (reasoning without a sourced figure). Model weights are files: once published they can't be recalled, and downloadable models trail the best closed ones by about four months.",
    "src": [
     "epoch_open"
    ],
@@ -222,7 +222,7 @@
    "why": "Pure reasoning: where a claim comes from doesn't settle whether it is true.",
    "checked": "2026-11",
    "body": [
-    "Pointing out who profits from a prediction is a reason to check it, not a reason to reject it. Industry has an interest in saying AI will spread, and it is also true that tools many people find useful do spread. Both can hold at once.",
+    "Pointing out who profits from a prediction is a reason to check it. It gives no reason to reject it. Industry has an interest in saying AI will spread, and it is also true that tools many people find useful do spread. Both can hold at once.",
     "This is why the debate turns to evidence next. The question becomes how widely AI is actually used, how unevenly, and whether past technologies that were still spreading looked like this at the same stage. That keeps the argument on facts any side can check instead of on motives, which nobody can verify."
    ]
   },
@@ -301,7 +301,7 @@
    "w": "d",
    "s": 2,
    "t": "Rules are easiest to change when we know least",
-   "x": "David Collingridge's 1980 book The Social Control of Technology described a double bind. Early in a technology's life, its harms aren't well enough known to support effective control. By the time they are known, the technology is entrenched and change is costly. This is what 'inevitable' points to: not that nothing can be changed, but that the window when change is easiest is the window when we know least.",
+   "x": "David Collingridge's 1980 book The Social Control of Technology described a double bind. Early in a technology's life, its harms aren't well enough known to support effective control. By the time they are known, the technology is entrenched and change is costly. This is what 'inevitable' points to: the window when change is easiest is the window when we know least. It doesn't mean nothing can be changed.",
    "src": [
     "ucla_collingridge",
     "collingridge_wiki"
@@ -316,7 +316,7 @@
    "w": "c",
    "s": 2,
    "t": "The dilemma isn't a counsel of despair",
-   "x": "A 2025 position paper notes that Collingridge did not claim the dilemma is insurmountable; he advocated governance that adapts as evidence arrives. One practical reading of that answer is rules written to be reviewed and revised, instead of fixed once (an interpretation, not a quotation from the paper). The same paper argues this matters for AI because deployment in high-stakes areas can embed problems before they are recognized.",
+   "x": "A 2025 position paper notes that Collingridge did not claim the dilemma is insurmountable; he advocated governance that adapts as evidence arrives. One practical reading of that answer is rules written to be reviewed and revised, instead of fixed once (an interpretation, and the paper does not quote it). The same paper argues this matters for AI because deployment in high-stakes areas can embed problems before they are recognized.",
    "src": [
     "arxiv_innov_rights"
    ],

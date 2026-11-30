@@ -80,7 +80,7 @@
    "body": [
     "This reply answers the claim that predicting well can require real modeling. The parent says that to predict well you have to keep track of what's going on, that some studies of open models find internal representations of places, dates and words not yet written, and that top systems now reach gold-medal level on Math Olympiad problems.",
     "The reply says internal representations aren't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure.",
-    "The reply below says people also fail in odd ways. It says humans make predictable mistakes too, and we don't conclude they understand nothing, and that the useful question is what a system reliably does, not whether its insides work like ours."
+    "The reply below says people also fail in odd ways. It says humans make predictable mistakes too, and we don't conclude they understand nothing, and that the useful question is what a system reliably does instead of whether its insides work like ours."
    ]
   },
   {
@@ -88,7 +88,7 @@
    "w": "d",
    "t": "People also fail in odd ways",
    "s": 2,
-   "x": "Humans make predictable mistakes too, and we don't conclude they understand nothing. The useful question is what a system reliably does, not whether its insides work like ours.",
+   "x": "Humans make predictable mistakes too, and we don't conclude they understand nothing. The useful question is what a system reliably does rather than whether its insides work like ours.",
    "src": [
     "mitchell_understanding"
    ],
@@ -141,7 +141,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that internal representations aren't understanding the world. It says the practical questions about AI don't depend on whether a system understands the way a person does, and that 'human-like' needs pinning down: it can mean working by the same mechanism as a person, or only reaching a result a person could reach.",
-    "Supporters say usefulness and risk follow from what a system can do, not from whether it passes a test of understanding. Researchers surveying the debate also argue it may need a wider frame: a science that compares different modes of understanding and their strengths and limits, instead of treating the human case as the only standard.",
+    "Supporters say usefulness and risk follow from what a system can do, regardless of whether it passes a test of understanding. Researchers surveying the debate also argue it may need a wider frame: a science that compares different modes of understanding and their strengths and limits, instead of treating the human case as the only standard.",
     "The reply below says different mechanisms can fail differently. It says that if a system works differently from a person, a good result on one task doesn't promise the same on a slightly different one, and it cites tests where small changes to math questions made models do worse."
    ]
   },
@@ -161,7 +161,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that capability doesn't need human-like understanding. It says that if a system reaches answers by a different route than a person, success on one task doesn't predict success on a slightly different one, so the route matters for how far it can be trusted.",
-    "It points to a study that rewrote grade-school math questions with new names and numbers. Across the 25 models tested, average scores fell. The drop was large for some and negligible for a few, such as GPT-4o. Adding one clause that looked relevant but changed nothing cut accuracy by up to 65% in the worst case (a small model) and by about 18 points in the best (o1-preview). The authors suggest the models copy reasoning steps from their training data instead of reasoning logically. That explanation is a hypothesis, and the models tested were from 2024 or earlier, so newer models may do better. Supporters of the parent reply that a result on a changed test measures robustness, not whether understanding is present."
+    "It points to a study that rewrote grade-school math questions with new names and numbers. Across the 25 models tested, average scores fell. The drop was large for some and negligible for a few, such as GPT-4o. Adding one clause that looked relevant but changed nothing cut accuracy by up to 65% in the worst case (a small model) and by about 18 points in the best (o1-preview). The authors suggest the models copy reasoning steps from their training data instead of reasoning logically. That explanation is a hypothesis, and the models tested were from 2024 or earlier, so newer models may do better. Supporters of the parent reply that a result on a changed test measures robustness instead of whether understanding is present."
    ]
   },
   {
@@ -209,7 +209,7 @@
    "w": "c",
    "t": "A board game isn't the real world",
    "s": 2,
-   "x": "Othello is a tiny, closed world with fixed rules. The authors of the space-and-time study say their findings are basic ingredients of a world model, not a causal one.",
+   "x": "Othello is a tiny, closed world with fixed rules. The authors of the space-and-time study say their findings are basic ingredients of a world model, though not a causal one.",
    "src": [
     "spacetime"
    ],
@@ -220,7 +220,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that models trained on text alone still build world structure. It says Othello is a tiny, closed world with fixed rules, so what a model learns there may say little about how it handles open-ended language and the real world.",
-    "The authors of the space-and-time study say such representations do not constitute a dynamic causal world model in their own right, though they are basic ingredients of one. The Othello tests used models trained on game data, not general-purpose chatbots, and predicting legal moves is a narrow task compared with open-ended questions. Supporters of the parent reply that the same kind of structure appearing in games and in general language models is the point, and that it is a start, not a finish."
+    "The authors of the space-and-time study say such representations do not constitute a dynamic causal world model in their own right, though they are basic ingredients of one. The Othello tests used models trained on game data instead of general-purpose chatbots, and predicting legal moves is a narrow task compared with open-ended questions. Supporters of the parent reply that the same kind of structure appearing in games and in general language models is the point, and that it is only a start."
    ]
   },
   {
@@ -239,15 +239,15 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that AI is just fancy autocomplete. It says the label describes how these systems start out, not how they end up, so it undersells what the finished systems are.",
+    "This reply answers the claim that AI is just fancy autocomplete. It says the label describes only how these systems start out, so it undersells what the finished systems are.",
     "Language models are first trained to predict the next piece of text. Developers then train them further. OpenAI's 2022 InstructGPT paper describes fine-tuning with human feedback (training that rewards outputs people prefer), because predicting web text is a different goal from following instructions helpfully and safely. In OpenAI's own human evaluations, outputs from a 1.3 billion parameter InstructGPT model were preferred to outputs from the 175 billion parameter GPT-3, which is about 100 times larger. A 2025 Nature paper from DeepSeek describes a later stage, reinforcement learning on problems with checkable answers such as math and coding, and reports that reasoning emerged from reinforcement learning alone, without human-written reasoning examples, and that the resulting model outperformed models trained on human demonstrations. Both sets of results come from the developers' own papers.",
-    "The replies below take two routes. One says extra training changes how the system behaves, not what it is. Whether that counts as understanding depends on what the word is taken to mean, and the studies above measure behavior. The other says training still rewards plausible answers over true ones, citing OpenAI's own 2025 paper on why models invent facts."
+    "The replies below take two routes. One says extra training changes how the system behaves, while what it is stays the same. Whether that counts as understanding depends on what the word is taken to mean, and the studies above measure behavior. The other says training still rewards plausible answers over true ones, citing OpenAI's own 2025 paper on why models invent facts."
    ]
   },
   {
    "id": "au3a",
    "w": "c",
-   "t": "More training changes behavior, not what it is",
+   "t": "More training changes behavior rather than what it is",
    "s": 2,
    "x": "Fine-tuning and reinforcement learning shape what a text predictor outputs. They don't show it understands anything, and 'autocomplete' can still be a fair description of the core.",
    "src": [],
@@ -291,7 +291,7 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that training still rewards plausible answers over true ones. It says the same paper treats this as a fixable design problem, not a built-in limit. Whether the fix works is a question about future systems, not a settled result.",
+    "This reply answers the claim that training still rewards plausible answers over true ones. It says the same paper treats this as a fixable design problem instead of a built-in limit. Whether the fix works is a question about future systems and is still unsettled.",
     "OpenAI's paper says hallucinations are not inevitable. It recommends scoring that penalizes confident errors more than expressed uncertainty, and training models to abstain when unsure. It says GPT-5 hallucinates significantly less, especially when reasoning, while calling hallucinations a fundamental challenge that remains. In the paper's comparison, the model that abstained more was slightly less accurate (22% against 24%) but made far fewer errors, a trade-off that accuracy-only scoring hides. All of this is the company's own account. Skeptics reply that a proposed fix is not a delivered one."
    ]
   },
@@ -310,7 +310,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI is just fancy autocomplete. It says today's systems are used as agents that carry out long multi-step jobs, which is not what completing a piece of text describes.",
-    "METR, an independent group that evaluates AI systems and is not itself an AI lab, reported in May 2026 that the best public models of February and March 2026 had a 50% time horizon of about 12 hours: they completed about half of tasks that would take a human that long, with a wide uncertainty range of roughly 5 to 61 hours. METR also says its test suite was nearly saturated and that its conclusions are highly uncertain. Supporters say a system that completes multi-hour tasks half the time is doing something a text predictor is not usually thought to do. This shows capability, not whether the system understands; the other branches take that up.",
+    "METR, an independent group that evaluates AI systems and is not itself an AI lab, reported in May 2026 that the best public models of February and March 2026 had a 50% time horizon of about 12 hours: they completed about half of tasks that would take a human that long, with a wide uncertainty range of roughly 5 to 61 hours. METR also says its test suite was nearly saturated and that its conclusions are highly uncertain. Supporters say a system that completes multi-hour tasks half the time is doing something a text predictor is not usually thought to do. This shows capability. Whether the system understands is left to the other branches.",
     "The reply below says reliability falls quickly as tasks get longer. The same report puts the 80% horizon at about 1.5 hours and finds weaker performance on open-ended work."
    ]
   },

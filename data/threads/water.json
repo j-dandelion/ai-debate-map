@@ -102,7 +102,7 @@
    ],
    "n": [],
    "cx": "Whether bad siting is a reason to oppose AI or a reason to regulate data centers.",
-   "tk": "Here the critics have the facts right about local harm, and the defenders have the better conclusion: this is a fight over zoning and disclosure, not proof that using AI is unethical.",
+   "tk": "Here the critics have the facts right about local harm, and the defenders have the better conclusion: this is a fight over zoning and disclosure, and it does not prove that using AI is unethical.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Recent, specific analysis of planned sites; the evidence directly supports the claim."
@@ -123,13 +123,13 @@
    "body": [
     "This reply answers the claim that data centers drain water from communities. The parent says cooling uses water, mostly treated drinking water drawn from local public systems, and that about a quarter of data centers sit in areas already under water stress.",
     "The reply says communities push back, so the system works. It says local opposition can stop a harmful drain before it happens, and that in the first three months of 2026 local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
-    "The reply below says pushback after plans are filed is a late check, not protection. It says each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings, and that a system that depends on communities blocking projects one by one is not the same as one that protects them in advance."
+    "The reply below says pushback after plans are filed is a late check and offers no protection. It says each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings, and that a system that depends on communities blocking projects one by one is not the same as one that protects them in advance."
    ]
   },
   {
    "id": "w2a",
    "w": "c",
-   "t": "Pushback after plans are filed is a late check, not protection",
+   "t": "Pushback after plans are filed is a late check and offers no protection",
    "s": 2,
    "x": "Each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings. A system that depends on communities blocking projects one by one is not the same as one that protects them in advance.",
    "src": [],

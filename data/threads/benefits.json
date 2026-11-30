@@ -49,7 +49,7 @@
    "w": "d",
    "s": 3,
    "t": "It's already changing science",
-   "x": "These are measured results, not potential. AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. Since February 2025, Europe's main weather center has run an AI forecast model that beats its physics-based model on most measures, using about 1,000 times less energy per forecast.",
+   "x": "These are measured results rather than potential. AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. Since February 2025, Europe's main weather center has run an AI forecast model that beats its physics-based model on most measures, using about 1,000 times less energy per forecast.",
    "by": "Scientists and research institutions",
    "why": "Both results are confirmed by outside bodies (the Nobel committee, and the forecaster's own daily checks against real weather), and the move claims only what has already happened.",
    "body": [
@@ -97,7 +97,7 @@
    "body": [
     "Big claims about AI in science sometimes fail to hold up when outside experts look closely. In 2023, Google DeepMind announced that its GNoME tool had found 2.2 million new crystal structures, including about 380,000 stable ones, and described it as an order-of-magnitude expansion in stable materials known to humanity.",
     "Two materials chemists at UC Santa Barbara sampled the list and reported that they hadn't found any strikingly novel compounds. Many entries looked like known structures with atoms swapped. A related claim, that a robotic lab had used AI to make dozens of new materials in a few weeks, was also disputed by chemists who found that many weren't new or weren't what was claimed. In January 2026 the authors corrected their wording, so that 'novel' meant new to their prediction platform, not necessarily new to science.",
-    "None of this means AI can't help science. It means headline numbers from companies deserve the same scrutiny as any other result, and that 'AI discovered X' should be read as a claim to check, not a fact."
+    "None of this means AI can't help science. It means headline numbers from companies deserve the same scrutiny as any other result, and that 'AI discovered X' should be read as a claim to check instead of a fact."
    ]
   },
   {
@@ -127,7 +127,7 @@
    "w": "d",
    "s": 3,
    "t": "Medicine: earlier diagnoses and new drugs",
-   "x": "The results are measured, not hypothetical. In a Swedish trial of over 100,000 women, AI-supported screening found more cancers without more false alarms. AI-discovered drug candidates pass early safety trials 80% to 90% of the time, against a historical 40% to 65%, and one entered final-stage trials in 2026.",
+   "x": "The results are measured rather than hypothetical. In a Swedish trial of over 100,000 women, AI-supported screening found more cancers without more false alarms. AI-discovered drug candidates pass early safety trials 80% to 90% of the time, against a historical 40% to 65%, and one entered final-stage trials in 2026.",
    "by": "Doctors, medical researchers and patient advocates",
    "why": "The screening result comes from a large randomized trial and the drug figures from a peer-reviewed pipeline analysis. The move doesn't claim cures that haven't happened. The early-trial edge rests on a small sample of a few dozen molecules, so it's a strong signal rather than proof.",
    "body": [
@@ -176,7 +176,7 @@
    "body": [
     "For all the promise, no drug discovered by AI had full FDA approval as of October 2026. That matters because most drugs fail in later trials, where the question is no longer whether a drug is safe but whether it works.",
     "The same analysis that found AI-discovered drugs passing early safety trials 80% to 90% of the time found them succeeding about 40% of the time in mid-stage trials, roughly the industry's historical rate. A 2026 PitchBook estimate puts the current average for that stage lower, at 29%. Early trials mostly test whether a molecule is safe and behaves as expected in the body, which AI may be good at predicting. Whether it hits the disease hard enough to help patients is a different, harder question.",
-    "The number of AI-discovered drugs that have reached later trials is also small, so even the early numbers could shift. Until approvals arrive, 'AI is transforming medicine' is a hope backed by encouraging signals, not a result."
+    "The number of AI-discovered drugs that have reached later trials is also small, so even the early numbers could shift. Until approvals arrive, 'AI is transforming medicine' is a hope backed by encouraging signals. It is not a result."
    ]
   },
   {
@@ -259,7 +259,7 @@
    "checked": "2026-11",
    "body": [
     "The Nigerian tutoring trial is impressive, but look at how it worked. Students worked in pairs in after-school sessions, and teachers guided each one. The authors point to the whole package, teacher support plus prompts built to reward reasoning, as the likely source of the gains.",
-    "In a survey of US teens published in February 2026, 59% said students at their school use chatbots to cheat at least somewhat often. The survey measured what teens believe their classmates do, not what students actually do. Without a teacher and a careful design, the same tool that tutored Nigerian students can do the homework instead.",
+    "In a survey of US teens published in February 2026, 59% said students at their school use chatbots to cheat at least somewhat often. The survey measured what teens believe their classmates do. It did not measure what students actually do. Without a teacher and a careful design, the same tool that tutored Nigerian students can do the homework instead.",
     "There's also the problem of confident errors. In a 2026 study of 115 participants, people who reported low health literacy trusted chatbot medical advice slightly more, so a confident error can land harder on them. Cheap expertise helps most when it's right, and it can hurt most the people least able to check it."
    ]
   },
@@ -273,7 +273,7 @@
    "body": [
     "Some of AI's benefits show up as harms that don't happen.",
     "Road crashes kill more than a million people a year worldwide. Across hundreds of millions of driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities. Because Waymo grades its own data, the independent check matters: the insurance-funded IIHS also found its cars crash less often.",
-    "Software is another case. Most cyberattacks exploit flaws that nobody found in time. In one project, an AI model working with about 50 partner companies reported more than 10,000 high- or critical-severity vulnerabilities in widely used software within about a month, and several partners said they were finding bugs more than ten times faster. That project, Project Glasswing, is run by Anthropic, and the figures are its own, not independently audited, so weigh them accordingly.",
+    "Software is another case. Most cyberattacks exploit flaws that nobody found in time. In one project, an AI model working with about 50 partner companies reported more than 10,000 high- or critical-severity vulnerabilities in widely used software within about a month, and several partners said they were finding bugs more than ten times faster. That project, Project Glasswing, is run by Anthropic, and the figures are its own and have not been independently audited, so weigh them accordingly.",
     "If these results hold up at scale, the benefit is measured in crashes, breaches and deaths avoided."
    ],
    "src": [
@@ -386,7 +386,7 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "In 1954, Lewis Strauss, then head of the US Atomic Energy Commission, forecast in a speech that our children would have electricity too cheap to meter. He framed it as a personal view, not the commission's position. Whether he meant fission or fusion is disputed.",
+    "In 1954, Lewis Strauss, then head of the US Atomic Energy Commission, forecast in a speech that our children would have electricity too cheap to meter. He framed it as a personal view, separate from the commission's position. Whether he meant fission or fusion is disputed.",
     "In 1971, a later AEC chairman, Glenn Seaborg, predicted that nuclear plants would make nearly all the world's electricity by 2000. Nuclear power did become important, but according to IEEE Spectrum its share peaked near 18% in 1996 and had fallen to about 11% by 2015.",
     "Defenders of the optimistic view would answer that these were personal predictions, never official policy, and that nuclear's shortfall says little about AI. That's a fair reply. It still means early forecasts for a general-purpose technology were wrong about how fast it would spread."
    ]
@@ -396,7 +396,7 @@
    "w": "c",
    "s": 2,
    "t": "Benefits don't cancel harms",
-   "x": "Even if the upside rivals electricity, 'most beneficial' is a net claim, and costs count. Big promises are often used to wave away present costs like job losses, deepfakes and energy use. Many of the biggest gains come from specialized science tools, not the consumer products that carry most of the harms. The real question is how to get the benefits without the harms.",
+   "x": "Even if the upside rivals electricity, 'most beneficial' is a net claim, and costs count. Big promises are often used to wave away present costs like job losses, deepfakes and energy use. Many of the biggest gains come from specialized science tools, while the consumer products carry most of the harms. The real question is how to get the benefits without the harms.",
    "by": "Critics of the AI industry, including many who support AI in science",
    "body": [
     "Nobody serious opposes AlphaFold. The worry is how talk of future benefits gets used. When critics raise job losses, nonconsensual deepfakes or data centers' energy use, the answer is often a reminder that AI might cure cancer. Both can be true, and one doesn't cancel the other.",
@@ -438,7 +438,7 @@
    "body": [
     "Critics draw a neat line between specialized science tools and the consumer chatbots that carry most of the harms. That line is getting harder to draw.",
     "Frontier AI models are now used to write and review software and to scan code for security flaws, and not all of them are public chatbots. One of the largest vulnerability-scanning efforts, Project Glasswing, uses an unreleased Anthropic model, Claude Mythos Preview, shared with about 50 vetted partners. It's run by Anthropic, whose figures are self-reported, so weigh that example accordingly.",
-    "If the general models drive more of the science each year, then opposing them while supporting 'AI for science' means opposing the engine while cheering the results. The real choice may be about how general models are governed, not whether to have them."
+    "If the general models drive more of the science each year, then opposing them while supporting 'AI for science' means opposing the engine while cheering the results. The real choice may be about how general models are governed, rather than whether to have them."
    ]
   }
  ]

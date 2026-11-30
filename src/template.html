@@ -424,7 +424,7 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
      <div class="hstep"><span class="hx"><i class="sw e"></i></span><span><b>Down to the core.</b> Every branch ends where the real disagreement is: about values, facts, or predictions.</span></div>
     </div>
    </details>
-   <details class="coi"><summary>A note on bias: how this map is made</summary><p>This map is a group effort, drafted and reviewed by several AI models and people, and contributors will be credited. AI models built by companies that appear in the evidence (Anthropic, OpenAI, Google and others) may be among them, so each company is treated by the same standard and every claim links to its source. Ratings and takes are editorial judgments, not settled fact. Evidence is current to November 2026.</p></details>
+   <details class="coi"><summary>A note on bias: how this map is made</summary><p>This map is a group effort, drafted and reviewed by several AI models and people, and contributors will be credited. AI models built by companies that appear in the evidence (Anthropic, OpenAI, Google and others) may be among them, so each company is treated by the same standard and every claim links to its source. Ratings and takes are editorial judgments rather than settled fact. Evidence is current to November 2026.</p></details>
   </div>
  </div>
 </section>
@@ -511,7 +511,7 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 <footer class="band">
  <div class="wrap">
   <details><summary>All sources (<span id="nsrc"></span>)</summary><ul id="allsrc"></ul></details>
-  <p>Ratings and takes are editorial judgment, not settled fact. Follow the links to check the evidence yourself, and use "My view isn't here" on any move to say what's missing.</p>
+  <p>Ratings and takes are editorial judgment rather than settled fact. Follow the links to check the evidence yourself, and use "My view isn't here" on any move to say what's missing.</p>
  </div>
 </footer>
 
@@ -670,7 +670,7 @@ function renderReader(){
  else h+=`<p class="pshort">The full text for this move isn't written yet.</p>`;
  if(!n.n.length){
   const kd=KIND[n.kind]||KIND.values,nx=nextUp(id);
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call, not a fact.</small></div>${t.balance?`<p class="note">${esc(t.balance)}</p>`:""}</div>`;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call rather than a fact.</small></div>${t.balance?`<p class="note">${esc(t.balance)}</p>`:""}</div>`;
   if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==t?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
   h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details>`;
  }
@@ -732,7 +732,7 @@ function renderSheet(){if(isPhone()){renderReader();return}
   h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}${visited.has(c)?" · read":""}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
  }else{
   const kd=KIND[n.kind]||KIND.values,nx=nextUp(id);
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call, not a fact.</small></div>`;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call rather than a fact.</small></div>`;
   if(THR[id].balance)h+=`<p class="note">${esc(THR[id].balance)}</p>`;
   if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==THR[id]?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
   h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details></div>`;
@@ -893,7 +893,7 @@ $("#doors").addEventListener("click",e=>{
  const b=e.target.closest("[data-browse]");if(b){area="";$("#area").value="";renderNav();openNav();setTimeout(()=>{const g=document.querySelector(`#groups .grp[data-open="${b.dataset.browse}"]`);if(g)g.scrollIntoView({block:"start",behavior:reduce?"auto":"smooth"})},240)}
 });
 document.addEventListener("click",e=>{if(e.target.closest("[data-rubric]"))openModal(`<h3 id="mtitle">How ratings work</h3>
- <p>Each move is rated for how well it holds up, not for which side is right. A move is <b>strong</b> only if all three hold:</p>
+ <p>Each move is rated for how well it holds up. Which side is right is a separate question. A move is <b>strong</b> only if all three hold:</p>
  <ol class="note"><li><b>Evidence:</b> it rests on sourced facts, or on reasoning that doesn't need facts.</li><li><b>Scope:</b> it claims no more than its evidence shows.</li><li><b>Survives:</b> no reply on the map answers it at full strength. A reply that changes the question doesn't count.</li></ol>
  <p><b>Solid</b> means reasonable, with a real gap in one of those. <b>Weak</b> means common, but the evidence or logic doesn't hold.</p>
  <p>A move is rated against its best reply on the map. If a strong reply answers its main claim, the move is weak. If the reply answers only part, it is solid.</p>
