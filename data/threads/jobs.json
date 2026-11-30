@@ -115,7 +115,7 @@
    "id": "j1a1a",
    "w": "c",
    "t": "Look at young workers",
-   "s": 3,
+   "s": 2,
    "x": "Employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, and the gap has kept widening since 2025. It shows up as fewer hires rather than layoffs. The bottom rung of the ladder is disappearing.",
    "src": [
     "canaries"
@@ -124,7 +124,6 @@
     "j1a1a1"
    ],
    "checked": "2026-11",
-   "why": "A large payroll dataset showing a specific, growing effect in the group most exposed to AI.",
    "xr": [
     {
      "to": "a1a1a",

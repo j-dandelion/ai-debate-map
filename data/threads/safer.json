@@ -21,6 +21,7 @@
    ],
    "n": [
     "sf1",
+    "sf1b",
     "sf2"
    ],
    "checked": "2026-11",
@@ -37,7 +38,7 @@
    "w": "c",
    "t": "The company is grading itself",
    "s": 2,
-   "x": "Most of the data comes from Waymo, compared against human benchmarks Waymo builds. Its routes, weather and service areas differ from where most people drive.",
+   "x": "Most of the data comes from Waymo, compared against human benchmarks Waymo builds.",
    "src": [
     "waymo"
    ],
@@ -67,6 +68,22 @@
    "kind": "facts",
    "checked": "2026-11",
    "why": "An insurer-funded group, with no stake in Waymo, reached the same result."
+  },
+  {
+   "id": "sf1b",
+   "w": "c",
+   "t": "Results from a few cities may not carry over",
+   "s": 2,
+   "x": "The comparison covers a handful of cities. Waymo's own benchmark leaves out freeways and is reweighted to match where Waymo drives. IIHS says its findings apply to Waymo's limited-scale operation, found results varied by city (Austin's crash rate was 4% higher on a small sample), and relied on Waymo for mileage.",
+   "src": [
+    "waymo",
+    "waymo_iihs"
+   ],
+   "n": [],
+   "cx": "Whether results from a few cities carry over to other roads, weather and traffic.",
+   "tk": "The results look consistent across the cities studied, but a few cities with small samples can't show how the technology would do elsewhere.",
+   "kind": "facts",
+   "checked": "2026-11"
   },
   {
    "id": "sf2",

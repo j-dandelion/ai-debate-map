@@ -316,11 +316,10 @@
   {
    "id": "bn5",
    "w": "c",
-   "s": 3,
+   "s": 2,
    "t": "'Could be' is doing a lot of work",
    "x": "So far, the big wins come from a handful of specialized projects. Across the economy, measured gains are modest: one leading estimate puts AI's boost to productivity at about 0.7% over ten years. Potential isn't the same as benefit.",
    "by": "Skeptical economists and critics of AI hype",
-   "why": "It doesn't deny the wins; it uses a published estimate to show that the opening's big claim is a forecast, not a result.",
    "body": [
     "Every example in the case for AI is real, and they are also a short list. AlphaFold, AI weather models, mammography support and a few drug candidates are specialized tools built by expert teams for specific problems. They don't show that AI in general will transform human welfare.",
     "Across the whole economy, the numbers so far are small. MIT economist Daron Acemoglu estimated that AI would raise total factor productivity, a broad measure of efficiency, by only about 0.7% over ten years, because the tasks it can do profitably are a limited share of all work. Other estimates are much higher, but they are still forecasts.",

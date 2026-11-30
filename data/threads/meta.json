@@ -13,7 +13,7 @@
    "id": "m0",
    "w": "d",
    "t": "The hard line is mostly emotion",
-   "s": 2,
+   "s": 1,
    "x": "People accept nuance on cars, meat, phones, fast fashion and social media. AI gets a total-refusal reaction instead. That looks like fear and aversion, not reasoning.",
    "dp": "There is support for this. In one study, most people who opposed AI said their view would stay the same even if AI proved beneficial, which is a sign that a moral intuition came first and reasons came after. Pew finds 52% of Americans are more concerned than excited about AI, and only 9% more excited than concerned.",
    "src": [
@@ -361,7 +361,7 @@
    "id": "m4a1",
    "w": "c",
    "t": "Users overrate it too",
-   "s": 3,
+   "s": 2,
    "x": "In METR's controlled trial, experienced developers believed AI had made them about 20% faster. It had actually made them 19% slower. Firsthand experience comes with its own bias.",
    "dp": "The study used early-2025 tools, and the tools have improved since. The finding that matters here isn't the slowdown. It's the gap between how productive people felt and how productive they actually were.",
    "src": [
@@ -371,7 +371,6 @@
     "m4a1a"
    ],
    "checked": "2026-11",
-   "why": "A controlled trial directly measured the gap between perceived and actual speed. It claims only that self-reports are biased.",
    "xr": [
     {
      "to": "pd1",

@@ -12,6 +12,8 @@ A move is **strong** only if all three hold:
 
 **Solid** means reasonable, with a real gap in one of those. **Weak** means common, but the evidence or the logic doesn't hold.
 
+A move is rated against its best reply on the map: if a strong reply answers its main claim, the move is weak; if the reply answers only part, it is solid; if the reply only changes the question, the rating stands. A move that bundles two claims is split so each is rated on its own.
+
 Every strong move now has a `why` note giving the reason, which appears on the page under "Why this rating." `check.js` fails if a strong move has no note.
 
 ## Changes
@@ -80,3 +82,17 @@ Eleven strong moves had no source. Result:
 - **Sourced (6):** ne2 (EEA "Late lessons" on leaded petrol and tobacco), hy1a (Stanford transparency index: company transparency fell in 2025), d1a1a (FTC warning on voice-clone scams, via NPR), d2a1 (study of downloadable deepfake models; preprint), a1a (training-data lawsuits, freelance-market studies), m1a1 (hiring, pirated-books, deepfake and health-cost sources already on the map).
 - **Marked reasoning-only, `lg` (4):** n2, n4a1, n5a, m3. Their strength comes from logic that needs no facts (the rubric's first test), so the queue no longer lists them. Each `why` already says so.
 - **Lowered from strong to solid (1):** m2a "Accepted technologies had all four too". The Smithsonian source supports the road-death and regulation parts of the cars parallel, but nothing here sources the other features (displaced trades, a few dominant firms), so "strong" claimed more than the evidence shows. Raise it again if those are sourced.
+
+## Reply audit, November 30, 2026
+
+Every strong reply (rated 3) to an opposite-side move was compared with its parent: 80 pairs, with an independent reviewer checking the result. A reply counts at its current rating, and only strong replies were tested. Most replies narrow the parent or change the question, and those parents stand. Changes:
+
+- **m0 "The hard line is mostly emotion": solid to weak.** Its whole inference is that accepting nuance on cars and meat but refusing AI shows fear, and the strong reply m3 answers exactly that: inconsistency is a point about the person, not about AI. The move has no evidence behind the inference.
+- **sm3 "Even if writers gain, AI output competes with human work": solid to weak.** Deezer's play data (1% to 3% of plays, with up to 85% of those plays found fake) measures the attention the move says AI tracks are taking. Both sets of figures come from Deezer.
+- **bn5, j1a1a, m4a1: strong to solid.** Each has a strong reply that limits its scope (measured results exist; the cause isn't settled; a larger study shows gains).
+- **sf1 "The company is grading itself": kept at solid and split.** IIHS built its own benchmark, but it relied on Waymo for mileage. The point that a few cities may not be typical is now its own move, sf1b, rated solid.
+- **hl1:** retitled "AI-supported screening finds more cancers", since radiologists still read the scans in the trial. Rating kept.
+- **Kept after review:** sp1 (one strong reply changes the question, the other answers only one channel), hy1, gs1, x5a2, and the strong-versus-strong chains where the reply changes the question (e1 and e1b, ds1, d1, d2a1, w1a1, sv0, d0).
+- **Open:** e1 rests on Google's own per-prompt figure, which is the same self-reporting concern raised against sf1. The text names the source, and it stays strong because the replies change the question rather than dispute the figure.
+
+The strong counts above were taken before this audit: after it, the skeptical side has three fewer strong moves.
