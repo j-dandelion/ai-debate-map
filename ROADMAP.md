@@ -124,7 +124,7 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 
 - [x] **Rating rubric** on the page. Strong means the move survives the best reply, rests on solid evidence, and claims no more than the evidence shows. Solid means it's reasonable but has a real gap. Weak means it's common but the evidence or logic doesn't hold.
 - [x] **"Why this rating"** on every move rated strong. Audit each against the rubric and change ratings where the rubric disagrees.
-- [ ] **Blind re-rating** by a separate reviewer that never sees the current ratings (a person, or a separate AI agent if the owner OKs it). Publish where the reviewer and the map disagree.
+- [ ] **Blind re-rating** by a separate reviewer that never sees the current ratings (a person, or a separate AI agent: the owner OK'd this on Dec 1, 2026). Publish where the reviewer and the map disagree.
 
 ## Phase 9: Fill the biggest gaps
 

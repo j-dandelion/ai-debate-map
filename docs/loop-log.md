@@ -14,7 +14,9 @@ One entry per run, newest at the bottom. Use the entry template below (see `LOOP
 - Cross-debate links run both ways, from the exact move to the exact move; `check.js` enforces it (Nov 2026).
 - Run reviewer and other subagents on Haiku and keep few running at once, to limit usage (Nov 30, 2026).
 - The second phrasing pass ("rather than" / "instead of" thinning) was reverted at the owner's request; don't redo bulk rewording unasked (Nov 30, 2026).
-- Pending, not yet decided: whether first-person take lines (`tk`) stay as the map's shared voice or are rewritten (raised Nov 29 as an open question in `research/leads.md`; not yet answered).
+- First-person take lines (`tk`): try a rewrite, but show it to the owner before it ships. The rewrite waits on a branch until the owner approves (Dec 1, 2026).
+- A separate AI agent may do the blind re-rating of strengths (Dec 1, 2026).
+- No weekly schedule yet; `loop/schedule.md` stays off (Dec 1, 2026).
 
 ## Entry template (from Dec 1, 2026)
 
