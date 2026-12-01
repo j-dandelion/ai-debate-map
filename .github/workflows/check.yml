@@ -9,3 +9,4 @@ jobs:
         with: { node-version: 20 }
       - run: node scripts/check.js
       - run: python3 scripts/build.py
+      - run: node scripts/scorecard.js
