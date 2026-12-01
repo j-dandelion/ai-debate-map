@@ -27,9 +27,22 @@ The map should cover the arguments people really make, in roughly the words they
 | Mocking AI companionship vs "for some it's their only positive interaction" | Reddit roundups (Jan 2026) | Partly (`connect` h1) |
 | Chatbots feeding delusions ("AI psychosis") | Reddit, Straight Dope, news (2025 to 2026) | **Added** (`psychosis`) |
 | "Real farmers don't use tractors" | X and Reddit (Jun 2026) | **Added** (`never` n6) |
+| AI features forced into every product with no off switch; support bots built to deflect | Reddit (r/ArtificialInteligence, r/antiai, r/customerexperience), 2026 | **No** (proposal, Dec 1) |
+| Layoffs blamed on AI, then rehiring; bosses cut on what they believe AI can do | Reddit (r/AskProgrammers), 2026 | Partly (`jobs`) |
+| "How many horses have jobs now?" (the new jobs get automated too) | Reddit (r/singularity), 2026 | Partly (`never` n6, `ri3a`) |
+| ChatGPT as therapist: tells you what you want to hear vs helps when no one else listens | Reddit (r/Anxiety, r/ChatGPT, r/loneliness), 2025 to 2026 | Partly (`health` hl2, `connect` h1) |
+| AI code shifts work to reviewers; how do juniors become seniors? | Reddit (r/ExperiencedDevs), 2026 | Partly (`productivity`, `career`) |
+| Should my town accept a data center? (jobs, bills, tax breaks) | Reddit (r/moderatepolitics), 2026 | Partly (`bubble` bb3c, `water` w2) |
+| Licensed AI art models exist, so does the objection survive? | Reddit (r/aiwars), 2025 | Partly (`ethical` et1) |
+| Teachers grade with AI while students are barred; detectors misfire | Reddit (r/Teachers, r/teaching), 2026 | Partly (`skills` s2a) |
+| "We're doomed without AI, so roll the dice"; a warning-shot disaster first | Reddit (r/ArtificialInteligence), 2026 | Partly (`xrisk`) |
+| Basic income vs basic capital if AGI does the work | Reddit (r/AskEconomics, r/AskReddit), 2026 | Partly (`wealth`) |
+| Data-center water: power-plant water, golf and farms, closed loops | Reddit (r/environment), 2026 | Yes (`water`) |
+| AI music: lets non-producers finish songs vs flooding streaming without labels | Reddit (r/SunoAI, r/truespotify), 2026 | Partly (`copy` only) |
 
 ## Log
 
 - **2026-11-28:** First pass during setup. One search; leads recorded in `leads.md`.
 - **2026-11-28 (run 2):** Searched `site:reddit.com AI debate`, `site:x.com` hot takes and Ask HN threads. Reddit roundup newsletters on Google Groups (search "Reddit AI Summary" or "Redsum Intelligence") are a useful way to see Reddit topics, since Reddit itself is blocked. New lead: AI "inevitabilism." Confirmed the map already covers several recurring arguments (chip depreciation, code quality).
 - **2026-11-28 (run 3):** Searched the inevitability framing (essays, HN thread, academic papers). Found the argument comes in three versions: it will spread, someone else will build it, and resisting is pointless. The critique says it hides choices and serves sellers; the reply is that a claim's origin doesn't decide its truth. Turned into the `inevit` debate.
+- **2026-12-01:** Owner-requested check of ten Reddit comment debates against the map. Reddit itself returned 403 from here; no caches, archives or mirrors were used, only `site:reddit.com` search excerpts, which quote long comment chains. Result: 1 fully covered, 8 partly, 1 missing. Details and proposals in `research/notes/reddit-check-2026-12-01.md`.
