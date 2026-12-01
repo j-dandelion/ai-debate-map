@@ -1,0 +1,17 @@
+[
+ {
+  "date": "2026-11-28",
+  "label": "baseline (loop setup, from docs/loop-log.md)",
+  "baseline": true,
+  "metrics": {
+   "debates": 54,
+   "moves": 418,
+   "bodies": 15,
+   "strongC": 65,
+   "strongD": 30,
+   "lastWordC": 71,
+   "lastWordD": 77,
+   "stale": 0
+  }
+ }
+]

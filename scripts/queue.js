@@ -2,13 +2,13 @@
 //   node scripts/queue.js        top items per queue
 //   node scripts/queue.js 30     longer lists
 const load = require("./assemble");
+const topics = require("./topics");
 const { THREADS, NODES } = load();
 const N = +process.argv[2] || 10;
 const BY = Object.fromEntries(NODES.map(n => [n.id, n]));
 const now = new Date();
-const age = n => { const [y, m] = (n.checked || "0-0").split("-").map(Number); return (now.getFullYear() - y) * 12 + now.getMonth() + 1 - m; };
-// Topics where figures go stale fast: re-check after 3 months instead of 6.
-const FAST = new Set(["jobs", "career", "bubble", "energy", "water", "copy", "wealth", "capture", "agi", "wall", "slowing", "fakes", "trust", "open", "xrisk"]);
+const age = n => topics.age(n, now);
+const { FAST } = topics; // fast-moving topics: re-check after 3 months instead of 6
 // Debates to deepen first (most-read or most-linked). Others follow in map order.
 const FIRST = ["never", "noethics", "meta", "jobs", "copy", "xrisk", "use", "energy", "art", "okay", "bubble", "abundance"];
 

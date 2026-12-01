@@ -1,0 +1,41 @@
+{
+ "note": "Passes that keep the map healthy but aren't in any queue. scripts/scorecard.js lists the ones that are due; mark one done with `node scripts/scorecard.js --done <id>`. everyRuns counts loop runs saved in loop/scorecard.json; everyDays counts calendar days.",
+ "passes": [
+  {
+   "id": "listening",
+   "name": "Listening pass",
+   "everyRuns": 3,
+   "last": "2026-11-28",
+   "how": "LOOP.md step 2, 'Listening pass'; record in research/listening.md."
+  },
+  {
+   "id": "coherence",
+   "name": "Coherence audit (does every reply answer the move above it?)",
+   "everyDays": 60,
+   "last": "2026-11-29",
+   "how": "python3 scripts/coherence_dump.py OUTDIR, then reviewer subagents on batches; fix or log each flag (see the Nov 29 entry in docs/loop-log.md)."
+  },
+  {
+   "id": "links",
+   "name": "Cross-debate link review",
+   "everyDays": 90,
+   "last": "2026-11-28",
+   "how": "Re-read every xr link and note; remove or re-point links that no longer hold. check.js keeps them two-way."
+  },
+  {
+   "id": "watchlist",
+   "name": "Watch-list sweep",
+   "everyDays": 90,
+   "last": null,
+   "how": "Re-check each item on the ROADMAP.md Phase 5 watch list and the dated rechecks in research/leads.md; update moves and their 'checked' dates."
+  },
+  {
+   "id": "rerating",
+   "name": "Blind re-rating of a 10% sample",
+   "everyDays": 90,
+   "last": null,
+   "needsOwner": true,
+   "how": "Needs the owner's OK to use a separate AI agent (ROADMAP Phase 8). Once approved: give a reviewer the moves without ratings, compare, log every disagreement of more than one step in docs/rating-audit.md."
+  }
+ ]
+}
