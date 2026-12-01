@@ -113,7 +113,7 @@
    ],
    "n": [],
    "cx": "How much of AI's scientific promise will survive independent checking.",
-   "tk": "I'd separate the tools that have passed outside tests, like AlphaFold and AI weather forecasting, from discoveries announced in press releases. The first group alone is enough to call this a real benefit.",
+   "tk": "It helps to separate the tools that have passed outside tests, like AlphaFold and AI weather forecasting, from discoveries announced in press releases. The first group alone is enough to call this a real benefit.",
    "kind": "facts",
    "checked": "2026-11",
    "body": [
@@ -382,7 +382,7 @@
    ],
    "n": [],
    "cx": "Whether AI's benefits will spread across the economy the way electricity's did, and how fast.",
-   "tk": "History favors patience here, but it doesn't guarantee the payoff. I think the gains in science and medicine are real now, and the economy-wide gains are still a forecast.",
+   "tk": "History favors patience here, but it doesn't guarantee the payoff. The gains in science and medicine look real now; the economy-wide gains are still a forecast.",
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
@@ -432,7 +432,7 @@
     }
    ],
    "cx": "Whether AI's benefits can be separated from its harms, and who should decide the trade-off.",
-   "tk": "I agree that benefits don't cancel harms; they have to be weighed case by case. 'The benefits justify everything' and 'the harms rule it all out' both skip that work.",
+   "tk": "Benefits don't cancel harms; they have to be weighed case by case. 'The benefits justify everything' and 'the harms rule it all out' both skip that work.",
    "kind": "values",
    "checked": "2026-11",
    "body": [

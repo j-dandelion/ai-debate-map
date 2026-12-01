@@ -76,7 +76,7 @@
    "src": [],
    "n": [],
    "cx": "In which situations people are owed disclosure.",
-   "tk": "I'd disclose when the reader's trust depends on your personal effort, like apologies, schoolwork or creative work you sell, and not worry about it for routine work emails.",
+   "tk": "Disclose when the reader's trust depends on your personal effort, like apologies, schoolwork or creative work you sell; routine work emails don't need it.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -108,7 +108,7 @@
    ],
    "n": [],
    "cx": "Where help ends and authorship begins.",
-   "tk": "The line I'd use: if AI produced the substance, say so where it matters to the reader.",
+   "tk": "A workable line: if AI produced the substance, say so where it matters to the reader.",
    "kind": "values",
    "checked": "2026-11"
   }

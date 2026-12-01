@@ -62,7 +62,7 @@
    ],
    "n": [],
    "cx": "Whether AI assists clinicians or overrides them.",
-   "tk": "I think this is the key line. AI as a second pair of eyes has strong evidence behind it. AI overriding medical judgment to cut costs is what people rightly fear.",
+   "tk": "This is the key line. AI as a second pair of eyes has strong evidence behind it. AI overriding medical judgment to cut costs is what people rightly fear.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Accurate about what the trial showed and about what the other case is about."
@@ -105,7 +105,7 @@
    "src": [],
    "n": [],
    "cx": "Whether imperfect support is better than none for mental health.",
-   "tk": "For mental health I'm more cautious than for legal help, because the stakes for vulnerable people are high. Clear limits and a handoff to a human in a crisis matter more than either a ban or no rules.",
+   "tk": "Mental health calls for more caution than legal help, because the stakes for vulnerable people are high. Clear limits and a handoff to a human in a crisis matter more than either a ban or no rules.",
    "kind": "values",
    "checked": "2026-11",
    "xr": [

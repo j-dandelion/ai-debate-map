@@ -193,7 +193,7 @@
    ],
    "n": [],
    "cx": "Whether a wrong in how something was made means it can never be used, or means the wrong must be repaired.",
-   "tk": "I think it calls for repair: consent and payment for creators from now on, and compensation where possible. 'Never' would be stronger if repair were impossible. Repair is happening, if slowly; the $1.5B book settlement is one example.",
+   "tk": "This calls for repair: consent and payment for creators from now on, and compensation where possible. 'Never' would be stronger if repair were impossible. Repair is happening, if slowly; the $1.5B book settlement is one example.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -231,7 +231,7 @@
    "src": [],
    "n": [],
    "cx": "Whether one person refusing AI is a meaningful lever on how the most advanced AI gets built.",
-   "tk": "I think refusal is a weak lever here and policy is a strong one. Someone worried about extinction risk is more consistent backing oversight than avoiding a spell-checker.",
+   "tk": "Refusal is a weak lever here and policy is a strong one. Someone worried about extinction risk is more consistent backing oversight than avoiding a spell-checker.",
    "kind": "facts",
    "checked": "2026-11"
   },
@@ -296,7 +296,7 @@
    "src": [],
    "n": [],
    "cx": "Whether 'never' is a moral verdict or a negotiating position.",
-   "tk": "Mostly a negotiating position, I think, with real moral feeling behind it. Read that way, it's coherent. Read as a universal moral rule, it doesn't hold up. The fair response is to engage the demands rather than the slogan.",
+   "tk": "Mostly a negotiating position, with real moral feeling behind it. Read that way, it's coherent. Read as a universal moral rule, it doesn't hold up. The fair response is to engage the demands rather than the slogan.",
    "kind": "values",
    "checked": "2026-11",
    "xr": [
@@ -349,7 +349,7 @@
    "src": [],
    "n": [],
    "cx": "Whether holding a personal bright line gives you grounds to condemn people who don't hold it.",
-   "tk": "This is where I land on the absolutist claim. As a personal commitment, it's respectable. As a rule for everyone, with users treated as wrongdoers, I don't think the arguments carry it.",
+   "tk": "This is where the absolutist claim lands. As a personal commitment, it's respectable. As a rule for everyone, with users treated as wrongdoers, the arguments don't carry it.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Sound logic: separates a personal commitment, which needs little defense, from a universal rule, which needs much more.",

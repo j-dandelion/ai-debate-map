@@ -64,7 +64,7 @@
    "src": [],
    "n": [],
    "cx": "How much privacy in public to give up to catch suspects.",
-   "tk": "I lean toward strict limits: warrants, audits, and no arrests based on a match alone. Detroit adopted a rule like that after a settlement.",
+   "tk": "Strict limits look right: warrants, audits, and no arrests based on a match alone. Detroit adopted a rule like that after a settlement.",
    "kind": "values",
    "checked": "2026-11",
    "xr": [
@@ -103,7 +103,7 @@
    "src": [],
    "n": [],
    "cx": "Whether safeguards hold up in practice.",
-   "tk": "The track record suggests safeguards help but fail sometimes. I'd require them by law and check whether they're followed.",
+   "tk": "The track record suggests safeguards help but fail sometimes. They should be required by law, with checks that they're followed.",
    "kind": "facts",
    "checked": "2026-11",
    "xr": [

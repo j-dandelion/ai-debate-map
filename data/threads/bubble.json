@@ -90,7 +90,7 @@
    "src": [],
    "n": [],
    "cx": "Whether the payoff will arrive fast enough to justify the spending.",
-   "tk": "I think 'a boom with a bubble inside it' is the most defensible read. The technology is real, and some valuations and debt-funded bets probably aren't.",
+   "tk": "'A boom with a bubble inside it' is the most defensible read. The technology is real, and some valuations and debt-funded bets probably aren't.",
    "kind": "prediction",
    "checked": "2026-11"
   },
@@ -124,7 +124,7 @@
    ],
    "n": [],
    "cx": "How fragile demand is when it rests on a few customers.",
-   "tk": "This is the risk I'd watch. Demand concentrated in a few customers makes a crash more likely, though that does not mean one is coming.",
+   "tk": "This is the risk worth watching. Demand concentrated in a few customers makes a crash more likely, though that does not mean one is coming.",
    "kind": "prediction",
    "checked": "2026-11",
    "xr": [
@@ -211,7 +211,7 @@
    "n": [],
    "cx": "How long AI chips stay economically useful, and so how much of the build-out would survive a bust.",
    "kind": "facts",
-   "tk": "Both sides have evidence: old chips do keep running, and newer ones do make them worth less. Unlike fiber, though, most of the value here is in hardware that ages, so I'd expect a bust to leave less useful infrastructure behind than the dot-com one did."
+   "tk": "Both sides have evidence: old chips do keep running, and newer ones do make them worth less. Unlike fiber, though, most of the value here is in hardware that ages, so a bust would likely leave less useful infrastructure behind than the dot-com one did."
   },
   {
    "checked": "2026-11",

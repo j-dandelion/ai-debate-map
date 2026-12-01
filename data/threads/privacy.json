@@ -116,7 +116,7 @@
    "src": [],
    "x": "Models can run on your own device, many services let you turn off training, and business plans usually exclude your data. You can get the benefits without handing over your secrets.",
    "cx": "Whether privacy should depend on users choosing the right settings.",
-   "tk": "True for people who know to look. Defaults still decide what most people get, so I'd still push for stricter rules.",
+   "tk": "True for people who know to look. Defaults still decide what most people get, so stricter rules are still worth pushing for.",
    "n": [],
    "kind": "values",
    "checked": "2026-11"

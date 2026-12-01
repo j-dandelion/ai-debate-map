@@ -84,7 +84,7 @@
    "checked": "2026-11",
    "s": 2,
    "cx": "Whether AI \"descendants\" would be a continuation of humanity or the end of it.",
-   "tk": "I think the word \"descendants\" assumes the answer. Children carry on our bodies, cultures and relationships; a replacement might carry on none of that.",
+   "tk": "The word \"descendants\" assumes the answer. Children carry on human bodies, cultures and relationships; a replacement might carry on none of that.",
    "kind": "values"
   },
   {
@@ -179,7 +179,7 @@
    "checked": "2026-11",
    "s": 2,
    "cx": "Whether we could ever verify that an AI has the inner life and values that would make it a worthy successor.",
-   "tk": "Until the science of consciousness can answer that, I think the default should be keeping people in the future. Being wrong in that direction can be fixed; the other way can't.",
+   "tk": "Until the science of consciousness can answer that, the default should be keeping people in the future. Being wrong in that direction can be fixed; the other way can't.",
    "kind": "facts"
   }
  ]

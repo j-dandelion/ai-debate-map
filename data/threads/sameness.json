@@ -58,7 +58,7 @@
    ],
    "n": [],
    "cx": "Whether individual quality or overall variety matters more.",
-   "tk": "That study captures the trade-off neatly, and I think the loss of variety deserves more attention than it gets.",
+   "tk": "That study captures the trade-off neatly, and the loss of variety deserves more attention than it gets.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Comes straight from the same study the other side cites."
@@ -99,7 +99,7 @@
    ],
    "n": [],
    "cx": "Whether AI will narrow or widen the gap between big and small languages.",
-   "tk": "Both forces are real. Without deliberate investment in smaller languages, I'd expect the gap to persist.",
+   "tk": "Both forces are real. Without deliberate investment in smaller languages, the gap will likely persist.",
    "kind": "prediction",
    "checked": "2026-11"
   },

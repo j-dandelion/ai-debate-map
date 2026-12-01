@@ -97,7 +97,7 @@
    "src": [],
    "n": [],
    "cx": "Whether everyday use is the price of the breakthroughs or a separate choice.",
-   "tk": "I find the critic's distinction persuasive. You can be very pro-AI for science and still think some consumer products aren't worth what they cost. That's a more precise position than just 'pro' or 'anti'.",
+   "tk": "The critic's distinction is persuasive. You can be very pro-AI for science and still think some consumer products aren't worth what they cost. That's a more precise position than just 'pro' or 'anti'.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -150,7 +150,7 @@
    "src": [],
    "n": [],
    "cx": "Whether ethics is mostly about keeping your own hands clean or about changing the system.",
-   "tk": "This is roughly where I land. Using AI thoughtfully while backing guardrails seems more effective than abstaining. I don't think people who abstain are irrational, though. They're choosing a different lever.",
+   "tk": "Using AI thoughtfully while backing guardrails seems more effective than abstaining. People who abstain aren't necessarily irrational, though. They're choosing a different lever.",
    "kind": "values",
    "checked": "2026-11"
   }

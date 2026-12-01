@@ -116,7 +116,7 @@
    "src": [],
    "n": [],
    "cx": "Whether fewer but stranger failures are acceptable.",
-   "tk": "I think the total amount of harm should count most, with every strange failure thoroughly investigated.",
+   "tk": "The total amount of harm should count most, with every strange failure thoroughly investigated.",
    "kind": "values",
    "checked": "2026-11"
   }

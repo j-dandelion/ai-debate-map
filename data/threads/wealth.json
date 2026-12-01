@@ -102,7 +102,7 @@
    ],
    "n": [],
    "cx": "Whether broad but shallow ownership counts as sharing the gains.",
-   "tk": "I think it mostly doesn't. A retirement account rising 10% is real money, but it's small next to what the top 10% gain from the same rally.",
+   "tk": "Mostly it doesn't. A retirement account rising 10% is real money, but it's small next to what the top 10% gain from the same rally.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -194,7 +194,7 @@
    ],
    "n": [],
    "cx": "Whether narrowing skill gaps inside jobs raises pay for workers or just lowers what skill is worth.",
-   "tk": "Both kinds of study are solid. I'd bet on AI narrowing skill gaps within many jobs, and I'm much less sure that shows up in paychecks.",
+   "tk": "Both kinds of study are solid. AI narrowing skill gaps within many jobs is the likelier outcome; whether that shows up in paychecks is much less certain.",
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
@@ -244,7 +244,7 @@
    "src": [],
    "n": [],
    "cx": "Whether cheaper goods and services make up for a smaller share of income.",
-   "tk": "I think cheap AI is one of the most real benefits on this map, but a benefit is a different thing from a share. Calling it redistribution mixes up the two.",
+   "tk": "Cheap AI is one of the most real benefits on this map, but a benefit is a different thing from a share. Calling it redistribution mixes up the two.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -314,7 +314,7 @@
    ],
    "n": [],
    "cx": "Whether governments will choose to share AI's gains, and in what form.",
-   "tk": "This is a political choice rather than a technical one, so I can't predict it. The technology doesn't decide who gets the money; laws do.",
+   "tk": "This is a political choice rather than a technical one, so its outcome is hard to predict. The technology doesn't decide who gets the money; laws do.",
    "kind": "prediction",
    "checked": "2026-11"
   },
@@ -350,7 +350,7 @@
    ],
    "n": [],
    "cx": "Whether to tax AI specifically or capital in general, and whether either is politically possible.",
-   "tk": "I find 'tax capital broadly' more workable than token or robot taxes. It's also the harder sell, because it isn't really about AI.",
+   "tk": "'Tax capital broadly' looks more workable than token or robot taxes. It's also the harder sell, because it isn't really about AI.",
    "kind": "values",
    "checked": "2026-11"
   },
@@ -399,7 +399,7 @@
     }
    ],
    "cx": "Whether AI leapfrogs the way mobile phones did, or follows wealth the way computing power has.",
-   "tk": "The mobile-phone story is real, but phones were cheap to run. AI depends on data centers, power and chips concentrated in a few countries, which makes me less sure this one leapfrogs.",
+   "tk": "The mobile-phone story is real, but phones were cheap to run. AI depends on data centers, power and chips concentrated in a few countries, which makes leapfrogging less certain this time.",
    "kind": "prediction",
    "checked": "2026-11",
    "body": [

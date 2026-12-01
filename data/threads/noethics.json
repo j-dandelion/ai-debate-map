@@ -93,7 +93,7 @@
    "n": [],
    "cx": "Whether AI's documented harms call for changes in how individuals use it, or only in how it's built and regulated.",
    "kind": "values",
-   "tk": "I think most of the ethical weight sits with builders and lawmakers, so I agree ordinary use is usually fine. But 'usually fine, with a few real questions' is a different position from 'no real concerns,' and it's the one that holds up.",
+   "tk": "Most of the ethical weight sits with builders and lawmakers, so ordinary use is usually fine. But 'usually fine, with a few real questions' is a different position from 'no real concerns,' and it's the one that holds up.",
    "checked": "2026-11",
    "body": [
     "Moving the big harms to builders and lawmakers doesn't leave ordinary use with nothing to think about. It leaves it with ordinary questions, the kind people already ask about other tools and services.",
@@ -206,7 +206,7 @@
    "n": [],
    "cx": "Whether large net benefits settle the ethics, or how the costs are distributed matters on its own.",
    "kind": "values",
-   "tk": "Net benefit matters a lot, and I think AI's may well be large. But 'help the people who lose out' is itself an ethical commitment, so this answer only works if someone actually does it.",
+   "tk": "Net benefit matters a lot, and AI's may well be large. But 'help the people who lose out' is itself an ethical commitment, so this answer only works if someone actually does it.",
    "checked": "2026-11",
    "body": [
     "Almost every major technology has created losers. Cars ended the livelihoods of carriage makers and stable hands and brought road deaths. Electricity and the internet wiped out whole lines of work. We still judge them by their overall effect, and almost no one wants to go back.",

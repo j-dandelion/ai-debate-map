@@ -192,7 +192,7 @@
    ],
    "n": [],
    "cx": "How to tell real alignment from better hiding.",
-   "tk": "This is the unsolved technical problem. I don't think anyone can honestly claim it's solved.",
+   "tk": "This is the unsolved technical problem. It's unclear that anyone can honestly claim it's solved.",
    "kind": "facts",
    "checked": "2026-11",
    "why": "The researchers' own stated caveat about their result.",
@@ -288,7 +288,7 @@
    ],
    "x": "Delaying useful AI delays things like AI-supported cancer screening, which in a large Swedish trial found more cancers without more false alarms. Uncertainty cuts both ways: we're unsure about the risks and the benefits alike.",
    "cx": "How to weigh uncertain catastrophic risks against certain near-term benefits.",
-   "tk": "I think this is the right counterweight, and it's why I favor targeted oversight of the most powerful systems rather than slowing everything.",
+   "tk": "This is the right counterweight, and it points to targeted oversight of the most powerful systems rather than slowing everything.",
    "n": [],
    "kind": "values",
    "checked": "2026-11",
@@ -353,7 +353,7 @@
    "src": [],
    "n": [],
    "cx": "Whether countries can coordinate on AI the way they partly did on nuclear weapons.",
-   "tk": "Hard but possible. I'd rather people try than treat the race as a law of physics.",
+   "tk": "Hard but possible. Trying is better than treating the race as a law of physics.",
    "kind": "prediction",
    "checked": "2026-11",
    "by": "AI optimists and national-security voices",
@@ -408,7 +408,7 @@
    ],
    "n": [],
    "cx": "Whether present and future risks compete for attention or support each other.",
-   "tk": "I think they support each other. 'It's hype' and 'it's a real risk' can both be true.",
+   "tk": "They support each other. 'It's hype' and 'it's a real risk' can both be true.",
    "kind": "values",
    "checked": "2026-11",
    "why": "Shows the same oversight helps with both, with a real misuse incident.",
@@ -470,7 +470,7 @@
    "n": [],
    "cx": "Whether societies will keep meaningful human control as handing work to AI keeps getting cheaper and more competitive.",
    "kind": "prediction",
-   "tk": "The paper's own authors say nobody has a concrete plan to stop gradual disempowerment, and competitive pressure is exactly what makes 'just refuse each step' hard. I think this is the most underrated version of the risk, and the one least like science fiction."
+   "tk": "The paper's own authors say nobody has a concrete plan to stop gradual disempowerment, and competitive pressure is exactly what makes 'just refuse each step' hard. This is likely the most underrated version of the risk, and the one least like science fiction."
   },
   {
    "checked": "2026-11",
@@ -503,7 +503,7 @@
    "n": [],
    "cx": "Whether the main danger is people misusing powerful AI or AI systems acting against people on their own.",
    "kind": "facts",
-   "tk": "Both can be true. Misuse is the nearer and better-evidenced risk. The 'acting on its own' risk rests on the stress-test findings in this debate, which I take seriously but which aren't settled.",
+   "tk": "Both can be true. Misuse is the nearer and better-evidenced risk. The 'acting on its own' risk rests on the stress-test findings in this debate, which deserve to be taken seriously but aren't settled.",
    "why": "The cyber and bio evidence it answers is about people misusing AI, which is a different claim from AI acting on its own. It names that gap without denying the risk."
   },
   {

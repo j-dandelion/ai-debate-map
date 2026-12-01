@@ -80,7 +80,7 @@
    ],
    "n": [],
    "cx": "Whether imperfect help is better than none.",
-   "tk": "I think usually yes, with clear warnings to check the facts. This is one of the strongest pro-AI arguments, and critics rarely answer it.",
+   "tk": "Usually yes, with clear warnings to check the facts. This is one of the strongest pro-AI arguments, and critics rarely answer it.",
    "kind": "values",
    "checked": "2026-11",
    "body": [
@@ -119,7 +119,7 @@
    ],
    "n": [],
    "cx": "Whether AI help replaces human services or adds to them.",
-   "tk": "I'd push for both, and watch for AI being used to justify cuts. That's a real risk, but not a reason to keep the tool from people.",
+   "tk": "Both are worth pushing for, while watching for AI being used to justify cuts. That's a real risk, but no reason to keep the tool from people.",
    "kind": "values",
    "checked": "2026-11",
    "body": [
