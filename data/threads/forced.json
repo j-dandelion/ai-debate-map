@@ -1,0 +1,137 @@
+{
+ "id": "forced",
+ "area": "everyday",
+ "open": "against",
+ "name": "\"AI is being pushed on people who didn't ask for it\"",
+ "sides": [
+  "Critic",
+  "Defender"
+ ],
+ "lenses": [],
+ "nodes": [
+  {
+   "id": "fo0",
+   "w": "c",
+   "s": 2,
+   "t": "AI is being pushed on people who didn't ask for it",
+   "x": "AI assistants now sit in search, office software and customer service, often switched on by default. In a 2025 Pew survey, about six in ten Americans said they want more control over how AI is used in their lives.",
+   "src": [
+    "pew_control"
+   ],
+   "n": [
+    "fo1",
+    "fo2"
+   ],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "hp0",
+     "note": "“AI is overhyped”, the debate over hype."
+    }
+   ]
+  },
+  {
+   "id": "fo1",
+   "w": "d",
+   "s": 2,
+   "t": "Huge numbers of people use these features",
+   "x": "Google says AI Overviews in its search reach more than 2.5 billion people a month (Google's own figure). Companies argue that use at this scale shows demand.",
+   "src": [
+    "google_io26"
+   ],
+   "n": [
+    "fo1a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "fo1a",
+   "w": "c",
+   "s": 2,
+   "t": "Use isn't consent when there's no way out",
+   "x": "Counting users doesn't show people wanted a feature that came switched on. In 2025 Australia's competition regulator sued Microsoft, alleging it told about 2.7 million subscribers to accept its Copilot AI and a price rise of up to 45% or cancel, and showed a cheaper plan without Copilot only once they started to cancel.",
+   "src": [
+    "accc_ms"
+   ],
+   "n": [
+    "fo1a1"
+   ],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "p1a",
+     "note": "“Defaults decide what most people do”, in the “AI collects your private data” debate."
+    }
+   ]
+  },
+  {
+   "id": "fo1a1",
+   "w": "d",
+   "s": 2,
+   "t": "Off switches are spreading",
+   "x": "Firefox added a single setting in 2026 that blocks its current and future AI features, and DuckDuckGo offers a version of its search without AI answers. After the Australian lawsuit, Microsoft apologized and offered refunds to subscribers who switched to the plan without Copilot.",
+   "src": [
+    "firefox_ai",
+    "ddg_noai",
+    "ms_apology"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether choice should come from regulators and rival products, or be built in from the start.",
+   "tk": "Off switches from smaller rivals show that choice is possible, but many people stay with the defaults of the biggest products. Where an AI feature can't be turned off, the complaint has real force; where it can, the case is weaker.",
+   "kind": "values"
+  },
+  {
+   "id": "fo2",
+   "w": "d",
+   "s": 2,
+   "t": "Support bots answer the easy questions fast",
+   "x": "Klarna said in 2024 that its AI assistant handled two-thirds of its customer service chats in its first month, about 2.3 million conversations (the company's own figures). Defenders say bots answer routine questions at any hour and leave human agents for harder cases.",
+   "src": [
+    "klarna_cx"
+   ],
+   "n": [
+    "fo2a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "fo2a",
+   "w": "c",
+   "s": 2,
+   "t": "Customers don't want them, and wrong answers cost money",
+   "x": "In a 2024 Gartner survey, 64% of customers said they'd prefer companies didn't use AI for customer service, and 53% said they'd consider switching to a competitor. Air Canada was held liable in 2024 after its chatbot gave a customer wrong information about bereavement fares.",
+   "src": [
+    "gartner_cs",
+    "aircanada_ctv"
+   ],
+   "n": [
+    "fo2a1"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "fo2a1",
+   "w": "d",
+   "s": 2,
+   "t": "Then hand off to a human, as some firms now do",
+   "x": "In 2025 Klarna started hiring people again so customers could always reach a human, after its CEO said the AI-first approach had led to lower quality. In a 2026 Gartner survey, some service leaders who had cut agents because of AI had already rehired, or planned to.",
+   "src": [
+    "klarna_cx",
+    "klarna_ceo",
+    "gartner_rehire"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "j4a",
+     "note": "“A cut made on a hunch still costs a job”, in the “AI will take people's jobs” debate."
+    }
+   ],
+   "cx": "Whether support bots are used to help customers or to cut costs by making people hard to reach.",
+   "tk": "The evidence points to a mix: bots for simple requests, with an easy route to a person. Bots that hide the human option are where the complaint is strongest, and even early adopters have backed away from them.",
+   "kind": "facts"
+  }
+ ]
+}

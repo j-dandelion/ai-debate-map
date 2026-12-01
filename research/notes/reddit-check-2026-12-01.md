@@ -1,6 +1,6 @@
 # Reddit debate check (Dec 1, 2026)
 
-The owner asked for ten AI debates from Reddit comment threads. For each one, this note checks whether its back-and-forth path is on the map. Proposals for the gaps are below. **Nothing here has been added to the map yet. The proposals wait for the owner's review.**
+The owner asked for ten AI debates from Reddit comment threads. For each one, this note checks whether its back-and-forth path is on the map. Proposals for the gaps are below. **Update (Dec 1): the owner picked all nine proposals, and they are now on the map, sourced and reviewed (see the loop log). Proposal 10 (optional) was not added.**
 
 ## Method and limits
 
@@ -112,7 +112,7 @@ Sources: https://www.reddit.com/r/SunoAI/comments/1uvc3p4/ ; https://www.reddit.
 
 Paths: AI lets songwriters who can't afford recording make finished songs; "learn production software" is gatekeeping, and production-as-musicianship is a recent idea. Against: streaming apps don't let you filter or block AI tracks, so label them; some submission services ban AI because listeners don't want it. The map has music only inside copyright moves. Possible new branch: **labeling and flooding on streaming platforms**.
 
-## Proposals (awaiting owner review)
+## Proposals (owner picked 1 to 9 on Dec 1; added)
 
 Each new move still needs primary sources before it goes in.
 
@@ -126,3 +126,55 @@ Each new move still needs primary sources before it goes in.
 8. **`wealth`: a branch.** Universal basic capital / citizen stakes. Plus a reply under `jobs` j2: "demand needs money, not just need."
 9. **`xrisk`: two moves.** "Without AI we face other disasters, so the gamble is worth it." "A warning shot may come first."
 10. **Optional:** the withdrawal-vs-consumption clause in `water` w3a, and an AI-music labeling branch.
+
+## Facts gathered for the nine additions (Dec 1, 2026; pages opened unless marked)
+
+Forced AI:
+- ACCC sued Microsoft (Oct 27, 2025): about 2.7M Australian subscribers allegedly told to accept Copilot and higher prices or cancel; a cheaper "Classic" plan without Copilot shown only in the cancellation flow. Personal plan rose 45% (A$109 to A$159), Family 29%. https://www.accc.gov.au/media-release/microsoft-in-court-for-allegedly-misleading-millions-of-australians-over-microsoft-365-subscriptions (used)
+- Microsoft apologized by email (Nov 2025), said it "could have been clearer," offered refunds to those switching to Classic. https://tech.yahoo.com/ai/copilot/articles/microsoft-apologizes-australian-365-users-044449290.html (used)
+- Google: AI Overviews over 2.5B monthly users (I/O, May 19, 2026, company figure). https://blog.google/innovation-and-ai/sundar-pichai-io-2026 (used). Google's Search Help calls them a core feature that can't be turned off (via webtrafficnews and Keywords Everywhere explainers; Help page itself not opened).
+- Pew (Jun 9-15, 2025, 5,023 adults): about six in ten want more control over how AI is used in their lives; 17% comfortable. https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/ (used)
+- Firefox 148 (Feb 24, 2026) added "Block AI enhancements," one switch for current and future AI features. https://blog.mozilla.org/en/firefox/ai-controls (used). DuckDuckGo offers noai.duckduckgo.com. https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results (used)
+- Gartner survey (2024): 64% of customers would prefer companies didn't use AI in service; 53% would consider switching. https://www.gartner.com/en/newsroom/press-releases/2024-07-09-gartner-survey-finds-64-percent-of-customers-would-prefer-that-companies-didnt-use-ai-for-customer-service (used)
+- Moffatt v. Air Canada (Feb 14, 2024, BC Civil Resolution Tribunal): airline liable for its chatbot's wrong bereavement-fare answer. https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/ (used)
+- Klarna: AI assistant took two-thirds of chats (2.3M) in its first month (Feb 2024, company figure); May 2025 resumed hiring humans so customers can always reach one. https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI/747586/ ; CEO told Bloomberg the AI approach gave "lower quality": https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396 (used)
+
+Jobs:
+- Challenger: AI cited in 54,836 announced US job cuts in 2025; 71,825 since 2023. https://www.challengergray.com/blog/2025-year-end-challenger-report-highest-q4-layoffs-since-2008-lowest-ytd-hiring-since-2010/ (used)
+- Oxford Economics (Jan 2026, via Fortune): AI-cited cuts were about 4.5% of reported job cuts in Jan-Nov 2025; suggests AI is cover. https://fortune.com/2026/01/07/ai-layoffs-convenient-corporate-fiction-true-false-oxford-economics-productivity/ (used)
+- Forrester Predictions 2026: half of AI-attributed layoffs quietly reversed, jobs returning offshore or at lower wages. https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce (used)
+- Gartner (Nov 5, 2026; 275 service leaders, Jul-Aug 2026): 21% cut agents because of AI (avg 16.7%); 7% already rehired, 11% plan to; "cut fast, rehire later." https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai (used)
+- Leontief (1983): humans could go the way of horses. Fortune Jan 13, 2026 (Goldman: about 25% of work hours could be automated). https://fortune.com/2026/01/13/humans-could-go-the-way-of-horses-goldman-ai-job-apocalypse-unemployment/ ; WEF reply. https://www.weforum.org/stories/2024/08/why-ai-will-not-lead-to-a-world-without-work/ (used)
+
+Connect:
+- Common Sense Media (Jul 16, 2025): 72% of teens 13-17 have used AI companions; 80% prioritize real friendships; about one in three find AI talks as satisfying as or more than with friends. https://www.commonsensemedia.org/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds (used)
+- MIT Media Lab and OpenAI (Mar 21, 2025): RCT, nearly 1,000 people, four weeks; extended daily use associated with worse outcomes incl. loneliness; authors say not causal; not yet peer reviewed. https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-chatgpt/ (used)
+- Cheng et al., Science (Mar 2026): 11 models endorsed users 49% more often than humans; 2,000 prompts from r/AmITheAsshole; 2,400+ participants grew more convinced they were right, less likely to apologize, trusted the flattering AI more. https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research (used)
+
+Local data centers:
+- Loudoun County, VA (county page): real property rate fell from $1.145 (tax year 2016) to $0.805 per $100 (2026); the county credits data-center revenue for this and for cutting the vehicle tax rate; expects that revenue to plateau within 5 to 10 years. No dollar total given. https://www.loudoun.gov/6409/Data-Centers-Tax-Revenues-County-Budget (used)
+- Good Jobs First (via Bloomberg Government, Apr 24, 2025): states lose more than $3B a year to data-center tax exemptions; at least 10 states forgo over $100M each. https://news.bgov.com/esg/state-losses-from-data-center-tax-breaks-top-3-billion-annually (used, partly paywalled)
+- Virginia forfeited $1.6B in fiscal 2025 through data-center exemptions, up 118% (state financial report, via The Register, Jan 7, 2026); the state cites JLARC: 74,000 jobs and $9.1B of GDP supported. https://www.theregister.com/2026/01/07/datacenter_tax_breaks_virginia/ (used)
+- Bahar and Wright (Brookings, May 2026, updated Aug 2026): ~1,500 facilities vs 52 canceled projects; first large data center raises county data-processing jobs 56% over a decade; roughly 100 to 200 jobs at a typical county; wages unchanged; home prices up 2 to 5%. https://www.brookings.edu/articles/new-evidence-on-data-center-employment-effects/ (used)
+
+Code review and juniors:
+- Faros AI (Jul 2025, 10,000+ developers, 1,255 teams; vendor study): high-AI teams merged 98% more pull requests, but review time rose 91%; bugs per developer up 9%; no significant company-level improvement. https://www.faros.ai/blog/ai-productivity-paradox-report-2025 (used)
+- AWS CEO Matt Garman (Aug 2025, via The Register): replacing junior staff with AI is "the dumbest thing I've ever heard"; asks who will have learned anything in ten years. https://www.theregister.com/2025/08/21/aws_ceo_entry_level_jobs_opinion/ (used)
+
+Schools:
+- Gallup and Walton Family Foundation (Jun 2025; 2,232 US public K-12 teachers): six in ten used AI for work in 2024-25; weekly users report saving 5.9 hours a week; 37% use it to prepare to teach at least monthly; most never use it for grading (75%). https://news.gallup.com/poll/691967/three-teachers-weekly-saving-six-weeks-year.aspx (used)
+- Northeastern (May 2025, via Fortune citing NYT): a student who found ChatGPT output in a professor's notes asked for a refund of just over $8,000; the university rejected it. https://fortune.com/2025/05/15/chatgpt-openai-northeastern-college-student-tuition-fees-back-catching-professor/ (used)
+- Stanford HAI (May 2023): seven detectors flagged 61% of TOEFL essays by non-native writers as AI; near-perfect on US eighth-graders' essays. Existing key `detectors`.
+
+Licensed art models:
+- Adobe pays Stock contributors a yearly Firefly bonus at its discretion, amounts vary, no figure published; 2026 is the fourth year; no opt-out for Stock content; future bonuses not promised. https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/firefly-faq.html (agent-read, summary)
+- Getty (2023 statement in The Register; CEO in AIwire 2025): contributors get an annual pro rata share of the generator's revenue, "into eternity"; no percentage given. https://www.theregister.com/2023/09/26/getty_ai_image_service/ ; https://dev.aiwire.net/2025/04/17/how-getty-images-built-a-generative-ai-model-without-scraping-the-web/ (used)
+
+Wealth and demand:
+- IRS: Trump Accounts are IRAs for children; Treasury auto-enrolled eligible children from Oct 1, 2026; a one-time $1,000 federal contribution for US citizens born 2025 through 2028. https://irs.gov/trumpaccounts (used)
+- GOBankingRates (Dec 2025, citing White House estimates): $1,000 alone grows to about $2,577 to $21,229 by age 18 depending on returns. https://www.gobankingrates.com/investing/strategy/what-1k-in-trump-account-for-your-kid-could-grow-to/ (used)
+- Korinek and Suh (2024): if full automation is reached and human tasks are bounded, wages collapse; even before that, automation outpacing capital can push wages down. https://arxiv.org/abs/2403.12107 (used)
+
+Extinction risk:
+- Bostrom, "Optimal Timing for Superintelligence" (working paper, Jan 2026): compares building it to risky surgery for a fatal condition, not Russian roulette; 170,000 people die each day; under his assumptions it raises life expectancy if the risk is under 97%; answers Yudkowsky and Soares's call for a global ban; warns that a bungled pause can backfire. https://nickbostrom.com/optimal.pdf (used)
+- Holly Elmore (PauseAI US), May 2025: the default outcome of a smaller AI disaster is confusion, misattribution or normalization; warning shots only work if people already have a model of what they mean. https://hollyelmore.substack.com/p/the-myth-of-ai-warning-shots-as-cavalry (used)

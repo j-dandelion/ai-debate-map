@@ -64,10 +64,9 @@
    "s": 2,
    "x": "If AI helps beginners and routine work most, that's still a big deal: that's where most people start, and where training is expensive.",
    "src": [],
-   "n": [],
-   "cx": "Who benefits most from AI help, and whether it's good for them long term.",
-   "tk": "The evidence supports 'big gains for some tasks and people, little for others.' Blanket claims in either direction go too far.",
-   "kind": "facts",
+   "n": [
+    "pd1a1"
+   ],
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that the gains from AI vary a lot. The parent says experienced workers saw little benefit in that study, and that in METR's trial experienced developers were slowed down while believing they had been sped up.",
@@ -126,6 +125,21 @@
     "The parent says MIT researchers found 95% of corporate AI pilots had no measurable effect on profits.",
     "The parent adds that this was often because the tools did not fit how the work actually gets done. The reply's point is about how long it takes a new technology to show up in productivity statistics, and why: companies have to reorganize around it first."
    ]
+  },
+  {
+   "id": "pd1a1",
+   "w": "c",
+   "s": 2,
+   "t": "The work moves to code review",
+   "x": "In a 2025 study of over 10,000 developers by Faros AI, which sells developer analytics, teams using AI heavily merged 98% more pull requests, but review times rose 91% and bugs per developer rose 9%. The authors found no significant gains at the company level.",
+   "src": [
+    "faros_paradox"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether faster code writing turns into faster delivery once review and testing catch up.",
+   "tk": "Writing code is often not the slowest step, so gains there can pile up as review work. Measuring what gets delivered, not code written, is the fair test.",
+   "kind": "facts"
   }
  ]
 }

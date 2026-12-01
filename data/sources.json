@@ -1666,5 +1666,141 @@
  "anthropic_aar": {
   "title": "Anthropic: Automated Alignment Researchers (Apr 2026)",
   "url": "https://www.anthropic.com/research/automated-alignment-researchers"
+ },
+ "pew_control": {
+  "title": "Pew Research: How Americans view AI and its impact on people and society (Sep 2025)",
+  "url": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/"
+ },
+ "google_io26": {
+  "title": "Google: Sundar Pichai at I/O 2026 (company figures)",
+  "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026"
+ },
+ "accc_ms": {
+  "title": "ACCC: Microsoft in court for allegedly misleading millions of Australians over Microsoft 365 subscriptions (Oct 2025)",
+  "url": "https://www.accc.gov.au/media-release/microsoft-in-court-for-allegedly-misleading-millions-of-australians-over-microsoft-365-subscriptions"
+ },
+ "ms_apology": {
+  "title": "Yahoo Tech: Microsoft apologizes to Australian 365 users (Nov 2025)",
+  "url": "https://tech.yahoo.com/ai/copilot/articles/microsoft-apologizes-australian-365-users-044449290.html"
+ },
+ "firefox_ai": {
+  "title": "Mozilla: AI controls in Firefox (Feb 2026)",
+  "url": "https://blog.mozilla.org/en/firefox/ai-controls"
+ },
+ "ddg_noai": {
+  "title": "DuckDuckGo Help: How to filter out AI images and use noai search",
+  "url": "https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results"
+ },
+ "gartner_cs": {
+  "title": "Gartner: 64% of customers would prefer that companies didn't use AI for customer service (Jul 2024)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2024-07-09-gartner-survey-finds-64-percent-of-customers-would-prefer-that-companies-didnt-use-ai-for-customer-service"
+ },
+ "klarna_cx": {
+  "title": "CX Dive: Klarna reinvests in human talent for customer service (May 2025)",
+  "url": "https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI/747586/"
+ },
+ "klarna_ceo": {
+  "title": "Entrepreneur: Klarna CEO reverses course by hiring more humans (May 2025)",
+  "url": "https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396"
+ },
+ "gartner_rehire": {
+  "title": "Gartner: 21% of service leaders have reduced human agent headcount because of AI (Nov 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai"
+ },
+ "challenger25": {
+  "title": "Challenger, Gray & Christmas: 2025 year-end job cuts report",
+  "url": "https://www.challengergray.com/blog/2025-year-end-challenger-report-highest-q4-layoffs-since-2008-lowest-ytd-hiring-since-2010/"
+ },
+ "oxford_fortune": {
+  "title": "Fortune: Oxford Economics on AI layoffs as a convenient corporate story (Jan 2026)",
+  "url": "https://fortune.com/2026/01/07/ai-layoffs-convenient-corporate-fiction-true-false-oxford-economics-productivity/"
+ },
+ "forrester26": {
+  "title": "Forrester: Future of work predictions 2026",
+  "url": "https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce"
+ },
+ "fortune_horses": {
+  "title": "Fortune: Humans could go the way of horses, Goldman on AI and jobs (Jan 2026)",
+  "url": "https://fortune.com/2026/01/13/humans-could-go-the-way-of-horses-goldman-ai-job-apocalypse-unemployment/"
+ },
+ "wef_nowork": {
+  "title": "World Economic Forum: Why AI will not lead to a world without work (Aug 2024)",
+  "url": "https://www.weforum.org/stories/2024/08/why-ai-will-not-lead-to-a-world-without-work/"
+ },
+ "korinek_suh": {
+  "title": "Korinek and Suh: Scenarios for the Transition to AGI (2024)",
+  "url": "https://arxiv.org/abs/2403.12107"
+ },
+ "cs_companions": {
+  "title": "Common Sense Media: Nearly 3 in 4 teens have used AI companions (Jul 2025)",
+  "url": "https://www.commonsensemedia.org/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds"
+ },
+ "mit_affect": {
+  "title": "MIT Media Lab and OpenAI: Affective use and emotional well-being on ChatGPT (Mar 2025)",
+  "url": "https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-chatgpt/"
+ },
+ "cheng_science": {
+  "title": "Stanford Report: AI advice is sycophantic, study in Science (Mar 2026)",
+  "url": "https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research"
+ },
+ "loudoun_dc": {
+  "title": "Loudoun County: Data centers, tax revenues and the county budget",
+  "url": "https://www.loudoun.gov/6409/Data-Centers-Tax-Revenues-County-Budget"
+ },
+ "register_va": {
+  "title": "The Register: Virginia's data center tax breaks cost $1.6B in fiscal 2025 (Jan 2026)",
+  "url": "https://www.theregister.com/2026/01/07/datacenter_tax_breaks_virginia/"
+ },
+ "gjf_bgov": {
+  "title": "Bloomberg Government: State losses from data center tax breaks top $3 billion annually (Apr 2025)",
+  "url": "https://news.bgov.com/esg/state-losses-from-data-center-tax-breaks-top-3-billion-annually"
+ },
+ "brookings_dcjobs": {
+  "title": "Brookings: New evidence on data center employment effects (2026)",
+  "url": "https://www.brookings.edu/articles/new-evidence-on-data-center-employment-effects/"
+ },
+ "faros_paradox": {
+  "title": "Faros AI: The AI Productivity Paradox Report 2025 (vendor study)",
+  "url": "https://www.faros.ai/blog/ai-productivity-paradox-report-2025"
+ },
+ "garman_juniors": {
+  "title": "The Register: AWS CEO says replacing junior staff with AI is a bad idea (Aug 2025)",
+  "url": "https://www.theregister.com/2025/08/21/aws_ceo_entry_level_jobs_opinion/"
+ },
+ "gallup_teachers": {
+  "title": "Gallup: Three in 10 teachers use AI weekly, saving six weeks a year (Jun 2025)",
+  "url": "https://news.gallup.com/poll/691967/three-teachers-weekly-saving-six-weeks-year.aspx"
+ },
+ "northeastern_refund": {
+  "title": "Fortune: Northeastern student sought tuition refund over professor's ChatGPT use (May 2025)",
+  "url": "https://fortune.com/2025/05/15/chatgpt-openai-northeastern-college-student-tuition-fees-back-catching-professor/"
+ },
+ "adobe_firefly_bonus": {
+  "title": "Adobe Help: Firefly FAQ for Adobe Stock contributors",
+  "url": "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/firefly-faq.html"
+ },
+ "getty_share": {
+  "title": "The Register: Getty's AI image service and its contributor revenue share (Sep 2023)",
+  "url": "https://www.theregister.com/2023/09/26/getty_ai_image_service/"
+ },
+ "getty_aiwire": {
+  "title": "AIwire: How Getty Images built a generative AI model without scraping the web (Apr 2025)",
+  "url": "https://dev.aiwire.net/2025/04/17/how-getty-images-built-a-generative-ai-model-without-scraping-the-web/"
+ },
+ "irs_trump": {
+  "title": "IRS: Trump Accounts",
+  "url": "https://irs.gov/trumpaccounts"
+ },
+ "gob_trump": {
+  "title": "GOBankingRates: What $1,000 in a Trump account could grow to (Dec 2025)",
+  "url": "https://www.gobankingrates.com/investing/strategy/what-1k-in-trump-account-for-your-kid-could-grow-to/"
+ },
+ "bostrom_timing": {
+  "title": "Nick Bostrom: Optimal Timing for Superintelligence (working paper, Jan 2026)",
+  "url": "https://nickbostrom.com/optimal.pdf"
+ },
+ "elmore_warning": {
+  "title": "Holly Elmore: The myth of AI 'warning shots' as cavalry (May 2025)",
+  "url": "https://hollyelmore.substack.com/p/the-myth-of-ai-warning-shots-as-cavalry"
  }
 }

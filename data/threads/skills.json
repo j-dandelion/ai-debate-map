@@ -130,11 +130,56 @@
    "s": 2,
    "x": "Oral exams, in-class writing and projects that use AI openly.",
    "src": [],
-   "n": [],
-   "cx": "Whether the tool or the institution should do the adapting.",
-   "tk": "Testing will adapt. In the meantime, the transition is doing real damage to the students caught in the middle. Both are true.",
-   "kind": "values",
+   "n": [
+    "s2a1",
+    "s2a2"
+   ],
    "checked": "2026-11"
+  },
+  {
+   "id": "s2a1",
+   "w": "c",
+   "s": 2,
+   "t": "Teachers use AI while many students are told not to",
+   "x": "In a 2025 Gallup survey, six in ten US public school teachers had used AI for their work, and weekly users said it saved them about six hours a week. A Northeastern student who found ChatGPT output in a professor's course notes asked for over $8,000 in tuition back; the university said no.",
+   "src": [
+    "gallup_teachers",
+    "northeastern_refund"
+   ],
+   "n": [
+    "s2a1a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "s2a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Teachers already know the material; students are there to learn it",
+   "x": "A tool that saves an expert time can stop a learner from learning. And few teachers use AI to grade: 75% in the Gallup survey said they never did.",
+   "src": [
+    "gallup_teachers"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether students will accept rules that adults don't follow.",
+   "tk": "The double standard has a real reason behind it. Schools that explain the reason and are open about their own use are more likely to be believed.",
+   "kind": "values"
+  },
+  {
+   "id": "s2a2",
+   "w": "c",
+   "s": 2,
+   "t": "Meanwhile, detectors accuse the wrong students",
+   "x": "A Stanford study found that seven AI detectors flagged 61% of essays by non-native English speakers as AI-written, while being nearly perfect on essays by US eighth-graders.",
+   "src": [
+    "detectors"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether schools will move away from detection before detectors do more harm.",
+   "tk": "The finding is a strong reason not to punish a student on a detector's score alone. It also supports changing how work is tested, which is the defender's point.",
+   "kind": "facts"
   }
  ]
 }

@@ -228,7 +228,8 @@
     "espai"
    ],
    "n": [
-    "x2a1"
+    "x2a1",
+    "x2a2"
    ],
    "checked": "2026-11",
    "why": "Sound logic about acting under risk; even skeptics of the survey don't claim zero.",
@@ -260,7 +261,8 @@
     "iasr_sum"
    ],
    "n": [
-    "x2a1a1"
+    "x2a1a1",
+    "x2a1a2"
    ],
    "checked": "2026-11",
    "why": "Sound logic, backed by a large international expert report.",
@@ -535,6 +537,64 @@
    "cx": "Whether many competing AI systems, and the companies and states that run them, keep serving people once people are no longer needed to do the work.",
    "kind": "prediction",
    "tk": "The 'not one actor' point lands hard against the movie version of AI takeover. It doesn't touch the gradual version, which never needed AI to be unified. The real open question is whether competition among AI-run companies and states keeps serving people the way market competition mostly has, once their labor and votes matter less."
+  },
+  {
+   "id": "x2a2",
+   "w": "d",
+   "s": 2,
+   "t": "Not building it is risky too",
+   "x": "Philosopher Nick Bostrom argues in a 2026 working paper that building superintelligence is like risky surgery for a fatal illness, not Russian roulette: about 170,000 people die every day of disease, aging and other causes. Under what he calls conservative assumptions, building it raises the life expectancy of people alive now as long as the chance of AI wiping out humanity is below 97%.",
+   "src": [
+    "bostrom_timing"
+   ],
+   "n": [
+    "x2a2a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "x2a2a",
+   "w": "c",
+   "s": 2,
+   "t": "That math leaves out everyone not yet born",
+   "x": "Bostrom's model deliberately counts only people alive today. His 2003 paper found that, counting future generations, even very long delays could in theory be worth it if they lower the risk. Eliezer Yudkowsky and Nate Soares, whom the paper describes as seeing near-certain doom, call for a global ban.",
+   "src": [
+    "bostrom_timing"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether to weigh the risk by the lives of people alive now, or by everyone who could ever live.",
+   "tk": "Bostrom's point that the status quo isn't safe is fair, and his paper is open about counting only people alive now. Most of the disagreement lies in that choice and in how high the risk really is.",
+   "kind": "values"
+  },
+  {
+   "id": "x2a1a2",
+   "w": "d",
+   "s": 1,
+   "t": "We'll get a warning first",
+   "x": "A common hope, even among people worried about AI, is that smaller AI disasters will come before any catastrophe and push governments to act, the way regulation often follows accidents.",
+   "src": [
+    "elmore_warning"
+   ],
+   "n": [
+    "x2a1a2a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "x2a1a2a",
+   "w": "c",
+   "s": 2,
+   "t": "Warning shots don't explain themselves",
+   "x": "Holly Elmore of PauseAI US argues that the usual result of a smaller disaster is confusion, blame placed elsewhere, or people getting used to it. She notes that when Anthropic researchers observed a model faking alignment, experts quickly disagreed over whether it was the red line they had expected.",
+   "src": [
+    "elmore_warning"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether a smaller AI disaster would be recognized and acted on in time.",
+   "tk": "A clear warning helps only if people already agree on what it would mean. Waiting for one is a weak plan whichever side is right about the risk.",
+   "kind": "prediction"
   }
  ]
 }

@@ -28,7 +28,8 @@
     "wr2",
     "wr3",
     "wr4",
-    "wr5"
+    "wr5",
+    "wr6"
    ],
    "checked": "2026-11"
   },
@@ -407,6 +408,41 @@
     "What the Microsoft report (Q2 2026, with the headline figure from June) shows: generative AI was used by 28.8% of the working-age population (ages 15 to 64) in the Global North and 16.2% in the Global South, and Microsoft says the gap continued to widen, though the article gives no earlier figures for comparison. Worldwide use was 18.8%. Consumer Copilot data shows a higher share of education and learning use in the Global South, which is the kind of use the argument points to. The figures come from aggregated, anonymized Microsoft telemetry adjusted for operating system and device market share, internet penetration and population, and the authors say no single metric is perfect.",
     "So the evidence cuts both ways. The usage gap is widening, which is the worry behind the critic's side of the debate. The report says open-weight models could lower access costs and allow adaptation to local languages and needs, but that barriers of infrastructure, connectivity and skills remain. Whether cheap access turns into the gains the argument describes, such as better teaching or medical advice, is a prediction the source does not test."
    ]
+  },
+  {
+   "id": "wr6",
+   "w": "d",
+   "s": 2,
+   "t": "Give everyone a stake in capital",
+   "x": "Instead of taxing AI afterward, give people ownership. Since October 2026 the US Treasury has automatically opened investment accounts, called Trump Accounts, for eligible children. US citizens born from 2025 through 2028 can get a one-time $1,000 government deposit if a parent elects it.",
+   "src": [
+    "irs_trump"
+   ],
+   "n": [
+    "wr6a"
+   ],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "j2b",
+     "note": "“Demand needs money, not just need”, in the “AI will take people's jobs” debate."
+    }
+   ]
+  },
+  {
+   "id": "wr6a",
+   "w": "c",
+   "s": 2,
+   "t": "A $1,000 deposit isn't a stake",
+   "x": "White House estimates cited by GOBankingRates put a $1,000 deposit at about $2,577 to $21,229 by age 18, assuming steady returns and no other deposits or withdrawals. That's useful savings, but it can't stand in for a wage.",
+   "src": [
+    "gob_trump"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether stakes in capital can grow large enough to stand in for wages.",
+   "tk": "Ownership is a sound way to spread AI's gains, but at today's size these accounts are a savings nudge, not an income. The open questions are how big they get and who pays for them.",
+   "kind": "values"
   }
  ]
 }

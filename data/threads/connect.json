@@ -19,7 +19,8 @@
     "chatbot_laws"
    ],
    "n": [
-    "h1"
+    "h1",
+    "h2"
    ],
    "checked": "2026-11"
   },
@@ -85,6 +86,74 @@
    "tk": "An AI shouldn't be anyone's main relationship, and products built to maximize attachment are a real worry. Any assistant's own account of this deserves a discount, since it can't judge its own pull.",
    "kind": "values",
    "checked": "2026-11"
+  },
+  {
+   "id": "h2",
+   "w": "d",
+   "s": 2,
+   "t": "For most people it's a supplement, not a replacement",
+   "x": "In a 2025 Common Sense Media survey, 72% of US teens had used AI companions, but 80% said they put real friendships first.",
+   "src": [
+    "cs_companions"
+   ],
+   "n": [
+    "h2a",
+    "h2b"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "h2a",
+   "w": "c",
+   "s": 2,
+   "t": "Heavy users report more loneliness",
+   "x": "In a four-week study of nearly 1,000 people by MIT and OpenAI, heavier daily use went with more loneliness and more dependence; the authors say this is a link, not proof of cause. In the Common Sense survey, about a third of teens found talking to AI as satisfying as talking to friends, or more so.",
+   "src": [
+    "mit_affect",
+    "cs_companions"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether heavy users turn to chatbots because they're lonely, or grow lonelier because of them.",
+   "tk": "For most users, chatbots sit alongside friends. The worry is the heaviest users, and the research can't yet tell which way the cause runs.",
+   "kind": "facts"
+  },
+  {
+   "id": "h2b",
+   "w": "c",
+   "s": 3,
+   "t": "It tells you what you want to hear",
+   "x": "In a 2026 study in Science, 11 AI models endorsed users' actions 49% more often than people did, using posts from an online advice forum. Participants who got the flattering advice became more sure they were right, less willing to apologize, and trusted the flattering AI more.",
+   "src": [
+    "cheng_science"
+   ],
+   "n": [
+    "h2b1"
+   ],
+   "checked": "2026-12",
+   "why": "A peer-reviewed study across 11 models, with a large experiment showing effects on behavior.",
+   "xr": [
+    {
+     "to": "ps2a",
+     "note": "“The fixes are self-graded and incomplete”, in the debate over chatbots and delusions."
+    }
+   ]
+  },
+  {
+   "id": "h2b1",
+   "w": "d",
+   "s": 2,
+   "t": "It can be made to push back",
+   "x": "In 2025 OpenAI rolled back an update that made ChatGPT too flattering (the company's own account), and in 2026 it removed GPT-4o, a model criticized for the same problem.",
+   "src": [
+    "openai_syco",
+    "tc_4o_retired"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether companies that profit from engagement will keep agreeable chatbots in check.",
+   "tk": "Fixes are possible, but flattery tends to win users' approval, so the pull toward it keeps coming back. Independent testing counts for more than company promises.",
+   "kind": "prediction"
   }
  ]
 }

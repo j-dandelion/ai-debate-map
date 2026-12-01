@@ -177,15 +177,44 @@
    "s": 2,
    "x": "Models trained only on licensed or opted-in work exist, and more are coming. Whether AI-assisted work can be art is a separate question from how today's models were trained.",
    "src": [],
-   "n": [],
-   "cx": "Whether unfair training taints everything made with the tools.",
-   "tk": "Separating them is fair. Whether something is art and whether the tool was built fairly are different questions, and both deserve answers.",
-   "kind": "values",
+   "n": [
+    "ar2a1"
+   ],
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI-assisted work leans on artists who were not asked or paid. The reply says models trained only on licensed or opted-in work exist, and more are coming.",
     "The reply says the question of whether AI-assisted work can be art is separate from how today's models were trained. The parent says the choices made when directing an AI are choices among outputs from tools trained on work by artists who did not consent and were not paid."
    ]
+  },
+  {
+   "id": "ar2a1",
+   "w": "c",
+   "s": 2,
+   "t": "Licensed models pay artists on the company's terms",
+   "x": "Adobe's own FAQ says it pays stock contributors a yearly bonus for training its Firefly model, but at its own discretion, with no published amounts and no promise of future payments, and that stock content can't be opted out.",
+   "src": [
+    "adobe_firefly_bonus"
+   ],
+   "n": [
+    "ar2a1a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "ar2a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Some deals share revenue for good",
+   "x": "Getty says it shares a cut of its image generator's revenue with the contributors whose work trained it, every year. Its CEO has described this as a percentage of revenue \"into eternity,\" not a one-time fee. Neither statement gives the percentage.",
+   "src": [
+    "getty_share",
+    "getty_aiwire"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether payments set by the companies count as fair pay and real consent.",
+   "tk": "Licensed models answer the theft complaint better than the fairness one. Ongoing revenue shares are a real step, and whether they're fair depends on amounts that so far aren't public.",
+   "kind": "values"
   }
  ]
 }

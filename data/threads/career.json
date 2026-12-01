@@ -65,10 +65,9 @@
     "nyfed_cs",
     "upwork"
    ],
-   "n": [],
-   "cx": "Whether to invest in skills AI is getting good at.",
-   "tk": "My honest advice: learn the fundamentals, and learn to direct AI with them. Doing routine work and nothing else is the riskiest place to be.",
-   "kind": "prediction",
+   "n": [
+    "cr1a1"
+   ],
    "checked": "2026-11"
   },
   {
@@ -108,6 +107,35 @@
    "tk": "Both will happen. It depends on the company and how much demand there is for its work, which is why your industry matters more than your job title.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "id": "cr1a1",
+   "w": "c",
+   "s": 2,
+   "t": "Then how do beginners become experts?",
+   "x": "Early-career employment in the jobs most exposed to AI is already down. If firms let AI do beginner work and stop hiring beginners, fewer people get the years of practice that make them experienced.",
+   "src": [
+    "canaries"
+   ],
+   "n": [
+    "cr1a1a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "cr1a1a",
+   "w": "d",
+   "s": 2,
+   "t": "Industry leaders say keep hiring them",
+   "x": "Amazon Web Services' CEO called replacing junior staff with AI \"the dumbest thing I've ever heard.\" He said juniors are the cheapest staff and the most engaged with AI tools, and asked who will have learned anything in ten years.",
+   "src": [
+    "garman_juniors"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "cx": "Whether firms will keep training beginners when AI can do beginner work.",
+   "tk": "Even people who sell AI tools argue for hiring beginners, but one executive's view isn't the market's. Hiring data, not speeches, will settle it.",
+   "kind": "prediction"
   }
  ]
 }

@@ -22,7 +22,8 @@
    "n": [
     "j1",
     "j2",
-    "j3"
+    "j3",
+    "j4"
    ],
    "checked": "2026-11",
    "xr": [
@@ -55,7 +56,8 @@
     "autor_new"
    ],
    "n": [
-    "j1a"
+    "j1a",
+    "j1b"
    ],
    "checked": "2026-11",
    "xr": [
@@ -204,7 +206,8 @@
    "x": "Productivity gains raise demand for labor elsewhere: cheaper services, new products and more output overall mean total jobs need not fall even if some tasks are automated.",
    "src": [],
    "n": [
-    "j2a"
+    "j2a",
+    "j2b"
    ],
    "checked": "2026-11",
    "xr": [
@@ -317,6 +320,100 @@
      "note": "Which jobs bundle tasks AI can take."
     }
    ]
+  },
+  {
+   "id": "j4",
+   "w": "d",
+   "s": 2,
+   "t": "Many 'AI layoffs' aren't really about AI",
+   "x": "Employers cited AI for about 55,000 announced US job cuts in 2025. Oxford Economics put AI-cited cuts at about 4.5% of all reported cuts and suggested some firms use AI as a cover story. Forrester predicts half of AI-attributed layoffs will be quietly reversed.",
+   "src": [
+    "challenger25",
+    "oxford_fortune",
+    "forrester26"
+   ],
+   "n": [
+    "j4a"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "j4a",
+   "w": "c",
+   "s": 2,
+   "t": "A cut made on a hunch still costs a job",
+   "x": "In a 2026 Gartner survey, 21% of service leaders had cut agents because of AI, by about 17% on average, but only 7% had rehired so far. Forrester expects reversed jobs to come back offshore or at lower pay, not as the jobs that were lost.",
+   "src": [
+    "gartner_rehire",
+    "forrester26"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "fo2a1",
+     "note": "“Then hand off to a human, as some firms now do”, in the “AI is being pushed on people who didn't ask for it” debate."
+    }
+   ],
+   "cx": "Whether AI-blamed layoffs reflect what AI can do, and whether the jobs come back on the same terms.",
+   "tk": "Both sides get something here: blaming AI often overstates what it can do, and workers lose jobs anyway. So far the rehiring is small next to the cuts.",
+   "kind": "facts"
+  },
+  {
+   "id": "j1b",
+   "w": "c",
+   "s": 2,
+   "t": "What if the new jobs get automated too?",
+   "x": "Economist Wassily Leontief warned in 1983 that people could go the way of horses, whose work vanished once engines could do all of it. Goldman Sachs estimates about a quarter of work hours could be automated by AI.",
+   "src": [
+    "fortune_horses"
+   ],
+   "n": [
+    "j1b1"
+   ],
+   "checked": "2026-12"
+  },
+  {
+   "id": "j1b1",
+   "w": "d",
+   "s": 2,
+   "t": "People aren't horses",
+   "x": "Horses only supplied muscle; people have wants of their own and spend what they earn, which creates new work. A 2024 World Economic Forum essay argues AI won't lead to a world without work for that reason.",
+   "src": [
+    "wef_nowork"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "n6a1",
+     "note": "“Farm jobs vanished, and people found better ones”, in the “For ethical reasons, AI should never be used” debate."
+    }
+   ],
+   "cx": "Whether there will always be tasks people would rather pay other people to do.",
+   "tk": "The horse analogy shows the risk is real if AI can do nearly everything, and people's own wants are the best reason it may not happen. History alone can't settle which way it goes.",
+   "kind": "prediction"
+  },
+  {
+   "id": "j2b",
+   "w": "c",
+   "s": 2,
+   "t": "Demand needs money, not just need",
+   "x": "Unmet wants only create jobs if the people who have them can pay. In a model by economists Anton Korinek and Donghyun Suh, wages collapse if machines can do every task people can.",
+   "src": [
+    "korinek_suh"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "xr": [
+    {
+     "to": "wr6",
+     "note": "“Give everyone a stake in capital”, in the “Will AI spread wealth around, or concentrate it?” debate."
+    }
+   ],
+   "cx": "Whether people will keep some work only they can do, and where income comes from if they don't.",
+   "tk": "This is the strongest form of the worry, and it depends on full automation, which no one can date. If it comes, incomes would have to come from ownership or transfers rather than wages.",
+   "kind": "prediction"
   }
  ]
 }

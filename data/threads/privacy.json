@@ -66,7 +66,13 @@
    "tk": "Opt-in is the more respectful default, even though several large companies, Anthropic among them, chose opt-out.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Defaults are well studied, and the court order is a documented fact."
+   "why": "Defaults are well studied, and the court order is a documented fact.",
+   "xr": [
+    {
+     "to": "fo1a",
+     "note": "“Use isn't consent when there's no way out”, in the “AI is being pushed on people who didn't ask for it” debate."
+    }
+   ]
   },
   {
    "id": "p2",
