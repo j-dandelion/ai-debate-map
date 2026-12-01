@@ -78,4 +78,4 @@ Reader feedback lives in the artifact's database: `feedback/<user>` (readable on
 
 ## Improvement loop
 
-Work sessions follow `LOOP.md`. Research notes and leads that carry between sessions are in `research/`, and each run is logged in `docs/loop-log.md`.
+Work sessions follow `LOOP.md`; anyone new to the project (a person or another model) starts with `loop/HANDOFF.md`. Research notes and leads that carry between sessions are in `research/`, and each run is logged in `docs/loop-log.md`. `node scripts/scorecard.js` compares the map with the Nov 28, 2026 baseline and the last run, and lists recurring passes that are due. Runs are started by the owner; `loop/schedule.md` drafts a weekly option that is switched off.
