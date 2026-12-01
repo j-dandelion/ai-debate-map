@@ -224,3 +224,13 @@ Copy this for each run. Earlier entries predate it.
 - **Scorecard:** take lines in the first person 79 to 1 (the quote); the row now counts as better when lower. Everything else unchanged.
 - **Lessons:** for wording passes that touch the whole map, a side-by-side doc for the owner worked well before shipping.
 - **Needs the owner:** nothing.
+
+## 2026-12-01: nine Reddit-check additions, 05:00 to 06:00 (owner's time)
+- **Request:** the owner answered "All nine" to the proposals from the Reddit check (1a41299).
+- **Agent:** Claude (Anthropic).
+- **Shipped:** e6cd3c1. 35 new moves: two new debates ("AI is being pushed on people who didn't ask for it" and "Should a town welcome a new data center?"), and moves in jobs (AI-blamed layoffs, the horses question, "demand needs money"), connect (supplement, loneliness, sycophancy), productivity (code review), career (beginners to experts), skills (teachers' AI use, detectors), aiart (licensed-model payments), wealth (stakes in capital) and xrisk (Bostrom's timing argument, warning shots). Six new two-way cross-links. Sources were read on their own pages; Reddit only through search excerpts. Artifact version 1796127213-8961; the live page matched the previous main before republishing.
+- **Review:** four independent reviewers (Haiku), one per batch. Verdicts: three approve with fixes, one reject-and-resubmit (the `forced` batch). 15 fixes applied (wording of the Bostrom threshold and his 2003 point, exact Trump Account figures and the election step, self-report labels, two uncited sentences cut, softer takes). Not applied: flagged figures the reviewers couldn't see in search snippets but that the fetched pages support (Pew's six in ten, Google's 2.5 billion for AI Overviews, ACCC's 45%, Gartner's rehiring figures, Common Sense's 80%); the page reads are in research/notes/reddit-check-2026-12-01.md.
+- **Dropped or parked:** proposal 10 (optional) not added. Browser tests not run (no Playwright here). The preview image is still missing.
+- **Scorecard:** saved. Body share fell to 51.4% because the new moves have no bodies yet.
+- **Lessons:** reviewers without web fetch flag many true figures as unconfirmed; next time paste the fetched excerpts into the review input.
+- **Needs the owner:** nothing.

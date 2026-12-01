@@ -51,5 +51,43 @@
    "checkWarnings": 0,
    "checkOk": true
   }
+ },
+ {
+  "date": "2026-12-01",
+  "label": "Nine Reddit-check additions",
+  "agent": "Claude (Anthropic)",
+  "minutes": 45,
+  "units": 1,
+  "reviewerFixes": 15,
+  "rejected": 0,
+  "stopped": null,
+  "metrics": {
+   "debates": 63,
+   "moves": 599,
+   "endPoints": 212,
+   "sources": 451,
+   "openAgainst": 27,
+   "openFor": 20,
+   "openQuestion": 16,
+   "bodies": 308,
+   "firstTwoBodies": 165,
+   "firstTwo": 231,
+   "strongC": 66,
+   "movesC": 289,
+   "strongD": 34,
+   "movesD": 294,
+   "lastWordC": 104,
+   "lastWordD": 108,
+   "stale": 0,
+   "unsourcedStrong": 0,
+   "thinBodies": 0,
+   "linkPairs": 126,
+   "linkPairsTwoWay": 126,
+   "firstPerson": 1,
+   "perspectivesSignedOff": 0,
+   "perspectives": 31,
+   "checkWarnings": 0,
+   "checkOk": true
+  }
  }
 ]

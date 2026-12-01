@@ -4,7 +4,7 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 
 ## Next
 
-- **Reddit check proposals (Dec 1, awaiting owner review).** Ten proposals in `research/notes/reddit-check-2026-12-01.md`: a new "AI pushed on people who didn't ask" debate; `jobs` rehiring and "horses" branches; `connect` supplement and sycophancy moves; local data centers; code review and the junior pipeline; `skills` grading and detectors; licensed-model consent; basic capital; two `xrisk` moves. Don't add any of them until the owner picks. Each needs primary sources.
+- **done (e6cd3c1):** Reddit check proposals. The owner picked all nine; they're on the map (two new debates, `forced` and `dctown`, plus moves in jobs, connect, productivity, career, skills, aiart, wealth and xrisk). Optional proposal 10 (water withdrawal vs consumption in `water` w3a; AI-music labeling) was not added and stays open. Follow-ups: the new moves have no in-depth bodies yet; `connect` h2b (strong) has only one defender reply.
 
 - **Watch-list sweep (due, never done).** `node scripts/scorecard.js` lists it as due. Re-check the ROADMAP.md Phase 5 watch list and the dated rechecks below (milcos appeals, Glasswing, FDA status), then `node scripts/scorecard.js --done watchlist`.
 - **Training-data study (owner's recollection).** The exact study wasn't found; see research/notes/rsi_math.md. Ask the owner for details.
