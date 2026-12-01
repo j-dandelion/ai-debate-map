@@ -137,7 +137,7 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 
 ## Phase 10: Upkeep
 
-- [ ] Quarterly evidence sweep as a scheduled task (needs the owner's OK).
+- [ ] Quarterly evidence sweep as a scheduled task (needs the owner's OK). Until then the sweep is a periodic pass that `node scripts/scorecard.js` flags when due (`loop/periodic.json`, "watchlist"); a weekly scheduled run is drafted, switched off, in `loop/schedule.md`.
 - [ ] Triage reader feedback and disputes after each sweep.
 - [ ] Steelman sign-off and outside re-rating (Phases 1 and 3) remain the most valuable things a person can do.
 
