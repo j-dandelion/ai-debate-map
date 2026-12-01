@@ -14,7 +14,7 @@ One entry per run, newest at the bottom. Use the entry template below (see `LOOP
 - Cross-debate links run both ways, from the exact move to the exact move; `check.js` enforces it (Nov 2026).
 - Run reviewer and other subagents on Haiku and keep few running at once, to limit usage (Nov 30, 2026).
 - The second phrasing pass ("rather than" / "instead of" thinning) was reverted at the owner's request; don't redo bulk rewording unasked (Nov 30, 2026).
-- First-person take lines (`tk`): try a rewrite, but show it to the owner before it ships. The rewrite waits on a branch until the owner approves (Dec 1, 2026).
+- Take lines (`tk`) and other map text are written in plain third person; the owner approved the rewrite of the first-person takes (Dec 1, 2026). New text stays out of the first person, except in quotes.
 - A separate AI agent may do the blind re-rating of strengths (Dec 1, 2026).
 - No weekly schedule yet; `loop/schedule.md` stays off (Dec 1, 2026).
 
@@ -214,3 +214,13 @@ Copy this for each run. Earlier entries predate it.
 - **Scorecard:** first saved row after the baseline. 564 moves (418 at baseline), 61 debates (54), bodies 54.6% of moves (3.6%), last word 47.7% skeptical (48%), stale 0, unsourced strong 0, check warnings 0. Watch-list sweep is due (never done); blind re-rating waits on the owner.
 - **Lessons:** the runbook had drifted behind the log (it still said `git add -A`); lasting lessons now go under "Known pitfalls" in `LOOP.md` as well as the log.
 - **Needs the owner:** (1) first-person take lines: keep as the shared voice or rewrite (79 by the scorecard's count); (2) OK to use a separate AI agent for the blind re-rating; (3) whether and when to switch on the weekly schedule in `loop/schedule.md`.
+
+## 2026-12-01: first-person takes rewritten, 01:55 to 02:30 (owner's time)
+- **Request:** owner's answer "Try a rewrite but present it to me after", then "Looks good" on the side-by-side review.
+- **Agent:** Claude (Anthropic).
+- **Shipped:** ea62f48 (drafted on branch `tk-rewrite`, fast-forwarded into main after the owner's approval): 78 `tk` lines in plain third person, and the stress-test verdict now says "the map rates" instead of "I rated". m3a1a kept as is (its "I" is a quote). Artifact version 1796116923-673a. The live page matched the previous main exactly before republishing.
+- **Review:** one independent reviewer (Haiku) checked all 78 pairs for meaning drift; 13 fixes applied (dropped hedges restored, "our bodies" made "human bodies", "most people land here" instead of claiming a consensus, and similar).
+- **Dropped or parked:** the page's preview image (`thumb.png`) did not carry over in this republish, and Playwright isn't available here to regenerate it. Next run with Playwright: `python3 scripts/thumb.py`, then republish with it.
+- **Scorecard:** take lines in the first person 79 to 1 (the quote); the row now counts as better when lower. Everything else unchanged.
+- **Lessons:** for wording passes that touch the whole map, a side-by-side doc for the owner worked well before shipping.
+- **Needs the owner:** nothing.

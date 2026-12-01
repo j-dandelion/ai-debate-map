@@ -34,8 +34,8 @@ function metrics() {
   NODES.forEach(n => (n.xr || []).forEach(x => { const a = home[n.id], b = home[x.to]; if (b && a !== b) dir.add(a + ">" + b); }));
   const pairs = [...new Set([...dir].map(k => k.split(">").sort().join("|")))];
   const twoWay = pairs.filter(k => { const [a, b] = k.split("|"); return dir.has(a + ">" + b) && dir.has(b + ">" + a); }).length;
-  // Take lines (tk) in the first person: an open question for the owner against the "no single-AI voice" rule
-  // (research/leads.md). Titles and bodies are left out because they often quote what people say ("I'm just one person").
+  // Take lines (tk) in the first person, against the "no single-AI voice" rule. The owner approved a third-person
+  // rewrite on Dec 1, 2026; what remains should be quotes only (m3a1a). Titles and bodies are left out because they often quote what people say ("I'm just one person").
   const FP = /\b(I|I'm|I'd|I've|I'll|my|me|mine)\b/;
   const firstPerson = NODES.filter(n => typeof n.tk === "string" && FP.test(n.tk)).length;
   let warnings = null, checkOk = null;
@@ -73,7 +73,7 @@ const ROWS = [
   ["Strong rate, favorable side (%)", m => pct(m.strongD, m.movesD), 0],
   ["Openings: against share of sided (%)", m => pct(m.openAgainst, m.openAgainst + m.openFor), "mid"],
   ["Debate pairs joined by cross-links", m => m.linkPairs, 0],
-  ["Take lines (tk) in the first person (owner decision pending)", m => m.firstPerson, 0],
+  ["Take lines (tk) in the first person (quotes only)", m => m.firstPerson, -1],
   ["Perspectives signed off", m => m.perspectivesSignedOff, +1],
   ["check.js warnings", m => m.checkWarnings, -1],
 ];

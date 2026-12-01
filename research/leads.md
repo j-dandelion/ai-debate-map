@@ -25,7 +25,7 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - **Source check:** `k2a` states "AI stocks drove about 70% of the S&P 500's gains in 2025"; confirm it has a cited source (the reviewer found none in the node) and verify the figure. `s1a`: the MIT brain-activity study was small and may not have been peer reviewed at the time; add that caveat if confirmed.
 - **Bodies needing sources, not paraphrase:** ab2a, ac2a, hp2a, kd1a, sb2a, tu2a, sv1a, sv2a, hy2a were drafted from the map's own text only and came out under 80 words with nothing to add; they need fetched sources (price pass-through of cheaper services; disability-budget cases; AI-incident law; companion-bot rules) before a body is worth writing. Reasoning-only bodies written this run stay close to what the move and its neighbours say; reviewers repeatedly cut the body's own inferences and "the disagreement is..." closers, so keep new bodies descriptive.
 - **Second audit (Nov 29, after fixes):** 12 of about 485 pairs flagged, all dangling references or title mismatches, applied in gen/coherence_fixes4.py. `rc5a` lost a final sentence ("Trump said the US would rather not integrate while it leads") because the object of "integrate" was never stated; check the source and restore it with the object named. Borderline pairs left alone: cp1->cp1a, bb3->bb3a, ag1->ag1a, bn6->bn6a, ar0->ar1, water w0->w1/w3, trust tr2a->tr2a1, xrisk x1a1a->x1a1a2.
-- **First-person takes (owner answered Dec 1):** try a rewrite in plain third person and show it to the owner before shipping. Drafted on branch `tk-rewrite`; waiting on the owner's review.
+- **Page preview image (Dec 1):** `thumb.png` dropped off the live page in the Dec 1 republish. With Playwright available, run `python3 scripts/thumb.py` and republish with `dist/thumb.png`.
 - **Blocked:** WebFetch of arXiv 2401.02843 (AI researcher survey) and 2602.21012 (International AI Safety Report 2026), needed to write the xrisk x0 body, asked for approval and got none. Retry when the owner is present.
 
 ## Done
@@ -62,7 +62,6 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - Focus is lost to BODY after tapping a reply in the reader (the same pattern exists on desktop). The outline title is a `<b>`, not a heading, and the outline has no dialog role.
 - Dead code: `go()` has a "peek" branch that cannot run on phones (boot forces "full"), and the phone CSS still has `.sheet.peek` and `.grab` rules from the old bottom sheet.
 - Touch targets: `.mini` buttons, including "Show all", are 36px high (guideline 44px). `.ptog` is 36px wide.
-- Take text (`tk`) in some end points is first person ("This is where I land"). Existing copy, covered by the open first-person decision above.
 
 ## "Fancy autocomplete" follow-ups (Nov 29, from the independent review)
 
@@ -90,4 +89,4 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - Art-direction replies: film credit (US work-for-hire vs EU co-authorship) and workshop-assistant claims have no source yet; add an art-history or guild reference. Consider a move on the Copyright Office's own note that future tools might change the answer. The back-link notes added Nov 30 are templated; hand-polish them.
 - Mathai unit (pending): primary pages for the Nov 23 VP vs VNP claims. Fortnow's and Aaronson's blogs are readable (Aaronson: bounds exp(Ω(log^{4/3} n)) Anthropic and exp(Ω(log^{5/4} n)) OpenAI, outside characteristic 2, he has not checked them). The Anthropic GitHub README is blocked by robots and OpenAI's history page fetched stale, so README statements about checking rest on one secondary page (vibemathlab).
 
-- Style follow-up: thin out "rather than" / "instead of" (about 80 each after the contrast pass) with plain two-sentence splits or the positive half alone. Some rewrites dropped a negative half (e.g. su3, gs1); check them if a debate gets a deeper pass. wr3a and wr4a1 `tk` lines still use first person.
+- Style follow-up: thin out "rather than" / "instead of" (about 80 each after the contrast pass) with plain two-sentence splits or the positive half alone. Some rewrites dropped a negative half (e.g. su3, gs1); check them if a debate gets a deeper pass.
