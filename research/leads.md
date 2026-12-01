@@ -4,18 +4,16 @@ Newest first within each section. Mark items **done** (with the commit) instead 
 
 ## Next
 
+- **Watch-list sweep (due, never done).** `node scripts/scorecard.js` lists it as due. Re-check the ROADMAP.md Phase 5 watch list and the dated rechecks below (milcos appeals, Glasswing, FDA status), then `node scripts/scorecard.js --done watchlist`.
 - **Training-data study (owner's recollection).** The exact study wasn't found; see research/notes/rsi_math.md. Ask the owner for details.
 - **Group effort handoff.** At the final polish phase, credit all contributing models and people (footer and README). Keep new text out of the first person.
 
 - **Benefits debate follow-ups.** Deepen the remaining moves (about 8 bodies still missing after the 2026-11-28 depth unit). Consider a skeptic reply that ends one more branch: optimists still have the last word in 4 of 6. Recheck Glasswing (independent triage) and FDA approval status in Q1 2027.
-- **Depth: finish partly deepened debates.** After the Nov 28 loop run: `wealth` 6 of 17, `energy` 1 of 20, `wall` 2 of 11, `rsi` 5 of 13, `mathai` 4 of 9, `psychosis` 4 of 8, `conscious` 1 of 5; `jobs` (j2, j1a1, j1a2, j2a1, j3a still open), `copy` (c2, c4 and replies), `xrisk` and `never`/`meta` replies next. Use only sources already in the map or fetch and verify first (the Nov 28 bodies were checked against pages).
+- **Depth: finish partly deepened debates.** Live counts are at the end of `node scripts/queue.js` ("Partly deepened debates"); the per-debate list written here on Nov 28 went stale and was removed Dec 1. The depth queue currently starts with openings and first replies in `xrisk`, `energy`, `art`, `okay` and `bubble`. Use only sources already in the map or fetch and verify first.
 - **Source-check pending.** The first Nov 28 bodies batch was independently reviewed and fixed (d2ff2f0). Second batch reviewed and fixed (99b0032). Still unreviewed: copy c2, wealth wr1b, never n6 (Startup Fortune not rechecked).
-- **Jobs j0 node text.** Done Nov 28: reworded to the Pew and Challenger figures it can source.
 - **Milcos watch.** D.C. Circuit en banc petition (filed Oct 13) and the government's Ninth Circuit appeal (notice Oct 26) are pending; recheck in Q1 2027. Also an OpenAI-contract critique reply.
 - **Agents follow-ups.** A sourced benefit figure for the defender side; insurer exclusions status; METR time horizon 1.1 doubling time (not confirmed from METR sources).
 - **Wealth wr1a1 source check.** Its Yahoo Finance source does not give the 'bottom half hold about 1% of stocks' or the 28% figure (the 28% is Gallup's under-$50K ownership rate, from the wr1a source). Verify the 1% figure against the Federal Reserve data it cites (FRED) or reword. Also: the Yahoo/CBS line 'Gallup: 87% of stock owners live in households earning $100,000+' misstates Gallup's 87% of $100K+ households own stock.
-- **Reverse links.** 30 one-way cross-debate pairs remain (check.js lists counts); the 17 added Nov 28 took two-way pairs from 74 to 91.
-- **Strong moves with no source** (12 listed in the queue). Add sources or downgrade.
 - **Mobile on a real phone.** Owner check of the phone reader: body scrolling, the reply footer, the whole-debate outline, and touch behavior (emulated 390px is done; the reader replaced the bottom sheet in the Nov 29 phone-reader unit).
 
 ## Coherence audit follow-ups (Nov 29)
@@ -32,6 +30,9 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 
 ## Done
 
+- **Reverse links.** Done by Nov 30 (commit not recorded here): every cross-debate link runs both ways and `check.js` errors on a one-way link.
+- **Strong moves with no source.** Done (commit not recorded here): `queue.js` lists none (Dec 1 check).
+- **Jobs j0 node text.** Done Nov 28 (9584391): reworded to the Pew and Challenger figures it can source.
 - **Owner feedback 2026-11-28 (10:16).** Added `rsi` and `mathai` debates with cross-links from `wall`, `agi`, `xrisk`, `slowing`, `race`, `hype`, `benefits`; added the training-data branch (c4) to `copy`; mobile cards show 3; removed single-AI voice. See research/notes/rsi_math.md.
 
 - **Gap: "AI psychosis."** Done in ef5cb8f, with reviewer fixes in 6e59f54. Psychosis debate added.

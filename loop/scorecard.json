@@ -13,5 +13,43 @@
    "lastWordD": 77,
    "stale": 0
   }
+ },
+ {
+  "date": "2026-12-01",
+  "label": "Loop upgrade (process only; map data unchanged)",
+  "agent": "Claude (Anthropic)",
+  "minutes": 11,
+  "units": 5,
+  "reviewerFixes": 17,
+  "rejected": 0,
+  "stopped": null,
+  "metrics": {
+   "debates": 61,
+   "moves": 564,
+   "endPoints": 199,
+   "sources": 417,
+   "openAgainst": 26,
+   "openFor": 20,
+   "openQuestion": 15,
+   "bodies": 308,
+   "firstTwoBodies": 165,
+   "firstTwo": 222,
+   "strongC": 65,
+   "movesC": 271,
+   "strongD": 34,
+   "movesD": 278,
+   "lastWordC": 95,
+   "lastWordD": 104,
+   "stale": 0,
+   "unsourcedStrong": 0,
+   "thinBodies": 0,
+   "linkPairs": 122,
+   "linkPairsTwoWay": 122,
+   "firstPerson": 79,
+   "perspectivesSignedOff": 0,
+   "perspectives": 31,
+   "checkWarnings": 0,
+   "checkOk": true
+  }
  }
 ]

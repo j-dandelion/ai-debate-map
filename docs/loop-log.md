@@ -1,6 +1,6 @@
 # Loop log
 
-One entry per run, newest at the bottom. The format is described in `LOOP.md`, step 7.
+One entry per run, newest at the bottom. Use the entry template below (see `LOOP.md`, step 7).
 
 ## Owner decisions that runs must respect
 
@@ -9,6 +9,28 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - Always republish the public page when `data/` or `src/` changes.
 - Layout: map and card share the page's section margins; the card is about 46% of the map frame (design A).
 - Both "Starts against AI" and "Starts for AI" open with an equally extreme position.
+- Group effort: other agents will join and every contributing model and person is credited at the final polish, so no single-AI voice and no "my maker" lines (Nov 28, 2026).
+- Mobile starting cards show 3 examples; desktop shows 5 (Nov 28, 2026).
+- Cross-debate links run both ways, from the exact move to the exact move; `check.js` enforces it (Nov 2026).
+- Run reviewer and other subagents on Haiku and keep few running at once, to limit usage (Nov 30, 2026).
+- The second phrasing pass ("rather than" / "instead of" thinning) was reverted at the owner's request; don't redo bulk rewording unasked (Nov 30, 2026).
+- Pending, not yet decided: whether first-person take lines (`tk`) stay as the map's shared voice or are rewritten (raised Nov 29 as an open question in `research/leads.md`; not yet answered).
+
+## Entry template (from Dec 1, 2026)
+
+Copy this for each run. Earlier entries predate it.
+
+```
+## YYYY-MM-DD: <what the run was>, HH:MM to HH:MM (clock times, owner's time zone)
+- **Request:** the owner's words, or the mode for a scheduled run.
+- **Agent:** assistant and maker, for the credits.
+- **Shipped:** each unit with its commit, and the artifact version after republishing (or "republish pending").
+- **Review:** verdicts, fixes applied, anything rejected and why.
+- **Dropped or parked:** what, and why.
+- **Scorecard:** the rows of `node scripts/scorecard.js` that changed.
+- **Lessons:** anything a future run should know; lasting ones also go under "Known pitfalls" in LOOP.md.
+- **Needs the owner:** decisions or checks only the owner can make.
+```
 
 ## 2026-11-28: setup
 
@@ -181,3 +203,12 @@ One entry per run, newest at the bottom. The format is described in `LOOP.md`, s
 - Contrast-phrasing pass ("A, not B", "not that X, but Y", "isn't X; it's Y"). 256 sentences flagged across all debates; 244 rewritten (12 kept because the contrast is the point, e.g. the "picket line, not a philosophy" slogan and the "snapshot, not a trajectory" line). Seven agents each drafted three versions per sentence and picked one; a Haiku reviewer then checked all 244 pairs for meaning drift and a handful of fixes were applied (restored dropped halves, "rather than closing", "rather than to learn", grammar). The remaining ", not" count went from about 230 to 12. Page text rewritten too ("rather than settled fact"). check.js now warns when a body uses "X, not Y" more than twice. Known leftover: "rather than" and "instead of" now appear about 80 times each, which is a new tic to thin out later. Also renamed "Why this is so messy" to "Why the subject is so messy".
 
 - The second phrasing pass ("rather than" / "instead of" thinning) was reverted at the owner's request. The first pass stays.
+
+## 2026-12-01: loop upgrade, 01:30 to 01:41 (owner's time)
+- **Request:** "Let's refine and expand on that loop concept" (after a proposal for a run, a hand-off kit, a scorecard and a schedule option). Process only: no map content changed, so no republish.
+- **Agent:** Claude (Anthropic).
+- **Shipped:** 001250e scorecard (`scripts/scorecard.js`, `loop/scorecard.json` with the Nov 28 baseline, `loop/periodic.json` for recurring passes); c2b818b runbook tightened (`LOOP.md`, UI variant in `loop/review.md`); 6c23efd hand-off guide (`loop/HANDOFF.md`); 3925685 weekly schedule drafted and left off (`loop/schedule.md`); 3c314d0 CI runs the scorecard. This entry also adds owner decisions that were only in older entries, an entry template, and removes finished items from **Next** in `research/leads.md`.
+- **Review:** one independent reviewer (Haiku). Approve with fixes: 13 text fixes and 6 script findings. Applied: all text fixes except one adapted (step 6 keeps `git pull --rebase`, which only replays unpushed commits, and now says to abort and stop on a conflict); script usage errors, dates in the owner's time zone, a `--stopped` field for the schedule's pause brake, and a link row that could never move replaced with a plain count. Left as is: repeated saves count as runs (the runbook now says save once per run); baseline cells the Nov 28 log never recorded stay n/a.
+- **Scorecard:** first saved row after the baseline. 564 moves (418 at baseline), 61 debates (54), bodies 54.6% of moves (3.6%), last word 47.7% skeptical (48%), stale 0, unsourced strong 0, check warnings 0. Watch-list sweep is due (never done); blind re-rating waits on the owner.
+- **Lessons:** the runbook had drifted behind the log (it still said `git add -A`); lasting lessons now go under "Known pitfalls" in `LOOP.md` as well as the log.
+- **Needs the owner:** (1) first-person take lines: keep as the shared voice or rewrite (79 by the scorecard's count); (2) OK to use a separate AI agent for the blind re-rating; (3) whether and when to switch on the weekly schedule in `loop/schedule.md`.
