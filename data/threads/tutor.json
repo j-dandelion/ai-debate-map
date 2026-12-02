@@ -87,12 +87,13 @@
    "s": 2,
    "x": "Early research suggests leaning heavily on AI weakens memory and engagement. In one study, students who started with AI remembered less of their own work.",
    "src": [
-    "mit_brain"
+    "mit_brain",
+    "iza_poorschools26"
    ],
    "n": [
     "tu2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "s1a",
@@ -102,6 +103,7 @@
    "body": [
     "This reply answers the claim that AI tutors could transform education. The parent says one-on-one tutoring is one of the most effective ways to teach and has always been expensive, and that AI could give every student a patient tutor.",
     "The reply says learning needs struggle. It says early research suggests leaning heavily on AI weakens memory and engagement, and that in one study students who started with AI remembered less of their own work.",
+    "An October 2026 IZA discussion paper, 'Making AI Tutoring Work for Poorer Schools,' summarizes an earlier randomized trial that tests this. Practice results rose 48% for students given a plain chatbot and 127% for those given a tutor version. On the exam that followed, taken without AI, the chatbot group finished 17% lower than peers who had practiced without it, while the tutor group showed no detectable exam advantage over them. The plain chatbot's practice gains did not carry over to the unassisted exam.",
     "The reply below says good tutors manage the struggle: a tutor that gives hints instead of answers keeps the useful struggle and takes away the hopeless kind."
    ]
   },
