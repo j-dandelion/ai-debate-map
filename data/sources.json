@@ -2190,5 +2190,9 @@
  "workos_surface": {
   "title": "WorkOS blog: Prompt injection depends on the surface, not the model (Aug 2026; vendor of access-control tools, citing Anthropic’s Opus 4.6 system card)",
   "url": "https://workos.com/blog/ai-agent-governance-prompt-injection-surface-not-model"
+ },
+ "aba_agentic_liability": {
+  "title": "ABA Business Law Today: Agentic AI and the emerging liability gap (Oct 2026; on Amazon.com Services v. Perplexity AI, 9th Cir., Aug 4, 2026)",
+  "url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2026-october/agentic-ai-emerging-liability-gap-businesses/"
  }
 }

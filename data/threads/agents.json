@@ -141,12 +141,19 @@
    "x": "The Air Canada case was about a false statement and a refund. An agent that deletes data, moves money or sends messages raises harder questions: how the cost splits between the developer, the deploying company and the user who granted access, and whether contracts can push the risk onto users. Nothing in that ruling answers them.",
    "s": 2,
    "src": [
-    "aircanada_aba"
+    "aircanada_aba",
+    "aba_agentic_liability"
    ],
    "n": [
     "aq2a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that existing law already makes the company deploying an agent responsible for it. It says the case usually cited, Air Canada's chatbot, was about a false statement and a refund. An agent that deletes data, moves money or sends messages raises harder questions: how the cost splits between the developer, the company using it and the person who gave it access, and whether contracts can push the risk onto users.",
+    "A US appeals ruling on a commercial shopping agent, in August 2026, shows how unsettled this is. Amazon had sued Perplexity over its shopping agent, which used customers' Amazon accounts, and won a preliminary injunction. The Ninth Circuit lifted it, finding Amazon unlikely to show the agent had 'accessed' its systems under anti-hacking law, and calling the agent 'a tool, not a person for statutory purposes'. It also said it wasn't creating new rules for AI agents and declined to decide whether Perplexity could avoid tort liability for what the agent did.",
+    "An October 2026 article on the case in the ABA's Business Law Today concludes that the law here remains unsettled, and suggests companies cap what agents may do, put people in the loop for sensitive steps and record what agents do.",
+    "The reply shows the Air Canada ruling doesn't answer these questions. It doesn't show courts will leave victims without a remedy."
+   ]
   },
   {
    "id": "aq2a1a",
