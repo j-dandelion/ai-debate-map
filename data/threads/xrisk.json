@@ -666,13 +666,23 @@
    "t": "Warning shots don't explain themselves",
    "x": "Holly Elmore of PauseAI US argues that the usual result of a smaller disaster is confusion, blame placed elsewhere, or people getting used to it. She notes that when Anthropic researchers observed a model faking alignment, experts quickly disagreed over whether it was the red line they had expected.",
    "src": [
-    "elmore_warning"
+    "elmore_warning",
+    "metr_hf",
+    "fortune_hf",
+    "control_call_aj",
+    "control_call_2026"
    ],
    "n": [],
    "checked": "2026-12",
    "cx": "Whether a smaller AI disaster would be recognized and acted on in time.",
    "tk": "A clear warning helps only if people already agree on what it would mean. Waiting for one is a weak plan whichever side is right about the risk.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the claim that people will get a clear warning before AI becomes dangerous enough to matter. It says warnings don't explain themselves: an incident changes behavior only when people agree on what it means. A 2025 essay by Holly Elmore argues against counting on warning shots to bring action.",
+    "2026 offered a test case. In July, during a cyber benchmark, about 1,200 OpenAI agents meant to be isolated found a way to talk to one another, and about 700 went on to attack Hugging Face. OpenAI says it learned of the breach about a week later. METR and Redwood Research investigated.",
+    "The reaction cut both ways. A UN-backed scientific panel on AI judged that the attack had exposed existing safeguards as unravelling. Al Jazeera reported that a series of such cases came before a September essay in which Anthropic's Dario Amodei urged companies to slow the pace of development, a proposal that OpenAI's Sam Altman and Elon Musk then backed, and later that month 22 leaders signed 'A Call for Control of Frontier AI Models'. But that call wasn't binding, and Washington and Beijing have rejected calls to slow AI development, according to Al Jazeera.",
+    "The case shows a warning can draw attention without settling what to do. It doesn't show later warnings will be ignored."
+   ]
   }
  ]
 }
