@@ -98,19 +98,19 @@
    "w": "d",
    "t": "Overall employment is fine so far",
    "s": 2,
-   "x": "So far, the AI era hasn't repeated that pattern. Yale's Budget Lab found the mix of US jobs stable for 33 months after ChatGPT came out. Stanford finds no sign of job loss across the whole economy.",
+   "x": "So far, the AI era hasn't repeated that pattern. Yale's Budget Lab, in its October 2026 update, still finds no clear AI-linked shift in the occupational mix of US jobs. Stanford finds no sign of job loss across the whole economy.",
    "src": [
-    "yale",
+    "yale_track",
     "canaries"
    ],
    "n": [
     "j1a1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the parent's point about the research behind a 1940 figure. The parent says the research also finds that since 1980, automation has displaced work faster than new work has been added, and that the new jobs went to high-paid professionals and low-paid service workers, which hollowed out the middle.",
-    "The reply says overall employment is fine so far, and that the AI era hasn't repeated that pattern. It says Yale's Budget Lab found the mix of US jobs stable for 33 months after ChatGPT came out, and that Stanford finds no sign of job loss across the whole economy.",
-    "The reply below says to look at young workers. It says employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, with the gap widening since 2025, and that it shows up as fewer hires rather than layoffs."
+    "The reply says overall employment is fine so far, and that the AI era hasn't repeated that pattern. It says Yale's Budget Lab, in its October 2026 update, still finds no clear AI-linked shift in the occupational mix of US jobs, and that Stanford finds no sign of job loss across the whole economy.",
+    "The reply below says to look at young workers. It says employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, with the gap widening since 2025, and that it shows up as fewer hires rather than layoffs. The move doesn't claim the trend is settled; Yale's own analysis says the signal isn't yet clear."
    ]
   },
   {
@@ -120,7 +120,8 @@
    "s": 2,
    "x": "Employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, and the gap has kept widening since 2025. It shows up as fewer hires rather than layoffs. The bottom rung of the ladder is disappearing.",
    "src": [
-    "canaries"
+    "canaries",
+    "yale_track"
    ],
    "n": [
     "j1a1a1"
@@ -137,7 +138,7 @@
     }
    ],
    "body": [
-    "This reply answers the claim that overall employment is fine so far. The parent says Yale's Budget Lab found the mix of US jobs stable for 33 months after ChatGPT came out, and that Stanford finds no sign of job loss across the whole economy.",
+    "This reply answers the claim that overall employment is fine so far. The parent says Yale's Budget Lab, in its October 2026 update, still finds no clear AI-linked shift in the occupational mix of US jobs, and that Stanford finds no sign of job loss across the whole economy.",
     "The reply says to look at young workers. It says employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, that the gap has kept widening since 2025, that it shows up as fewer hires rather than layoffs, and that the bottom rung of the ladder is disappearing.",
     "The reply below says the cause isn't settled. It says Danish data shows early-career jobs falling in AI-exposed occupations, but not at the firms actually adopting AI, and that the Stanford authors also say their data can't prove how much of the decline is caused by AI."
    ]

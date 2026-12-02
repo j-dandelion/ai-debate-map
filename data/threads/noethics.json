@@ -129,17 +129,17 @@
    "x": "Look closely and each concern shrinks: a typical text prompt uses about as much energy as a few seconds of TV, overall employment has held up, and bias can be audited in ways human judgment can't.",
    "src": [
     "google",
-    "yale",
     "canaries",
-    "uw_bias"
+    "uw_bias",
+    "yale_track"
    ],
    "n": [
     "ne2a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This is the most serious version of the 'no concerns' position. It doesn't say critics are hysterical. It says each specific worry turns out smaller when you check the numbers.",
-    "Energy is the clearest example. Google reported in 2025 that a median text prompt to its Gemini assistant uses about 0.24 watt-hours, roughly what a TV uses in under nine seconds. Jobs are another. Yale's Budget Lab found the overall mix of US jobs stable for 33 months after ChatGPT launched, and Stanford researchers who track young workers still find overall employment growing.",
+    "Energy is the clearest example. Google reported in 2025 that a median text prompt to its Gemini assistant uses about 0.24 watt-hours, roughly what a TV uses in under nine seconds. Jobs are another. Yale's Budget Lab still found no clear AI-linked shift in the occupational mix of US jobs in October 2026, and says its analysis is early and will be updated. Stanford researchers who track young workers still find overall employment growing.",
     "Bias, defenders argue, is easier to catch in software than in people. Researchers can send the same résumé to a model thousands of times with only the name changed, which is exactly how University of Washington researchers caught AI ranking tools favoring some names. Doing the same audit on human hiring managers is far harder.",
     "On this view, the concerns are worth checking, and checking them mostly shrinks them."
    ]
