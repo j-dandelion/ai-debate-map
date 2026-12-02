@@ -2114,5 +2114,9 @@
  "fwm_h100_26": {
   "title": "FourWeekMBA: Nvidia H100 rent hits $2.88 an hour (Silicon Data index, Oct 2026)",
   "url": "https://fourweekmba.com/ai-nvidia-h100-rent-hits-2-88-an-hour-up-44-since-december/"
+ },
+ "faros_2026_hn": {
+  "title": "HackerNoon: AI is writing more code and creating a review bottleneck (on Faros AI’s AI Engineering Report 2026, vendor study)",
+  "url": "https://hackernoon.com/ai-is-writing-more-codeand-creating-a-review-bottleneck"
  }
 }

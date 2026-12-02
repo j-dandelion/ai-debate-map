@@ -140,7 +140,8 @@
    "t": "The work moves to code review",
    "x": "In a 2025 study of over 10,000 developers by Faros AI, which sells developer analytics, teams using AI heavily merged 98% more pull requests, but review times rose 91% and bugs per developer rose 9%. The authors found no significant gains at the company level.",
    "src": [
-    "faros_paradox"
+    "faros_paradox",
+    "faros_2026_hn"
    ],
    "n": [],
    "checked": "2026-12",
@@ -148,9 +149,10 @@
    "tk": "Writing code is often not the slowest step, so gains there can pile up as review work. Measuring what gets delivered, not code written, is the fair test.",
    "kind": "facts",
    "body": [
-    "The reply argues that writing code faster doesn't mean shipping software faster. If AI produces more code, the work shifts to the people who must review it and fix what it gets wrong.",
-    "Its evidence is a 2025 report by Faros AI, built from work-tool data on more than 10,000 developers in 1,255 teams, through June 2025. Comparing the two quarters with the most AI use against the two with the least, teams completed 21% more tasks and merged 98% more pull requests, the batches of code changes that a colleague reviews before they're accepted. But those batches were 154% larger, review time rose 91%, and bugs per developer rose 9%. The report found no significant link between AI use and company-wide delivery, measured by DORA, a set of standard measures of how quickly and reliably a team ships software (short for DevOps Research and Assessment).",
-    "Faros sells developer analytics and tools for managing AI coding spend, so it has a stake in how the results are read. The study tracks correlations; it doesn't test what causes them.",
+    "The reply argues that writing code faster doesn't mean shipping software faster: more AI code shifts work to the people who must review it and fix its mistakes.",
+    "Its evidence is a 2025 report by Faros AI, built from work-tool data on more than 10,000 developers in 1,255 teams. Comparing heavy and light AI use, teams completed 21% more tasks and merged 98% more pull requests, the code changes a colleague reviews before acceptance. But those batches were 154% larger, review time rose 91%, and bugs per developer rose 9%. The report found no significant link between AI use and company-wide delivery on DORA, a standard set of software-delivery measures.",
+    "Faros's 2026 follow-up, covering about 22,000 developers in more than 4,000 teams, points the same way, as HackerNoon summarizes it: tasks completed per developer rose about 34%, epics about 66% and the merge rate about 16%, while the typical pull request's review wait grew about 441% at the median, merges that skipped review entirely grew about 31%, and incidents per pull request rose about 243%.",
+    "Faros sells developer analytics and tools for managing AI coding spend, so it has a stake in the results. The 2025 study tracks correlations rather than causes, and the 2026 figures come from a press summary.",
     "The move claims that, so far, more code from individual developers hasn't shown up as faster company delivery, and that review time grew alongside it. It doesn't show that review causes the gap, or that the bottleneck is permanent."
    ]
   }
