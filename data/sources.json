@@ -2198,5 +2198,13 @@
  "grassini_bias": {
   "title": "Grassini and Koivisto: Understanding how personality traits, experiences, and attitudes shape negative bias toward AI-generated artworks (Scientific Reports, 2024)",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876601"
+ },
+ "axios_graphite_2026": {
+  "title": "Axios: AI hasn’t overtaken human writers online (May 15, 2026; on Graphite’s 2026 study, an SEO agency)",
+  "url": "https://axios.com/2026/05/15/human-vs-ai-written-articles"
+ },
+ "axios_graphite_2025": {
+  "title": "Axios: AI writing hasn’t overwhelmed the web yet (Oct 14, 2025; Graphite’s search and chatbot findings)",
+  "url": "https://www.axios.com/2025/10/14/ai-generated-writing-humans"
  }
 }

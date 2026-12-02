@@ -215,15 +215,23 @@
    "t": "Now it costs almost nothing to make",
    "x": "Content farms had to pay writers. Within a year of ChatGPT's launch, mostly AI-written articles were about 36% of new web articles, and around half since 2025.",
    "src": [
-    "graphite_2026"
+    "graphite_2026",
+    "axios_graphite_2026",
+    "axios_graphite_2025"
    ],
    "n": [],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 3,
    "cx": "Whether filters and readers can keep up when junk is nearly free to make.",
    "tk": "This is the strongest version of the complaint. Spam is old, but its price collapsing is new, and filtering it is an arms race platforms don't always want to win.",
    "kind": "prediction",
-   "why": "The production figures directly answer the 'nothing new' claim."
+   "why": "The production figures directly answer the 'nothing new' claim.",
+   "body": [
+    "This reply answers the claim that junk content is nothing new, since content farms filled the web long before AI. It says the difference is cost: content farms had to pay writers, while AI can turn out articles for almost nothing, so the volume can grow far faster.",
+    "The clearest numbers come from Graphite, a digital marketing agency. Its 2026 study ran about 55,400 English-language articles from the Common Crawl web archive, published from January 2020 to March 2026, through three AI detectors: Pangram, Copyleaks and GPTZero. A year after ChatGPT launched, 35.9% of new articles were classed as mostly AI-written, rising to 48% a year later. The estimate for early 2026 was 49.9%, roughly where it has been since early 2025.",
+    "The same company's findings also limit the point. The share has stopped climbing, and Graphite's 2025 follow-up found that 86% of the articles appearing in Google results and 82% of those appearing on ChatGPT and Perplexity were human-written. Researchers told Axios a definitive count of AI-made content isn't possible with today's tools and definitions.",
+    "The figures show mostly AI-written articles reached about half of new ones in the sample. They don't show how much of that is junk, or that most of it reaches readers."
+   ]
   }
  ]
 }
