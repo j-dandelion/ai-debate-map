@@ -306,16 +306,20 @@
    "t": "The same tools help attackers",
    "x": "A model that finds software flaws for defenders can find them for attackers too, and tools that write code can write malware. Some of AI's benefits come packaged with matching risks.",
    "src": [
-    "urbina"
+    "urbina",
+    "gtig_may26",
+    "gtig_nov26",
+    "bleeping_gtig26"
    ],
    "n": [],
    "cx": "Whether defenders or attackers gain more from the same capabilities.",
-   "tk": "Defenders can plausibly gain more early on, because they can scan their own code before attackers do, but that depends on who gets the best tools first. One of the projects cited here is run by Anthropic, so check it against independent reports.",
+   "tk": "Defenders can plausibly gain more early on, because they can scan their own code before attackers do, but that depends on who gets the best tools first. The defensive project cited above is run by Anthropic and the 2026 attack evidence comes from Google's own threat research, so check both against independent reports.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "Many of AI's safety benefits have a matching risk. A model that finds software flaws so defenders can fix them can find the same flaws for attackers. Tools that write code can write malware, and tools that test systems can probe them for weaknesses.",
     "This is the 'dual use' problem: the same capability can serve good and harmful ends, and it shows up across the benefits list. Models that help design drugs could help design toxins.",
+    "By 2026 this was no longer only a warning. On May 11, 2026, Google's threat intelligence group described the first zero-day exploit it had traced to a threat actor, which it judges was developed with AI; Google worked with the software's developer on a patch, and mistakes in the attackers' implementation appear to have reduced the chances of success at scale. On November 16, it described attackers using AI agents to automate parts of attacks, such as vulnerability scanning and credential harvesting, and said one actor, using an AI coding chatbot, went from planning to deploying a mass credential-harvesting campaign in under six hours. Google's May report draws partly on investigations of abuse of its own Gemini models, so these are a developer's own findings.",
     "None of that cancels the benefits, but it changes the accounting. Each benefit has to be weighed against what the same capability makes easier for people who want to cause harm, and who gets access first matters as much as what the tool can do."
    ]
   },

@@ -2046,5 +2046,17 @@
  "gallup_guidance26": {
   "title": "Gallup: Teachers receive no formal guidance on AI (May 2026)",
   "url": "https://news.gallup.com/poll/710534/teachers-receive-no-formal-guidance.aspx"
+ },
+ "gtig_may26": {
+  "title": "Google Threat Intelligence Group: AI Threat Tracker, adversaries leverage AI for vulnerability exploitation (May 2026)",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access"
+ },
+ "gtig_nov26": {
+  "title": "Google Threat Intelligence Group: AI Threat Tracker, agentic threat activity crosses a significant threshold (Nov 2026)",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+ },
+ "bleeping_gtig26": {
+  "title": "BleepingComputer: Hackers build AI frameworks for widescale credential theft (Nov 2026)",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-build-ai-frameworks-for-widescale-credential-theft/amp/"
  }
 }
