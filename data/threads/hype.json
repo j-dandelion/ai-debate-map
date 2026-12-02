@@ -75,20 +75,27 @@
    "w": "d",
    "t": "Sincere worry can still serve big companies",
    "s": 2,
-   "x": "Researchers have documented how appeals to danger and national interest get used to justify rules that favor big companies. Good intentions don't prevent that.",
+   "x": "Researchers have documented how big AI companies shape the rules that govern them, often with appeals to innovation and national interest. A worry raised sincerely can still be put to use that way.",
    "src": [
-    "capture_birhane"
+    "capture_birhane",
+    "capture_tcd"
    ],
    "n": [],
    "cx": "Whether to judge a risk claim by who benefits from it or by its evidence.",
    "tk": "Judge the evidence, and watch the policy. A real risk can still be used to push self-serving rules.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "cp0",
      "note": "Whether safety rules end up protecting big companies."
     }
+   ],
+   "body": [
+    "This reply answers the point that many people worried about AI have nothing to sell. It grants that their worry may be sincere and says that doesn't settle who benefits: once a concern is in public debate, companies can use that debate to shape the rules in their favor.",
+    "A 2026 study led by Abeba Birhane of Trinity College Dublin's AI Accountability Lab, accepted at the FAccT conference, mapped how large AI companies influence regulation. The authors built a list of 27 capture patterns and used it to examine 100 news stories from around four big AI policy moments in 2023-2025: the EU AI Act negotiations and the global AI summits in Britain, South Korea and France. It found 249 instances, often paired with arguments that regulation stifles innovation, that it is red tape, or that national interest comes first.",
+    "The study is about how companies push back on and shape regulation in general, not about warnings of catastrophe specifically, and its authors call capture an emergency.",
+    "The reply shows good intentions don't stop a risk from being turned to other ends. It doesn't show that a particular warning is false; the tradeoff line is to judge the evidence and watch the policy."
    ]
   },
   {
