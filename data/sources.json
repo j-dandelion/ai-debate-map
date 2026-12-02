@@ -2278,5 +2278,17 @@
  "capture_tcd": {
   "title": "Trinity College Dublin: Big AI’s control of narrative and regulation poses significant threat to rule of law (May 2026)",
   "url": "https://www.tcd.ie/news_events/articles/2026/big-ai-threat-to-rule-of-law/"
+ },
+ "umd_sayitmyway": {
+  "title": "Zamiri Zeraati et al.: Say It My Way, exploring control in conversational visual question answering with blind users (CHI 2026)",
+  "url": "https://arxiv.org/html/2602.16930v1"
+ },
+ "cornell_diary26": {
+  "title": "Gonzalez Penuela et al.: How multimodal large language models support access to visual information, a diary study with blind and low vision people (CHI 2026)",
+  "url": "https://arxiv.org/html/2602.13469v2"
+ },
+ "umich_misfit": {
+  "title": "Alharbi et al.: Misfitting with AI, how blind people verify and contest AI errors (ASSETS 2024)",
+  "url": "https://par.nsf.gov/servlets/purl/10557171"
  }
 }

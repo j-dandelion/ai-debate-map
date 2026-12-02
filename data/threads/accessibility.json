@@ -61,13 +61,21 @@
    "s": 2,
    "x": "Studies find blind users double-check and decide when to call a human instead. Imperfect independence still beats waiting.",
    "src": [
-    "bemyai"
+    "umd_sayitmyway",
+    "umich_misfit",
+    "cornell_diary26"
    ],
    "n": [],
    "cx": "Who should decide whether an imperfect tool is good enough.",
    "tk": "The people who rely on it should decide. This is one of the strongest cases against blanket 'never use AI' rules.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that AI visual assistants still get things wrong. It says blind users know that and work with it: they double-check what matters and decide when to call a human instead, and imperfect independence still beats waiting for help.",
+    "Recent studies show users actively managing the tools. In a University of Maryland study presented at CHI 2026, 11 blind participants used Be My AI in the lab and then in daily life for 10 days; most of their interactions succeeded, and they tried ways to shorten wordy answers and focus the AI on the detail that mattered, partly to build trust in what it said. A 2024 University of Michigan study of 26 blind people looked at how they verify AI errors that can be hard to check without sight.",
+    "The errors are real, though. In a Cornell diary study, also at CHI 2026, the AI gave wrong answers to 22.2% of follow-up questions and declined to answer 10.8%.",
+    "The reply shows users adapt, and that most of their interactions succeeded. It doesn't show adapting catches every error, since some mistakes are hard to detect without sight."
+   ]
   },
   {
    "id": "ac2",
