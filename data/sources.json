@@ -2162,5 +2162,9 @@
  "pacing_letter_cnn": {
   "title": "CNN via ABC7: Employees at the world’s biggest AI companies are calling for a slowdown in AI development (Jul 29, 2026)",
   "url": "https://abc7.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+ },
+ "glasswing_csa": {
+  "title": "Cloud Security Alliance: Project Glasswing, AI discovery outpaces open-source patching capacity (Jun 2026)",
+  "url": "https://cloudsecurityalliance.org/artifacts/project-glasswing-ai-discovery-outpaces-open-source-patching-capacity"
  }
 }

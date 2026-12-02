@@ -73,18 +73,25 @@
    "s": 2,
    "x": "The same general-purpose models are increasingly used in science and security, from biology to finding software vulnerabilities. Slowing them slows the benefits too.",
    "src": [
-    "glasswing"
+    "glasswing",
+    "glasswing_csa"
    ],
    "n": [],
    "cx": "Whether the benefits and the risks can be separated.",
    "tk": "Partly. Many medical tools are narrow and low-risk, and some benefits do depend on the most advanced models. Oversight targeted at the most powerful systems seems better than either a pause or no brakes at all.",
    "kind": "facts",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "bn6a",
      "note": "“The same kinds of model now reach into science too”, in the “\"AI could be one of the most beneficial technologies ever\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the claim that calls to slow AI target general-purpose systems rather than medical tools like AI mammogram reading. It says that distinction doesn't hold up, because the same general-purpose models are now behind many of the benefits, in science and in security.",
+    "Its clearest example is computer security. In April 2026 Anthropic gave an unreleased general model, Claude Mythos Preview, to a group of large technology and security companies to hunt for flaws in their own software. Anthropic reported in May that within a month they had found more than 10,000 high- or critical-severity vulnerabilities; Mozilla reported 271 fixes in Firefox 150 from testing the model. Slowing models like this, the reply says, slows that kind of defense too.",
+    "The example also shows the limits. The figures are Anthropic's own. Of 1,596 findings reported to open-source maintainers by May 22, the Cloud Security Alliance counted 97 confirmed as patched. And Anthropic has kept the model out of general release.",
+    "The reply shows benefits and risks can come from the same systems. It doesn't show that oversight of the most powerful models would cost more than it saves."
    ]
   },
   {
