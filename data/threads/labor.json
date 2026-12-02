@@ -16,13 +16,18 @@
    "s": 3,
    "x": "Labeling and content moderation are outsourced to places like Kenya. A Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
    "src": [
-    "kenya"
+    "kenya",
+    "time_sama",
+    "bhrrc_sama",
+    "wageindicator_dla26",
+    "afp",
+    "allafrica_meta26"
    ],
    "n": [
     "l1",
     "l2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Documented by investigative reporting; the replies change the comparison rather than disputing the facts.",
    "xr": [
     {
@@ -37,6 +42,12 @@
      "to": "ne3",
      "note": "“It's easy to see no concerns when the costs land elsewhere”, in the “\"AI is completely fine, there are no real ethical concerns\"” debate."
     }
+   ],
+   "body": [
+    "This opening argues that AI runs on exploited workers. Behind the chatbots are people paid little to label data and screen disturbing material, sometimes through outsourcing firms in countries such as Kenya.",
+    "The best-known case came from a 2023 TIME investigation. Workers employed by Sama in Kenya labeled violent and sexual text so OpenAI could build a filter for ChatGPT, for a take-home wage of about $1.32 to $2 an hour depending on seniority and performance; Sama said they could earn $1.46 to $3.74 after taxes and labeled 70 passages a shift, not 250, and OpenAI said the filtering was a necessary step. Four workers said the work left them mentally scarred, and Sama ended the OpenAI work early, in February 2022.",
+    "The issue hasn't gone away. Kenyan data workers formed the Data Labelers Association in early 2025; by June 2026 about 1,100 workers had signed up, and it was pressing for a code of conduct covering fair pay, breaks and psychological support. Kenya has no legal framework specific to annotation work. In a separate case, Kenya's employment court ruled in April 2026 in favor of 187 former Facebook moderators in their labor case against Meta and Sama, ordering a Meta executive to face cross-examination; Meta says it wasn't directly responsible for hiring or firing them and that Sama handled employment.",
+    "The opening shows harsh conditions in parts of AI's supply chain. It doesn't show how typical they are, which the replies below take up."
    ]
   },
   {

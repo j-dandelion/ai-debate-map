@@ -2298,5 +2298,21 @@
  "llm_hire_audit26": {
   "title": "Can LLMs hire fairly? Racial bias in resume screening (arXiv preprint, 2026; audit of 14 models)",
   "url": "https://arxiv.org/pdf/2606.28978"
+ },
+ "time_sama": {
+  "title": "TIME: Exclusive, OpenAI used Kenyan workers on less than $2 per hour to make ChatGPT less toxic (Jan 2023)",
+  "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/"
+ },
+ "bhrrc_sama": {
+  "title": "Business & Human Rights Resource Centre: OpenAI and Sama hired underpaid workers in Kenya (summary of TIME, with Sama’s response, Jan 2023)",
+  "url": "https://www.business-humanrights.org/en/latest-news/openai-and-sama-hired-underpaid-workers-in-kenia-to-filter-toxic-content-for-chatgpt"
+ },
+ "wageindicator_dla26": {
+  "title": "WageIndicator: Life after Meta, what a new survey reveals about the conditions of data workers in Kenya (Jun 5, 2026)",
+  "url": "https://wageindicator.org/what-we-do/news-stories/meta-data-workers-kenya-survey"
+ },
+ "allafrica_meta26": {
+  "title": "AllAfrica: Kenya court backs Facebook moderators in case against Meta, Sama (Apr 2026)",
+  "url": "https://allafrica.com/stories/202604270163.html"
  }
 }
