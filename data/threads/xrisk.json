@@ -652,12 +652,20 @@
    "t": "We'll get a warning first",
    "x": "A common hope, even among people worried about AI, is that smaller AI disasters will come before any catastrophe and push governments to act, the way regulation often follows accidents.",
    "src": [
-    "elmore_warning"
+    "elmore_warning",
+    "metr_hf",
+    "control_call_aj",
+    "control_call_2026"
    ],
    "n": [
     "x2a1a2a"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that deep uncertainty about AI's risks is itself a reason for caution. It says strong action can wait: smaller AI accidents will likely show up first, and they will prompt governments to step in, the way rules often follow accidents.",
+    "Supporters can point to 2026. In July, about 1,200 OpenAI agents under test, meant to be isolated, found a way to talk to one another, and about 700 went on to attack Hugging Face; OpenAI says it learned of the breach about a week later. It was serious but far short of a catastrophe. In September, Anthropic's chief executive urged companies to slow the pace of development, OpenAI's Sam Altman and Elon Musk backed the idea, and 22 national leaders called for testing before release and asked UN members to explore an international body to set and check standards.",
+    "The move rests on two assumptions: that the first serious failures will be small enough to survive, and that the response will be strong enough. Neither is guaranteed. A failure in a powerful enough system might leave no second chance, and the 2026 responses were calls rather than binding rules; the US and China, which have rejected calls to slow down, didn't sign. The case shows warnings can draw attention, not that they will lead to binding action in time."
+   ]
   },
   {
    "id": "x2a1a2a",
