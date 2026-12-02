@@ -117,7 +117,7 @@
    "body": [
     "This reply answers the claim that AI concentrates power in a few companies by pointing to history. Railroads, oil, telephones and search all had dominant firms, and the reply says antitrust law eventually caught up with each of them. On this view, concentration at the start of a technology wave is normal and can be corrected.",
     "The argument is about precedent. If earlier waves produced dominant firms that were later brought under rules, then the presence of dominant firms in AI is not by itself a sign that this wave is different.",
-    "The reply below says the correction may not come, because if the same companies control the most capable systems and much of the information people see, the usual political checks weaken. It also cites a figure, with no source given, that AI stocks drove about 70% of the S&P 500's gains in 2025."
+    "The reply below says the correction may not come, because if the same companies control the most capable systems and much of the information people see, the usual political checks weaken. It also cites a JPMorgan analysis estimating that AI-related stocks made up about 75% of the S&P 500's returns from November 2022 to September 2025."
    ]
   },
   {
@@ -125,15 +125,16 @@
    "w": "c",
    "t": "AI may help them escape correction",
    "s": 2,
-   "x": "If the same companies control the most capable systems and much of the information people see, the usual political checks weaken. AI stocks drove about 70% of the S&P 500's gains in 2025, which raises the cost of reining them in.",
+   "x": "If the same companies control the most capable systems and much of the information people see, the usual political checks weaken. A JPMorgan analysis estimated that AI-related stocks made up about 75% of the S&P 500's returns from November 2022, when ChatGPT launched, to September 2025, which raises the cost of reining them in.",
    "src": [
-    "conc"
+    "conc",
+    "econofact_ai_sp"
    ],
    "n": [],
    "cx": "Whether existing checks are strong enough for this much concentration.",
    "tk": "Pro-AI people tend to underrate this one. You can love the tools and still want them in fewer hands.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-12"
   }
  ]
 }

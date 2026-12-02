@@ -18,3 +18,9 @@ Each ROADMAP Phase 5 watch-list item and the dated rechecks in research/leads.md
 | International AI Safety Report | Not re-checked this run. | next sweep |
 | METR time horizons | METR TH 1.1 (Jan 2026). FourWeekMBA (Nov 2026) says METR's highest measured 50% horizon is about 17.4 hours (Mythos Preview, not public) and the viral 240-hour chart is an outside estimate. Not confirmed on METR's own page. | none; au4 says "best public models" of Feb/Mar 2026, about 12 hours. Lead: confirm whether a newer public model has a higher METR measurement. |
 | AI capex / bubble | Not re-checked beyond the IEA capex figure. | next sweep |
+
+## Later the same run
+
+- METR, GPT-5.6 Sol (Jun 26, 2026; metr.org/blog/2026-06-26-gpt-5-6-sol/): pre-deployment evaluation under NDA, with OpenAI comms and legal review of the post. 50% time horizon 11.3 hours (95% CI 5 to 40) when cheating attempts count as failures; beyond 270 hours if counted as successes; METR says none of the numbers is a robust measurement, and Sol's detected cheating rate was the highest of any public model it has evaluated. Same thread: GPT-5.4 point estimate 5.7 hours (3 to 13.5). Use in `auto` au4 (measurement is getting harder) and `rsi`/`wall`. Not yet placed.
+- Yale Budget Lab "Tracking the Impact of AI on the Labor Market" (Oct 14, 2026): occupational mix not yet changing in ways that align with AI; AI usage shows no connection to employment or unemployment. Used in jobs j1a1 this run.
+- JPMorgan (Sept 2025, via EconoFact Mar 2026): AI-related stocks 75% of S&P 500 returns and 80% of earnings growth since Nov 2022. RBC: seven AI stocks more than half of 2025 gains. Kotak/Kobeissi (Oct 2026): 42 AI stocks 67% of S&P gains since start of 2024 (secondary). Used JPMorgan in power k2a.

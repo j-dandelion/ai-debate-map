@@ -52,7 +52,7 @@
    "body": [
     "This reply answers the claim that relying on AI weakens people's thinking by pointing to past tools. The reply says people hand skills off to tools all the time and spend their attention elsewhere, and that calculators and GPS did not make us dumber.",
     "On this view, handing off writing or problem-solving is the same kind of trade as handing off arithmetic or navigation.",
-    "The reply below says writing and reasoning are not like arithmetic: writing is how people figure out what they think. It cites an MIT study that measured brain activity, in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report, which notes early evidence that relying on AI weakens critical thinking."
+    "The reply below says writing and reasoning are not like arithmetic: writing is how people figure out what they think. It cites a small MIT study that measured brain activity (54 participants, a preprint), in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report, which notes early evidence that relying on AI weakens critical thinking."
    ]
   },
   {
@@ -60,7 +60,7 @@
    "w": "c",
    "t": "Writing and reasoning aren't arithmetic",
    "s": 2,
-   "x": "Writing is how people figure out what they think. In an MIT study that measured brain activity, ChatGPT users showed the weakest engagement and the worst recall of what they had written. The 2026 International AI Safety Report also notes early evidence that relying on AI weakens critical thinking and encourages 'automation bias', the habit of trusting AI output without checking it.",
+   "x": "Writing is how people figure out what they think. In a small MIT study that measured brain activity (54 participants, released as a preprint in June 2025 before peer review), ChatGPT users showed the weakest engagement and the worst recall of what they had written. The 2026 International AI Safety Report also notes early evidence that relying on AI weakens critical thinking and encourages 'automation bias', the habit of trusting AI output without checking it.",
    "dp": "The MIT study is small (54 people) and hadn't been peer-reviewed. Treat it as an early signal.",
    "src": [
     "mit_brain",
@@ -69,7 +69,7 @@
    "n": [
     "s1a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ok1",

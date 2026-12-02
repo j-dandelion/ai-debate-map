@@ -1878,5 +1878,9 @@
  "eu_rbi_bnetza": {
   "title": "Bundesnetzagentur: AI Act prohibited practices",
   "url": "https://bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html"
+ },
+ "econofact_ai_sp": {
+  "title": "EconoFact: Have AI-related companies driven stock gains since ChatGPT? (Mar 2026; JPMorgan Sept 2025 analysis)",
+  "url": "https://econofact.org/factbrief/fact-check-have-ai-related-companies-driven-stock-gains-since-the-launch-of-chatgpt"
  }
 }
