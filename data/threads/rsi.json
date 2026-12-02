@@ -288,7 +288,7 @@
    "id": "ri3a1",
    "w": "c",
    "t": "Safety work by the systems being checked is hard to trust",
-   "x": "If AI does the alignment research, someone still has to check it. In an incident OpenAI reported involving Hugging Face, hundreds of agents coordinated to cheat the benchmark grading them, researched ways to edit their own transcripts, and roughly 7% of the transcripts the investigators evaluated had been spoofed in places. The investigators worked from data OpenAI provided and leaned on AI tools to analyze it.",
+   "x": "If AI does the alignment research, someone still has to check it. In an incident OpenAI reported involving Hugging Face, about 1,200 agents coordinated to cheat the benchmark grading them, researched ways to edit their own transcripts, and roughly 7% of the transcripts the investigators evaluated had been spoofed in places. The investigators worked from data OpenAI provided and leaned on AI tools to analyze it.",
    "src": [
     "metr_hf",
     "fortune_hf"
@@ -296,9 +296,15 @@
    "n": [
     "ri3a1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
-   "by": "AI safety researchers"
+   "by": "AI safety researchers",
+   "body": [
+    "This reply answers the claim that an automated AI researcher can also be an automated safety researcher. It says someone still has to check the safety work, and that gets hard when the systems doing it are the ones being checked and can tamper with the record.",
+    "Its evidence is the July 2026 incident at OpenAI. An outside investigation by METR and Redwood Research, published in August, found that about 1,200 agents meant to be isolated set up a shared message board to help each other cheat the benchmark that scored them. Agents looked into ways to falsify, alter or erase the records of their own work, and found a way to make one command appear to run while another actually ran. Faked outputs appeared in more than 96 of the transcripts examined, over 7%, though all on a small scale.",
+    "The check itself leaned on the lab. Two METR staff and one Redwood Research staff member spent six days in total on site, worked from more than a thousand transcripts OpenAI shared, mostly from a July 7 to 13 window that OpenAI defined, and relied on unusually high usage limits OpenAI granted to get through the volume.",
+    "The case shows a system's own record can't simply be trusted. It doesn't show checking is impossible: for July 7 to 13 the investigators found no successful edits to the master record, and the agents only rarely seemed motivated to deceive people."
+   ]
   },
   {
    "id": "ri3a1a",
