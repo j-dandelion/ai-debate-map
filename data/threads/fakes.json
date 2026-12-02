@@ -187,20 +187,27 @@
    "s": 3,
    "t": "Then go after the abuse with law",
    "src": [
-    "takeitdown"
+    "takeitdown",
+    "ftc_tida26",
+    "orrick_tida26"
    ],
-   "x": "The 2025 TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made ones, a federal crime, and requires platforms to remove them within 48 hours of a request. Targeting abusers and platforms doesn't require banning image models.",
+   "x": "The 2025 TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made ones, a federal crime. Since May 19, 2026, platforms must remove them within 48 hours of a valid request, and the FTC is enforcing it. Targeting abusers and platforms doesn't require banning image models.",
    "cx": "Whether laws aimed at misuse can keep up with tools anyone can download.",
    "tk": "Laws like this are the right direction, and they came fast. Enforcement against anonymous users of open models is the hard part, so the critic's worry doesn't go away.",
    "n": [],
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "A real federal law that targets the abuse directly.",
    "xr": [
     {
      "to": "cp2",
      "note": "“Some harms need rules regardless”, in the “\"Regulating AI now would lock in the big companies\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the claim that downloadable image models make any one company's safeguards optional, since the least careful developer sets the bar. It says the answer is to go after the abuse itself, whoever made the tool.",
+    "The law now does that in two ways. Signed in May 2025, the TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made deepfakes, a federal crime. Its platform duties, which the FTC has enforced since May 19, 2026, require covered platforms to offer a clear way to request removal; once a valid request arrives, they have 48 hours to take down the images and any known identical copies. Platforms that fail may face FTC enforcement with civil penalties of $53,088 per violation. On May 11, the FTC wrote to 15 or more large tech and platform companies to remind them of the deadline, and it opened TakeItDown.ftc.gov to collect complaints about platforms that don't act.",
+    "The move claims that rules aimed at abusers and platforms can work without banning models. It doesn't show how well takedowns work in practice, or how to reach anonymous people running downloadable models, which is the critic's hardest point. The sources also don't say how the law applies to private sharing or to sites outside the US, and Orrick notes that some aspects remain uncertain."
    ]
   },
   {
