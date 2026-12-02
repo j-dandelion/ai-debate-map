@@ -107,14 +107,17 @@
    "x": "Hiding the junk isn't the whole story: even where rankings favor human writing, AI summaries cut the clicks that reach it. In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
    "src": [
     "pew_aio",
-    "wiki_traffic"
+    "wiki_traffic",
+    "sej_chartbeat26",
+    "axios_chartbeat26",
+    "pg_fragmenting26"
    ],
    "n": [
     "sp2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 3,
-   "why": "Pew's measurement of real browsing plus Wikipedia's own figures; the reply changes the question to whether it matters.",
+   "why": "Pew's measurement of real browsing, Wikipedia's own figures and 2026 Chartbeat publisher data; the reply changes the question to whether it matters.",
    "xr": [
     {
      "to": "c2a",
@@ -124,6 +127,7 @@
    "body": [
     "This reply answers the claim that most AI-written web content never gets seen. The parent says about half of new English-language web articles are now mostly AI-written, but Graphite found 86% of articles that rank in Google Search were written by people.",
     "The reply says hiding the junk isn't the whole story, because even where rankings favor human writing, AI summaries cut the clicks that reach it. In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
+    "Publisher data from 2026 points the same way. Across Chartbeat's network, mostly news sites, Google Search referrals fell 40.2% from July 2025 to July 2026, after a 21.9% drop the year before, while AI chatbots sent under 1% of publisher page views and so offset little of the loss. Measured across two years, search referral losses reached 60% at small outlets and 22% at large ones. The picture is uneven, though: Similarweb data published by Graphite found Google's organic traffic to the top 40,000 US websites, not only publishers, fell 2.5% in 2025, and a Daily Mail SEO director told Press Gazette the overall impact of AI summaries had not been that severe.",
     "The reply below says people get answers faster, and that's the point: if a summary answers a question in seconds, the reader is better off, even if a website loses a visit."
    ]
   },
