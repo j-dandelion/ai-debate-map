@@ -2378,5 +2378,13 @@
  "mit_companion_survey": {
   "title": "Liu et al., MIT Media Lab: Chatbot companionship, usage patterns and loneliness in active users (survey of 404, arXiv)",
   "url": "https://arxiv.org/html/2410.21596v3"
+ },
+ "musk_openai_verdict": {
+  "title": "AP via PBS: Jury sides with OpenAI, saying Elon Musk’s lawsuit was not filed on time (May 18, 2026)",
+  "url": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time"
+ },
+ "law360_musk": {
+  "title": "Law360: OpenAI beats Musk suit over for-profit restructuring (May 18, 2026)",
+  "url": "https://www.law360.com/privateequity/articles/2478555"
  }
 }

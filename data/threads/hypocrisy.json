@@ -17,18 +17,27 @@
    "x": "Labs warn that their technology could be catastrophic while racing to build it faster. OpenAI restructured from a nonprofit into a for-profit public benefit company in 2025, and served subpoenas on groups that opposed the change.",
    "src": [
     "openai_pbc",
-    "openai_subpoena"
+    "openai_subpoena",
+    "musk_openai_verdict",
+    "law360_musk",
+    "pace_frontier_rits"
    ],
    "n": [
     "hy1",
     "hy2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "hp0",
      "note": "Whether safety talk is marketing."
     }
+   ],
+   "body": [
+    "This opening argues that AI companies are hypocrites about safety: they warn their technology could be catastrophic while racing to build it faster and earn from it.",
+    "Its main example is OpenAI, founded as a nonprofit, which completed its restructuring into a for-profit public benefit company controlled by its nonprofit foundation in October 2025. Elon Musk, a co-founder, sued, accusing it of stealing a charity. In May 2026 a federal jury in Oakland found, in an advisory verdict the judge then adopted, that he had waited too long to sue, and his claims were dismissed as untimely; Musk said the merits were never ruled on and that he would appeal. OpenAI pointed to its nonprofit's stake in the company, valued at about $200 billion, as evidence that the charity is well funded.",
+    "The charge isn't limited to one lab: every frontier lab both warns and competes. In September 2026 Anthropic's chief executive urged the industry to slow, not stop, gains in model capability, and OpenAI's chief executive agreed. Supporters of the charge can call that talk; others see a step toward restraint.",
+    "The opening shows a gap between labs' warnings and their behavior. It doesn't show the warnings are insincere, which the replies below dispute."
    ]
   },
   {
