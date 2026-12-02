@@ -2326,5 +2326,9 @@
  "bl_auditlaws": {
   "title": "Bloomberg Law: AI hiring bias laws limited by lack of transparency in tools",
   "url": "https://news.bloomberglaw.com/employment/ai-hiring-bias-laws-limited-by-lack-of-transparency-in-tools"
+ },
+ "ap_sama_layoffs": {
+  "title": "AP via WTOP: Former Meta contractor Sama to lay off more than 1,000 workers in Kenya (Apr 2026)",
+  "url": "https://wtop.com/social-media/2026/04/former-meta-contractor-sama-to-lay-off-more-than-1000-workers-in-kenya/"
  }
 }

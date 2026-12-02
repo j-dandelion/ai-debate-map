@@ -78,14 +78,23 @@
    "src": [
     "afp",
     "dla",
-    "fairwork"
+    "fairwork",
+    "time_sama",
+    "ap_sama_layoffs",
+    "allafrica_meta26"
    ],
    "n": [],
    "cx": "Whether 'better than the local alternatives' excuses risky work without protections.",
    "tk": "This is the sweatshop debate again, and most people land here: the jobs can be good, the conditions are the problem, and the buyers have leverage they aren't using.",
    "kind": "values",
-   "checked": "2026-11",
-   "why": "Backed by several sources and shifts to the harms the pay comparison can't answer."
+   "checked": "2026-12",
+   "why": "Backed by several sources and shifts to the harms the pay comparison can't answer.",
+   "body": [
+    "This reply answers the point that these jobs pay well by local standards. It says protection matters more than pay: the harm comes from the material workers must look at, thin mental-health support, abrupt job losses and pushback when they organize.",
+    "The workers' own accounts center on that. In TIME's 2023 investigation, four Sama workers who labeled violent and sexual text for OpenAI said the work left them mentally scarred; Sama said it offered individual and group therapy with licensed therapists. 404 Media reported that Michael Geoffrey Asia, now a leader of Kenya's Data Labelers Association, spent eight straight hours a day annotating pornography for an AI company. In April 2026, Sama said more than 1,000 of its workers in Kenya would be laid off after Meta ended its contract, AP reported, and that month a Kenyan court ruled in favor of 187 former Facebook moderators who say they were exposed to traumatic material and unfairly dismissed; Meta says it wasn't directly responsible for hiring or firing them.",
+    "Annotation work falls outside any specific Kenyan regulation, and the association is pushing for a code of conduct that includes psychological support for workers exposed to harmful content, as well as equitable pay.",
+    "The reply shows the cited complaints center on protection, though workers also want fairer pay. It doesn't show that better protection is out of reach within current pay, or how common the worst conditions are."
+   ]
   },
   {
    "id": "l2",
