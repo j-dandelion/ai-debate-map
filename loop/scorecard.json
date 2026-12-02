@@ -89,5 +89,43 @@
    "checkWarnings": 0,
    "checkOk": true
   }
+ },
+ {
+  "date": "2026-12-02",
+  "label": "2026-12-01 two-hour loop (2025-source sweep)",
+  "agent": "Claude (Anthropic)",
+  "minutes": 120,
+  "units": 42,
+  "reviewerFixes": 200,
+  "rejected": 1,
+  "stopped": null,
+  "metrics": {
+   "debates": 63,
+   "moves": 599,
+   "endPoints": 212,
+   "sources": 523,
+   "openAgainst": 27,
+   "openFor": 20,
+   "openQuestion": 16,
+   "bodies": 352,
+   "firstTwoBodies": 184,
+   "firstTwo": 231,
+   "strongC": 65,
+   "movesC": 289,
+   "strongD": 33,
+   "movesD": 294,
+   "lastWordC": 104,
+   "lastWordD": 108,
+   "stale": 0,
+   "unsourcedStrong": 0,
+   "thinBodies": 0,
+   "linkPairs": 126,
+   "linkPairsTwoWay": 126,
+   "firstPerson": 1,
+   "perspectivesSignedOff": 0,
+   "perspectives": 31,
+   "checkWarnings": 0,
+   "checkOk": true
+  }
  }
 ]

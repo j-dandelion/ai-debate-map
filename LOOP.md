@@ -141,7 +141,7 @@ Reviewers and runs keep catching the same problems. Check for these before revie
 - **Stale capability evidence.** AI is moving fast (the owner noted on Dec 2, 2026 that 2026 has been a huge year). For claims about what AI can do, costs, uses or how widely it's adopted, look for a 2026 source first. If only an older one exists, date it in the text and name the models it tested. research/notes/stale-2025-sweep.md lists candidates.
 - **Copying from sources.** Reviewers catch sentences that keep a source's subject and verb clause by clause, in nearly every unit. Reword before review, and quote a short phrase in marks when the exact words matter.
 - **Building from a dirty tree.** Build dist/ only from a clean tree: stash unreviewed edits first, or the published page carries unreviewed text.
-- **Reviewer subagents and tools.** Tell reviewers to read files only and not use scheduling or reminder tools. A Dec 2 reviewer created a stray scheduled reminder.
+- **Reviewer subagents and tools.** Tell reviewers to read files only and not to use scheduling, reminder or conversation-ending tools. On Dec 2 one reviewer created a stray scheduled reminder and another made an unconfirmed end-conversation call. Reviewers also read diff hunks of sources.json as broken JSON; `check.js` is the parser to trust.
 - **Fetching.** WebFetch only URLs that came up in a search result in this session. Other URLs can need an approval nobody is there to give.
 
 ## Cross-debate links (`xr`)
