@@ -14,13 +14,15 @@
    "w": "c",
    "t": "AI is gutting creative livelihoods",
    "s": 3,
-   "x": "Illustrators, writers and translators are losing paid work to cheap generated content.",
+   "x": "Illustrators, writers, translators and voice actors are losing paid work to generated content.",
    "dp": "Freelancers in the fields most exposed to AI saw about 2% fewer contracts and about 5% lower earnings. Another study found 21% fewer job postings for easily automated writing and coding work within eight months of ChatGPT's launch.",
    "src": [
     "mgmtsci",
     "freelance",
     "soa_survey24",
-    "soa_lithub"
+    "soa_lithub",
+    "nava_survey26",
+    "edna_nava26"
    ],
    "n": [
     "a1",
@@ -28,12 +30,12 @@
     "a3"
    ],
    "checked": "2026-12",
-   "why": "Documented losses of paid work in several creative fields.",
+   "why": "Losses of paid work reported in several creative fields, backed by a peer-reviewed platform study as well as surveys.",
    "body": [
-    "The claim is about income, not about whether machines can make art. Much paid creative work comes in small commissions, and the worry is that clients who once hired a person for them now use a generator instead.",
-    "Two kinds of evidence back it. A study in Management Science followed a large global freelancing platform: within eight months of ChatGPT's introduction, posts for automation-prone writing and coding jobs fell 21% relative to jobs needing manual skills, and after image generators arrived, posts for image-making jobs fell 17%. In a January 2024 survey by the UK's Society of Authors, 26% of illustrators and 36% of translators said generative AI had already cost them work, and by Literary Hub's report of the same survey, 37% of illustrators and 43% of translators said their income had fallen.",
-    "Both have limits. The platform study counts job posts, not earnings, and it found that the posts left in exposed fields tended to be harder and better paid, with more freelancers competing for each. The survey drew 787 responses from about 12,500 people invited, and the Society of Authors also lobbies government on AI.",
-    "The move claims losses are already happening in several fields. It doesn't claim all creative work is disappearing. The replies argue that photography didn't end painting and new media shift work rather than remove it, that the tools open creativity to more people, and that no one is owed a career."
+    "The claim is about income, not about whether machines can make art: clients who once hired a person for small commissions may now use a generator instead.",
+    "A study in Management Science followed a large global freelancing platform: within eight months of ChatGPT's introduction, posts for automation-prone writing and coding jobs fell 21% relative to jobs needing manual skills, and after image generators arrived, posts for image-making jobs fell 17%. In a January 2024 survey by the UK's Society of Authors, 26% of illustrators and 36% of translators said generative AI had already cost them work; by Literary Hub's report, 37% and 43% said their income had fallen. In a 2026 survey of 1,379 performers by the National Association of Voice Actors, an advocacy group, 21% said synthetic voices had cost them work in the past year, up from 14% a year earlier.",
+    "Each has limits. The platform study counts job posts, not earnings, and found the posts left in exposed fields tended to be harder and better paid, with more freelancers competing for each. The Society of Authors survey drew 787 responses from about 12,500 members and others, and both it and the voice actors' association lobby government on AI.",
+    "The move claims losses are already happening in several fields, not that all creative work is disappearing. The replies argue that new media shift work rather than remove it, that the tools open creativity to more people, and that no one is owed a career."
    ]
   },
   {
