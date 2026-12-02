@@ -2150,5 +2150,17 @@
  "pace_frontier_opb": {
   "title": "AP via OPB: Anthropic CEO Dario Amodei says AI industry needs to slow down for safety (Sept 12, 2026)",
   "url": "https://www.opb.org/article/2026/09/12/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-slow-down-for-safety/"
+ },
+ "pacing_letter_fortune": {
+  "title": "Fortune: Staff at Anthropic, DeepMind, OpenAI and Meta ask Washington to help build tools to slow AI (Jul 29, 2026)",
+  "url": "https://fortune.com/2026/07/29/anthropic-deepmind-openai-meta-washington-ai-slowdown-plan"
+ },
+ "pacing_letter_eweek": {
+  "title": "eWeek: Nearly 1,300 AI workers urge US to prepare tools to slow frontier AI (Jul 30, 2026)",
+  "url": "https://www.eweek.com/news/ai-workers-us-frontier-ai-slowdown-tools/"
+ },
+ "pacing_letter_cnn": {
+  "title": "CNN via ABC7: Employees at the world’s biggest AI companies are calling for a slowdown in AI development (Jul 29, 2026)",
+  "url": "https://abc7.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
  }
 }

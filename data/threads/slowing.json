@@ -38,12 +38,15 @@
    "s": 2,
    "x": "Nobody is proposing to pause mammogram tools. Calls to slow down target the most powerful general-purpose systems, where the risks are largest.",
    "src": [
-    "super_unsw"
+    "super_unsw",
+    "pacing_letter_fortune",
+    "pacing_letter_eweek",
+    "pacing_letter_cnn"
    ],
    "n": [
     "sl1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "bn2",
@@ -53,6 +56,7 @@
    "body": [
     "This reply answers the claim that slowing AI down costs lives. The parent says AI is already finding cancers earlier and designing drugs, that a drug discovered with AI for a lung disease entered final-stage (Phase III) trials in 2026, and that every year of delay is lives not saved.",
     "The reply says most of the risk isn't from medical AI. It says nobody is proposing to pause mammogram tools, and that calls to slow down target the most powerful general-purpose systems, where it says the risks are largest.",
+    "A 2026 statement fits that description, loosely. In July, more than 1,200 employees of frontier AI companies, among them Anthropic's chief executive, OpenAI's chief scientist and staff at Google and Meta, signed 'Pacing the Frontier', asking the US government to back an international effort to build the means to slow the most advanced, increasingly automated AI work if that becomes necessary. It asked for no slowdown yet, and OpenAI and Anthropic both voiced support. Critics questioned it: economist Christian Catalini asked why US labs would hold back if China won't, and former Microsoft executive Steven Sinofsky noted the companies could simply stop on their own.",
     "The reply below says general-purpose systems drive the breakthroughs. It says the same general-purpose models are increasingly used in science and security, from biology to finding software vulnerabilities, and that slowing them slows the benefits too."
    ]
   },
