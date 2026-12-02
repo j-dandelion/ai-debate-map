@@ -169,13 +169,21 @@
    "t": "Teachers already know the material; students are there to learn it",
    "x": "A tool that saves an expert time can stop a learner from learning. And few teachers use AI to grade: 75% in the Gallup survey said they never did.",
    "src": [
-    "gallup_teachers"
+    "gallup_teachers",
+    "k12dive_gallup26",
+    "gallup_guidance26"
    ],
    "n": [],
    "checked": "2026-12",
    "cx": "Whether students will accept rules that adults don't follow.",
    "tk": "The double standard has a real reason behind it. Schools that explain the reason and are open about their own use are more likely to be believed.",
-   "kind": "values"
+   "kind": "values",
+   "body": [
+    "This reply answers the charge of a double standard: teachers use AI for their work while many students are limited in using it for theirs. It says the difference is purpose. A teacher already knows the material and uses AI to save time; a student is there to learn it, and a tool that does the work can stop the learning.",
+    "Gallup's figures show what teachers use it for. Among K-12 educators, 59% reported AI use during 2025-26, for tasks such as preparing lessons, making materials, assessments, grading, feedback or paperwork, in a 2026 Walton Family Foundation and Gallup survey. In the 2025 survey, 75% of teachers said they never used it to grade.",
+    "The line is less clear where AI touches students directly. Grading and feedback are on that list, and in a February-March 2026 survey of 2,069 public-school teachers, 58% reported no guidance on using AI for them.",
+    "The reply suggests the two uses can serve different ends. It doesn't settle grading, where AI use reaches students directly."
+   ]
   },
   {
    "id": "s2a2",
