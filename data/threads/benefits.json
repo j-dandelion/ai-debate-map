@@ -49,24 +49,30 @@
    "w": "d",
    "s": 3,
    "t": "It's already changing science",
-   "x": "These are measured results rather than potential. AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. Since February 2025, Europe's main weather center has run an AI forecast model that beats its physics-based model on most measures, using about 1,000 times less energy per forecast.",
-   "by": "Scientists and research institutions",
-   "why": "Both results are confirmed by outside bodies (the Nobel committee, and the forecaster's own daily checks against real weather), and the move claims only what has already happened.",
+   "x": "These are measured results rather than potential. AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. Since February 2025, Europe's main weather center has run an AI forecast model that beats its physics-based model on most measures, using about 1,000 times less energy per forecast. In 2026, AI systems also produced results on famous open math problems, some checked by computer.",
+   "by": "Scientists, research institutions and AI labs",
+   "why": "The science results are confirmed by outside bodies (the Nobel committee, and the forecaster's daily checks against real weather), and the math results by mathematicians' review and proof checking; the move claims only what has already happened.",
    "body": [
     "Science is where AI's benefits are least speculative. A protein's shape decides what it does in the body, and working it out once took months of lab work per protein. AlphaFold's predictions are now used by researchers worldwide, and the work behind it won a share of the 2024 Chemistry Nobel.",
     "Weather is a second clear case. On February 25, 2025, the European Centre for Medium-Range Weather Forecasts made its AI forecasting system operational, running alongside its physics-based model. The center reports that it is about 1,000 times cheaper in energy per forecast, and its researchers found it outperforms the traditional model across most variables and forecast lengths.",
-    "These aren't press releases. A Nobel committee and a weather service that checks its forecasts against reality every day have both judged the tools to work. That's a high bar, and these cleared it."
+    "2026 added mathematics, where proofs can be checked. OpenAI reported in May that one of its models had found point arrangements that defeat a 1946 conjecture of Paul Erdős, and the mathematician Tim Gowers said he would have backed the paper at the Annals of Mathematics had a person submitted it. Google DeepMind reports that its agent solved 9 of 353 lesser-known open Erdős problems, with proofs checked by computer. In November, an Anthropic mathematician posted a proof of the Riemann hypothesis written with Claude; a computer-checked version was certified on Nov 21, though no human-readable explanation existed at first. Each lab has a stake in its own result.",
+    "Most of these were checked by outside parties: a Nobel committee, a weather service that tests its forecasts against reality every day, and the mathematicians and proof checkers who reviewed the math."
    ],
    "src": [
     "nobel",
     "uu",
     "ecmwf_aifs",
-    "aifs_update"
+    "aifs_update",
+    "conv_unit",
+    "quanta_erdos",
+    "dm_formal",
+    "lean_rh",
+    "nature_rh"
    ],
    "n": [
     "bn1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "mr0",
