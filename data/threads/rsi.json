@@ -269,14 +269,20 @@
    "t": "Automated research can also be automated safety research",
    "x": "OpenAI argues that an automated AI researcher can also be an automated safety or alignment researcher, helping to solve alignment and build defenses against more capable AI.",
    "src": [
-    "openai_accel"
+    "openai_accel",
+    "fortune_openai_rsi"
    ],
    "n": [
     "ri3a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
-   "by": "AI lab leaders; some safety researchers"
+   "by": "AI lab leaders; some safety researchers",
+   "body": [
+    "This reply answers the worry that no lab knows how to make AI's self-improvement safe. It says the same automation that speeds up AI research can speed up safety research too: an automated AI researcher can also work on alignment, keeping systems doing what people intend, and on defenses against more capable AI.",
+    "The argument comes from OpenAI. In a September 2026 post, it said that by its own measurements it had reached its goal of an 'automated research intern', which it defines as a system able to handle clearly defined research jobs with people supervising, and it named March 2028 as its target for an automated AI researcher. It said helping solve alignment is part of why it is doing this work, while adding that these reasons don't mean rapid self-improvement is necessarily an outcome to pursue, and it promised to slow or stop if going on would pose an unacceptable safety risk. Fortune reported that OpenAI's chief scientist, Jakub Pachocki, published a separate post at the same time calling for a voluntary slowdown and mandatory safety rules.",
+    "The progress figures are OpenAI's own. The reply shows a lab plans to use automation for safety work; it doesn't show that safety work speeds up as fast as capability, and the reply below asks who checks work done by the systems being checked."
+   ]
   },
   {
    "id": "ri3a1",

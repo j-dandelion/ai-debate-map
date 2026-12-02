@@ -2178,5 +2178,9 @@
  "epoch_chip_owners": {
   "title": "Epoch AI: Introducing the AI Chip Owners explorer (Apr 2026)",
   "url": "https://epoch.ai/latest/introducing-the-ai-chip-owners-explorer"
+ },
+ "fortune_openai_rsi": {
+  "title": "Fortune: OpenAI details research acceleration as chief scientist Jakub Pachocki calls for slowdown and safety rules (Sep 8, 2026)",
+  "url": "https://fortune.com/2026/09/08/openai-rsi-progress-jakub-pachocki-warns-dangers-slowdown-safety-rules/"
  }
 }
