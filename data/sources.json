@@ -1895,10 +1895,6 @@
   "title": "Inside Privacy (Covington): International AI Safety Report 2026 examines capabilities, risks and safeguards",
   "url": "https://www.insideprivacy.com/artificial-intelligence/international-ai-safety-report-2026-examines-ai-capabilities-risks-and-safeguards/"
  },
- "metr_sol": {
-  "title": "METR: GPT-5.6 Sol evaluation (Jun 2026)",
-  "url": "https://metr.org/blog/2026-06-26-gpt-5-6-sol/"
- },
  "fas_backup": {
   "title": "Federation of American Scientists: Advance AI with cleaner air and healthier outcomes (Jun 2025)",
   "url": "https://fas.org/publication/advance-ai-with-cleaner-air-and-healthier-outcomes/"
@@ -1914,6 +1910,18 @@
  "soa_survey24": {
   "title": "European Writers’ Council: Society of Authors survey, a third of translators and a quarter of illustrators losing work to AI (2024)",
   "url": "https://europeanwriterscouncil.eu/soa-survey-uk-ai-2024/"
+ },
+ "amodei_mlg": {
+  "title": "Dario Amodei (Anthropic CEO): Machines of Loving Grace (Oct 2024)",
+  "url": "https://www.darioamodei.com/essay/machines-of-loving-grace"
+ },
+ "altman_ia_axios": {
+  "title": "Axios: Altman's hazy AI utopia, on his essay The Intelligence Age (Sept 2024)",
+  "url": "https://www.axios.com/2024/09/25/openai-sam-altman-ai-intelligence-age"
+ },
+ "hassabis_fortune26": {
+  "title": "Fortune: Hassabis predicts an AI renaissance and radical abundance (Feb 2026)",
+  "url": "https://fortune.com/2026/02/11/demis-hassabis-nobel-google-deepmind-predicts-ai-renaissance-radical-abundance/"
  },
  "soa_lithub": {
   "title": "Literary Hub: More than a third of translators think they’ve already lost work to AI (Society of Authors survey, 2024)",

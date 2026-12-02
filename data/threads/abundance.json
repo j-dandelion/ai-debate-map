@@ -16,12 +16,22 @@
    "t": "AI will create abundance for everyone",
    "s": 2,
    "x": "If AI makes knowledge work cheap, goods and services get cheaper, science speeds up, and everyone ends up richer, the way industrialization raised living standards.",
-   "src": [],
+   "src": [
+    "amodei_mlg",
+    "altman_ia_axios",
+    "hassabis_fortune26"
+   ],
    "n": [
     "ab1",
     "ab2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The argument borrows from history. Machines made physical goods cheap, and over time living standards rose almost everywhere. If AI does the same for thinking work, services that are scarce and expensive today could become cheap and plentiful, and faster science could bring new medicines.",
+    "The boldest versions come from the heads of Anthropic, OpenAI and Google DeepMind, all of which sell AI. In an October 2024 essay, Anthropic's Dario Amodei predicted that AI-enabled biology could deliver within 5 to 10 years what human biologists would otherwise need 50 to 100 years to achieve. In September 2024, OpenAI's Sam Altman wrote in The Intelligence Age that AI could bring shared prosperity on a scale hard to imagine, while warning that without enough infrastructure it could become mostly a tool for rich people. In February 2026, on a Fortune podcast, Google DeepMind's Demis Hassabis said he expects radical abundance and, within 10 or 15 years, a new golden era of discovery.",
+    "These are forecasts from people with a stake in them, not measurements. Amodei's essay itself flags the credibility problem: when AI firms talk up the benefits, it can read as spin or as a way to draw attention from the risks. That applies to all three.",
+    "The move claims that cheaper thinking work could raise everyone's living standards. It doesn't say how soon, or show that the gains will be shared. The replies question both: one says serious economic estimates are much more modest, and the other asks who will capture the gains."
+   ]
   },
   {
    "id": "ab1",
