@@ -911,10 +911,6 @@
   "title": "IntuitionLabs: AI drug discovery and FDA approvals, the 2026 reality check (Oct 2026)",
   "url": "https://intuitionlabs.ai/articles/ai-drug-discovery-fda-approvals"
  },
- "wb_nigeria": {
-  "title": "World Bank: From chalkboards to chatbots, AI tutoring in Nigeria (working paper)",
-  "url": "https://openknowledge.worldbank.org/entities/publication/15e1ff08-15ae-4f7a-b2a8-d146e6c113ee/full"
- },
  "voxdev_nigeria": {
   "title": "VoxDev: How AI tutors improved learning in Nigeria",
   "url": "https://www.voxdev.org/topic/education/how-ai-tutors-improved-learning-nigeria"
@@ -1082,10 +1078,6 @@
  "metr_anthropic": {
   "title": "METR: Independent assessment of AI R&D acceleration at Anthropic in October 2026 (Nov 2026)",
   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment"
- },
- "metr_rct25": {
-  "title": "METR: Measuring the impact of early-2025 AI on experienced open-source developer productivity (Jul 2025)",
-  "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
  },
  "metr_uplift26": {
   "title": "METR: Developer productivity uplift update (Feb 24, 2026)",
@@ -1310,10 +1302,6 @@
  "smithsonian_streets": {
   "title": "Smithsonian Magazine: When pedestrians ruled the streets",
   "url": "https://www.smithsonianmag.com/innovation/when-pedestrians-ruled-streets-180953396/"
- },
- "ms_diffusion_jan2026": {
-  "title": "Microsoft: Global AI adoption in 2025, a widening digital divide (Jan 2026)",
-  "url": "https://blogs.microsoft.com/on-the-issues/2026/01/08/global-ai-adoption-in-2025/"
  },
  "ms_diffusion_nov2025": {
   "title": "Microsoft: AI Diffusion Report, mapping global AI adoption and innovation (Nov 2025)",

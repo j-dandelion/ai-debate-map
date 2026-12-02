@@ -26,7 +26,7 @@
     "ecmwf_aifs",
     "masai",
     "insilico",
-    "wb_nigeria"
+    "nigeria_tutor"
    ],
    "n": [
     "bn5",
@@ -215,7 +215,7 @@
     "For people who've never had access to experts, even imperfect help can be a large step up."
    ],
    "src": [
-    "wb_nigeria",
+    "nigeria_tutor",
     "voxdev_nigeria",
     "bemyai"
    ],
@@ -243,7 +243,7 @@
    "src": [
     "voxdev_nigeria",
     "pew_teens",
-    "wb_nigeria",
+    "nigeria_tutor",
     "chatbot_trust"
    ],
    "n": [],

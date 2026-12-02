@@ -33,6 +33,10 @@ for (const n of NODES) {
   if (n.s !== 3 && n.why) err.push("'why' is only for strong moves: " + n.id);
   if (!home[n.id]) err.push("not in any thread: " + n.id);
 }
+{ // the same page listed under two source keys splits its citations; merge them
+  const seen = {};
+  for (const [k, v] of Object.entries(SRC)) { const u = String(v.url || "").toLowerCase().replace(/\/+$/, ""); if (seen[u]) warn.push(`sources ${seen[u]} and ${k} have the same URL; merge them`); else seen[u] = k; }
+}
 for (const p of PERSPECTIVES) for (const t of p.threads || []) if (!THREADS.find(x => x.id === t)) err.push(`perspective ${p.id}: unknown thread ${t}`);
 for (const e of [...SUMMARY.exposed, ...SUMMARY.weak]) if (!by[e[2]]) err.push("summary points to missing " + e[2]);
 

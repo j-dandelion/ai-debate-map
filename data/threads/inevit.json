@@ -16,7 +16,7 @@
    "t": "AI will keep spreading whatever any of us does",
    "x": "About one in six people worldwide used a generative AI tool in the second half of 2025, by Microsoft's estimate. The cost of a given level of capability keeps falling, and downloadable models trail the best ones by only months, so no single company, country or person can stop it. The useful question is how to shape it rather than whether.",
    "src": [
-    "ms_diffusion_jan2026",
+    "ms_h2_2025",
     "epoch_price",
     "epoch_open",
     "boycott"
@@ -233,7 +233,7 @@
    "t": "Then check it: forecasts like this are unreliable",
    "x": "Two researchers argue that the claim that AI will profoundly transform society carries a heavy burden of proof, partly because long-run technology predictions are unreliable. Today's use is a snapshot, not a trajectory: by Microsoft's estimate about one in six people used generative AI in the second half of 2025, up 1.2 percentage points on the first half (Microsoft calls it continued growth).",
    "src": [
-    "ms_diffusion_jan2026",
+    "ms_h2_2025",
     "fisher_arxiv"
    ],
    "n": [
