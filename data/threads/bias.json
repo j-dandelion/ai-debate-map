@@ -141,13 +141,21 @@
    "s": 2,
    "x": "Standard tests catch obvious bias. Subtler bias in one specific use, like a particular employer's screening process, only shows up when you test in that setting. Every model in one 2025 benchmark showed some bias.",
    "src": [
-    "faire"
+    "hai_hiring_2026",
+    "mittr_hiring26",
+    "llm_hire_audit26"
    ],
    "n": [],
    "cx": "Who has to prove what: the deployer that it's fair, or the people affected that it isn't.",
    "tk": "The progress is real. But 'trust us, we tested it' isn't enough when the decision is someone's job or loan.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that models have gotten much better on bias tests. It says standard tests catch obvious bias, while subtler bias in one specific use, such as a particular employer's screening, only shows up when someone checks that use.",
+    "2026 research shows the gap. Stanford researchers studying one hiring vendor's AI screening across many employers found substantial racial disparities, with significant adverse impact on Black and Asian applicants, a result a general benchmark could miss. A study reported by MIT Technology Review in July 2026 put language models in a simulated hiring test where every candidate was equally likely to succeed at every job; the models quickly began steering groups into different jobs based on early outcomes, stereotyping more than the human participants in the original study. Offering a bonus for diverse hiring cut the bias a great deal.",
+    "A 2026 audit of 14 language models found hiring bias varied with each model's age, maker and size, which suggests a test result for one model says little about the next.",
+    "The reply shows passing benchmarks isn't the same as being fair in real use. It doesn't show newer models aren't fairer; it shows each use needs its own check."
+   ]
   }
  ]
 }
