@@ -2206,5 +2206,17 @@
  "axios_graphite_2025": {
   "title": "Axios: AI writing hasn’t overwhelmed the web yet (Oct 14, 2025; Graphite’s search and chatbot findings)",
   "url": "https://www.axios.com/2025/10/14/ai-generated-writing-humans"
+ },
+ "getty_uk_ap": {
+  "title": "AP via CTV News: Stability AI largely wins UK court battle against Getty Images (Nov 2025)",
+  "url": "https://www.ctvnews.ca/sci-tech/article/stability-ai-largely-wins-uk-court-battle-against-getty-images-over-copyright-and-trademark/"
+ },
+ "getty_us_bl": {
+  "title": "Bloomberg Law: Getty’s AI copyright suit survives Stability’s bid for dismissal (Apr 24, 2026)",
+  "url": "https://news.bloomberglaw.com/ip-law/gettys-ai-copyright-suit-survives-stabilitys-bid-for-dismissal"
+ },
+ "getty_uk_fastco": {
+  "title": "Fast Company: Stability AI and Getty Images UK court battle (Nov 2025)",
+  "url": "https://www.fastcompany.com/91435034/stability-ai-getty-images-uk-court-battle"
  }
 }

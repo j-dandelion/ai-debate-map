@@ -151,7 +151,10 @@
    "s": 3,
    "x": "The choices made when directing an AI are choices among outputs from tools trained on work by artists who didn't consent and weren't paid, so the work isn't wholly the human's own. The tools now compete with those same artists.",
    "src": [
-    "lawsuits"
+    "lawsuits",
+    "getty_uk_ap",
+    "getty_uk_fastco",
+    "getty_us_bl"
    ],
    "n": [
     "ar2a"
@@ -162,11 +165,12 @@
      "note": "The training-data question behind this reply."
     }
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "The facts about training are undisputed, and the reply accepts them.",
    "body": [
     "This reply answers the claim that AI-assisted art is real art. The parent says art has always used new tools, from photography to Photoshop, that what makes something art is the human choices behind it, and that directing an AI involves choices.",
     "The reply says the 'human choices' still lean on artists who weren't asked. It says the choices made when directing an AI are choices among outputs from tools trained on work by artists who didn't consent and weren't paid, so the work isn't wholly the human's own, and it adds that the tools now compete with those same artists.",
+    "Courts haven't settled whether that training was lawful. In November 2025, Britain's High Court rejected Getty Images' copyright claims against Stability AI, finding that the model doesn't keep or output the protected images it learned from; Getty won only a narrow trademark point. In the US, Stability failed in April 2026 to get most of Getty's separate suit, which alleges copying of more than 12 million photos, thrown out at an early stage. The reply's point is about consent and fairness, which neither ruling answers.",
     "The reply below says to fix the training rather than the art form. It says models trained only on licensed or opted-in work exist and more are coming, and that whether AI-assisted work can be art is a separate question from how today's models were trained."
    ]
   },
