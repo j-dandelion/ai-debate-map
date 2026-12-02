@@ -2166,5 +2166,17 @@
  "glasswing_csa": {
   "title": "Cloud Security Alliance: Project Glasswing, AI discovery outpaces open-source patching capacity (Jun 2026)",
   "url": "https://cloudsecurityalliance.org/artifacts/project-glasswing-ai-discovery-outpaces-open-source-patching-capacity"
+ },
+ "epoch_us_share_oc": {
+  "title": "OfficeChai: The US share of new AI compute rose from 60% in 2024 to 78% in the first half of 2026 (on Epoch AI chip-import data, Oct 2026)",
+  "url": "https://officechai.com/ai/the-uss-share-of-new-compute-has-risen-from-60-in-2024-to-78-in-first-half-of-2026/"
+ },
+ "aj_ai_race_charts": {
+  "title": "Al Jazeera: China vs US, who is winning the AI race, in four charts (Sept 2026)",
+  "url": "https://aljazeera.com/news/2026/9/24/china-vs-us-who-is-winning-the-ai-race-in-four-charts"
+ },
+ "epoch_chip_owners": {
+  "title": "Epoch AI: Introducing the AI Chip Owners explorer (Apr 2026)",
+  "url": "https://epoch.ai/latest/introducing-the-ai-chip-owners-explorer"
  }
 }

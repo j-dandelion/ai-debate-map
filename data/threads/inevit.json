@@ -181,7 +181,10 @@
    "t": "The costliest systems do have chokepoints",
    "x": "The most capable models need huge amounts of computing power. Microsoft reported in November 2025 that the US and China host 86% of the world's data-center capacity (the report doesn't state how that was measured). Capacity that concentrated is something governments can see and, if they choose, regulate (data-center capacity is not the same thing as frontier training compute), so rules aimed at the frontier don't need to catch every downloadable model.",
    "src": [
-    "ms_diffusion_nov2025"
+    "ms_diffusion_nov2025",
+    "epoch_us_share_oc",
+    "aj_ai_race_charts",
+    "epoch_chip_owners"
    ],
    "n": [
     "in2a1a"
@@ -192,7 +195,13 @@
      "note": "The same concentration, argued as a limit on who can race"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that AI can't be controlled because a model is just a file anyone can copy. It grants that for published models and points to what the most capable new systems need: vast amounts of computing power, which is concentrated and hard to hide.",
+    "Microsoft reported in November 2025 that 86% of the world's data-center capacity sits in the US and China, without saying how it measured that, and data centers in general aren't the same as frontier AI. Figures from 2026 show a growing US share of new AI computing. Epoch AI, working from customs and production data, estimates the US accounted for 72% of the AI computing power added worldwide since 2022, counted in units of one Nvidia H100 chip, and 78% in the first half of 2026, against about 10% for China since 2022, as reported by OfficeChai. Among major chip designers, Nvidia holds over 60% of global AI computing capacity, according to Stanford's 2026 AI Index as cited by Al Jazeera.",
+    "These are estimates; a separate Epoch dataset on who owns AI chips notes that its figures for China leave out smuggled chips. Concentration also cuts both ways: it gives a few governments leverage, but only if they choose to use it, and it doesn't reach models already released.",
+    "The reply suggests the frontier is a much narrower target than AI as a whole. It doesn't show that anyone will regulate it."
+   ]
   },
   {
    "id": "in3",
