@@ -48,17 +48,25 @@
    "s": 2,
    "x": "Most of the data comes from Waymo, compared against human benchmarks Waymo builds.",
    "src": [
-    "waymo"
+    "waymo",
+    "axios_iihs_waymo",
+    "waymo_iihs"
    ],
    "n": [
     "sf1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "hy2a",
      "note": "Self-grading versus outside oversight."
     }
+   ],
+   "body": [
+    "This reply answers the claim that driverless cars are already safer than people. It says the company is grading itself: most of the evidence comes from Waymo, measured against human benchmarks that Waymo builds.",
+    "Even the outside check leans on the company. Axios reported that Waymo stands alone among major robotaxi firms in releasing its driverless mileage on its own initiative, and the insurer-funded IIHS study took Waymo's mileage from the company itself, alongside federal highway data for human drivers. Without that mileage, outsiders struggle to turn crash counts into crash rates. IIHS also had to clean up the reported crashes first, discarding roughly a quarter as duplicates, incidents off public roads or events that weren't really crashes, and it pressed for stronger federal reporting rules.",
+    "The point isn't that the numbers are false. It is that a claim about public safety should rest on data the public can check, collected the same way for every company, and that today it doesn't.",
+    "The reply shows the evidence depends heavily on one company's disclosures. It doesn't show the results are wrong, and the reply below notes that the outside study reached a similar conclusion."
    ]
   },
   {

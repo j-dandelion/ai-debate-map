@@ -2226,5 +2226,9 @@
  "waymo_sep26": {
   "title": "Waymo: Safety data update through June 2026 (Sep 24, 2026; company data)",
   "url": "https://waymo.com/blog/shorts/safetydata-september26/"
+ },
+ "axios_iihs_waymo": {
+  "title": "Axios: Waymo robotaxis show lower crash rates, IIHS (Jul 23, 2026)",
+  "url": "https://axios.com/2026/07/23/waymo-robotaxis-av-crash-study"
  }
 }
