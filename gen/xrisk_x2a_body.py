@@ -14,3 +14,4 @@ print(sum(len(p.split()) for p in n['body']))
 # Reviewer fixes applied afterwards in place (Haiku review, Dec 2, 2026): 4 of 5 and 1 in part (the plane line
 # kept as the reply's own argument, framed as such; "none is quoted giving a figure"; 10% response rate;
 # reworded survey shares; x2a1's own wording).
+# Follow-up: summary's 'don't put the risk at zero' changed to match the body, per the reviewer's point.
