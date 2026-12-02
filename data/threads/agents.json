@@ -194,12 +194,19 @@
    "src": [
     "openai_atlas",
     "tc_openai_inj",
-    "aol_inj"
+    "aol_inj",
+    "vb_injection_2026"
    ],
    "n": [
     "aq3a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that agents can be hijacked by hidden instructions in what they read, and that the problem may never be fully solved. It agrees there may be no complete fix and says that isn't the standard: phishing and fraud were never eliminated either, yet people still use email and online banking. The goal is to keep the risk smaller than the benefit.",
+    "OpenAI's December 2025 description of its approach fits this: a built-in attacker that keeps trying to break its own agent, quick fixes once flaws appear, a logged-out mode, and guidance to keep agents to narrow tasks.",
+    "2026 disclosures suggest layered defenses cut attack success sharply, though each lab measures differently. VentureBeat's June comparison found Anthropic's browser agent, running Claude Opus 4.8, was fooled on 31.5% of attempts by an adaptive attacker with safeguards off and 0.5% with its full safeguards on; developers using the bare model don't get those safeguards. Meta's guardrail tools cut attack success on a public benchmark from 17.6% to 1.75%. OpenAI reported a robustness score of 0.963 out of 1 for one kind of tool connection, which isn't an attack rate, and Google described stronger resistance without publishing a figure.",
+    "The reply shows the risk can be cut sharply. It doesn't show it can be cut enough for agents trusted with money or sensitive data, and the labs measure it in ways that can't be compared."
+   ]
   },
   {
    "id": "aq3a1",

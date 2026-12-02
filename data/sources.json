@@ -2182,5 +2182,9 @@
  "fortune_openai_rsi": {
   "title": "Fortune: OpenAI details research acceleration as chief scientist Jakub Pachocki calls for slowdown and safety rules (Sep 8, 2026)",
   "url": "https://fortune.com/2026/09/08/openai-rsi-progress-jakub-pachocki-warns-dangers-slowdown-safety-rules/"
+ },
+ "vb_injection_2026": {
+  "title": "VentureBeat: Anthropic’s browser agent got hijacked 31.5% of the time before safeguards engaged (Jun 1, 2026; compares 2026 disclosures by Anthropic, OpenAI, Google and Meta)",
+  "url": "https://venturebeat.com/security/anthropic-browser-agent-hijacked-31-percent-before-safeguards-engaged"
  }
 }
