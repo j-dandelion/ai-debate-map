@@ -2314,5 +2314,17 @@
  "allafrica_meta26": {
   "title": "AllAfrica: Kenya court backs Facebook moderators in case against Meta, Sama (Apr 2026)",
   "url": "https://allafrica.com/stories/202604270163.html"
+ },
+ "osc_ll144": {
+  "title": "New York State Comptroller: Enforcement of Local Law 144, automated employment decision tools (audit, Dec 2, 2025)",
+  "url": "https://www.osc.ny.gov/press/releases/2025/12/dinapoli-new-yorkers-deserve-transparent-hiring-process-when-artificial-intelligence-used-vet-their"
+ },
+ "dla_ll144": {
+  "title": "DLA Piper: Critical audit of NYC’s AI hiring law signals increased risk for employers (Jan 30, 2026; law firm)",
+  "url": "https://www.dlapiper.com/en/insights/publications/2026/01/critical-audit-of-nyc-ai-hiring-law-signals-increased-risk-for-employers"
+ },
+ "bl_auditlaws": {
+  "title": "Bloomberg Law: AI hiring bias laws limited by lack of transparency in tools",
+  "url": "https://news.bloomberglaw.com/employment/ai-hiring-bias-laws-limited-by-lack-of-transparency-in-tools"
  }
 }

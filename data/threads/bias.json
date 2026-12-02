@@ -94,17 +94,27 @@
    "t": "Then require audits",
    "s": 2,
    "x": "The fix is rules, without giving up a tool that could end up fairer than people.",
-   "src": [],
+   "src": [
+    "osc_ll144",
+    "dla_ll144",
+    "bl_auditlaws"
+   ],
    "n": [],
    "cx": "Whether to use it now and fix it later, or require proof of fairness first.",
    "tk": "The defender is right on direction and the critic on timing. High-stakes decisions about people should require testing before use, instead of after the harm.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "cp2",
      "note": "Rules for harms like discrimination."
     }
+   ],
+   "body": [
+    "This reply answers the point that hiring AI could be audited but mostly isn't. It says the fix is to require audits, not to give up a tool that could end up fairer than people.",
+    "New York City's Local Law 144 appears to be the only US rule that requires them, and it shows how much the details matter. It has required employers using automated hiring tools to get an independent bias audit each year and post a summary. According to Bloomberg Law, its strict definition of automated decisions let most employers conclude it didn't cover them. In December 2025, the New York State Comptroller's audit of enforcement from July 2023 to June 2025 called the city's system ineffective: the agency had trouble spotting non-compliance, its complaint handling was inadequate, and applicants were often unaware AI was screening them. The agency agreed to most of the recommendations.",
+    "Illinois now requires employers to tell candidates when AI is used, without audit rules, and Colorado's requirement has been described as ambiguous.",
+    "The reply shows audits are a workable demand. New York's experience suggests audit rules need a broad definition, public results and active enforcement."
    ]
   },
   {
