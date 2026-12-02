@@ -15,12 +15,15 @@
    "t": "AI doom talk is marketing",
    "s": 2,
    "x": "Warnings that AI could end the world make the technology sound more powerful, help big labs argue only they can be trusted with it, and distract from harms happening now.",
-   "src": [],
+   "src": [
+    "pace_frontier_rits",
+    "pace_frontier_opb"
+   ],
    "n": [
     "hp1",
     "hp2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ag2",
@@ -41,7 +44,8 @@
    ],
    "body": [
     "This opening says warnings about AI ending the world are partly a sales and positioning tactic. It makes three points: talk of world-ending power makes the technology sound more powerful, it supports the argument that only big labs can be trusted to handle it, and it pulls attention from harms happening now.",
-    "Each point is a claim about incentives. It does not by itself say the risk is zero; a motive to exaggerate can exist alongside a real risk. Supporters say that because the warnings can help large labs argue that only they can be trusted, the motives behind them are fair to question.",
+    "Each point is a claim about incentives. It does not by itself say the risk is zero; a motive to exaggerate can exist alongside a real risk. Supporters say that makes the warners' motives fair to question.",
+    "A 2026 episode fits both readings. In September, Anthropic's Dario Amodei published 'We Must Pace the Frontier', urging the industry to slow, not stop, gains in model capability. Sam Altman said OpenAI would match Anthropic's first pledge, embedded outside evaluators whose findings it doesn't edit, and Elon Musk endorsed the call. The essay also backs rules for all US frontier companies and curbs aimed at China. President Trump downplayed it, wanting the US to stay ahead of China. Whether the pledges bind anyone isn't yet shown.",
     "The replies push back in two ways. One says many worried people have nothing to sell: Geoffrey Hinton left Google to speak freely, and hundreds of scientists and public figures signed a 2025 call to ban superintelligence until it can be made safe. The other says present and future risks are not rivals, since testing, audits and liability help with both, and a reported state-backed cyber-espionage case shows the capabilities are already dangerous."
    ]
   },

@@ -2142,5 +2142,13 @@
  "control_call_followup": {
   "title": "Government of Norway: Joint statement by Stubb and Støre on following up the call for control of frontier AI models (Oct 28, 2026)",
   "url": "https://www.regjeringen.no/en/whats-new/joint-statement-how-to-follow-up-the-call-for-control-over-development-of-frontier-ai-models/id3186489/"
+ },
+ "pace_frontier_rits": {
+  "title": "NYU Shanghai RITS: Amodei calls to \"pace the frontier\"; Altman and Musk agree (Sept 2026 summary, links the essay and reactions)",
+  "url": "https://rits.shanghai.nyu.edu/ai/amodei-calls-to-pace-the-frontier-altman-and-musk-agree/"
+ },
+ "pace_frontier_opb": {
+  "title": "AP via OPB: Anthropic CEO Dario Amodei says AI industry needs to slow down for safety (Sept 12, 2026)",
+  "url": "https://www.opb.org/article/2026/09/12/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-slow-down-for-safety/"
  }
 }
