@@ -45,21 +45,27 @@
    "w": "d",
    "t": "AI can make strikes more precise",
    "s": 2,
-   "x": "A ban on autonomy could itself cost lives. Better targeting can mean less harm to civilians. In Ukraine, AI navigation that keeps drones on course against signal jamming makes strikes three to four times more likely to succeed.",
+   "x": "A ban on autonomy could itself cost lives. Better targeting can mean less harm to civilians. In Ukraine, interviewees say autonomous navigation that keeps drones on course against signal jamming makes strikes roughly three to four times more likely to succeed.",
    "src": [
     "ukraine_csis"
    ],
    "n": [
     "ml1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The argument is that autonomy can reduce harm. A weapon that stays on course when its radio link is jammed is less likely to miss and hit something nearby, so a ban on autonomy could leave armies with less accurate weapons.",
+    "The evidence comes from Ukraine. A CSIS report by Kateryna Bondar (2025) says front-line operators put the success rate of cheap first-person-view (FPV) drone missions at 10% to 15%, and 30% to 50% for skilled pilots. The report's headline comparison runs from about 10% to 20% without autonomous navigation to about 70% to 80% with it, roughly three to four times more likely to succeed. In the cases the report describes, the operator confirms the target and locks on, and the onboard system flies the final approach, even if jamming cuts the link. One maker's autonomy module costs about $50 to $100.",
+    "The figures come from interviews with Ukrainian officers, operators and manufacturers, not from independent tests, and the report doesn't say how success was measured. The report also says fully autonomous warfare isn't yet on the battlefield.",
+    "The move claims the accuracy gain is real and that a blanket ban would give it up. It doesn't show that hitting the chosen target more often means fewer civilians harmed. The reply below argues that hitting precisely and choosing the right target are different things."
+   ]
   },
   {
    "id": "ml1a",
    "w": "c",
    "t": "Precision isn't the same as choosing the right target",
    "s": 2,
-   "x": "A machine can hit its target precisely and still hit the wrong target. Ukrainian defense-industry sources have claimed the first soldiers killed by fully autonomous weapons, and no official policy governs them.",
+   "x": "A machine can hit its target precisely and still hit the wrong target. A figure in Ukraine's defense industry has claimed that fully autonomous drones have already killed soldiers, and Ukraine is still drafting a policy for such weapons.",
    "src": [
     "ukraine_u24"
    ],
@@ -67,7 +73,13 @@
    "cx": "Whether a human must make each decision to use lethal force.",
    "tk": "A human should be accountable for every decision to kill. Precision is a reason to use AI to help with targeting. It is no reason to take the human out.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The argument separates two questions: how accurately a weapon hits, and whether it chose the right thing to hit. Precision only helps if the target is lawful. A system that mistakes a civilian car for a military one will hit the car precisely.",
+    "UNITED24 Media reported in August 2026 that a senior figure in Ukraine's defense industry claimed AI-controlled quadcopters, programmed before launch with no human oversight, had killed soldiers near Bakhmut about two years earlier. The article says such accounts are the only evidence of a strike like this, and it doesn't verify them.",
+    "The rules are unsettled. The same article says the defense ministry's rules prohibit fully autonomous operation and require a person to verify targets at the final stage, but also that Ukraine has no official framework for AI-driven autonomous weapons, and an official says one is being drafted. Researchers quoted there doubt that human sign-off means much under pressure: Andrew Hoskins (University of Edinburgh) argues operators defer to the machine, and Mariarosaria Taddeo (Oxford) warns of a \"responsibility gap\" when no one clearly answers for a strike.",
+    "The move claims that precision doesn't settle the moral question. It cites no figures showing that autonomous systems misidentify targets more often than people do."
+   ]
   },
   {
    "id": "ml2",
@@ -91,7 +103,7 @@
    "body": [
     "This reply answers the claim that machines must never decide to kill. The parent says AI weapons that choose and attack targets on their own take human judgment out of killing, that the UN General Assembly voted 164 to 6 in December 2025 to address them, and that a November 2026 review conference agreed only to keep working toward rules through 2028.",
     "The reply says a country under attack can't afford to wait. It says Ukraine uses more than 70 AI-enabled systems to strike Russian targets while defending itself, and that a country under attack can't disarm on its own.",
-    "The reply below says that's exactly why a treaty is needed. It says that without shared rules, every side feels forced to automate further, and that the treaties on landmines and chemical weapons came from the same logic."
+    "The reply below says that's exactly why a treaty is needed. It says that without shared rules, every side feels forced to automate further, and that the treaties on landmines and chemical weapons are earlier examples of binding limits on weapons."
    ]
   },
   {
@@ -99,15 +111,17 @@
    "w": "c",
    "t": "That's exactly why a treaty is needed",
    "s": 2,
-   "x": "Without shared rules, every side feels forced to automate further. The treaties on landmines and chemical weapons came from the same logic.",
+   "x": "Without shared rules, every side feels forced to automate further. The treaties on landmines and chemical weapons are earlier examples of binding limits on weapons.",
    "src": [
-    "laws_hrw"
+    "laws_hrw",
+    "ukraine_u24",
+    "ccw_apils"
    ],
    "n": [],
    "cx": "Whether international rules can hold in wartime.",
    "tk": "Both positions are sympathetic. A country defending itself has real urgency, and so does the case for rules before fully autonomous killing becomes normal.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "x3a1",
@@ -121,6 +135,11 @@
      "to": "mc1a1",
      "note": "Who sets the rules when treaties and statute are missing"
     }
+   ],
+   "body": [
+    "The reply turns the urgency argument around. If each side automates because the other does, no country can safely stop on its own, and that is the situation shared rules are meant to solve. The move points to the treaties on landmines and chemical weapons as earlier examples of binding limits that states accepted.",
+    "Support for rules is real. In September 2026, Human Rights Watch counted 76 states calling for negotiations, 70 of them parties to the Convention on Certain Conventional Weapons (CCW), the treaty under which the talks take place. The International Committee of the Red Cross, quoted by UNITED24 Media, calls for a new binding treaty that would prohibit especially unpredictable systems, and doesn't seek a total ban on autonomy.",
+    "The move claims a treaty is the answer to the arms-race pressure, not a casualty of it. It doesn't show that states at war would accept or keep such rules. In November 2026 the CCW's review conference agreed only to keep working on an instrument through 2028, without deciding whether it will be binding."
    ]
   }
  ]
