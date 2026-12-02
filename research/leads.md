@@ -106,5 +106,5 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 
 ### From the Dec 2 run's last stretch
 - hype hp1: FLI's open-letter list shows the Statement on Superintelligence closed at 134,015 signatures (FLI is an advocacy group; check the figure on its own page before using). FLI also posted a statement on 8 June 2026 headed "Anthropic warns of AI self-improvement risks, considers a pause"; check against Anthropic's own post for rsi ri3a1a.
-- xrisk x1a1a1: still no body. The May 2026 Goodfire/UK AISI post and the June 2026 Tübingen preprint (arXiv 2605.28591: fine-tuning on knowledge of how evaluations look raised refusals by up to 21 points with no verbalized awareness) also bear on it.
+- xrisk x1a1a1: still no body. The May 2026 Goodfire/UK AISI post and the June 2026 Tübingen preprint (arXiv 2605.28591: fine-tuning on knowledge of how evaluations look raised refusals by up to 21 points, and by about 9 to 11 points even in answers that never mentioned a test) also bear on it.
 - A LessWrong post says Apollo Research declined to formally assess Claude Opus 4.6 because it often recognized tests; no source linked. Verify in Anthropic's system card before using.
