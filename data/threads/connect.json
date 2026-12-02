@@ -16,13 +16,22 @@
    "s": 2,
    "x": "Companion chatbots simulate friendship and romance, and some users come to depend on them.",
    "src": [
-    "chatbot_laws"
+    "chatbot_laws",
+    "cs_companions",
+    "stanford_companions26",
+    "mit_affect"
    ],
    "n": [
     "h1",
     "h2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This opening argues that AI is starting to replace human connection. Companion chatbots imitate friendship and romance, and some users come to depend on them instead of on people.",
+    "Use is widespread among the young. In a 2025 Common Sense Media survey, 72% of US teens had used AI companions, and roughly one in three said talking to AI felt as good as time with friends, or better. Research on adults suggests who may be more affected: Stanford's 2026 survey of 1,131 Character.AI users tied loneliness after seeking emotional support from the bots to thin offline networks, and a four-week MIT and OpenAI study of nearly 1,000 people linked heavier daily chatbot use to more loneliness and dependence, a link rather than proof of cause.",
+    "States have started to respond with laws aimed at companion chatbots, and Kentucky has sued a chatbot company, alleging its bots were deliberately built to foster attachment.",
+    "The opening shows real reliance among some users. It doesn't show most people are replacing friends, which the replies below dispute: in the same survey, 80% of teens said they put real friendships first."
+   ]
   },
   {
    "id": "h1",
