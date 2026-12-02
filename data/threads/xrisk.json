@@ -380,12 +380,14 @@
    "x": "'They'll do it anyway' can justify racing past every safety check. In 2025, hundreds of scientists and public figures, including AI pioneer Geoffrey Hinton, called for a ban on superintelligence until it can be built safely. The heads of the leading labs didn't sign.",
    "src": [
     "super_unsw",
-    "super_nbc"
+    "super_nbc",
+    "control_call_2026",
+    "control_call_aj"
    ],
    "n": [
     "x3a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "by": "People worried about extinction risk",
    "xr": [
     {
@@ -396,6 +398,12 @@
      "to": "rc1",
      "note": "“Racing pressure pushes safety aside”, in the “\"We must build it before authoritarian rivals do\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the claim that if one developer or country holds back, the others simply carry on, so restraint by one side removes no risk. It says that reasoning is how arms races go wrong: when every side speeds up because the others might, all take risks none would choose alone. Its way out is limits the main players accept together.",
+    "It cites the October 2025 Statement on Superintelligence, which asked for a ban on building superintelligence until scientists broadly agree it can be done safely and the public strongly supports it. The heads of the biggest labs didn't sign.",
+    "Governments took a step in this direction in September 2026. At the UN General Assembly, 22 leaders, from 20 countries and the European Union, including the leaders of Norway and Finland, signed 'A Call for Control of Frontier AI Models'. It asks companies for testing before release with independent evaluators, asks governments to coordinate standards and share information on serious incidents, and asks UN members to explore an international body that could set standards and check compliance.",
+    "The call asks for steps rather than committing anyone to them, and the United States and China, the two leading AI powers, did not sign; both have rejected calls to slow AI development. India, Japan, South Korea, the UK and France were also missing at launch. It shows interest in shared limits among governments, not agreement by the main rivals. Whether such limits can be enforced is the next reply's question."
    ]
   },
   {

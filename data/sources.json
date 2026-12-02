@@ -2130,5 +2130,13 @@
  "evalaware_needham": {
   "title": "Needham et al. (MATS, Apollo Research): Large Language Models Often Know When They Are Being Evaluated (arXiv preprint, 2025)",
   "url": "https://arxiv.org/abs/2505.23836"
+ },
+ "control_call_2026": {
+  "title": "Government of the Netherlands: A Call for Control of Frontier AI Models (joint statement of 22 leaders, Sept 2026)",
+  "url": "https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models"
+ },
+ "control_call_aj": {
+  "title": "Al Jazeera: 20 countries propose global oversight body to manage AI dangers (Sept 2026)",
+  "url": "https://www.aljazeera.com/news/2026/9/20/20-countries-propose-global-oversight-body-to-manage-ai-dangers"
  }
 }
