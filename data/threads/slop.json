@@ -177,12 +177,18 @@
     "strong_collapse"
    ],
    "n": [],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
    "dp": "Not everyone agrees. A later paper argues some decline persists whenever AI-made data stays a fixed share of training data, so this isn't fully settled.",
    "cx": "Whether people and institutions will keep producing the original work that AI answers depend on.",
    "tk": "The collapse scenario is overstated, but the money problem underneath it is real. If AI answers keep diverting readers, someone has to pay for the sources, through licensing deals or something else.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the worry that AI answers will get worse as the web fills with AI-made text, because models trained again and again on their own output degrade. It says many experiments behind that worry assumed AI data replaces human data at each round, which is arguably less realistic than new text piling up alongside the old.",
+    "A 2024 study by researchers at Stanford and elsewhere tested both setups across language models and other kinds of generative models. Replacing the data each round did make performance worse round after round. Adding each round's AI-made data on top of the original human data avoided that decline in every model and type of data tested, and the authors proved that in a simple model the error then stays below a fixed limit.",
+    "Other work complicates the picture. A study by researchers at Meta and NYU, published at ICLR in 2025, found in a simplified statistical setting that even a very small share of AI-made data can stop bigger training sets from improving performance, and that larger models can make this worse; very large ones may soften it without fully preventing it.",
+    "The reply shows collapse can be avoided when human data is kept, though the Meta and NYU work suggests small amounts of AI-made data can still stall gains. It doesn't show human writing will keep being produced at the same pace, which the reply itself names as the real question."
+   ]
   },
   {
    "id": "sp3",
