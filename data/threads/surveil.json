@@ -71,17 +71,27 @@
    "t": "Whether it works isn't the question",
    "s": 2,
    "x": "Surveillance can work and still give the state too much power. Tools that track everyone in public change what it means to be free in public, whoever runs them.",
-   "src": [],
+   "src": [
+    "lfr_ind",
+    "eu_rbi_fpf",
+    "eu_rbi_bnetza"
+   ],
    "n": [],
    "cx": "How much privacy in public to give up to catch suspects.",
    "tk": "Strict limits look right: warrants, audits, and no arrests based on a match alone. Detroit adopted a rule like that after a settlement.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "b0",
      "note": "The separate argument about whether these tools err unevenly."
     }
+   ],
+   "body": [
+    "The reply grants that live facial recognition can catch wanted people, and argues that success doesn't settle the question. A camera that checks every face against a watchlist screens everyone who walks past, and the same system could track where anyone goes. On this view the harm comes from the capability itself, whoever controls it and however accurate it is.",
+    "Critics in Britain make this case. Big Brother Watch, a civil-liberties group, says live recognition turns every passer-by into \"a walking barcode\". Shami Chakrabarti, a Labour peer and former director of the rights group Liberty, says police use has been largely unregulated and warns of false matches. The National Police Chiefs' Council's lead on facial recognition, Lindsey Chiswick, says the tool has located thousands of wanted offenders or people breaching bail, and the policing minister cited 580 Metropolitan Police arrests over the past year. The Home Office says the algorithm has been independently tested and is used only in specific circumstances with oversight.",
+    "The European Union has taken a related stance in law. Since February 2, 2025, its AI Act has generally banned police use of real-time remote biometric identification, such as face recognition, in publicly accessible places. There are three exceptions: searching for specific victims or missing people, averting a specific and imminent threat to life or a terrorist attack, and locating suspects of offences punishable by at least four years in prison. Even those uses need a national law that allows them and prior approval from a judge or independent authority; in an emergency, approval must be sought within 24 hours.",
+    "The move claims that identifying everyone in public is a harm in itself, apart from accuracy. It's a claim about values, so error rates can't settle it either way."
    ]
   },
   {

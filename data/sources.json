@@ -1866,5 +1866,17 @@
  "yale_track": {
   "title": "The Budget Lab at Yale: Tracking the impact of AI on the labor market (Oct 2026)",
   "url": "https://budgetlab.yale.edu/node/1419/pdf"
+ },
+ "lfr_ind": {
+  "title": "The Independent via inkl: Rollout of live facial recognition vans treats us all as a 'nation of suspects', say critics",
+  "url": "https://www.inkl.com/news/rollout-of-live-facial-recognition-vans-treats-us-all-as-a-nation-of-suspects-say-critics"
+ },
+ "eu_rbi_fpf": {
+  "title": "Future of Privacy Forum: Red lines under the EU AI Act, real-time remote biometric identification (Apr 2026)",
+  "url": "https://fpf.org/blog/red-lines-under-the-eu-ai-act-restricting-real-time-remote-biometric-identification-systems-for-law-enforcement-purposes/"
+ },
+ "eu_rbi_bnetza": {
+  "title": "Bundesnetzagentur: AI Act prohibited practices",
+  "url": "https://bundesnetzagentur.de/EN/Areas/Digitalisation/AI/08_ProhibitedPractices/start.html"
  }
 }
