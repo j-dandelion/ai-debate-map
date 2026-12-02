@@ -1854,5 +1854,9 @@
  "fred_b50_dc": {
   "title": "Federal Reserve DFA via FRED: Share of defined contribution pension entitlements held by the bottom 50%",
   "url": "https://fred.stlouisfed.org/series/WFRBSDCPB50"
+ },
+ "noy_zhang": {
+  "title": "MIT News: Study finds ChatGPT boosts worker productivity for some writing tasks (Noy and Zhang, Science, Jul 2023)",
+  "url": "https://news.mit.edu/2023/study-finds-chatgpt-boosts-worker-productivity-writing-0714"
  }
 }
