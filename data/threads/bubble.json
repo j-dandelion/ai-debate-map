@@ -25,13 +25,19 @@
     "bb2",
     "bb3"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "dp": "A bubble is when prices run far ahead of the value underneath them. It matters beyond investors because a bust doesn't just erase paper gains: spending stops suddenly, jobs tied to the build-out vanish, savings fall, and bad loans spread the damage. The broader the exposure, the more people who never made the bet share the loss.",
    "xr": [
     {
      "to": "wl0",
      "note": "Whether progress keeps justifying the spending."
     }
+   ],
+   "body": [
+    "This question splits into two that are easy to blur. One is whether the money going into AI will earn enough back. The other is who loses, and how much, if it doesn't.",
+    "On the first, the map sets the gap between spending and customer revenue against the reply that the biggest spenders pay mostly from their own profits (though profitable firms can still overbuild), and the claim that demand outruns supply against the worry that much of it comes from a few labs often paid for with their suppliers' money.",
+    "On the second, the map weighs harm to people who never bet on AI, through retirement funds, slower growth and power bills, against three replies, each with a critic's answer: a bust would leave useful hardware behind, though chips age in years and fiber in decades; it wouldn't spread through lenders the way 2008 did, though the borrowing is growing fast; and new utility tariffs make data centers carry more of their own costs, though the protections are patchy.",
+    "A bubble in prices doesn't settle whether the technology is useful. The dot-com crash wiped out many companies while the internet kept growing. The map's productivity and slowing debates cover whether AI helps workers and whether its progress is slowing; this one covers the money."
    ]
   },
   {
