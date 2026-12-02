@@ -88,15 +88,17 @@
    "s": 2,
    "x": "In the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement. Use it as support, and don't let it become a substitute.",
    "src": [
-    "mit_brain"
+    "mit_brain",
+    "mit_brain_comment"
    ],
    "n": [
     "s2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that writing is how people figure out what they think. The parent cites an MIT study in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report's early evidence that relying on AI weakens critical thinking.",
     "The reply says it depends how you use it. In the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement, so the reply recommends using AI as support and advises against using it as a substitute.",
+    "The evidence here is limited, and the authors themselves called their results preliminary in June 2025. The MIT work is a preprint: 54 people took part in the first three sessions, and only 18 returned for the fourth, where groups swapped conditions and the write-first comparison was made. A revised version went up in December 2025, with no journal publication listed. That same month, four researchers posted a comment pointing to the small sample, whether the analyses can be reproduced, the EEG (brain-recording) analysis, and inconsistent reporting, and said some results could be read more conservatively.",
     "The reply below says that in practice many students use AI as a substitute. It says students hand in AI-written work, teachers can't reliably tell, and grades become a weaker signal of what students know."
    ]
   },
