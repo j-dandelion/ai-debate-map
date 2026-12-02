@@ -1814,5 +1814,37 @@
  "ccw_ungeneva": {
   "title": "UN Geneva: Should machines make decisions? (CCW explainer, 2026)",
   "url": "https://www.ungeneva.org/en/about/ungeneva-explained/should-machines-make-decisions"
+ },
+ "frt_reason": {
+  "title": "Reason: He spent over 80 days in jail after Florida cops arrested him on faulty facial recognition (Jun 2026)",
+  "url": "https://reason.com/2026/06/30/he-spent-over-80-days-in-jail-after-florida-cops-arrested-him-on-faulty-facial-recognition/"
+ },
+ "frt_lipps": {
+  "title": "Fox News: Grandmother sues over alleged AI facial recognition error (Sep 2026)",
+  "url": "https://www.foxnews.com/us/grandmother-sues-alleged-ai-facial-recognition-error-led-months-jail-experts-sound-alarm"
+ },
+ "lfr_cw": {
+  "title": "Computer Weekly: Home Office announces sweeping police technology plans (Jan 2026)",
+  "url": "https://www.computerweekly.com/news/366638196/Home-Office-announces-sweeping-police-technology-plans"
+ },
+ "lfr_digi": {
+  "title": "diginomica: UK's facial recognition rollout and its legal foundations (Aug 2025)",
+  "url": "https://diginomica.com/uks-facial-recognition-rollout-represents-unprecedented-surveillance-expansion-questionable-legal"
+ },
+ "frt_wapo_fortune": {
+  "title": "Fortune: Police continue to use facial recognition despite false arrests (on the Washington Post investigation, Jan 2025)",
+  "url": "https://fortune.com/2025/01/16/police-continue-to-use-facial-recognition-software-despite-evidence-of-racial-bias-and-false-arrests"
+ },
+ "frt_wapo_bu": {
+  "title": "Biometric Update: Problem with police use of facial recognition isn't with the biometrics (Jan 2025)",
+  "url": "https://www.biometricupdate.com/202501/problem-with-police-use-of-facial-recognition-isnt-with-the-biometrics"
+ },
+ "frt_dillon": {
+  "title": "ACLU: Dillon v. City of Jacksonville Beach (case page, Jun 2026)",
+  "url": "https://www.aclu.org/cases/dillon-v-city-of-jacksonville-beach"
+ },
+ "frt_bans": {
+  "title": "Rutgers Policy Lab: Slowing down artificial intelligence in policing (Apr 2026)",
+  "url": "https://policylab.rutgers.edu/?p=10867"
  }
 }
