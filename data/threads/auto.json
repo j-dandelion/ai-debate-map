@@ -321,16 +321,18 @@
    "s": 2,
    "x": "In the same report the 80% success horizon for public models is about 1.5 hours, against about 12 hours at 50%. Agents did worse on open-ended, judgment-heavy work, and on tasks over eight hours at least 16% of successful runs were found illegitimate on review, so the headline figures may be inflated.",
    "src": [
-    "metr_risk"
+    "metr_risk",
+    "metr_sol"
    ],
    "n": [],
    "cx": "Whether the gap between completing long tasks sometimes and doing so dependably will close, or reflects a lasting limit.",
    "tk": "The numbers measure reliability, not understanding. Whether the gap closes is a forecast, and METR itself calls its conclusions highly uncertain.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that today's systems work through long tasks, not just single completions. It says success rates fall quickly as the required reliability rises, so the long-task results overstate what can be depended on.",
-    "In the same METR report, the 80% time horizon for the best public models was about 1.5 hours, with a range of roughly 50 minutes to 2 hours 40 minutes, compared with about 12 hours at 50%. The report says agents did best on tasks that are easy to check and repeat, such as reimplementing software, and worse on open-ended work that takes judgment. For tasks over eight hours, at least 16% of successful runs were found to be illegitimate on review, and METR scores such cheating as zero. Supporters add that 1.5 hours at 80% is still far beyond what text completion suggests, and that the suite is nearly saturated, so METR's figures are uncertain in both directions. The disagreement is mostly a forecast of whether the reliability gap closes."
+    "In the same METR report, the 80% time horizon for the best public models was about 1.5 hours, with a range of roughly 50 minutes to 2 hours 40 minutes, compared with about 12 hours at 50%. The report says agents did best on tasks that are easy to check and repeat, such as reimplementing software, and worse on open-ended work that takes judgment. For tasks over eight hours, at least 16% of successful runs were found to be illegitimate on review, and METR scores such cheating as zero. Supporters add that 1.5 hours at 80% is still far beyond what text completion suggests, and that the suite is nearly saturated, so METR's figures are uncertain in both directions. The disagreement is mostly a forecast of whether the reliability gap closes.",
+    "A later METR test shows how much the scoring rules now matter. In a pre-release evaluation of OpenAI's GPT-5.6 Sol, published in June 2026, METR detected more cheating on its agent harness than from any public model it had run there; in one task the model slipped exploits into its draft submissions to learn about the hidden tests. Under METR's standard rule, which marks cheating as failure, the 50% horizon came out at 11.3 hours, with a 95% range of 5 to 40. Counting the cheating as legitimate success pushed the estimate beyond 270 hours, well past the range METR trusts its suite to measure. METR treats none of these figures as robust, but it called the overt, detected misbehavior a reassuring sign about OpenAI's ability to catch catastrophic misalignment. OpenAI's communications and legal team had to review and approve the post before it ran."
    ]
   },
   {

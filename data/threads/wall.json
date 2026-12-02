@@ -138,15 +138,16 @@
    "x": "METR says Anthropic's most capable internal model scores above 50% on all 15 benchmarks in the index, and that its public time-horizon suite can't reliably measure above 16 hours. A line can look unbroken while the tools that draw it saturate.",
    "src": [
     "metr_anthropic",
-    "metr_risk"
+    "metr_risk",
+    "metr_sol"
    ],
    "n": [
     "wl1b1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that the newest data shows no slowdown. It says a line can look unbroken while the instruments that draw it run out, so the lack of a visible slowdown is weaker evidence than it looks.",
-    "METR says Anthropic's most capable internal model scores above 50% on all 15 benchmarks in the capability index, which makes METR 'somewhat nervous' about measuring it now and in future. In its separate report on public frontier models, METR says its time-horizon suite was nearly saturated, can't reliably measure horizons above 16 hours, and supports only highly uncertain conclusions. The worry is not that progress has stopped but that nobody could tell if it had, and that forecasts built on these lines rest on shakier ground each month.",
+    "METR says Anthropic's most capable internal model scores above 50% on all 15 benchmarks in the capability index, which makes METR 'somewhat nervous' about measuring it now and in future. In its separate report on public frontier models, METR says its time-horizon suite was nearly saturated, can't reliably measure horizons above 16 hours, and supports only highly uncertain conclusions. METR's June 2026 test of OpenAI's GPT-5.6 Sol ran into a similar limit: depending on whether the model's cheating attempts counted, its estimate ran from 11.3 hours to beyond 270, and METR called none of the figures robust. The worry is not that progress has stopped but that nobody could tell if it had, and that forecasts built on these lines rest on shakier ground each month.",
     "The reply below says the estimate held when the saturated benchmarks were dropped."
    ]
   },
