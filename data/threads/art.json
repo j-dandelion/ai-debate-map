@@ -147,13 +147,20 @@
    "s": 2,
    "x": "Many artists say the value is in the making. And opening up a skill by training on the unpaid work of skilled people moves value from them to everyone else.",
    "src": [
-    "ubc_art"
+    "ubc_art",
+    "grassini_bias"
    ],
    "n": [],
    "cx": "Whether creativity lives in the result or in the process.",
    "tk": "Both are real goods. Someone making their first comic with AI gets something real, and so does the artist who would have been paid for it. The real question is compensation rather than whose joy counts.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that AI opens creativity up to everyone, letting people who can't draw or can't pay an illustrator make things. It says getting a finished image isn't the same as creating one: many artists say the value lies in the making, and a tool trained on skilled people's unpaid work moves value from them to everyone else.",
+    "Studies of audiences suggest the making matters to viewers too. In experiments by researchers at the University of British Columbia, published in 2023, people preferred artworks they were told a human had made, even when the tags were handed out by chance, and the effect grew among people who regard creativity as something only humans have. A 2024 study in Scientific Reports tested for a similar bias against works believed to be AI-made, and linked personal traits such as openness to experience to how people judged them.",
+    "Those studies measure how people value art, not whether using AI is creative. Someone who directs a tool toward an idea of their own may still see that as making something.",
+    "The reply suggests the value of art isn't only in the finished result. It doesn't show that people who use AI aren't creating, or settle the question of pay for the artists whose work trained it."
+   ]
   },
   {
    "id": "a3",

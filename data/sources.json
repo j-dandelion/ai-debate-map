@@ -2194,5 +2194,9 @@
  "aba_agentic_liability": {
   "title": "ABA Business Law Today: Agentic AI and the emerging liability gap (Oct 2026; on Amazon.com Services v. Perplexity AI, 9th Cir., Aug 4, 2026)",
   "url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2026-october/agentic-ai-emerging-liability-gap-businesses/"
+ },
+ "grassini_bias": {
+  "title": "Grassini and Koivisto: Understanding how personality traits, experiences, and attitudes shape negative bias toward AI-generated artworks (Scientific Reports, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876601"
  }
 }
