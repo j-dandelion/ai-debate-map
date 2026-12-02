@@ -103,3 +103,8 @@ Audit pipeline: `python3 scripts/coherence_dump.py OUTDIR`, then five independen
 - Mathai unit (pending): primary pages for the Nov 23 VP vs VNP claims. Fortnow's and Aaronson's blogs are readable (Aaronson: bounds exp(Ω(log^{4/3} n)) Anthropic and exp(Ω(log^{5/4} n)) OpenAI, outside characteristic 2, he has not checked them). The Anthropic GitHub README is blocked by robots and OpenAI's history page fetched stale, so README statements about checking rest on one secondary page (vibemathlab).
 
 - Style follow-up: thin out "rather than" / "instead of" (about 80 each after the contrast pass) with plain two-sentence splits or the positive half alone. Some rewrites dropped a negative half (e.g. su3, gs1); check them if a debate gets a deeper pass.
+
+### From the Dec 2 run's last stretch
+- hype hp1: FLI's open-letter list shows the Statement on Superintelligence closed at 134,015 signatures (FLI is an advocacy group; check the figure on its own page before using). FLI also posted a statement on 8 June 2026 headed "Anthropic warns of AI self-improvement risks, considers a pause"; check against Anthropic's own post for rsi ri3a1a.
+- xrisk x1a1a1: still no body. The May 2026 Goodfire/UK AISI post and the June 2026 Tübingen preprint (arXiv 2605.28591: fine-tuning on knowledge of how evaluations look raised refusals by up to 21 points with no verbalized awareness) also bear on it.
+- A LessWrong post says Apollo Research declined to formally assess Claude Opus 4.6 because it often recognized tests; no source linked. Verify in Anthropic's system card before using.
