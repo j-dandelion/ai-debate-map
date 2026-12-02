@@ -217,13 +217,21 @@
    "src": [
     "openai_atlas",
     "aol_inj",
-    "unite_inj"
+    "unite_inj",
+    "workos_surface",
+    "vb_injection_2026"
    ],
    "n": [],
    "cx": "Whether agents can be made safe enough without giving up the broad access that makes them useful.",
    "tk": "Narrower, more closely scoped agents expose less to a hidden instruction but do less for the user; broader ones do more and expose more. Where the right point sits depends on the task: low-stakes errands tolerate more risk than anything touching money or private data.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that hijacking can be managed the way scams are, with layered defenses and careful use. It says the careful settings take away much of what makes an agent useful: limited access, narrow instructions and logged-out modes protect people by letting the agent do less.",
+    "Hidden text can sway an agent more easily when its permissions are broad, OpenAI's own December 2025 guidance notes, and Unite.AI, summing up that guidance, argued that the cautious route makes the product less attractive.",
+    "Anthropic's own test results point the same way. As reported by WorkOS, a company that sells access-control tools, Anthropic's Claude Opus 4.6 system card shows the model resisting every attack in 200 tries in a tightly limited coding setting, but in a setting where it operated a computer screen, attacks succeeded 17.8% of the time on the first try and 78.6% by the 200th without safeguards, and 57.1% with them. For the later Opus 4.8, VentureBeat reported browser attacks succeeding on 31.5% of attempts without safeguards and 0.5% with them, and said the 0.5% applies to Anthropic's own apps, not to developers using the API.",
+    "The reply shows that more freedom means more exposure. It doesn't show narrow agents are useless: OpenAI says narrow tasks make attacks harder without making them impossible."
+   ]
   }
  ]
 }

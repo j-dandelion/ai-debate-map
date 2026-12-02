@@ -2186,5 +2186,9 @@
  "vb_injection_2026": {
   "title": "VentureBeat: Anthropic’s browser agent got hijacked 31.5% of the time before safeguards engaged (Jun 1, 2026; compares 2026 disclosures by Anthropic, OpenAI, Google and Meta)",
   "url": "https://venturebeat.com/security/anthropic-browser-agent-hijacked-31-percent-before-safeguards-engaged"
+ },
+ "workos_surface": {
+  "title": "WorkOS blog: Prompt injection depends on the surface, not the model (Aug 2026; vendor of access-control tools, citing Anthropic’s Opus 4.6 system card)",
+  "url": "https://workos.com/blog/ai-agent-governance-prompt-injection-surface-not-model"
  }
 }
