@@ -193,12 +193,14 @@
    "src": [
     "alphaevolve",
     "alphaevolve_paper",
-    "sciam_aiscientist"
+    "sciam_aiscientist",
+    "nature_aiscientist26",
+    "ubc_aiscientist26"
    ],
    "n": [
     "mr4a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
    "by": "AI researchers; supporters of automated science",
    "xr": [
@@ -210,6 +212,7 @@
    "body": [
     "This reply answers the question of whether AI is now doing real research, or just looking impressive. The parent says that since late 2025 AI systems have been credited with solving open math problems, and that labs say they are automating parts of other research.",
     "The reply says AI tools are finding results in computing and machine learning too. It says Google reports that its AlphaEvolve system found a scheduling trick that has recovered about 0.7% of Google's computing resources, and a faster way to multiply 4x4 complex matrices, the first improvement in that setting in 56 years, and that in 2025 an AI-written paper received passing reviewer scores at a conference workshop.",
+    "Nature then published the system behind that paper in March 2026. The AI Scientist, from Sakana AI and university researchers including Jeff Clune, comes up with ideas, writes and runs code, analyzes results, drafts the paper and reviews it. The authors concede the workshop standard was easier than a main conference's. UBC's coverage adds that the team's automated reviewer forecast which papers a conference would accept, with scores near human reviewers'.",
     "The reply below says it works where answers can be scored automatically. It says DeepMind describes AlphaEvolve as most useful where progress can be clearly and systematically measured, like math and computer science, and that the AI-written paper was one of three submitted to a workshop that accepted about 70% of papers, with humans picking the topic and the three papers, and it was withdrawn afterward."
    ]
   },
@@ -220,10 +223,12 @@
    "x": "DeepMind describes AlphaEvolve as most useful where progress can be clearly and systematically measured, like math and computer science. The AI-written paper that passed review was one of three submitted to a workshop that accepted about 70% of papers, humans picked the topic and the three papers, and it was withdrawn afterward. Most science has no automatic scorer.",
    "src": [
     "alphaevolve",
-    "sciam_aiscientist"
+    "sciam_aiscientist",
+    "nature_aiscientist26",
+    "ubc_aiscientist26"
    ],
    "n": [],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
    "cx": "Whether AI research results will reach beyond fields where a computer can check the answer.",
    "tk": "The track record is strongest where a computer can verify the answer. That's a big territory but not all of science, and how much further it reaches is the open question.",
@@ -233,6 +238,12 @@
      "to": "wl1a1",
      "note": "Whether scoreable wins predict real-world progress."
     }
+   ],
+   "body": [
+    "This reply answers the claim that AI tools are finding results in computing and machine learning too, through Google's AlphaEvolve and an AI-written paper that passed workshop review.",
+    "It says the clearest successes come where answers can be checked automatically. On DeepMind's own assessment, AlphaEvolve pays off most in math and computer science, where results can be measured systematically. Of the three papers the AI Scientist team sent to a workshop that accepted roughly 70%, one passed review; people picked the topic and the three papers, and all three were withdrawn under a protocol set in advance.",
+    "UBC's March 2026 coverage notes shortcomings: the system can turn out thin ideas and faulty references. Its tests covered machine-learning research only.",
+    "The move claims that AI research tools work best where a computer can score the result, and that most science has no automatic scorer. It doesn't show that the tools can't spread to other fields."
    ]
   },
   {
