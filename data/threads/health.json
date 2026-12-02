@@ -74,12 +74,13 @@
    "s": 2,
    "x": "Outside doctor-supervised screening there is often no such oversight, and health AI can do harm. In 2025, Illinois banned AI from providing therapy, following restrictions in Nevada and Utah, citing harmful advice given to vulnerable people.",
    "src": [
-    "illinois"
+    "illinois",
+    "apa_chatbots26"
    ],
    "n": [
     "hl2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ps0",
@@ -93,6 +94,7 @@
    "body": [
     "This reply answers the claim that AI catches cancers doctors miss. The parent says that where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight and doesn't call for a ban, and it cites a Swedish trial of more than 100,000 women in which mammograms read with AI support found more cancers without more false alarms.",
     "The reply says mental-health chatbots can do harm. It says outside doctor-supervised screening there is often no such oversight, and health AI can do harm, citing Illinois's 2025 ban on AI providing therapy, following restrictions in Nevada and Utah, over harmful advice given to vulnerable people.",
+    "A 2026 survey by the American Psychological Association adds what therapists are seeing. Of 1,242 psychologists who answered in April, 36% said they had noticed patients becoming dependent on a chatbot and 15% had noticed distorted thinking or delusions, though the association notes that few reported unhealthy use overall; 89% believed chatbots could, without meaning to, encourage self-harm. The association cautions against using a chatbot in place of a licensed clinician.",
     "The reply below says many people have no therapist at all. With long waitlists and high costs, some people find chatbots helpful between sessions or in place of them, and it says bans don't create more therapists."
    ]
   },
@@ -101,18 +103,27 @@
    "w": "d",
    "t": "Many people have no therapist at all",
    "s": 2,
-   "x": "With long waitlists and high costs, some people find chatbots helpful between sessions or in place of them. Bans don't create more therapists.",
-   "src": [],
+   "x": "With long waitlists and high costs, some people find chatbots helpful between sessions or in place of them. In a 2026 KFF poll, 30% of uninsured adults and 14% of insured adults used AI for mental health information. Bans don't create more therapists.",
+   "src": [
+    "kff_aihealth26",
+    "apa_chatbots26"
+   ],
    "n": [],
    "cx": "Whether imperfect support is better than none for mental health.",
    "tk": "Mental health calls for more caution than legal help, because the stakes for vulnerable people are high. Clear limits and a handoff to a human in a crisis matter more than either a ban or no rules.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ps3",
      "note": "“Most people use it fine, and some are helped”, in the “\"Chatbots are pushing people into delusions\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the claim that mental-health chatbots can do harm, with Illinois's 2025 ban on AI therapy as its example. It says some people turning to chatbots have few other options.",
+    "A KFF poll fielded February 24 to March 2, 2026 found that 16% of US adults had used AI chatbots for mental health information in the past year, including 28% of adults under 30, and 30% of uninsured adults against 14% of insured ones. Among people who used AI for any health purpose, 19% gave being unable to afford a health professional as a major reason, rising to 32% among those earning under $40,000.",
+    "Therapists see some of this too. In the American Psychological Association's 2026 survey, among psychologists whose patients had developed a relationship with a chatbot, 68% said those patients came away feeling backed up or affirmed, and across all respondents 40% held out hope that chatbots could help when no professional is reachable.",
+    "The move claims that bans leave a real need unmet. It doesn't show chatbots are safe: most KFF respondents who asked about mental health didn't follow up with a professional, and the same APA survey reports dependency and distorted thinking."
    ]
   }
  ]

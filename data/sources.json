@@ -1958,5 +1958,13 @@
  "pew_aiweb26": {
   "title": "Pew Research Center: How much of the internet is written with AI? (Aug 2026)",
   "url": "https://www.pewresearch.org/internet/2026/08/20/how-much-of-the-internet-is-written-with-ai/"
+ },
+ "apa_chatbots26": {
+  "title": "American Psychological Association: Psychologists say patients are turning to chatbots (2026 Chatbots and Mental Health Survey, June 2026)",
+  "url": "https://www.apa.org/news/press/releases/2026/06/patients-chatbots-mental-health"
+ },
+ "kff_aihealth26": {
+  "title": "KFF: Poll finds 1 in 3 adults turning to AI chatbots for health information (Mar 2026)",
+  "url": "https://www.kff.org/health-information-trust/poll-1-in-3-adults-are-turning-to-ai-chatbots-for-health-information-equaling-the-share-who-use-social-media-for-health/"
  }
 }
