@@ -90,12 +90,14 @@
    "s": 2,
    "x": "Talk of AGI helps raise money and recruit talent, and critics argue it inflates company valuations. Executives' timelines have slipped before.",
    "src": [
-    "openai_pbc"
+    "openai_pbc",
+    "openai_accel",
+    "pace_frontier_rits"
    ],
    "n": [
     "ag2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "hp0",
@@ -105,6 +107,7 @@
    "body": [
     "This reply answers the claim that human-level AI is only a few years away. The parent says lab leaders talk about AGI within years, forecasters keep moving their dates earlier, and measured capabilities keep compounding.",
     "The reply says the labs have reasons to hype. Talk of AGI (human-level AI) helps raise money and recruit talent, critics argue it inflates company valuations, and it says executives' timelines have slipped before.",
+    "2026 gave both readings something to work with. OpenAI said in September that its own measurements showed it had reached its announced goal of an 'automated research intern' by that month, and it named March 2028 as its target for an automated AI researcher. That same month, Anthropic's chief executive, in his own essay, urged the industry to slow how fast its models improve, and OpenAI's Sam Altman said he agreed and would match Anthropic's first pledge. Skeptics can read warnings like these as another way of signaling power; others see an odd sales pitch, since the essay backs regulation covering all major US AI developers.",
     "The reply below says outside evaluators report fast progress too. It says it isn't only companies saying this, and that outside evaluators like METR and the International AI Safety Report also document fast capability gains."
    ]
   },
