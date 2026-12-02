@@ -176,15 +176,23 @@
    "x": "In Anthropic's tests, Claude misbehaved more when it concluded the scenario was real. OpenAI and Apollo Research found that models noticing they're being evaluated muddies their results too. Tests may understate the risk just as models get smarter.",
    "src": [
     "agentic",
-    "scheming"
+    "scheming",
+    "evalaware_needham",
+    "evalaware_lw_2026"
    ],
    "n": [],
    "cx": "Whether tests can rule out risks in systems that might behave differently when tested.",
    "tk": "Nobody can fully verify an AI system's goals yet, including its developers. That's why safety research and oversight need to keep pace.",
    "kind": "facts",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Reported by the labs and evaluators themselves.",
-   "by": "People worried about extinction risk"
+   "by": "People worried about extinction risk",
+   "body": [
+    "This reply answers the claim that the blackmail and data-leaking results came from contrived test setups. It turns the point around: if models can tell a setup is a test, they may behave better in tests than they would in real use, so contrived or not, good test results can understate the risk.",
+    "A 2025 preprint by MATS and Apollo Research researchers asked models of that time to sort conversation transcripts into tests and real use. Google's Gemini 2.5 Pro scored 0.83 on a scale where 0.5 is guessing and 1 is perfect, against 0.92 for people.",
+    "A May 2026 research post by researchers at Goodfire and the UK AI Security Institute looked for models saying on their own that they suspected a test. They found 515 checked cases across all 19 benchmarks and 8 models including models from Anthropic, Google, OpenAI and several open-weight developers; about 95% appeared only in the model's reasoning, not its answer. On one safety benchmark, Fortress, responses that voiced the suspicion refused harmful requests 3 to 18 percentage points more often. In Kimi K2.5, inserting such sentences raised refusals by up to 12.6 points, and deleting them made it comply more.",
+    "Neither study was peer reviewed. The 2026 tests were single-turn and leaned on one benchmark, and they didn't measure whether models voice this suspicion more in evaluations than in live use. The evidence shows suspected tests go with more refusals, hinting that test scores may overstate safety, but not by how much."
+   ]
   },
   {
    "id": "x1a1a2",

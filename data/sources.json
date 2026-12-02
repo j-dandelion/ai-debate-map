@@ -2122,5 +2122,13 @@
  "mit_brain_comment": {
   "title": "Stankovic et al.: Comment on \"Your Brain on ChatGPT\" (arXiv preprint, Dec 2025)",
   "url": "https://arxiv.org/abs/2601.00856v1"
+ },
+ "evalaware_lw_2026": {
+  "title": "Aranguri (Goodfire) & Bloom (UK AISI): Verbalized eval awareness inflates measured safety (LessWrong research post, May 2026; not peer reviewed)",
+  "url": "https://www.lesswrong.com/posts/mDriHK4beN5rq2tAA/verbalized-eval-awareness-inflates-measured-safety"
+ },
+ "evalaware_needham": {
+  "title": "Needham et al. (MATS, Apollo Research): Large Language Models Often Know When They Are Being Evaluated (arXiv preprint, 2025)",
+  "url": "https://arxiv.org/abs/2505.23836"
  }
 }
