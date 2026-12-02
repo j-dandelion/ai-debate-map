@@ -17,12 +17,22 @@
    "x": "A class action alleges UnitedHealth used an algorithm to cut off rehab care for elderly patients, and that about 90% of the denials that were appealed got reversed. A judge let parts of the case go forward in 2025.",
    "src": [
     "nhpredict",
-    "nhpredict_2025"
+    "nhpredict_2025",
+    "afslaw_uhc26",
+    "lokken_sched26",
+    "uhc_aifaq",
+    "lokken_decl26"
    ],
    "n": [
     "hl1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This opening starts from a worry about who decides. When an insurer's software predicts how much care a patient should need, the prediction can quietly become the limit on what gets paid for, even if the patient's own doctor disagrees.",
+    "A prominent case is a class action filed in 2023 against UnitedHealth Group and related defendants over a tool called nH Predict, made by its naviHealth unit and used for post-acute care under Medicare Advantage. The plaintiffs allege the company used its predictions in place of doctors' judgment, and that about 90% of the denials that were appealed got reversed. In 2025 a federal judge let some contract claims go forward, and in March 2026 a magistrate judge ordered UnitedHealth to turn over a wide range of internal records on how the tool was used. Under a September 2026 scheduling order, the plaintiffs' motion to proceed as a class is due February 16, 2027.",
+    "UnitedHealth disputes the claims. Its FAQ says AI models don't make coverage decisions and that it has never used AI to make adverse claim decisions, and in a 2026 court filing it called nH Predict a 'data-driven care support tool', with medical directors deciding coverage.",
+    "The move claims that AI shouldn't be the one deciding care, and uses this case as its example. The allegations are unproven so far, and the move doesn't claim that UnitedHealth broke the law or that all AI in health care is unsafe."
+   ]
   },
   {
    "id": "hl1",
