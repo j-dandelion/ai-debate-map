@@ -18,7 +18,8 @@
    "dp": "In this debate the usual camps don't line up. The worried side mostly believes AI is extremely capable, often more than its critics do. The not-worried side combines AI optimists, who think it will stay controllable, with people skeptical of AI hype, who think it's overrated. Each move says who usually argues it.",
    "src": [
     "espai",
-    "iasr"
+    "iasr",
+    "iasr_ip"
    ],
    "n": [
     "x5",
@@ -28,7 +29,7 @@
     "x3",
     "x4"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "by": "AI safety researchers and some AI pioneers, such as Geoffrey Hinton and Yoshua Bengio",
    "xr": [
     {
@@ -47,6 +48,12 @@
      "to": "hp0",
      "note": "“AI doom talk is marketing”, in the “\"AI doom talk is marketing\"” debate."
     }
+   ],
+   "body": [
+    "The argument is a chain. If people build systems more capable than humans at most tasks, give them long-running goals, and can't reliably check what those goals really are, the systems might gather resources and resist being switched off, because both help with almost any goal. At scale, that mistake might be impossible to undo.",
+    "Many researchers take it seriously. In a 2023 survey of 2,778 researchers who had published at top AI venues, 38% to 51%, depending on how the question was asked, put at least a 10% chance on advanced AI causing outcomes as bad as human extinction. Among those who thought good outcomes were likelier, 48% still put 5% or more on extremely bad ones.",
+    "The evidence is still indirect. The International AI Safety Report 2026, chaired by Yoshua Bengio with guidance from over 100 experts, says (per a Covington summary) that today's systems, not yet highly capable, may show early signs of dodging oversight and resisting shutdown, and that estimates of how likely loss of control is range widely. It frames this as an evidence dilemma: act early and the measures may not work; wait and the public is left exposed.",
+    "The move claims the risk is serious enough to plan for, not that takeover is likely or near. Replies say today's systems are far from this, experts are split, there's no realistic path to killing everyone, holding back alone won't help, and the scenario distracts from visible harms; a deeper reply adds that being capable isn't wanting things."
    ]
   },
   {
