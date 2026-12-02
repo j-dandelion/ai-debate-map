@@ -97,11 +97,15 @@
    "t": "People tell chatbots more",
    "s": 2,
    "x": "Health worries, relationship problems and work secrets: chats are more personal than searches, and AI agents can now read your email and files.",
-   "src": [],
+   "src": [
+    "tc_meta_ads",
+    "techrepublic_nyt_logs",
+    "tomsguide_20m"
+   ],
    "n": [
     "p2a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "hl2",
@@ -109,9 +113,10 @@
     }
    ],
    "body": [
-    "This reply answers the claim that AI privacy is no different from social media and search. The parent says big tech has collected data for decades and that AI isn't unique.",
-    "The reply says people tell chatbots more. Health worries, relationship problems and work secrets show up in chats, which it says are more personal than searches, and AI agents can now read your email and files.",
-    "The reply below says private options exist: models can run on your own device, many services let you turn off training, and business plans usually exclude your data. It says you can get the benefits without handing over your secrets."
+    "This reply answers the claim that AI data collection is no different from social media and search. It says people tell chatbots more: health worries, relationship problems and work secrets come out in long, detailed conversations, and AI agents can now read email and files too.",
+    "That data is starting to be used like other personal data. Meta said in October 2025 that it would update its privacy policy by December 16 so that conversations with its AI products could be used to target ads across its platforms, everywhere except South Korea, the UK and the EU, where privacy laws prevent it; it says more than a billion people chat with Meta AI each month, often at length. Under the change, a conversation about hiking could lead to promotions for outdoor gear.",
+    "Chats can also end up in court. In The New York Times' copyright suit against OpenAI, a court ordered OpenAI to hand over 20 million de-identified ChatGPT conversations from December 2022 to November 2024, down from the 1.4 billion the Times first sought. OpenAI asked the court to reject the demand and later said it complied; the Times said a protective order kept users' privacy safe.",
+    "The reply shows chat data is more personal and is already being put to commercial and legal use. It doesn't show every company handles it the same way; policies differ, as the opt-out reply above notes."
    ]
   },
   {

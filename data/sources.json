@@ -2386,5 +2386,17 @@
  "law360_musk": {
   "title": "Law360: OpenAI beats Musk suit over for-profit restructuring (May 18, 2026)",
   "url": "https://www.law360.com/privateequity/articles/2478555"
+ },
+ "tc_meta_ads": {
+  "title": "TechCrunch: Meta plans to sell targeted ads based on data in your AI chats (Oct 1, 2025)",
+  "url": "https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats"
+ },
+ "techrepublic_nyt_logs": {
+  "title": "TechRepublic: OpenAI and NYT clash over millions of private ChatGPT conversations (Nov 2025)",
+  "url": "https://www.techrepublic.com/article/news-openai-versus-nyt/"
+ },
+ "tomsguide_20m": {
+  "title": "Tom’s Guide: 20 million ChatGPT logs are to be shown in court",
+  "url": "https://www.tomsguide.com/computing/vpns/20-million-chatgpt-logs-are-to-be-shown-in-court-is-there-an-answer-to-ais-vast-data-collection"
  }
 }
