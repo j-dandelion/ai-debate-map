@@ -93,13 +93,20 @@
    "x": "The comparison covers a handful of cities. Waymo's own benchmark leaves out freeways and is reweighted to match where Waymo drives. IIHS says its findings apply to Waymo's limited-scale operation, found results varied by city (Austin's crash rate was 4% higher on a small sample), and relied on Waymo for mileage.",
    "src": [
     "waymo",
-    "waymo_iihs"
+    "waymo_iihs",
+    "gcn_iihs_waymo"
    ],
    "n": [],
    "cx": "Whether results from a few cities carry over to other roads, weather and traffic.",
    "tk": "The results look consistent across the cities studied, but a few cities with small samples can't show how the technology would do elsewhere.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that outside checks confirm driverless cars are safer. It grants the results and questions how far they reach: they come from a handful of cities and lean on one company's data.",
+    "Waymo's own comparison leaves out freeways, and its human-driver baseline is weighted toward the places Waymo operates. The insurer-funded IIHS study looked at crashes in four cities from 2021 to 2024, years before Waymo's newest expansion, limited its conclusions to Waymo's small-scale service, and relied on Waymo for mileage. Outcomes also differed between cities; in Austin the crash rate came out 4% higher than for human drivers, on a small sample.",
+    "Crash rates also miss other kinds of trouble. In July 2026 the head of the US road-safety regulator, NHTSA, wrote to driverless-car companies about a recurring problem of their vehicles getting in the way of police and other first responders.",
+    "The reply shows the evidence is narrower than the headline numbers suggest. It doesn't show the cars are less safe elsewhere; it shows that hasn't yet been measured."
+   ]
   },
   {
    "id": "sf2",

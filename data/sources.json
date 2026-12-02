@@ -2234,5 +2234,9 @@
  "heise_halluc": {
   "title": "heise online: AI hallucinations in court (2026; on NPR’s report and Damien Charlotin’s database)",
   "url": "https://heise.de/-11257675"
+ },
+ "gcn_iihs_waymo": {
+  "title": "GCN: Waymo robotaxis recorded 68 percent fewer crashes per mile than human drivers in IIHS study (Sep 2026)",
+  "url": "https://gcn.com/waymo-robotaxis-recorded-percent-fewer-crashes/21340/"
  }
 }
