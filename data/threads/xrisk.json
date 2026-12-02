@@ -18,6 +18,8 @@
    "dp": "In this debate the usual camps don't line up. The worried side mostly believes AI is extremely capable, often more than its critics do. The not-worried side combines AI optimists, who think it will stay controllable, with people skeptical of AI hype, who think it's overrated. Each move says who usually argues it.",
    "src": [
     "espai",
+    "espai2024",
+    "espai2024_lw",
     "iasr",
     "iasr_ip"
    ],
@@ -50,10 +52,10 @@
     }
    ],
    "body": [
-    "The argument is a chain. If people build systems more capable than humans at most tasks, give them long-running goals, and can't reliably check what those goals really are, the systems might gather resources and resist being switched off, because both help with almost any goal. At scale, that mistake might be impossible to undo.",
-    "Many researchers take it seriously. In a 2023 survey of 2,778 researchers who had published at top AI venues, 38% to 51%, depending on how the question was asked, put at least a 10% chance on advanced AI causing outcomes as bad as human extinction. Among those who thought good outcomes were likelier, 48% still put 5% or more on extremely bad ones.",
-    "The evidence is still indirect. The International AI Safety Report 2026, chaired by Yoshua Bengio with guidance from over 100 experts, says (per a Covington summary) that today's systems, not yet highly capable, may show early signs of dodging oversight and resisting shutdown, and that estimates of how likely loss of control is range widely. It frames this as an evidence dilemma: act early and the measures may not work; wait and the public is left exposed.",
-    "The move claims the risk is serious enough to plan for, not that takeover is likely or near. Replies say today's systems are far from this, experts are split, there's no realistic path to killing everyone, holding back alone won't help, and the scenario distracts from visible harms; a deeper reply adds that being capable isn't wanting things."
+    "The argument is a chain. If people build systems more capable than humans at most tasks, give them long-running goals, and can't reliably check what those goals really are, the systems might gather resources and resist shutdown, since both help with almost any goal. That mistake might be impossible to undo.",
+    "Many researchers take it seriously. In a 2023 survey of 2,778 researchers from top AI venues, 38% to 51%, depending on wording, gave at least a 10% chance to extinction-level outcomes. A 2024 round (1,580 valid responses, a 10% response rate, published September 2026) asked about 'human extinction or similarly permanent and severe disempowerment': the mean answer was 18%, and over half gave 10% or more. The questions differ, so this isn't a clean trend, and the authors note some non-response bias.",
+    "Evidence is indirect. The International AI Safety Report 2026, chaired by Yoshua Bengio, finds possible early signs of oversight evasion and shutdown resistance in systems not yet highly capable, according to a Covington summary, and notes that forecasts of loss of control differ greatly. Its authors describe a dilemma: acting early could fail, while holding off could leave the public unprotected.",
+    "The move claims the risk is serious enough to plan for, not that takeover is likely or near. Replies say today's systems are far from this, experts are split, there's no realistic path to killing everyone, holding back alone won't help, and the scenario distracts from visible harms; a deeper reply adds that capability isn't wanting."
    ]
   },
   {
