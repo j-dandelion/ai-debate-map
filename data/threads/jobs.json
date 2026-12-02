@@ -331,12 +331,20 @@
    "src": [
     "challenger25",
     "oxford_fortune",
-    "forrester26"
+    "forrester26",
+    "hcamag_challenger",
+    "yale_track"
    ],
    "n": [
     "j4a"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "The claim is that a company's stated reason for a layoff isn't proof of its cause. Firms that overhired in the past may find it easier to tell investors the cuts come from AI efficiency than to admit a mistake.",
+    "In 2025 the numbers looked small. Challenger, Gray & Christmas counted about 55,000 AI-cited cuts in the first 11 months, 4.5% of all reported cuts, while market and economic conditions were cited about four times as often. A January 2026 Oxford Economics briefing found firms didn't appear to be replacing workers with AI on a significant scale and suspected some were presenting layoffs as good news. Wharton's Peter Cappelli describes 'phantom layoffs', announced cuts that never happen, which he ties to markets rewarding job-cut news. Forrester predicts half of AI-attributed layoffs will be quietly reversed.",
+    "2026 complicates the picture. Through October, employers cited AI for 121,401 announced cuts, about 20% of the 617,189 total and more than double all of 2025, including a record 38,579 in May, about 40% of that month's cuts. Total announced cuts were down 44% on 2025, and AI's share fell below 3% in October. These remain employers' stated reasons; a Lightcast economist said the wider labor data doesn't show mass replacement, and Yale Budget Lab's October tracking found no link between AI use and employment.",
+    "The move claims stated AI reasons are weak evidence of cause. It doesn't show AI isn't costing jobs, and the reply below argues that a poorly grounded cut can still cost someone a job."
+   ]
   },
   {
    "id": "j4a",
