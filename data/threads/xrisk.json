@@ -62,17 +62,29 @@
    "t": "Smarter-than-us is a leap from today's systems",
    "s": 1,
    "x": "Chatbots predict the next word and still fail at simple tasks, so nothing yet shows a path to the goal-driven, smarter-than-human systems this scenario supposes. Extinction talk also makes them sound more powerful than they are.",
-   "src": [],
+   "src": [
+    "lecun_mittr",
+    "agi_davos",
+    "apple_illusion",
+    "illusion_rethink",
+    "bulletin_doom"
+   ],
    "n": [
     "x1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "by": "People skeptical of AI hype, who are usually critics of AI in other debates",
    "xr": [
     {
      "to": "au0",
      "note": "The 'just autocomplete' argument itself."
     }
+   ],
+   "body": [
+    "The skeptic's point is that the extinction scenario needs systems that pursue goals of their own and outthink people across the board, and nothing yet shows how today's chatbots become that.",
+    "Some prominent researchers make this case. Yann LeCun, a Turing Award winner, told MIT Technology Review in January 2026 that expecting scale alone to bring language models to human-level intelligence is a mistake, and that major conceptual breakthroughs must come first. At Davos that month, Google DeepMind's Demis Hassabis said today's systems are 'nowhere near' human-level general intelligence, though Anthropic's Dario Amodei, in the same report, forecast 'Nobel-level' research within two years. Apple researchers reported in June 2025 that reasoning models' accuracy collapsed on puzzles beyond a certain complexity, and that their reasoning effort rose with difficulty only up to a point before falling. A July 2025 replication found those failures came partly from output limits and partly from limits in reasoning.",
+    "The second half of the move is about incentives. Critics quoted by the Bulletin of the Atomic Scientists in September 2026 hold that, without any known route to AI that surpasses the smartest humans, estimates of extinction odds lack a scientific footing, and that dire warnings serve AI firms by advertising their tools as dramatically capable.",
+    "The move claims nothing yet shows a path from today's systems to the scenario. The reply below answers with capabilities rising fast on named tests, and the move doesn't show the leap can't happen: LeCun himself expects human-level AI eventually, just not from language models alone."
    ]
   },
   {

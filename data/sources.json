@@ -1930,5 +1930,21 @@
  "soa_lithub": {
   "title": "Literary Hub: More than a third of translators think they’ve already lost work to AI (Society of Authors survey, 2024)",
   "url": "https://lithub.com/more-than-a-third-of-translators-think-theyve-already-lost-work-to-ai"
+ },
+ "lecun_mittr": {
+  "title": "MIT Technology Review: Yann LeCun's new venture is a contrarian bet against large language models (Jan 2026)",
+  "url": "https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs/454/"
+ },
+ "apple_illusion": {
+  "title": "Shojaee et al. (Apple): The Illusion of Thinking, reasoning models and problem complexity (June 2025)",
+  "url": "https://machinelearning.apple.com/research/illusion-of-thinking"
+ },
+ "illusion_rethink": {
+  "title": "Dellibarda Varela et al.: Rethinking the Illusion of Thinking (arXiv, July 2025)",
+  "url": "https://www.arxiv.org/abs/2507.01231"
+ },
+ "bulletin_doom": {
+  "title": "Bulletin of the Atomic Scientists: How the bad science of AI doomerism is good for big business (Sept 2026)",
+  "url": "https://thebulletin.org/2026/09/how-the-bad-science-of-ai-doomerism-is-good-for-big-business/"
  }
 }
