@@ -328,15 +328,18 @@
    "w": "c",
    "s": 2,
    "t": "'Could be' is doing a lot of work",
-   "x": "So far, the big wins come from a handful of specialized projects. Across the economy, measured gains are modest: one leading estimate puts AI's boost to productivity at about 0.7% over ten years. Potential isn't the same as benefit.",
+   "x": "So far, the big wins come from a handful of specialized projects. Across the economy, measured gains are modest: one economist's estimate puts AI's boost to productivity at about 0.7% over ten years. Potential isn't the same as benefit.",
    "by": "Skeptical economists and critics of AI hype",
    "body": [
     "Every example in the case for AI is real, and they are also a short list. AlphaFold, AI weather models, mammography support and a few drug candidates are specialized tools built by expert teams for specific problems. They don't show that AI in general will transform human welfare.",
     "Across the whole economy, the numbers so far are small. MIT economist Daron Acemoglu estimated that AI would raise total factor productivity, a broad measure of efficiency, by only about 0.7% over ten years, because the tasks it can do profitably are a limited share of all work. Other estimates are much higher, but they are still forecasts.",
+    "Measurements in 2026 still show a small overall effect. Federal Reserve Board staff, writing in their own names in a review mostly completed in June 2026, found that AI's effect on overall productivity growth so far appears small, and they think the recent faster growth has earlier roots than generative AI. The review also notes that broad technologies can take years to show up in growth figures. A Kansas City Fed bulletin in February found that industries using AI more heavily were associated with faster productivity growth, though AI explained little of the economy-wide shift, which its authors read as a sign of early days.",
     "The phrase 'one of the most beneficial technologies ever' puts AI next to electricity, antibiotics and vaccines. Those earned their place through decades of measured results. AI might too, but right now that claim is a bet, and bets about technology have a mixed record."
    ],
    "src": [
-    "acemoglu"
+    "acemoglu",
+    "fed_ai_econ26",
+    "kcfed_prod26"
    ],
    "n": [
     "bn5a",
@@ -351,7 +354,7 @@
      "note": "The same point in the abundance debate"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-12"
   },
   {
    "id": "bn5a",

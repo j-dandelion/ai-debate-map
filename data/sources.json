@@ -2058,5 +2058,13 @@
  "bleeping_gtig26": {
   "title": "BleepingComputer: Hackers build AI frameworks for widescale credential theft (Nov 2026)",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-build-ai-frameworks-for-widescale-credential-theft/amp/"
+ },
+ "fed_ai_econ26": {
+  "title": "Federal Reserve Board: Artificial Intelligence and the U.S. Economy, Current Evidence (FEDS 2026-074, Nov 2026)",
+  "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm"
+ },
+ "kcfed_prod26": {
+  "title": "Kansas City Fed: A new U.S. productivity chapter? What industry data say about AI (Feb 2026)",
+  "url": "https://www.kansascityfed.org/documents/14564/EconomicBulletin26CakirMelekMiller0211.pdf"
  }
 }
