@@ -278,7 +278,18 @@
      "note": "The race logic that makes joint limits hard"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that the costliest AI systems have chokepoints, since the computing they need is concentrated in a few places that governments can see and regulate. It grants the concentration and says that's the problem: the US and China host most of that capacity, and they are racing each other.",
+    "For rules on the biggest systems to work, both would have to accept limits at about the same time. A side that holds back alone falls behind, and limits don't reach models already published.",
+    "Events in 2026 are consistent with the reply. In September, 22 leaders from 20 countries and the European Union signed a call for control of the most advanced AI, asking for outside testing and possibly an international body to check compliance; neither the US nor China signed, and Al Jazeera reported that both had rejected calls to slow AI development. After Anthropic's chief executive urged the industry that month to slow its pace, President Trump told reporters that whoever wins AI wins, and said he wanted the US to keep leading China.",
+    "The reply's point is that the main obstacle is political rather than technical. It doesn't show agreement between the two is impossible: arms-control deals between rivals have happened before, though this one has not."
+   ],
+   "src": [
+    "control_call_aj",
+    "control_call_2026",
+    "pace_frontier_rits"
+   ]
   },
   {
    "id": "in1a1a1",
