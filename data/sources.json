@@ -2258,5 +2258,13 @@
  "surfshark_nov26_origins": {
   "title": "Surfshark: Deepfake fraud origins (Nov 2026)",
   "url": "https://surfshark.com/research/chart/deepfake-fraud-origins"
+ },
+ "cr_voiceclone": {
+  "title": "Consumer Reports: Assessment of AI voice cloning products (Mar 2025)",
+  "url": "https://www.consumerreports.org/media-room/press-releases/2025/03/consumer-reports-assessment-of-ai-voice-cloning-products"
+ },
+ "register_voiceclone": {
+  "title": "The Register: Consumer Reports calls out slapdash AI voice-cloning safeguards (Mar 2025)",
+  "url": "https://www.theregister.com/2025/03/10/ai_voice_cloning_safeguards/"
  }
 }

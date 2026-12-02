@@ -106,14 +106,24 @@
    "x": "A convincing clone of your boss's or your child's voice used to be out of reach for small-time scammers. Making a harm cheap and easy to scale is a real moral responsibility for whoever makes the tool.",
    "src": [
     "ftc_voice_npr",
-    "deepfake"
+    "deepfake",
+    "cr_voiceclone",
+    "register_voiceclone",
+    "surfshark_nov26_origins",
+    "surfshark_nov26"
    ],
    "n": [],
    "cx": "How much responsibility toolmakers carry for misuse they can predict.",
    "tk": "Toolmakers carry real responsibility here. 'Crime is old' is true, and it isn't much of a defense.",
    "kind": "values",
-   "checked": "2026-11",
-   "why": "Sound logic about making harm cheaper; the reply it answers is weak."
+   "checked": "2026-12",
+   "why": "Sound logic about making harm cheaper; the reply it answers is weak.",
+   "body": [
+    "This reply answers the claim that fraud existed before AI and deepfakes are just a new tool for an old crime. It agrees the crime is old and says the cost is what changed: a convincing copy of a boss's or a child's voice used to be beyond small-time scammers, and making a harm cheap and easy to repeat is a real change.",
+    "Consumer Reports tested six popular voice-cloning products in 2025 and found that four of them, including ElevenLabs, let its researchers clone a voice from publicly available audio without meaningful safeguards against misuse; Descript and Resemble AI were the two exceptions. Many such tools need only a short clip of someone speaking.",
+    "The scale has grown with it. Surfshark, a VPN company that compiles publicly reported cases, counted 768 fraud incidents involving deepfakes from 2020 to September 2026, with an estimated $3.91 billion lost. It also found deepfake incidents of all kinds higher in every quarter of 2026 than in the same quarter of 2025.",
+    "The reply shows cheap tools make an old crime easier to commit widely. It doesn't show how much of today's fraud would happen anyway without them."
+   ]
   },
   {
    "id": "d2",
