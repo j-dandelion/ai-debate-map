@@ -2238,5 +2238,17 @@
  "gcn_iihs_waymo": {
   "title": "GCN: Waymo robotaxis recorded 68 percent fewer crashes per mile than human drivers in IIHS study (Sep 2026)",
   "url": "https://gcn.com/waymo-robotaxis-recorded-percent-fewer-crashes/21340/"
+ },
+ "aop_pg_2026": {
+  "title": "Press Gazette: Unreliable AI answers are ‘good enough’ for most users of platforms (Jul 22, 2026; on the Association of Online Publishers’ UK study)",
+  "url": "https://pressgazette.co.uk/comment-analysis/unreliable-ai-answers-are-good-enough-for-most-users-of-platforms/"
+ },
+ "refs_userstudy": {
+  "title": "Analyzing the presentation, content, and utilization of references in LLM-powered conversational AI systems (arXiv preprint, 2026)",
+  "url": "https://arxiv.org/pdf/2604.15326"
+ },
+ "clearspark_2026": {
+  "title": "National Law Review press release: Nearly 80% of Americans make decisions based on AI, but only 17% consistently check the answers (Clear Spark Digital survey, May 2026)",
+  "url": "https://natlawreview.com/press-releases/nearly-80-americans-make-decisions-based-ai-only-17-consistently-check"
  }
 }

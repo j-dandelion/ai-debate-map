@@ -63,18 +63,27 @@
    "s": 2,
    "x": "The lawyers sanctioned for fake citations knew they should verify them. 'Automation bias', trusting machine output without checking, is a documented pattern.",
    "src": [
-    "iasr_sum"
+    "iasr_sum",
+    "aop_pg_2026",
+    "refs_userstudy",
+    "clearspark_2026"
    ],
    "n": [],
    "cx": "Whether people will actually check in practice.",
    "tk": "This is where the most care is needed, because models make mistakes that sound right. Use AI for things that are easy to check, and check whatever matters.",
    "kind": "facts",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "s0",
      "note": "People not checking, and what that does to their thinking."
     }
+   ],
+   "body": [
+    "This reply answers the advice to treat AI like a smart colleague whose work gets checked. It says that's how people should use it, not how they do: checking takes effort, and people tend to trust a machine's output without it, a documented pattern called automation bias. Even the lawyers sanctioned for fake citations knew they should verify.",
+    "Surveys and tests from 2026 point the same way. In a nationally representative UK study by the Association of Online Publishers, a publishers' trade body, only 26% of ChatGPT users said they would click at least one media link shown in an answer. In a separate user study posted as a preprint, people hovered over or clicked the sources in chatbot answers less than a quarter of the time on every platform tested. And Clear Spark Digital, a marketing firm, said in a May 2026 press release that 78.5% of 2,127 US adults it surveyed had let information from an AI tool shape a real-life decision, while only 17.4% of AI users said they always check it.",
+    "These are mostly self-reports, and not every answer needs checking. A further 2026 preprint found that whether people verify chatbot answers depends largely on the person.",
+    "The reply shows the colleague model asks more than most people do. It doesn't show checking can't become a habit."
    ]
   },
   {
