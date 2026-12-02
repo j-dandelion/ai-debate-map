@@ -2106,5 +2106,13 @@
  "espai2024_lw": {
   "title": "AI Impacts on LessWrong: What did AI researchers think at the end of 2024? (Sept 2026)",
   "url": "https://www.lesswrong.com/posts/62j5mPY8pFo2GD5fo/what-did-ai-researchers-think-at-the-end-of-2024-1"
+ },
+ "aim_a100_26": {
+  "title": "Analytics India Magazine: Why Nvidia’s six-year-old GPU is still making money (Silicon Data rental prices, 2026)",
+  "url": "https://analyticsindiamag.com/ai-features/why-nvidias-six-year-old-gpu-is-still-making-money"
+ },
+ "fwm_h100_26": {
+  "title": "FourWeekMBA: Nvidia H100 rent hits $2.88 an hour (Silicon Data index, Oct 2026)",
+  "url": "https://fourweekmba.com/ai-nvidia-h100-rent-hits-2-88-an-hour-up-44-since-december/"
  }
 }

@@ -205,19 +205,27 @@
    ]
   },
   {
-   "checked": "2026-11",
+   "checked": "2026-12",
    "id": "bb3a1a",
    "w": "d",
    "s": 2,
    "t": "Older chips keep earning",
    "x": "Chips don't stop working when a newer model comes out; they move to cheaper tasks. Nvidia says A100s it shipped six years ago are still running at full use.",
    "src": [
-    "a100_util"
+    "a100_util",
+    "aim_a100_26",
+    "fwm_h100_26"
    ],
    "n": [],
    "cx": "How long AI chips stay economically useful, and so how much of the build-out would survive a bust.",
    "kind": "facts",
-   "tk": "Both sides have evidence: old chips do keep running, and newer ones do make them worth less. Unlike fiber, though, most of the value here is in hardware that ages, so a bust would likely leave less useful infrastructure behind than the dot-com one did."
+   "tk": "Both sides have evidence: old chips do keep running, and newer ones do make them worth less. Unlike fiber, though, most of the value here is in hardware that ages, so a bust would likely leave less useful infrastructure behind than the dot-com one did.",
+   "body": [
+    "This reply answers the claim that chips age in years while fiber lasts decades, so overbuilt AI hardware would lose its value fast; critics such as Michael Burry argue that long depreciation schedules flatter company profits.",
+    "It says older chips don't stop earning when newer ones arrive; they shift toward inference, running models rather than training them. Six-year-old A100 units still run near full capacity, Nvidia reports.",
+    "Rental prices in 2026 point the same way. On Silicon Data's index of H100 rentals from smaller cloud providers, the hourly price rose from $2.00 in December 2025 to $2.88 in October 2026, and its tracking shows A100 rental prices up about 20% since the start of 2026. A chip launched in 2020 commanding higher rents six years later doesn't fit a fast write-off.",
+    "The move claims that today's chips keep their earning power longer than critics assume. It doesn't show that this would survive a bust, and the bubble debate concerns what happens if demand falls."
+   ]
   },
   {
    "checked": "2026-11",
