@@ -23,3 +23,5 @@ print(sum(len(p.split()) for p in n['body']))
 # "collapsed" with effort falling past a point, replication summarized as "not purely" output limits,
 # LeCun and Bulletin lines reworded away from source wording, Amodei's bullish Davos forecast added
 # beside Hassabis for even treatment, trimmed.
+# Owner note mid-run (Dec 2, 00:22): 2025 sources may be outdated given 2026's pace. Apple 2025 result
+# now names the early-2025 models tested and says they're over a year old; effort detail dropped for length.
