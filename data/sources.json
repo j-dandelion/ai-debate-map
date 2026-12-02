@@ -2362,5 +2362,21 @@
  "bocconi_openai26": {
   "title": "OpenAI: What students gain from ChatGPT and critical-thinking training (Aug 2026; Bocconi University with OpenAI Economic Research)",
   "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/"
+ },
+ "stanford_companions26": {
+  "title": "Stanford Report: AI companions may worsen loneliness for vulnerable users (Aug 2026)",
+  "url": "https://news.stanford.edu/stories/2026/08/ai-companions-chatbots-loneliness-research"
+ },
+ "psypost_longit26": {
+  "title": "PsyPost: Turning to chatbots when lonely may exacerbate feelings of loneliness (May 4, 2026; 12-month longitudinal survey)",
+  "url": "https://www.psypost.org/turning-to-chatbots-when-lonely-may-exacerbate-feelings-of-loneliness-study-finds/"
+ },
+ "ggsc_ubc26": {
+  "title": "Greater Good (UC Berkeley): Can chatbots really relieve loneliness? (2026; on a UBC study of 275 first-year students)",
+  "url": "https://greatergood.berkeley.edu/article/item/can_chatbots_really_relieve_loneliness"
+ },
+ "mit_companion_survey": {
+  "title": "Liu et al., MIT Media Lab: Chatbot companionship, usage patterns and loneliness in active users (survey of 404, arXiv)",
+  "url": "https://arxiv.org/html/2410.21596v3"
  }
 }

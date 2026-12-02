@@ -110,13 +110,23 @@
    "x": "In a four-week study of nearly 1,000 people by MIT and OpenAI, heavier daily use went with more loneliness and more dependence; the authors say this is a link, not proof of cause. In the Common Sense survey, about a third of teens found talking to AI as satisfying as talking to friends, or more so.",
    "src": [
     "mit_affect",
-    "cs_companions"
+    "cs_companions",
+    "stanford_companions26",
+    "psypost_longit26",
+    "ggsc_ubc26",
+    "mit_companion_survey"
    ],
    "n": [],
    "checked": "2026-12",
    "cx": "Whether heavy users turn to chatbots because they're lonely, or grow lonelier because of them.",
    "tk": "For most users, chatbots sit alongside friends. The worry is the heaviest users, and the research can't yet tell which way the cause runs.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers the claim that for most people chatbots supplement friendships rather than replace them. It says the worry is the heaviest users: in a four-week study of nearly 1,000 people by MIT and OpenAI, heavier daily use went with more loneliness and dependence, though the authors call that a link, not proof of cause.",
+    "Several 2026 studies point the same way. Among 1,131 Character.AI users surveyed by Stanford researchers, those with small offline social circles reported more loneliness after using the bots for emotional support. A 12-month survey study linked loneliness with social chatbot use, and found people who increased their use tended to report more emotional isolation later. In a University of British Columbia study of 275 first-year students, only those who texted a random fellow student for two weeks became less lonely; those texting a chatbot built to act as an ideal friend didn't.",
+    "A 2024 MIT survey of 404 regular companion-chatbot users found mixed results: use alone didn't predict loneliness, and outcomes depended on the person, with some users gaining social confidence while others risked further isolation.",
+    "The reply shows heavy use and loneliness often travel together, especially for people with few other connections. It doesn't settle which causes which."
+   ]
   },
   {
    "id": "h2b",
