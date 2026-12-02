@@ -138,6 +138,11 @@ Reviewers and runs keep catching the same problems. Check for these before revie
 - **Re-parented replies.** When a reply moves, remove `cx`, `tk` and `kind` from its new parent if that parent is no longer an end point; `check.js` errors otherwise.
 - **Style tics.** Avoid piling up "X, not Y", "rather than" and "instead of" (`check.js` warns on the first). Don't run a bulk rewording pass without the owner asking; one was reverted.
 - **Narrated times.** Times in the log come from the clock, not from memory.
+- **Stale capability evidence.** AI is moving fast (the owner noted on Dec 2, 2026 that 2026 has been a huge year). For claims about what AI can do, costs, uses or how widely it's adopted, look for a 2026 source first. If only an older one exists, date it in the text and name the models it tested. research/notes/stale-2025-sweep.md lists candidates.
+- **Copying from sources.** Reviewers catch sentences that keep a source's subject and verb clause by clause, in nearly every unit. Reword before review, and quote a short phrase in marks when the exact words matter.
+- **Building from a dirty tree.** Build dist/ only from a clean tree: stash unreviewed edits first, or the published page carries unreviewed text.
+- **Reviewer subagents and tools.** Tell reviewers to read files only and not use scheduling or reminder tools. A Dec 2 reviewer created a stray scheduled reminder.
+- **Fetching.** WebFetch only URLs that came up in a search result in this session. Other URLs can need an approval nobody is there to give.
 
 ## Cross-debate links (`xr`)
 - A link goes from the specific move whose argument is argued out elsewhere, to the move or debate that argues it. The map draws a line between two debates when any move links them, so each link must earn that line.

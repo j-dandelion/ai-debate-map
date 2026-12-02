@@ -1966,5 +1966,9 @@
  "kff_aihealth26": {
   "title": "KFF: Poll finds 1 in 3 adults turning to AI chatbots for health information (Mar 2026)",
   "url": "https://www.kff.org/health-information-trust/poll-1-in-3-adults-are-turning-to-ai-chatbots-for-health-information-equaling-the-share-who-use-social-media-for-health/"
+ },
+ "ge_plateau26": {
+  "title": "Ge, Bastani and Bastani (Penn): Are AI Capabilities Increasing Exponentially? A Competing Hypothesis (arXiv, Feb 2026)",
+  "url": "https://www.arxiv.org/pdf/2602.04836"
  }
 }

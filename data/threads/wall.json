@@ -54,13 +54,19 @@
    "x": "Bigger models are paying off less, good training text is running out, and some big releases, like GPT-5 in 2025, brought only modest gains on benchmarks. Yoshua Bengio has warned the field could hit a wall nobody foresees.",
    "src": [
     "marcus_wall",
-    "wall_futurism"
+    "wall_futurism",
+    "ge_plateau26"
    ],
    "n": [
     "wl1a",
     "wl1b"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The skeptic's case is about the old recipe for progress: make models bigger and train them on more text. Critics say each step up now buys less, that good training text is running short, and that some big 2025 releases, such as GPT-5, brought only modest gains on benchmarks. Gary Marcus argued in a February 2025 Fortune column that pure scaling had failed to produce AGI, and Yoshua Bengio has also warned of a coming barrier.",
+    "A 2026 paper sharpens the statistical point. In a February preprint, Haosen Ge, Hamsa Bastani and Osbert Bastani of the University of Pennsylvania argued that METR's exponential-growth finding is not well supported, because a curve that levels off fits its task-length data about as well. Their S-shaped fit put the turning point on June 6, 2025, already passed, and they treat a near-term plateau as a live possibility if no breakthroughs follow. They say they aim to show how fragile exponential forecasts are rather than to issue a definitive forecast. The preprint came before METR's later data, including a 12-hour horizon reported in May 2026.",
+    "The replies point to outside trackers that report the climb continuing through late 2026, to the newest data showing no slowdown yet, to new methods such as reasoning models and agents, and to AI that now helps with AI research. The move claims that the recipe behind recent gains is weakening, but it doesn't claim progress has stopped."
+   ]
   },
   {
    "id": "wl1a",
