@@ -19,12 +19,17 @@
     "et1",
     "et2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ok0",
      "note": "The personal question: is it okay to use AI at all."
     }
+   ],
+   "body": [
+    "This question moves the debate from whether to use AI to what would make a particular product acceptable. Some objections on the map concern how products are built and run, so they can be read as conditions a product could meet or fail. Others concern AI as such, and no product change would answer them.",
+    "The conditions fall into two groups. One is about where the training data came from: whether creators consented, whether they were paid, and whether pirated copies were used. The other is about how a product behaves and who answers for it: labeling what is machine-made, what happens to users' data, outside safety testing, protecting children, and liability when foreseeable harm happens.",
+    "The replies test the checklist from two directions. One asks whether strict conditions would hand the field to the few companies that can afford them. The other says much of the list is becoming a baseline rather than an extra demand on one product, pointing to state chatbot laws and EU labeling rules. For people who object to AI on grounds no product change could meet, the map's debate on never using AI is the place to look."
    ]
   },
   {
@@ -63,8 +68,11 @@
    "w": "d",
    "t": "That would favor the biggest companies",
    "s": 2,
-   "x": "Only giant firms can afford to license everything, which could shut out smaller and open developers.",
-   "src": [],
+   "x": "Licensing everything could favor the biggest firms, given high deal prices, and squeeze out smaller and open developers.",
+   "src": [
+    "qz_licensing",
+    "peukert_promarket"
+   ],
    "n": [],
    "xr": [
     {
@@ -75,7 +83,13 @@
    "cx": "Whether fair data practices and open competition can coexist.",
    "tk": "That's a real tension. Group licensing schemes, like the ones that already exist for music, might ease it.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply warns that a strict consent-and-payment rule could backfire. If every work used in training had to be licensed, only companies with large budgets and legal teams could comply, and smaller labs, universities and open-model projects could be pushed out, leaving the field to the firms the rule was meant to restrain.",
+    "Deal prices show the scale. OpenAI's five-year deal with News Corp was reported in 2024 at more than $250 million, Google's deal with Reddit was reported at about $60 million a year in early 2024, and Amazon's deal with The New York Times was reported at $20 million to $25 million a year. In a November 2025 ProMarket essay, Christian Peukert of the University of Lausanne contends that licensing contracts raise fixed costs and lock in near-exclusive access, so big firms gain and both AI and content markets become more concentrated.",
+    "Peukert's proposed fix is a statutory or collective license: AI firms could train on copyrighted web material for a regulated fee, administered by a public authority or collecting body, with larger firms paying a bigger share. It doesn't ask each rights holder for consent, so it answers the consent question differently rather than arranging consent and payment more fairly.",
+    "The reply claims that licensing everything would raise the cost of entry. It doesn't claim that smaller developers can't train useful models on openly licensed data. The map's copy debate cites researchers who trained 7-billion-parameter models only on public-domain and openly licensed text and found them competitive with older models trained on unlicensed text."
+   ]
   },
   {
    "id": "et2",

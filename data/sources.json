@@ -1902,5 +1902,13 @@
  "fas_backup": {
   "title": "Federation of American Scientists: Advance AI with cleaner air and healthier outcomes (Jun 2025)",
   "url": "https://fas.org/publication/advance-ai-with-cleaner-air-and-healthier-outcomes/"
+ },
+ "qz_licensing": {
+  "title": "Quartz: The new economics of AI training data (licensing deal values)",
+  "url": "https://qz.com/ai-training-data-pricing-licensing-deals-market-052126"
+ },
+ "peukert_promarket": {
+  "title": "ProMarket (Christian Peukert): Content licensing agreements will concentrate markets without standardized access (Nov 2025)",
+  "url": "https://www.promarket.org/2025/11/20/content-licensing-agreements-will-concentrate-markets-without-standardized-access/"
  }
 }
