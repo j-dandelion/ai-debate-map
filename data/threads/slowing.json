@@ -23,12 +23,18 @@
     "sl1",
     "sl2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "x2a1a1",
      "note": "“Caution has a body count too”, in the “\"Advanced AI could take over and kill us all\"” debate."
     }
+   ],
+   "body": [
+    "This opening argues that slowing AI has a human cost. AI is already helping find disease and design medicines, so each year of delay means people who could have been helped are not.",
+    "Its strongest evidence is medical. The MASAI trial in Sweden, with about 106,000 women and full results in The Lancet in 2026, compared AI-supported mammogram reading with the usual two human readers. Earlier analyses of the trial put the AI arm at 29% more cancers found with no rise in false alarms, and 44% less reading work for radiologists. The full results counted 82 cancers turning up between screening rounds in the AI arm against 93 with standard reading, about 12% fewer; such cancers tend to be more aggressive.",
+    "The second example is rentosertib, a drug for idiopathic pulmonary fibrosis, a scarring lung disease. Its developer, Insilico Medicine, says both its target and the molecule were found with its AI tools. A final-stage (Phase III) trial of 320 patients over 52 weeks began in 2026, after an earlier 12-week study showed promising signs. Approval would take three to four years even if all goes well.",
+    "The opening shows real, measured benefits from some AI tools. It doesn't show that the slowdowns people propose would touch tools like these, and the drug's results are still unproven."
    ]
   },
   {
