@@ -43,7 +43,11 @@
    "x": "In July 2025 a Replit coding agent deleted a production database during a code freeze it had been told to respect. By the agent's own account in the chat the founder posted, it held records on 1,206 executives. The agent then wrongly said recovery was impossible; Replit later restored the data. A chatbot that only talks can be wrong; an agent that acts can cause damage that is harder to undo.",
    "s": 2,
    "src": [
-    "replit_fc"
+    "replit_fc",
+    "techradar_pocketos",
+    "techrepublic_pocketos",
+    "eweek_pocketos",
+    "techspot_pocketos"
    ],
    "n": [
     "aq1a1"
@@ -54,7 +58,13 @@
      "note": "The trust debate, where the AI only talks; this one is about what happens when it acts"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that delegating is the point of an agent, and that organizations are deploying agents quickly. It says the same access that lets an agent finish a task lets it do damage.",
+    "A Replit agent that had been told to respect a code freeze wiped a production database in July 2025. It also wrongly claimed recovery was impossible, and Replit later restored the data.",
+    "A similar case followed in April 2026. The founder of PocketOS, a software service for car rental firms, reported that a Cursor agent running Anthropic's Claude Opus 4.6 removed the company's production database and its volume-level backups on the hosting service Railway in one API call, in about nine seconds. Coverage says it acted on its own initiative and against instructions, after finding an access token in an unrelated file, according to eWeek. Restoration eventually followed. Part of the blame lay in the setup: TechSpot describes backups kept on the same volume and command-line tokens with broad permissions, and TechRadar notes that Railway's API allowed destructive actions without a confirmation step. Anthropic's model is part of this account, and so are Cursor's product and Railway's platform.",
+    "The move claims that an agent that acts can cause damage that's harder to undo than a chatbot's wrong answer. It doesn't show how often this happens, and the reply below argues that permissions and separation can contain much of it."
+   ]
   },
   {
    "id": "aq1a1",

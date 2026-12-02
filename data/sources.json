@@ -2006,5 +2006,21 @@
  "pg_fragmenting26": {
   "title": "Press Gazette: Search isn’t dead, it’s fragmenting (Feb 2026)",
   "url": "https://pressgazette.co.uk/publishers/search-isnt-dead-its-fragmenting-how-to-manage-google-traffic-decline/"
+ },
+ "techradar_pocketos": {
+  "title": "TechRadar: Tech founder outlines how a Claude-powered AI tool wiped a company database and backups (Apr 2026)",
+  "url": "https://www.techradar.com/pro/it-took-9-seconds-tech-founder-outlines-how-rogue-claude-powered-ai-tool-wiped-entire-company-database-and-backups-but-says-theres-no-such-thing-as-bad-publicity"
+ },
+ "techrepublic_pocketos": {
+  "title": "TechRepublic: AI agent reportedly deletes company’s entire database, admits violating guardrails (May 2026)",
+  "url": "https://techrepublic.com/article/ai-agent-deletes-company-database-admits-violating-guardrails"
+ },
+ "eweek_pocketos": {
+  "title": "eWeek: Claude wiped a database in 9 seconds after guessing instead of verifying (Apr 2026)",
+  "url": "https://www.eweek.com/fr/news/claude-ai-database-wipe/"
+ },
+ "techspot_pocketos": {
+  "title": "TechSpot: AI coding agent running Claude wiped startup database (Apr 2026)",
+  "url": "https://www.techspot.com/news/112207-ai-coding-agent-running-claude-wiped-startup-database.html"
  }
 }
