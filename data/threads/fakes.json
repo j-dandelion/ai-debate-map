@@ -16,19 +16,27 @@
    "s": 3,
    "x": "Deepfake scams, fake news, cloned voices and nonconsensual sexual images.",
    "src": [
-    "deepfake"
+    "deepfake",
+    "surfshark_nov26",
+    "surfshark_nov26_origins"
    ],
    "n": [
     "d1",
     "d3"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Each harm listed is well documented.",
    "xr": [
     {
      "to": "sp0",
      "note": "Low-quality and fake content flooding feeds."
     }
+   ],
+   "body": [
+    "This opening argues that AI floods the world with fakes: scams using cloned faces and voices, fabricated news, and sexual images of real people made without their consent. Its point is that convincing fakes once took skill and time, and now take little of either.",
+    "A running count comes from Surfshark, a VPN company that combines data from the AI Incident Database, Resemble AI and the OECD. Its November 2026 update counted 2,430 deepfake incidents from January 2020 to September 2026, across 114 countries, roughly nine in ten of them from 2024 onward. January to September 2026 saw 809 incidents, up 24% on the same stretch of 2025. Fraud made up 768 of the incidents, with an estimated $3.91 billion in losses since 2020, $972 million of it in 2026 so far.",
+    "These counts only include cases that were reported publicly, and losses only where a figure was given, so they likely understate the problem; they also depend on how the trackers find and classify cases.",
+    "The opening shows fakes are spreading fast and costing real money. It doesn't show which harms matter most, which the replies below argue about, starting with elections."
    ]
   },
   {

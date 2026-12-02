@@ -2250,5 +2250,13 @@
  "clearspark_2026": {
   "title": "National Law Review press release: Nearly 80% of Americans make decisions based on AI, but only 17% consistently check the answers (Clear Spark Digital survey, May 2026)",
   "url": "https://natlawreview.com/press-releases/nearly-80-americans-make-decisions-based-ai-only-17-consistently-check"
+ },
+ "surfshark_nov26": {
+  "title": "Surfshark: Deepfakes cost billions as incidents hit 114 countries (Nov 10, 2026; VPN company compiling public incident databases)",
+  "url": "https://surfshark.com/research/chart/deepfake-fraud-countries"
+ },
+ "surfshark_nov26_origins": {
+  "title": "Surfshark: Deepfake fraud origins (Nov 2026)",
+  "url": "https://surfshark.com/research/chart/deepfake-fraud-origins"
  }
 }
