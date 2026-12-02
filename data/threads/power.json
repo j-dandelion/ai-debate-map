@@ -14,15 +14,17 @@
    "w": "c",
    "t": "AI concentrates power in a few companies",
    "s": 3,
-   "x": "The biggest cloud companies could spend up to about $700 billion on AI in 2026. The eight largest companies, all tech firms with AI ambitions, make up nearly half the S&P 500.",
+   "x": "The four biggest cloud companies were expected to spend about $760 billion on capital investment in 2026, up from $413 billion in 2025. The eight largest companies, all tech firms with AI ambitions, make up nearly half of the S&P 500.",
    "src": [
-    "conc"
+    "conc",
+    "statista_capex_q2",
+    "jefferies_share"
    ],
    "n": [
     "k1",
     "k2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Specific, sourced spending and market figures.",
    "xr": [
     {
@@ -37,6 +39,12 @@
      "to": "bb2a",
      "note": "“Demand is concentrated and partly circular”, in the “Is AI a financial bubble, and what happens if it pops?” debate."
     }
+   ],
+   "body": [
+    "This opening argues that AI concentrates power in a few companies. Building the most capable systems takes so much money, computing power and data that only a handful of firms can do it, and the rest of the economy comes to depend on them.",
+    "Spending in 2026 shows the scale. After their mid-year earnings, Microsoft, Alphabet, Amazon and Meta were expected to spend about $760 billion on capital investment in 2026, up from $413 billion in 2025, Statista reported, linking part of the rise to higher chip prices. Earlier in the year, Axios counted the eight largest companies, all tech firms with AI ambitions, at nearly half the value of the S&P 500 stock index, and cited JPMorgan's estimate that AI stocks produced about 70% of the index's gains in 2025.",
+    "Markets have shifted somewhat since. A Jefferies report, as relayed by Tribune India, put the four biggest cloud companies and Nvidia at 24.7% of the S&P 500's value in 2026, down from a record 27.4% in November 2025.",
+    "The opening shows money and market value piling up in a few firms. It doesn't show that this turns into power over people's lives, which the replies below argue about."
    ]
   },
   {

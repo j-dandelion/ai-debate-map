@@ -2266,5 +2266,13 @@
  "register_voiceclone": {
   "title": "The Register: Consumer Reports calls out slapdash AI voice-cloning safeguards (Mar 2025)",
   "url": "https://www.theregister.com/2025/03/10/ai_voice_cloning_safeguards/"
+ },
+ "statista_capex_q2": {
+  "title": "Statista: Capital expenditure of Meta, Alphabet, Amazon and Microsoft (after Q2 2026 earnings)",
+  "url": "https://www.statista.com/chart/35046/"
+ },
+ "jefferies_share": {
+  "title": "Tribune India: Investor concerns over AI capex returns may grow as Big Tech market leadership weakens, Jefferies (2026)",
+  "url": "https://www.tribuneindia.com/news/business/investor-concerns-over-ai-capex-returns-may-grow-as-big-tech-market-leadership-weakens-jefferies/"
  }
 }
