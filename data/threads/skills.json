@@ -17,12 +17,15 @@
    "x": "Handing off writing and problem-solving lets those skills weaken.",
    "src": [
     "mit_brain",
-    "iasr_sum"
+    "iasr_sum",
+    "crutch_rct",
+    "osu_johnny",
+    "bocconi_openai26"
    ],
    "n": [
     "s1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "fa5",
@@ -36,6 +39,12 @@
      "to": "kd2a",
      "note": "The same worry applied to children learning the basics"
     }
+   ],
+   "body": [
+    "This opening argues that relying on AI weakens people's thinking. When a tool does the writing and problem-solving, people practice those skills less, and skills that aren't used fade.",
+    "Some studies point that way. In a randomized trial with 120 undergraduates, some were assigned to study with ChatGPT and others with traditional methods, and knowledge was tested by surprise 45 days later; per the paper, AI help may ease early learning yet weaken the effort that lasting learning needs. A January 2026 survey study by Oregon State University researchers linked students' trusting, routine use of generative AI to lower cognitive engagement in their STEM courses, including reflection, the drive to understand and critical thinking.",
+    "Other evidence is more mixed. In a 2026 randomized experiment with more than 1,000 students, run by Bocconi University researchers with OpenAI's economic research team, giving students ChatGPT raised the polish and logical coherence of their answers, while a causal-reasoning exercise yielded more unique ideas; the two helped in different ways. OpenAI took part in that study.",
+    "The studies suggest routine reliance on AI may carry a learning cost. They don't show that every use does, which the replies below argue about."
    ]
   },
   {

@@ -2350,5 +2350,17 @@
  "constructconnect_water": {
   "title": "ConstructConnect: AI data center boom is running into America’s water problem (Jun 2026)",
   "url": "https://news.constructconnect.com/ai-data-center-boom-is-running-into-americas-water-problem"
+ },
+ "osu_johnny": {
+  "title": "Choudhuri et al.: Why Johnny can’t think, GenAI’s impacts on cognitive engagement (Oregon State University, arXiv preprint, Jan 2026)",
+  "url": "https://arxiv.org/abs/2601.22430"
+ },
+ "crutch_rct": {
+  "title": "ChatGPT as a cognitive crutch: randomized trial of knowledge retention in undergraduates (journal article, hosted by CSU East Bay)",
+  "url": "https://www.csueastbay.edu/writing/files/docs/chat-gpt-as-cognitive-crutch.pdf"
+ },
+ "bocconi_openai26": {
+  "title": "OpenAI: What students gain from ChatGPT and critical-thinking training (Aug 2026; Bocconi University with OpenAI Economic Research)",
+  "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/"
  }
 }
