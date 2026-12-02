@@ -1882,5 +1882,21 @@
  "econofact_ai_sp": {
   "title": "EconoFact: Have AI-related companies driven stock gains since ChatGPT? (Mar 2026; JPMorgan Sept 2025 analysis)",
   "url": "https://econofact.org/factbrief/fact-check-have-ai-related-companies-driven-stock-gains-since-the-launch-of-chatgpt"
+ },
+ "agi_leaders_4wk": {
+  "title": "FourWeekMBA: Hassabis's AGI clock falls to 2-3 years; how rivals compare (Oct 2026; WSJ and Amodei essay)",
+  "url": "https://fourweekmba.com/ai-hassabiss-agi-clock-falls-to-2-3-years-how-rivals-compare/"
+ },
+ "agi_davos": {
+  "title": "Fortune: Hassabis, Amodei and LeCun on AGI at Davos (Jan 2026)",
+  "url": "https://fortune.com/2026/01/23/deepmind-demis-hassabis-anthropic-dario-amodei-yann-lecun-ai-davos/"
+ },
+ "iasr_ip": {
+  "title": "Inside Privacy (Covington): International AI Safety Report 2026 examines capabilities, risks and safeguards",
+  "url": "https://www.insideprivacy.com/artificial-intelligence/international-ai-safety-report-2026-examines-ai-capabilities-risks-and-safeguards/"
+ },
+ "metr_sol": {
+  "title": "METR: GPT-5.6 Sol evaluation (Jun 2026)",
+  "url": "https://metr.org/blog/2026-06-26-gpt-5-6-sol/"
  }
 }

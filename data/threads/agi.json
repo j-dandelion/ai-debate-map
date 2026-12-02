@@ -14,17 +14,19 @@
    "w": "d",
    "t": "Human-level AI is only a few years away",
    "s": 2,
-   "x": "Lab leaders talk about AGI within years, forecasters keep moving their dates earlier, and measured capabilities keep compounding.",
+   "x": "Lab leaders talk about AGI within years, forecasters have mostly moved their dates earlier, and measured capabilities keep compounding.",
    "dp": "AGI (artificial general intelligence) usually means AI that can do most cognitive work as well as people. Definitions vary a lot, which is part of the disagreement.",
    "src": [
     "agi_80k",
-    "metr_th"
+    "metr_th",
+    "agi_leaders_4wk",
+    "agi_davos"
    ],
    "n": [
     "ag1",
     "ag2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ri0",
@@ -34,6 +36,12 @@
      "to": "wl0",
      "note": "Whether progress is slowing."
     }
+   ],
+   "body": [
+    "The argument rests on three signals that point the same way: what the people building these systems say, what forecasters predict, and what measurements show.",
+    "Lab leaders, speaking about their own companies' work, give short timelines. In a January 2026 essay, Anthropic's chief executive, Dario Amodei, wrote that what he calls powerful AI, smarter than a Nobel Prize winner across most relevant fields, could be as little as one to two years away, though it could also be considerably further out. At the World Economic Forum that month, Google DeepMind's Demis Hassabis gave a 50% chance of AGI (human-level AI) within the decade, though not from models built like today's, and in a later talk said one or two more breakthroughs may be needed. A summary of an October Wall Street Journal profile gives his current view as two to three years.",
+    "Forecasters have moved too. A review by 80,000 Hours, a nonprofit focused on careers and AI risk, found that the groups it tracked had shortened their estimates in recent years. On Metaculus, a forecasting site, the median fell from about 50 years away in 2020 to a 50% chance by 2033, as of February 2026, though it rose by about two years in the latest year. Measured capability compounds as well: METR, an outside evaluator, finds that the length of software tasks AI agents can complete about half the time doubled roughly every seven months from 2019 to 2025, and faster since 2023.",
+    "The move claims a few years is a serious possibility, not a certainty. The same review rates none of these forecasts as especially dependable, the leaders define AGI differently, and METR's tasks are mostly software work. The replies take up the track record and the incentives behind the leaders' claims."
    ]
   },
   {
@@ -52,7 +60,7 @@
    "body": [
     "This reply answers the claim that human-level AI is only a few years away. The parent says lab leaders talk about AGI within years, forecasters keep moving their dates earlier, and measured capabilities keep compounding.",
     "The reply says these forecasts have no track record. It says there's no agreed definition of AGI and no history of settled AGI forecasts to check anyone's accuracy against, and that RAND notes the field lacks the basic tools to calibrate these predictions.",
-    "The reply below says uncertain isn't the same as far off. It says the Metaculus forecasting community, about 1,900 people, puts general AI around 2030, and that you don't need a precise date to prepare."
+    "The reply below says uncertain isn't the same as far off. It says Metaculus forecasters, as of February 2026, put a 25% chance on general AI by 2029 and 50% by 2033, and that you don't need a precise date to prepare."
    ]
   },
   {
@@ -60,15 +68,20 @@
    "w": "d",
    "t": "Uncertain isn't the same as far off",
    "s": 2,
-   "x": "The Metaculus forecasting community, about 1,900 people, puts general AI around 2030. You don't need a precise date to prepare.",
+   "x": "As of February 2026, Metaculus forecasters put a 25% chance on general AI by 2029 and 50% by 2033. You don't need a precise date to prepare.",
    "src": [
-    "agi_etc"
+    "agi_80k"
    ],
    "n": [],
    "cx": "How to plan when experts disagree and nobody has a track record.",
    "tk": "The sensible plan is to prepare for 'possibly soon' without betting everything on it. Being caught unprepared would be costly, and so are decisions driven by hype.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply accepts that no AGI forecast has a track record, and argues that uncertainty cuts both ways. If the date can't be pinned down, it could come sooner as easily as later, and preparing for a risk doesn't require knowing exactly when it arrives.",
+    "Forecasting groups give a sense of the range. On Metaculus, a forecasting site, the community put a 25% chance on general AI by 2029 (up from 2027 a year earlier) and 50% by 2033, as of February 2026, according to a review by 80,000 Hours. The review adds that the question may ask too much on robotics and too little on long, independent work, and that the people forecasting may care unusually much about AI. A 2023 survey of published AI researchers put a 50% chance on high-level machine intelligence by 2047, 13 years earlier than the 2022 survey.",
+    "The move claims timelines are uncertain but not necessarily distant, which it says is enough to justify preparing now. It doesn't claim any of these dates is reliable."
+   ]
   },
   {
    "id": "ag2",
@@ -92,24 +105,25 @@
    "body": [
     "This reply answers the claim that human-level AI is only a few years away. The parent says lab leaders talk about AGI within years, forecasters keep moving their dates earlier, and measured capabilities keep compounding.",
     "The reply says the labs have reasons to hype. Talk of AGI (human-level AI) helps raise money and recruit talent, critics argue it inflates company valuations, and it says executives' timelines have slipped before.",
-    "The reply below says independent researchers report fast progress too. It says it isn't only companies saying this, and that independent evaluators like METR and the International AI Safety Report also document fast capability gains."
+    "The reply below says outside evaluators report fast progress too. It says it isn't only companies saying this, and that outside evaluators like METR and the International AI Safety Report also document fast capability gains."
    ]
   },
   {
    "id": "ag2a",
    "w": "d",
-   "t": "Independent researchers report fast progress too",
+   "t": "Outside evaluators report fast progress too",
    "s": 2,
-   "x": "It isn't only companies saying this. Independent evaluators like METR and the International AI Safety Report also document fast capability gains.",
+   "x": "It isn't only companies saying this. Outside evaluators like METR and the International AI Safety Report also document fast capability gains.",
    "src": [
-    "iasr_cap",
-    "metr_th"
+    "metr_th",
+    "iasr_ip",
+    "metr_sol"
    ],
    "n": [],
    "cx": "How much to discount predictions from people who profit from them.",
    "tk": "Discount the companies' timelines, but don't dismiss them. Independent measurements point the same way, if not at the same speed.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "ri1a1",
@@ -119,6 +133,12 @@
      "to": "x1a",
      "note": "The risk debate's account of fast capability gains."
     }
+   ],
+   "body": [
+    "The reply answers the charge of hype by pointing to measurements made outside the companies.",
+    "METR, which tests AI systems for the labs and others, measures how long a software task, in human working time, an AI agent can complete about half the time. In its January 2026 update, that length had doubled about every seven months from 2019 to 2025, and about every 131 days, roughly four months, since 2023. The International AI Safety Report 2026, written by more than 100 experts led by Yoshua Bengio, found that capabilities kept improving, with reasoning models (systems that work through problems step by step) gaining in math, coding and science.",
+    "These evaluators aren't fully separate from the labs. METR's evaluations run under standard confidentiality agreements. For its June 2026 report on OpenAI's GPT-5.6 Sol, OpenAI's communications and legal team had to approve the post, and OpenAI could have blocked conclusions that relied on non-public information; METR says the review covered confidentiality, not its safety findings, and that the evaluation shouldn't count as robust oversight. The sources found don't say what terms apply to evaluations of other labs' models. METR also notes that few of its tasks remain beyond the newest models, and the safety report finds progress uneven, with agents still unreliable on long, multi-step work.",
+    "The move claims that outside groups also document fast progress, though not wholly independently of the labs. It doesn't show that the trend will continue, or that it leads to human-level AI."
    ]
   }
  ]
