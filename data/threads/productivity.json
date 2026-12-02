@@ -13,7 +13,7 @@
    "id": "pd0",
    "w": "d",
    "t": "AI makes workers much more productive",
-   "s": 3,
+   "s": 2,
    "x": "In a study of more than 5,000 customer-support agents, AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
    "src": [
     "genai_work"
@@ -23,7 +23,6 @@
     "pd2"
    ],
    "checked": "2026-11",
-   "why": "A large, well-designed field study with a measured effect.",
    "xr": [
     {
      "to": "j2",

@@ -96,3 +96,29 @@ Every strong reply (rated 3) to an opposite-side move was compared with its pare
 - **Open:** e1 rests on Google's own per-prompt figure, which is the same self-reporting concern raised against sf1. The text names the source, and it stays strong because the replies change the question rather than dispute the figure.
 
 The strong counts above were taken before this audit: after it, the skeptical side has three fewer strong moves.
+
+## Blind re-rating of a 10% sample, December 1, 2026
+
+The owner OK'd a separate AI agent for this (Dec 1, 2026). Two independent raters (Haiku) each got 30 moves with their ratings removed: the move, its in-depth body, the titles of its sources, the move it answers, and its replies. They applied the rubric above and had no web access, so they judged evidence from the text and source titles only. The sample was drawn with a fixed seed and weighted toward strong moves, since the strong gap between sides is the open question: 15 strong, 13 solid and 2 weak from each side. One rating (d2a1) came back missing, so 59 were compared. Inputs and outputs are in `research/blind-2026-12/`.
+
+**Result.** The blind raters were stricter than the map, and about equally strict with both sides:
+
+| | Skeptical (29) | Favorable (30) |
+|---|---|---|
+| Same rating | 15 | 17 |
+| Blind rating lower | 11 | 11 |
+| Blind rating higher | 3 | 2 |
+| Map's strong moves the raters also called strong | 5 of 14 | 5 of 15 |
+
+So the sample doesn't show one side's moves being rated up more than the other's. It does suggest "strong" is applied more freely than an outside reader would, on both sides. Several of the raters' notes point to a title or summary that claims more than its source covers (pd0 and k0, for example).
+
+This change removes two strong moves, one from each side (x2a and pd0).
+
+**Disagreements of more than one step (4), re-checked against the rubric:**
+
+- **x2a "5% is enormous for extinction" (skeptical): strong to solid.** Blind: weak. The decision logic needs no facts, but the line that even the survey's critics don't put the risk at zero has no source, and the reply "Those numbers are made up" answers part of the move. Weak goes too far: no strong reply answers it.
+- **pd0 "AI makes workers much more productive" (favorable): strong to solid.** Blind: weak. The field study is large and well designed, but it covers customer-support agents, and the title claims workers in general (scope). Its replies are solid, so weak goes too far.
+- **sv2 "Fix how police use it instead of the tool" (favorable): kept strong.** Blind: weak. Its only reply (sv2a) is rated solid, so no reply answers it at full strength. sv2a's claim that many wrongful arrests happened in departments with policies needs a source; if one is found and sv2a becomes strong, re-check sv2.
+- **w1a1 "Then it's a question of where they're built" (favorable): kept strong, on a condition.** Blind: weak. The November 30 reply audit kept it after independent review, because the strong reply (siting is going badly) accepts its framing. But the rubric's evidence test needs its two factual lines ("national totals are manageable", closed-loop cooling "consumes almost nothing") to be in its source, and this run couldn't re-read that page. The next run checks them first; if the source doesn't support both, w1a1 drops to solid.
+
+The 23 one-step differences are recorded in the output files and aren't changed here. Several repeat the scope point and are worth a look when their debates are next deepened.

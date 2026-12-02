@@ -222,7 +222,7 @@
    "id": "x2a",
    "w": "c",
    "t": "5% is enormous for extinction",
-   "s": 3,
+   "s": 2,
    "x": "You wouldn't board a plane with a 5% chance of crashing. Even critics of the survey's wording don't put the risk at zero.",
    "src": [
     "espai"
@@ -232,7 +232,6 @@
     "x2a2"
    ],
    "checked": "2026-11",
-   "why": "Sound logic about acting under risk; even skeptics of the survey don't claim zero.",
    "by": "People worried about extinction risk"
   },
   {
