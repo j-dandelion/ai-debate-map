@@ -2,6 +2,12 @@
 
 Owner note (Dec 2, 2026): AI development is accelerating very quickly, 2026 has been a huge year, and 2025 sources may be outdated. This list comes from a script: for each node in fast-moving debates, it takes the newest year in the titles and URLs of the node's sources. Many entries are fine as they are (history, law, definitions, or claims that don't depend on current capability). Work it as a queue: for capability, adoption, cost or usage claims, look for a 2026 source; if the claim still stands, date the older source in the text; if it's been overtaken, say so. Priority is a guess: capability claims in auto, wall, xrisk, benefits and energy first.
 
+## Worked so far (Dec 2, 2026 run)
+
+Updated with 2026 sources (each reviewed): x1 (Apple study dated), e1a/e1a1/e1a1a (IEA Apr 2026), bn1 (2026 math results), bn4a (Google threat reports), bn5 (Fed and KC Fed 2026), x1a1a2 and x1a1a2a (METR Sol), aq3 (CSA Apr 2026), aq1a (PocketOS Apr 2026), sp0 (Pew Aug 2026), sp2 (Chartbeat 2026, with Similarweb counterpoint), hl2 and hl2a (APA and KFF 2026), wl1 (Penn Feb 2026 preprint), tu0 (2026 tutor trials), d2a1a (TAKE IT DOWN in force May 2026), e6 and e6a (2026 e-waste estimates), s2a1 (2026 Gallup; title softened). bb3c is a false positive (a URL parameter looked like the year 2020).
+
+Still to check, roughly in order: mathai mr4/mr4a, xrisk x3a and x5 branch, x2a1a2/x2a1a2a, agents aq2a1/aq3a/aq3a1, aiart ar1a branch and ar2, art a1a/a2a, slop sp2a1/sp2a1a/sp3, health hl0, jobs j1 branch (mostly history; low priority), auto au1 branch (mechanism claims; low priority), productivity pd1/pd1a1, skills s1a1/s2a1a, tutor tu2, benefits bn1a1/bn3, energy e0, bubble bb3a1a, agi ag2, hype hp1.
+
 - `auto` au1a1 (s2, newest source 2023): People also fail in odd ways
 - `auto` au1a3 (s2, newest source 2023): Capability doesn't need human-like understanding
 - `auto` au1a3a (s2, newest source 2025): Different mechanisms can fail differently
