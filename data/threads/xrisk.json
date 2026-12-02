@@ -261,14 +261,22 @@
    "s": 2,
    "x": "You wouldn't board a plane with a 5% chance of crashing. Even critics of the survey's wording don't put the risk at zero.",
    "src": [
-    "espai"
+    "espai",
+    "espai2024",
+    "espai2024_lw"
    ],
    "n": [
     "x2a1",
     "x2a2"
    ],
-   "checked": "2026-11",
-   "by": "People worried about extinction risk"
+   "checked": "2026-12",
+   "by": "People worried about extinction risk",
+   "body": [
+    "This reply answers the claim that experts are split on how likely extinction is, since the 2023 survey of 2,778 researchers had half giving 5% or higher. It accepts the split and asks what the numbers would mean if they were roughly right.",
+    "The reply argues that for an outcome that can't be undone, a 5% chance is very high, the way a passenger wouldn't board a plane with a 5% chance of crashing. The critics quoted against the survey question its framing, mechanism and sample; none is quoted giving a figure of their own.",
+    "The next round, answered by 1,580 researchers in December 2024 and published in September 2026, asked about 'human extinction or similarly permanent and severe disempowerment'. The mean answer was 18%, a majority put it at 10% or above, and roughly one in three at 20% or above. The question is worded differently from 2023's, the response rate was 10%, and the authors note some non-response bias.",
+    "The move claims that even the lower estimates justify serious precautions. It doesn't claim the survey numbers are precise, and the reply below says the numbers are made up."
+   ]
   },
   {
    "id": "x2a1",
