@@ -17,19 +17,26 @@
    "x": "AI states false things with confidence. Courts worldwide have issued about 700 decisions dealing with AI-invented citations, most of them in 2025, and more than 220 US federal cases involving them appeared in the first three months of 2026 alone.",
    "src": [
     "halluc_bl",
-    "halluc_uic"
+    "halluc_uic",
+    "heise_halluc"
    ],
    "n": [
     "tr1",
     "tr2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Well documented in court records, at large and growing scale.",
    "xr": [
     {
      "to": "aq1a",
      "note": "What happens when the AI is allowed to act, not just answer"
     }
+   ],
+   "body": [
+    "This opening argues that AI chatbots can't be trusted, because they state false things with the same confidence as true ones, and nothing in the answer shows which is which.",
+    "Court cases offer a concrete record of the problem, because there a made-up source is easy to spot and has consequences. A database kept by Damien Charlotin, a Paris-based legal researcher, counted about 712 court decisions worldwide dealing with AI-invented citations or quotes by late 2025, about 90% of them written that year, Bloomberg Law reported. By April 2026 his count passed 1,300, heise online reported, citing NPR. More than 220 US federal cases involving such citations appeared in the first three months of 2026, by a University of Illinois Chicago law library count. Courts have sanctioned lawyers over them, and the Senate Judiciary chairman called out two judges for publishing faulty rulings of their own.",
+    "In Charlotin's view, though, people representing themselves file many of the flawed documents, and access to justice has still gained from the technology.",
+    "The opening shows false output is common enough to burden courts. It doesn't show AI is less reliable than other sources people use, or that checking can't fix it, which the replies below argue about."
    ]
   },
   {
