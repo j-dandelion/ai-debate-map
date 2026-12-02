@@ -1970,5 +1970,21 @@
  "ge_plateau26": {
   "title": "Ge, Bastani and Bastani (Penn): Are AI Capabilities Increasing Exponentially? A Competing Hypothesis (arXiv, Feb 2026)",
   "url": "https://www.arxiv.org/pdf/2602.04836"
+ },
+ "nber_khanmigo26": {
+  "title": "Oreopoulos and Low: One Click Away, AI tutoring with Khanmigo in a two-year school experiment (NBER Working Paper 35620, 2026)",
+  "url": "https://www.nber.org/papers/w35620"
+ },
+ "eedi_74_26": {
+  "title": "The 74: Five things you should know about the new AI tutor study (Eedi and Google DeepMind, 2026)",
+  "url": "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/"
+ },
+ "iza_poorschools26": {
+  "title": "IZA Discussion Paper 19025: Making AI tutoring work for poorer schools (Oct 2026)",
+  "url": "https://docs.iza.org/dp19025.pdf"
+ },
+ "learnlm_oct26": {
+  "title": "LearnLM Team (Google): AI tutoring randomised controlled trial report (Oct 2026)",
+  "url": "https://services.google.com/fh/files/misc/learnlm_oct26.pdf"
  }
 }

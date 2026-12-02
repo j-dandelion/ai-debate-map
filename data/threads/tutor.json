@@ -15,12 +15,17 @@
    "t": "AI tutors could transform education",
    "s": 2,
    "x": "One-on-one tutoring is one of the most effective ways to teach, and it has always been expensive. AI could give every student a patient tutor.",
-   "src": [],
+   "src": [
+    "nber_khanmigo26",
+    "eedi_74_26",
+    "learnlm_oct26",
+    "iza_poorschools26"
+   ],
    "n": [
     "tu1",
     "tu2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "kd0",
@@ -29,7 +34,7 @@
    ],
    "body": [
     "This opening starts from a long-standing observation: one-on-one tutoring is widely described as one of the most effective ways to teach, and its cost has kept it out of reach for most students. If AI can supply a patient tutor to every student, the cost barrier falls.",
-    "The argument is about potential, and leaves current use aside. It says the means to deliver individual attention at scale now exists.",
+    "Recent trials, still rare in classrooms, have started to test that potential. In a 10-week trial of 1,179 students in 10 UK public schools, a tutor run by the startup Eedi with Google DeepMind performed on a par with expert human tutors at correcting errors as they happened; Google's own report says that on a broader maths test, students gained about as much as with 10 weeks of standard remediation. In a two-year trial in 18 Tennessee middle schools, economists Philip Oreopoulos and Nina Low found that Khan Academy's tutor Khanmigo, set to coach rather than give answers, produced gains much like practice on the same platform with no AI tutor. An IZA discussion paper co-written by a World Bank economist cites trials in Ghana, Nigeria and Sierra Leone where AI-supported programs raised learning measured without AI, then notes limits to those results.",
     "The replies ask whether that potential is what is actually happening. One says a sizable share of students use chatbots to get the work done rather than to learn from it; about 1 in 10 teens say they do all or most schoolwork with AI's help. The other says learning needs struggle, and that tools which remove it may weaken memory and engagement."
    ]
   },
