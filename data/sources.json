@@ -2290,5 +2290,13 @@
  "umich_misfit": {
   "title": "Alharbi et al.: Misfitting with AI, how blind people verify and contest AI errors (ASSETS 2024)",
   "url": "https://par.nsf.gov/servlets/purl/10557171"
+ },
+ "hai_hiring_2026": {
+  "title": "Stanford HAI: AI hiring tools can yield racial bias and systemic rejection (May 26, 2026; Bommasani, Bana, Creel, Jurafsky, Liang)",
+  "url": "https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection"
+ },
+ "llm_hire_audit26": {
+  "title": "Can LLMs hire fairly? Racial bias in resume screening (arXiv preprint, 2026; audit of 14 models)",
+  "url": "https://arxiv.org/pdf/2606.28978"
  }
 }

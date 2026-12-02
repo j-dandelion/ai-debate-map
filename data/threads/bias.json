@@ -17,13 +17,15 @@
    "x": "Models trained on human data repeat human bias in hiring, lending and policing.",
    "dp": "In a University of Washington test of resume screening, the models favored names associated with white people 85% of the time, and never favored names associated with Black men over names associated with white men.",
    "src": [
-    "uw_bias"
+    "uw_bias",
+    "hai_hiring_2026",
+    "llm_hire_audit26"
    ],
    "n": [
     "b1",
     "b2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Extensively documented; no reply disputes that bias appears, only how it compares or whether it's improving.",
    "xr": [
     {
@@ -34,6 +36,12 @@
      "to": "sv1a",
      "note": "“Whether it works isn't the question”, in the “\"AI supercharges surveillance and policing\"” debate."
     }
+   ],
+   "body": [
+    "This opening argues that AI bakes in discrimination. Models learn from human records, so they repeat human bias in decisions about hiring, lending and policing, and they do it at scale and out of sight.",
+    "Hiring has much of the evidence. A 2024 University of Washington study had AI models rank resumes carrying names associated with different races and genders, and found they favored names associated with white people and with men. In May 2026, Stanford researchers reported an early large-scale look at hiring algorithms in practice, based on one vendor's recommendations across many employers; they found substantial racial disparities, with significant adverse impact on Black and Asian applicants, and warned that as one vendor comes to dominate screening in an industry, candidates may be more likely to be shut out everywhere.",
+    "The picture isn't fixed. A 2026 preprint auditing 14 language models found the direction of bias depended on the model's age, maker and size: in OpenAI's models, a small tilt toward white candidates in 2023 became a small tilt toward Black candidates in 2024 and none in 2026.",
+    "The opening shows biased outcomes from AI hiring tools are documented. It doesn't show they are worse than the human decisions they replace, which the replies below take up."
    ]
   },
   {
