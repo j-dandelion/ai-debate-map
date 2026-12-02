@@ -2034,5 +2034,17 @@
  "techspot_pocketos": {
   "title": "TechSpot: AI coding agent running Claude wiped startup database (Apr 2026)",
   "url": "https://www.techspot.com/news/112207-ai-coding-agent-running-claude-wiped-startup-database.html"
+ },
+ "k12dive_gallup26": {
+  "title": "K-12 Dive: Educators who use AI say it frees up time to interact with students (Walton Family Foundation-Gallup, Oct 2026)",
+  "url": "https://www.k12dive.com/news/educators-who-use-ai-say-it-frees-up-time-to-interact-with-students/833264/"
+ },
+ "edweek_genz26": {
+  "title": "Education Week: Survey reveals shifting Gen Z attitudes toward AI (Gallup Voices of Gen Z, Apr 2026)",
+  "url": "https://www.edweek.org/technology/frustration-anger-survey-reveals-shifting-gen-z-attitudes-toward-ai/2026/04"
+ },
+ "gallup_guidance26": {
+  "title": "Gallup: Teachers receive no formal guidance on AI (May 2026)",
+  "url": "https://news.gallup.com/poll/710534/teachers-receive-no-formal-guidance.aspx"
  }
 }

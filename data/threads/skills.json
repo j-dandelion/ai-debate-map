@@ -140,16 +140,25 @@
    "id": "s2a1",
    "w": "c",
    "s": 2,
-   "t": "Teachers use AI while many students are told not to",
-   "x": "In a 2025 Gallup survey, six in ten US public school teachers had used AI for their work, and weekly users said it saved them about six hours a week. A Northeastern student who found ChatGPT output in a professor's course notes asked for over $8,000 in tuition back; the university said no.",
+   "t": "Teachers use AI while many students still face limits on it",
+   "x": "Most K-12 educators now use AI for their work: 59% did in the 2025-26 school year, Gallup found, and in 2025 weekly users said it saved about six hours a week. A Northeastern student who found ChatGPT output in a professor's course notes asked for over $8,000 in tuition back; the university said no.",
    "src": [
     "gallup_teachers",
+    "k12dive_gallup26",
+    "gallup_guidance26",
+    "edweek_genz26",
     "northeastern_refund"
    ],
    "n": [
     "s2a1a"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the call for schools to change how they test, with oral exams, in-class writing and projects that use AI openly. It points to a double standard: teachers lean on AI while students face more limits on it.",
+    "Teacher use is now widespread. In Walton Family Foundation and Gallup surveys, six in ten public school teachers used AI for their work in 2024-25, and weekly users estimated saving 5.9 hours a week; in the 2025-26 school year, 59% of K-12 educators said they used AI tools. A Gallup survey of 2,069 public K-12 teachers, fielded in February and March 2026, found 18% had received any formal guidance from administrators. At Northeastern in 2025, a student who found ChatGPT output in a professor's notes sought a refund of over $8,000; the university declined.",
+    "The student side has shifted, though. In Gallup's Voices of Gen Z survey, reported by Education Week in April 2026, the share of its K-12 students who said their schools had AI rules for schoolwork rose in a year from 51% to nearly three-quarters, and about two-thirds of those students said AI is allowed in class.",
+    "The move claims that teachers using AI while restricting students looks like a double standard. It doesn't show the restriction is wrong, and the reply below argues that teachers already know the material while students are there to learn it."
+   ]
   },
   {
    "id": "s2a1a",
