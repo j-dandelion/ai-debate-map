@@ -2138,5 +2138,9 @@
  "control_call_aj": {
   "title": "Al Jazeera: 20 countries propose global oversight body to manage AI dangers (Sept 2026)",
   "url": "https://www.aljazeera.com/news/2026/9/20/20-countries-propose-global-oversight-body-to-manage-ai-dangers"
+ },
+ "control_call_followup": {
+  "title": "Government of Norway: Joint statement by Stubb and Støre on following up the call for control of frontier AI models (Oct 28, 2026)",
+  "url": "https://www.regjeringen.no/en/whats-new/joint-statement-how-to-follow-up-the-call-for-control-over-development-of-frontier-ai-models/id3186489/"
  }
 }

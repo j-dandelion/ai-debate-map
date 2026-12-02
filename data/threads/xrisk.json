@@ -418,12 +418,15 @@
    "t": "A ban can't be enforced against rivals",
    "s": 2,
    "x": "A ban can't be enforced against rival states or labs that don't sign, so in practice it would bind only the careful developers.",
-   "src": [],
+   "src": [
+    "control_call_2026",
+    "control_call_followup"
+   ],
    "n": [],
    "cx": "Whether countries can coordinate on AI the way they partly did on nuclear weapons.",
    "tk": "Hard but possible. Trying is better than treating the race as a law of physics.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "by": "AI optimists and national-security voices",
    "xr": [
     {
@@ -438,6 +441,7 @@
    "body": [
     "This reply asks a narrower question: could a ban like the one called for in 2025 be enforced against states or labs that don't sign? A statement asking for restraint has no way of checking who complies, and a rival that stays out gains an edge.",
     "Enforcement is the core of the point. Critics of a ban argue that without a way to verify compliance, the developers most likely to follow it are the careful ones, which leaves the field to those who do not.",
+    "The 2026 government call raised the same question rather than answering it. It asked UN members to explore an international body that could check compliance, without creating one, and neither the United States nor China signed it. At a follow-up meeting in October 2026, Finland's president and Norway's prime minister reported new countries signing on, with the goal of keeping up momentum and mapping workable next steps.",
     "The strongest reply is that hard is not impossible, and that treating the race as fixed helps make it so. Supporters of a ban point out that the alternative to coordination is not safety but the same race without limits, so an imperfect agreement may still be better than none. The disagreement is partly about feasibility and partly about whether the cost of an imperfect ban, holding back the careful, is worth its chance of binding the others."
    ]
   },
