@@ -38,12 +38,12 @@
    "w": "c",
    "s": 3,
    "t": "The gains go to capital, and capital is concentrated",
-   "x": "Workers' share of US income fell to 52.8% in mid-2026, the lowest since records began in 1947. The richest 10% of households own about 87% of stocks, so when AI lifts company values, most of the gain lands with them.",
+   "x": "Workers' share of US income fell to 52.8% in mid-2026, the lowest since records began in 1947. The richest 10% of households own about 87% of the stocks and mutual funds held outside workplace retirement plans, so when AI lifts company values, most of the gain on those holdings lands with them.",
    "by": "Labor economists, unions and progressive policymakers",
    "why": "Both figures are official statistics, and the move only claims where gains are going now, without claiming where they must go forever.",
    "body": [
     "AI is capital-heavy. Building it takes chips, data centers and power, paid for by a few very large companies, and running it takes far fewer workers than the work it replaces. When a company swaps payroll for software, the savings show up as profit, and profit goes to whoever owns the shares.",
-    "That is already the direction of travel. The share of US income going to workers' pay and benefits fell to 52.8% in the second quarter of 2026, the lowest since 1947, while corporate profits' share rose from about 7% in 1980 to nearly 12%. Ownership is lopsided too: Federal Reserve data show the top 10% of households hold about 87% of stocks.",
+    "That is already the direction of travel. The share of US income going to workers' pay and benefits fell to 52.8% in the second quarter of 2026, the lowest since 1947, while corporate profits' share rose from about 7% in 1980 to nearly 12%. Ownership is lopsided too: Federal Reserve data show the top 10% of households hold about 87% of stocks and mutual funds, a measure that leaves out workplace retirement plans such as 401(k)s.",
     "Economists Daron Acemoglu and Pascual Restrepo estimate that automation explains 50% to 70% of the change in the US wage structure since 1980. Workers whose tasks were automated saw their wages fall behind or drop outright.",
     "Most of the labor-share decline came before today's AI, so this move doesn't prove AI caused it. Its claim is narrower: AI arrives in an economy that already routes gains to owners, and nothing about the technology reverses that by itself."
    ],
@@ -94,9 +94,11 @@
    "w": "c",
    "s": 3,
    "t": "Owning some isn't owning much",
-   "x": "Ownership is broad but shallow. The bottom half of households hold only about 1% of stocks, and just 28% of people in households earning under $50,000 own any. A rally lifts most accounts and still widens the gap.",
-   "why": "It accepts the other side's fact and uses Federal Reserve and Gallup data to show the distribution doesn't change.",
+   "x": "Ownership is broad but shallow. The bottom half of households hold under 1% of the stocks and mutual funds the Federal Reserve counts outside workplace retirement plans, and about 5% of the balances in plans like 401(k)s. Just 28% of people in households earning under $50,000 own any stock. A rally lifts most accounts and still widens the gap.",
+   "why": "It accepts the other side's fact and uses Federal Reserve and Gallup data to show how unevenly holdings are spread, retirement plans included.",
    "src": [
+    "fred_b50_eq",
+    "fred_b50_dc",
     "fed_dfa_mid",
     "fed_top10",
     "gallup_stock"
@@ -105,7 +107,13 @@
    "cx": "Whether broad but shallow ownership counts as sharing the gains.",
    "tk": "Mostly it doesn't. A retirement account rising 10% is real money, but it's small next to what the top 10% gain from the same rally.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply grants that most Americans own some stock and that gains in retirement accounts are real money, and says the question is how much. A rally that adds a few hundred dollars to a small retirement account and millions to a large portfolio raises both, and still widens the gap between them.",
+    "Federal Reserve data split households by wealth. In mid-2026 the bottom half held 0.6% of the stocks and mutual funds the Fed counts outside workplace retirement plans, and the next 40% held about 11%; the top 10% hold about 87%. Workplace plans such as 401(k)s are counted separately, and they are where many ordinary savers hold their stocks; even there, the bottom half held about 5% of the balances in mid-2026.",
+    "Gallup's survey, the source of the 62% ownership figure, shows the same split by income: 87% of people in households earning $100,000 or more own stock, against 28% of those earning under $50,000.",
+    "The move claims that gains from rising stock prices go mostly to people who already hold the most. It doesn't measure how much of any rally comes from AI."
+   ]
   },
   {
    "id": "wr1b",

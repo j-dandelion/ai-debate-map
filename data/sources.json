@@ -1846,5 +1846,13 @@
  "frt_bans": {
   "title": "Rutgers Policy Lab: Slowing down artificial intelligence in policing (Apr 2026)",
   "url": "https://policylab.rutgers.edu/?p=10867"
+ },
+ "fred_b50_eq": {
+  "title": "Federal Reserve DFA via FRED: Share of corporate equities and mutual fund shares held by the bottom 50%",
+  "url": "https://fred.stlouisfed.org/series/WFRBSB50203"
+ },
+ "fred_b50_dc": {
+  "title": "Federal Reserve DFA via FRED: Share of defined contribution pension entitlements held by the bottom 50%",
+  "url": "https://fred.stlouisfed.org/series/WFRBSDCPB50"
  }
 }
