@@ -39,7 +39,9 @@
    "s": 3,
    "x": "A person can't absorb millions of works and then turn out competing work on demand for almost nothing. Fair-use law weighs the harm to the original's market.",
    "src": [
-    "cleary"
+    "cleary",
+    "kadrey_goodwin",
+    "ballard_ross"
    ],
    "n": [
     "tn1a"
@@ -50,44 +52,65 @@
      "note": "The scale-and-replacement argument, in the copyright debate."
     }
    ],
-   "checked": "2026-11",
-   "why": "Rests on a real difference in scale and on the market-harm factor fair-use law actually weighs."
+   "checked": "2026-12",
+   "why": "Rests on a real difference in scale and on the market-harm factor fair-use law actually weighs.",
+   "body": [
+    "The reply accepts that people learn from others' work, but says two things break the comparison: scale and substitution. A person reads far fewer books in a lifetime than a model is trained on, and a trained model can turn out competing text, images or music on demand, at almost no cost.",
+    "Harm to the market for the original is one of the four factors US fair-use law weighs. In Kadrey v. Meta (June 2025), Judge Vince Chhabria found Meta's training highly transformative and ruled for Meta, but only on the record the authors had built. He wrote that a market-dilution argument, in which AI output in the same genre crowds out human books, might have won, and he stressed that his ruling didn't make such training lawful.",
+    "The first appeals court to rule on AI training, the Third Circuit, held in September 2026 that a startup called ROSS couldn't claim fair use for training a legal research tool on Westlaw's headnotes. Market harm counted against ROSS: its product competed with Westlaw, and the copying hurt a developing market for licensing training data. The court set generative AI apart and didn't decide that question.",
+    "The move claims that scale and substitution make training different in ways the law can count. It doesn't show that any specific model has cut a particular author's sales; in the Meta case, the judge found the authors' evidence of market harm too weak."
+   ]
   },
   {
    "id": "tn1a",
    "w": "d",
-   "t": "Courts have accepted the comparison so far",
+   "t": "Two courts found training transformative",
    "s": 2,
-   "x": "In 2025, a federal judge ruled that training on books the company had bought was fair use because the use was transformative.",
+   "x": "In June 2025, two federal judges ruled, on the records before them, that training AI on books was fair use. Both found the training transformative, and one compared it to people learning from what they read.",
    "src": [
-    "bartz"
+    "bartz",
+    "kadrey_goodwin",
+    "ballard_ross"
    ],
    "n": [
     "tn1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply points to what courts have decided about generative AI. In June 2025, two federal judges in San Francisco ruled for AI companies in authors' lawsuits. In Bartz v. Anthropic, Judge William Alsup held that training on books Anthropic had bought was fair use (the US defense that allows some copying without permission), and he likened it to people learning from what they read. Two days later, in Kadrey v. Meta, Judge Vince Chhabria found Meta's training highly transformative and ruled for Meta.",
+    "Transformative means the use serves a different purpose from the original: a novel is written to be read, while training extracts patterns to build a tool. Both judges weighed that factor in the companies' favor.",
+    "The move claims that judges who have ruled on generative training so far found the training itself transformative. It doesn't claim courts accept the human-learning comparison across the board: Chhabria didn't, and he said his ruling rested on the authors' weak evidence of market harm. The reply below takes up another limit, how the books were obtained."
+   ]
   },
   {
    "id": "tn1a1",
    "w": "c",
    "t": "Only for copies obtained legally",
    "s": 3,
-   "x": "The same ruling said building a library from pirated books wasn't fair use, which led to a $1.5 billion settlement. And other courts haven't ruled yet.",
+   "x": "The same ruling said downloading pirated books wasn't fair use, which led to a $1.5 billion settlement, approved in July 2026. A settlement sets no precedent, and other courts can rule differently.",
    "src": [
     "bartz",
-    "cleary"
+    "bartz_tc",
+    "kadrey_goodwin",
+    "ballard_ross"
    ],
    "n": [],
    "cx": "Whether the learning comparison holds at industrial scale.",
    "tk": "The comparison is partly right about how training works and weak on the economics.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Accurately states the limit of the ruling it answers, backed by the settlement that followed.",
    "xr": [
     {
      "to": "c1a",
      "note": "The pirated-copies ruling."
     }
+   ],
+   "body": [
+    "The reply narrows what the Anthropic ruling allowed. Judge Alsup split the company's conduct in two. Training on books it had bought and scanned was fair use (the US defense that allows some copying without permission), but downloading millions of titles from pirate sites such as Library Genesis was not, and that part was headed for trial.",
+    "The company agreed to settle rather than face trial. On July 20, 2026, a court approved a $1.5 billion settlement covering roughly half a million works, at about $3,000 per work. A settlement sets no binding precedent, and the training ruling came from a single district court (a trial-level federal court), so other courts can reach different conclusions. Anthropic, a party to the case, says the ruling that training on books is fair use remains the law.",
+    "Other courts have drawn limits too. Judge Chhabria said his ruling for Meta didn't make such training lawful. In September 2026, the Third Circuit, an appeals court, upheld a ruling that a legal research startup, ROSS, couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. That case turned on competition and market harm, not on how the copies were obtained, and the court said ROSS's tool doesn't generate text and left generative AI open.",
+    "The move claims the fair-use win depends on how the copies were obtained and isn't settled law. It doesn't show that training on books bought legally is unlawful."
    ]
   }
  ]
