@@ -17,19 +17,27 @@
    "x": "Cooling uses water, mostly treated drinking water drawn from local public systems. About a quarter of data centers sit in areas already under water stress.",
    "src": [
     "wef",
-    "pipe"
+    "pipe",
+    "pacinst_dc26",
+    "ceres_newsweek"
    ],
    "n": [
     "w1",
     "w2",
     "w3"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "e0",
      "note": "Energy, pollution and waste are covered in the environment debate."
     }
+   ],
+   "body": [
+    "This opening argues that data centers drain water from the communities around them. Cooling takes water, often treated drinking water from local public systems, and about a quarter of data centers sit in areas already under water stress.",
+    "The amounts vary enormously by site. A September 2026 brief from the Pacific Institute, a water research group, put a single facility's daily use anywhere from 270 gallons to 3.9 million; for a typical facility, it said, 74% of the water withdrawn is consumed and no longer available within the basin. Under current water intensity, a 2026 preprint puts new US capacity needs through 2030 at 697 to 1,451 million gallons a day, a range its authors set beside New York City's daily supply.",
+    "Power plants add more. Ceres, a sustainability nonprofit, estimated in August 2026 that generating electricity for data centers in seven states drew about 3.4 trillion gallons of freshwater a year; in Arizona, 79% of that generation was in water-stressed areas. Ceres counts withdrawals, the full volume a plant depends on, so this isn't a consumption figure; an Arizona State University estimate of the indirect water actually consumed nationwide is much lower.",
+    "The opening shows real local strain in water-stressed areas. It doesn't show data centers are large water users nationally, which the replies below dispute."
    ]
   },
   {

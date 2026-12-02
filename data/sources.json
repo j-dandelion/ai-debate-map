@@ -2334,5 +2334,13 @@
  "mittr_hiring26": {
   "title": "MIT Technology Review: AI is more likely than humans to form biases when hiring (Jul 20, 2026)",
   "url": "https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/"
+ },
+ "pacinst_dc26": {
+  "title": "Pacific Institute: How much water do data centers use, and why does it matter? (issue brief, Sep 2026)",
+  "url": "https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf"
+ },
+ "ceres_newsweek": {
+  "title": "Newsweek: Map shows states using the most water for data centers (on Ceres’s Aug 2026 report)",
+  "url": "https://www.newsweek.com/map-shows-states-using-the-most-water-for-data-centers-12374846"
  }
 }
