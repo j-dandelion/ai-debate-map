@@ -497,7 +497,7 @@
  },
  "laws_hrw": {
   "title": "Human Rights Watch: UN talks on killer robots end with growing calls for negotiations (Sep 2026)",
-  "url": "https://www.hrw.org/news/2026/09/07/un-talks-on-killer-robots-end-with-calls-for-negotiations-growing"
+  "url": "https://www.hrw.org/news/2026/09/07/un-talks-on-killer-robots-ends-with-calls-for-negotiations-growing"
  },
  "ukraine_csis": {
   "title": "CSIS: Ukraine's AI-enabled autonomous warfare",
@@ -1802,5 +1802,17 @@
  "elmore_warning": {
   "title": "Holly Elmore: The myth of AI 'warning shots' as cavalry (May 2025)",
   "url": "https://hollyelmore.substack.com/p/the-myth-of-ai-warning-shots-as-cavalry"
+ },
+ "ccw_apils": {
+  "title": "APILS: CCW Seventh Review Conference: a new mandate on autonomous weapons, but no review (Nov 2026)",
+  "url": "https://apils.org/2026/11/21/ccw-seventh-review-conference-a-new-mandate-on-autonomous-weapons-but-no-review/"
+ },
+ "ccw_mac": {
+  "title": "Mines Action Canada (campaign group): Governments fail to address risks of autonomous weapons (Nov 2026)",
+  "url": "https://www.minesactioncanada.org/ccwrevcon"
+ },
+ "ccw_ungeneva": {
+  "title": "UN Geneva: Should machines make decisions? (CCW explainer, 2026)",
+  "url": "https://www.ungeneva.org/en/about/ungeneva-explained/should-machines-make-decisions"
  }
 }
