@@ -14,9 +14,10 @@
    "w": "c",
    "t": "AI is bad for the environment",
    "s": 2,
-   "x": "AI's footprint goes beyond electricity: rising company emissions, new gas plants, local air pollution and electronic waste. Data-center electricity use is set to more than double by 2030, and AI is the main driver.",
-   "dp": "IEA projects about 945 TWh by 2030, a bit more than Japan uses today. Demand from data centers built for AI is set to more than quadruple. A typical AI data center uses as much power as 100,000 households, and the largest ones under construction will use 20 times that.",
+   "x": "AI's footprint goes beyond electricity: rising company emissions, new gas plants, local air pollution and electronic waste. The IEA's April 2026 update puts data-center electricity use at about 950 TWh by 2030, up from 485 TWh in 2025, with AI-focused use expected to triple over the same period.",
+   "dp": "In its April 2026 update, the IEA projects data centers using about 950 TWh by 2030, up from 485 TWh in 2025 and around 3% of the world's electricity, with AI-focused data centers' use tripling. A typical AI data center uses as much power as 100,000 households, and the largest ones under construction will use 20 times that.",
    "src": [
+    "iea_kq26",
     "iea"
    ],
    "n": [
@@ -27,7 +28,7 @@
     "e5",
     "e6"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "by": "Climate and environmental advocates; some researchers who study data centers",
    "body": [
     "People who make this argument usually mean several different things. The first is electricity and climate: data centers are using more power, and some of it comes from new gas plants. The second is local harm: air pollution from power plants and backup generators, water for cooling, and land. The third is the hardware itself, which is made from mined and manufactured materials and becomes waste when it is replaced.",
