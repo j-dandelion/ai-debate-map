@@ -216,14 +216,15 @@
    "by": "Development economists, accessibility advocates and everyday users",
    "body": [
     "Expertise has always been rationed by money and geography. A good tutor, a specialist doctor or a lawyer who explains your lease is easy to find if you're well off and live in a rich city, and hard to find otherwise. AI makes a rough version of that expertise nearly free.",
-    "The best early evidence comes from a World Bank randomized trial in Edo State, Nigeria. Secondary school students used a free GPT-4-based assistant after school for six weeks, working in pairs with teachers guiding them. Their overall scores rose by about 0.3 standard deviations (about 0.23 in English), which the researchers estimate equals 1.5 to 2 years of normal schooling. That puts it among the most cost-effective education programs ever measured.",
+    "The best early evidence comes from a World Bank randomized trial in Edo State, Nigeria. Secondary school students used a free GPT-4-based assistant after school for six weeks, working in pairs with teachers guiding them. Their overall scores rose by about 0.3 standard deviations (about 0.23 in English), which the researchers estimate equals 1.5 to 2 years of normal schooling. That puts it among the most cost-effective education programs ever measured. An October 2026 IZA discussion paper, with a World Bank economist among its authors, reports that AI-supported programs can lift results on tests taken without AI, citing trials in Ghana, Nigeria and Sierra Leone, and then qualifies that finding.",
     "The same pattern shows up in accessibility. Blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings, without waiting for a human volunteer.",
     "For people who've never had access to experts, even imperfect help can be a large step up."
    ],
    "src": [
     "nigeria_tutor",
     "voxdev_nigeria",
-    "bemyai"
+    "bemyai",
+    "iza_poorschools26"
    ],
    "n": [
     "bn3a"
@@ -238,7 +239,7 @@
      "note": "The accessibility debate's case that AI opens access to expert help."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-12"
   },
   {
    "id": "bn3a",
