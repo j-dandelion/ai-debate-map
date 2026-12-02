@@ -26,7 +26,7 @@
    "id": "watchlist",
    "name": "Watch-list sweep",
    "everyDays": 90,
-   "last": null,
+   "last": "2026-12-01",
    "how": "Re-check each item on the ROADMAP.md Phase 5 watch list and the dated rechecks in research/leads.md; update moves and their 'checked' dates."
   },
   {
