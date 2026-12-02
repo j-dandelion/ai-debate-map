@@ -306,12 +306,19 @@
    "by": "Some energy analysts; AI companies",
    "src": [
     "lung_dc",
-    "unpaid_toll"
+    "mit_aq",
+    "fas_backup"
    ],
    "n": [
     "e5a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The argument separates the computing from the fuel. The pollution comes from the plants that make its electricity, from diesel backup generators kept on site, and from fossil-fuel plants that many data centers are building for themselves. So the remedy is cleaner power and stricter rules for generators, not less computing.",
+    "Studies of where the harm comes from are partly consistent with that picture. An MIT study published in November 2026 traced data centers' 2023 electricity use through the grid and the atmosphere, and found the damage followed the regional mix of power plants and the wind, not how close people lived to the buildings. That study doesn't measure backup generators or on-site power, so it speaks only to the grid half of the argument. The American Lung Association names the same two sources, grid power and banks of diesel generators, and calls for clean power and storage in place of diesel backup.",
+    "Generators are tested regularly and sometimes run when the grid is strained. A report to Virginia's governor found that the state's data-center generators emitted about 7% of their permitted pollution in 2023. But researchers at the Federation of American Scientists note that clean backup systems as reliable as diesel are still limited in practice.",
+    "The move claims the pollution is a power-and-fuel problem that targeted rules can fix. It doesn't show that those rules are in place or how fast the grid will get cleaner; the reply below argues the harm from today's grid is already measurable."
+   ]
   },
   {
    "id": "e5a",
@@ -328,7 +335,13 @@
    "n": [
     "e5a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply grants that cleaner power and generator rules would help, but says the harm is happening now, on today's grid, and that it isn't counted in what data centers pay.",
+    "The MIT study estimated that extra air pollution from US data centers' electricity in 2023 caused about 650 premature deaths, 513 from fine particles and 137 from smog, or about 5.3% of all deaths linked to US electricity generation. The highest rates per person were in Iowa, Nevada, South Dakota and Kansas. Virginia and Texas, where much of the demand sits, had rates about half those of most Midwestern states.",
+    "Projections point higher. A preprint by researchers at Caltech and UC Riverside projects that the public health cost of US data centers could pass $20 billion a year by 2028 (an earlier version of the paper said 2030), and that the burden per household is far heavier in some disadvantaged communities.",
+    "The move claims the health costs are real now, uneven and unpriced. It doesn't separate AI from other computing: the MIT figure covers all data-center electricity in 2023."
+   ]
   },
   {
    "id": "e5a1",

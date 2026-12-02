@@ -1898,5 +1898,9 @@
  "metr_sol": {
   "title": "METR: GPT-5.6 Sol evaluation (Jun 2026)",
   "url": "https://metr.org/blog/2026-06-26-gpt-5-6-sol/"
+ },
+ "fas_backup": {
+  "title": "Federation of American Scientists: Advance AI with cleaner air and healthier outcomes (Jun 2025)",
+  "url": "https://fas.org/publication/advance-ai-with-cleaner-air-and-healthier-outcomes/"
  }
 }
