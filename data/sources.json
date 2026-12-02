@@ -1954,5 +1954,9 @@
  "csa_ipi26": {
   "title": "Cloud Security Alliance AI Safety Initiative: Indirect Prompt Injection Goes Operational (Apr 2026; its PDF calls it unofficial AI-assisted research)",
   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-indirect-prompt-injection-in-the-wild-2026/"
+ },
+ "pew_aiweb26": {
+  "title": "Pew Research Center: How much of the internet is written with AI? (Aug 2026)",
+  "url": "https://www.pewresearch.org/internet/2026/08/20/how-much-of-the-internet-is-written-with-ai/"
  }
 }

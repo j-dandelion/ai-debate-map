@@ -15,19 +15,26 @@
    "t": "AI slop is ruining the internet",
    "x": "Cheap AI-made articles, videos and images are flooding search results and feeds, burying work by people. Merriam-Webster named \"slop\" its 2025 word of the year.",
    "src": [
-    "mw_slop"
+    "mw_slop",
+    "pew_aiweb26"
    ],
    "n": [
     "sp1",
     "sp3"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
    "xr": [
     {
      "to": "d0",
      "note": "The harmful end of AI-made content."
     }
+   ],
+   "body": [
+    "The complaint is about volume and cost. Generators make passable articles, videos and images cheaply, so people chasing clicks can publish far more than writers or artists can, and the work of real people gets harder to find.",
+    "A 2026 measurement shows the spread. Pew Research Center ran a detection model over a random sample of 10,000 pages collected in July 2026 and found that about one in ten showed 'significant signs of AI authorship'. That figure includes older pages that couldn't have been AI-written; among pages published since ChatGPT's release, the share was over a third. On .com sites it rose from about 1.1% in mid-2022 to over 9% by January 2026, while .edu and .gov sites rose far less, to about 1% each. Pew notes that detectors can misclassify single pages in either direction and are more reliable across large collections.",
+    "The word caught on too: Merriam-Webster named 'slop' its word of the year for 2025.",
+    "The move claims that AI-made filler is crowding out human work. It doesn't claim every AI-written page is junk, and the share of AI writing doesn't measure quality or harm. The replies test the claim from several sides: whether readers actually see it, whether feeds push it anyway, whether AI summaries hurt the human sites that do rank, and whether junk content is new at all."
    ]
   },
   {
