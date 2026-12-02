@@ -1866,5 +1866,13 @@
  "bartz_tc": {
   "title": "TechCrunch: Anthropic's landmark $1.5B copyright settlement is approved (Jul 2026)",
   "url": "https://techcrunch.com/2026/07/20/anthropics-landmark-1-5b-copyright-settlement-is-approved/"
+ },
+ "bartz_ag": {
+  "title": "Authors Guild: Court grants final approval of $1.5 billion Anthropic copyright settlement (Jul 2026)",
+  "url": "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/"
+ },
+ "gema_wipo": {
+  "title": "WIPO case summary: GEMA v OpenAI, Munich I Regional Court (Nov 2025)",
+  "url": "https://www.wipo.int/wipolex/en/text/600712"
  }
 }

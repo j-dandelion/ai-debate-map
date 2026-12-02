@@ -60,7 +60,7 @@
    "checked": "2026-11",
    "body": [
     "In Bartz v. Anthropic, Judge Alsup found in June 2025 that training on lawfully purchased books was fair use, describing the use as 'exceedingly' transformative. A second ruling that month, Kadrey v. Meta, also found the training fair use, but the Copyright Alliance describes that ruling as narrow and resting on the plaintiffs' lack of evidence. (Anthropic, maker of Claude, was the defendant in Bartz.)",
-    "The rulings are not uniform. In Thomson Reuters v. Ross, a district court rejected a fair-use defense, and on September 29, 2026 the Third Circuit affirmed, in what law firms describe as the first federal appellate decision on fair use in AI training. Ross's tool was a legal-search product, a different kind of tool from a generative model, and the opinion does not decide whether training a generative model on books or other expressive works is fair use. As of early 2026 the Copyright Alliance expected further fair-use decisions in other pending cases no earlier than summer 2026; this review did not check whether they have since issued.",
+    "The rulings are not uniform. In Thomson Reuters v. Ross, a district court rejected a fair-use defense, and on September 29, 2026 the Third Circuit affirmed, in what law firms describe as the first federal appellate decision on fair use in AI training. Ross's tool was a legal-search product, a different kind of tool from a generative model, and the opinion does not decide whether training a generative model on books or other expressive works is fair use.",
     "So 'courts say training is fair use' is accurate for two district-court rulings on generative models; the one appellate ruling so far went the other way on a non-generative tool, so it is incomplete as a statement of the law. The critic replies cover the pirated-library part of Bartz, which Alsup did not find to be fair use, and the point that one judge's ruling isn't binding precedent."
    ]
   },
@@ -69,22 +69,28 @@
    "w": "c",
    "t": "The same ruling said the pirated library wasn't",
    "s": 3,
-   "x": "Anthropic had downloaded millions of books from pirate sites, and that part wasn't fair use. It settled for $1.5 billion, about $3,000 a book for roughly 482,000 books. 'Stolen' was literally true for part of the data.",
+   "x": "Anthropic had downloaded millions of books from pirate sites, and that part wasn't fair use. It settled for $1.5 billion, about $3,000 a book for roughly 482,000 books. 'Stolen' fits part of what it collected: a judge ruled that copying wasn't fair use, and the company paid to settle.",
    "dp": "Disclosure: Anthropic, whose model helped draft parts of this map, is the defendant in this case. The facts here are taken from court records and press coverage, stated as plainly as for any other company.",
    "src": [
     "bartz",
-    "jurist"
+    "jurist",
+    "bartz_ag"
    ],
    "n": [
     "c1a1"
    ],
-   "checked": "2026-11",
-   "why": "A court ruling and a $1.5 billion settlement make 'stolen' literally accurate for part of the data.",
+   "checked": "2026-12",
+   "why": "A court ruling and a $1.5 billion settlement make 'stolen' a fair word for part of what the company collected.",
    "xr": [
     {
      "to": "tn1a1",
      "note": "“Only for copies obtained legally”, in the “\"Training is no different from human learning\"” debate."
     }
+   ],
+   "body": [
+    "The reply points to the part of the Bartz case the company lost. Judge Alsup ruled that training on books Anthropic had bought was fair use (the US defense that allows some copying without permission), but that downloading millions of titles from the pirate sites Library Genesis and Pirate Library Mirror was not, and that question could have gone to trial before Anthropic settled.",
+    "On July 20, 2026, Judge Araceli Martínez-Olguín gave final approval to a $1.5 billion settlement, about $3,000 for each of more than 480,000 works. Anthropic must destroy the downloaded files and any copies made from them, subject to legal duties to preserve evidence. By Anthropic's own account to the court, neither pirate set went into a model it released commercially.",
+    "So for part of what one company collected, 'stolen' is more than a figure of speech: a judge found the downloading wasn't fair use, and the company paid. The move doesn't show the same for other companies' data, or that the pirated books ended up in a released model."
    ]
   },
   {
@@ -94,44 +100,65 @@
    "s": 2,
    "x": "It was the largest copyright recovery in US history. The law caught the wrong and made the company pay.",
    "src": [
-    "bartz"
+    "bartz",
+    "bartz_ag"
    ],
    "n": [
     "c1a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply argues the case shows the law working. Authors sued, a judge found that part of the copying wasn't fair use, and the company paid a sum that lawyers on both sides describe as a US record for copyright.",
+    "The payout was large by the law's own yardstick. The court noted that about $3,000 per book is four times the $750 legal minimum for ordinary infringement. The court also cut the lawyers' fees to about 6.8% of the fund, so most of the money goes to authors and publishers.",
+    "The move claims that existing copyright law can catch and price this kind of wrong. It doesn't show that creators outside this case will be paid, which the reply below takes up."
+   ]
   },
   {
    "id": "c1a1a",
    "w": "c",
    "t": "They paid after getting caught, and it sets no precedent",
    "s": 3,
-   "x": "A settlement isn't a verdict, so it binds no one else. Dozens of other cases are still open, and most creators whose work was scraped will never be paid.",
+   "x": "A settlement isn't a verdict, so it binds no one else. Dozens of other cases are still open, and most creators whose work was scraped may never be paid.",
    "src": [
     "bartz",
+    "bartz_ag",
     "cleary"
    ],
    "n": [],
    "cx": "Whether 'it's legal' or 'it was settled' answers 'is it fair?'",
    "tk": "Legal and ethical part ways here. Training on lawfully obtained work is defensible. Building on pirated copies wasn't, and that holds for every company, Anthropic included.",
    "kind": "values",
-   "checked": "2026-11",
-   "why": "Accurate about what a settlement does and doesn't do legally."
+   "checked": "2026-12",
+   "why": "Accurate about what a settlement does and doesn't do legally.",
+   "body": [
+    "The reply argues that paying after a lawsuit isn't the same as the system working. A settlement isn't a verdict, so it binds no other court or company, and the ruling behind it came from a single trial court.",
+    "The deal is also narrow. The release reaches back only to August 25, 2025, and covers Anthropic's earlier acquisition and copying of works on the list. Claims about AI output, and about works not on the list, are left open. Dozens of other cases are still being fought, over news articles, art and music as well as books.",
+    "The move claims the settlement doesn't settle the wider question or reach most creators. Its forecast that most creators whose work was scraped will never be paid is a prediction; it depends on cases that haven't been decided."
+   ]
   },
   {
    "id": "c1b",
    "w": "c",
    "t": "One judge isn't the law",
    "s": 2,
-   "x": "Fair use is decided case by case. The biggest cases, including NYT v. OpenAI and artists v. Stability AI, are still being fought, and outputs that copy existing work raise a separate question.",
+   "x": "Fair use is decided case by case, and rulings differ. The first US federal appeals court to rule on AI training, in September 2026, found against it for a tool that doesn't generate text. The biggest generative cases, including NYT v. OpenAI and artists v. Stability AI, are still being fought.",
    "src": [
     "cleary",
-    "getty"
+    "getty",
+    "ballard_ross",
+    "gema_wipo",
+    "bartz_ag"
    ],
    "n": [
     "c1b1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply argues that one trial judge's ruling doesn't settle the law. US fair use is weighed case by case, a trial-court (district court) ruling binds no other court, and the cases so far point in different directions.",
+    "In September 2026 the Third Circuit, the first federal appeals court to rule on AI training, upheld a finding that the legal research company ROSS couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. The court distinguished ROSS's tool because it can't generate original expression, and didn't decide the question for generative AI. Meanwhile the New York Times case against OpenAI and Microsoft, and the artists' case against Stability AI and Midjourney, haven't been decided.",
+    "Outputs are a separate question: the Anthropic settlement, for one, left claims about AI output open. Courts outside the US are also deciding. In November 2025 a Munich court ruled that ChatGPT's memorizing of nine German song lyrics, and its reproducing them in answers, infringed copyright, and that Germany's text and data mining exception didn't cover lyrics kept in the model.",
+    "The move claims the legal question is open. It doesn't claim any US court has found generative training unlawful; none has so far."
+   ]
   },
   {
    "id": "c1b1",
@@ -139,12 +166,21 @@
    "t": "Legal uncertainty isn't wrongdoing",
    "s": 2,
    "x": "Until courts rule against it, calling training theft is only an accusation.",
-   "src": [],
+   "src": [
+    "bartz",
+    "ballard_ross",
+    "cleary"
+   ],
    "n": [],
    "cx": "Whether ethics should wait for the courts.",
    "tk": "That's reasonable for legal claims. But ethics doesn't have to wait: 'is this fair to creators?' is a fair question now, even if the law ends up saying 'permitted.'",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "The reply argues that calling training theft gets ahead of the law. In the US, whether a use is fair is decided by courts, and the two judges who have ruled on training generative models sided with the companies on training itself, on the records before them. Chhabria called his own ruling limited and said a stronger market-harm case could have changed the result.",
+    "The record so far supports a narrower charge. A judge found that downloading pirated books wasn't fair use, and an appeals court ruled against one AI training use in September 2026, for a legal research tool that doesn't generate text. Neither ruling found that training a generative model on lawfully obtained work is unlawful.",
+    "The move claims that, until courts rule against generative training, 'theft' is an accusation and not a finding. It doesn't answer whether training is fair to creators, which is a separate question from what the law permits."
+   ]
   },
   {
    "id": "c2",
