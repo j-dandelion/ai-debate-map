@@ -14,23 +14,31 @@
    "w": "d",
    "t": "AI is already safer than people at some jobs",
    "s": 3,
-   "x": "Across 270 million driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities. Researchers at the insurance-funded IIHS also found its cars crash less often.",
+   "x": "Across 271 million driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities. Researchers at the insurance-funded IIHS also found its cars crash less often.",
    "src": [
     "waymo",
-    "waymo_iihs"
+    "waymo_sep26",
+    "waymo_iihs",
+    "iihs_preprint"
    ],
    "n": [
     "sf1",
     "sf1b",
     "sf2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "why": "Large mileage, a clear effect, and an independent check.",
    "xr": [
     {
      "to": "bn4",
      "note": "The wider safety benefits."
     }
+   ],
+   "body": [
+    "This opening argues that for some jobs AI is already safer than the people who do them, and that driving is the clearest case. Human drivers get tired, distracted and impaired; a system without those lapses could prevent many injuries.",
+    "Its main evidence is Waymo's driverless taxis. Waymo reports that across 271 million miles with no human driver, through June 2026, in Phoenix, the San Francisco Bay Area, Los Angeles, Austin and Atlanta, its cars were involved in 82% fewer injury crashes and 95% fewer crashes causing serious injury or death than human drivers in the same areas would be expected to have. These are the company's own figures.",
+    "An outside check points the same way. The Insurance Institute for Highway Safety, which is funded by insurers, compared crash rates in four cities over 2021 to 2024, using about 50 million driverless miles, and found Waymo's rate of crashes of the kind people report to the police was 68% lower than human drivers' in the same areas and years, with 81% fewer injury crashes per mile. The work is a preprint submitted to a journal, IIHS relied on Waymo for the mileage, and its president framed the cars as safer only on a limited scale.",
+    "The opening shows strong results for one company in a few cities. It doesn't show the same holds elsewhere or for other companies, and the replies below question who measures and how far the results travel."
    ]
   },
   {

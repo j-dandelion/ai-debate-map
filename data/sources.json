@@ -2218,5 +2218,13 @@
  "getty_uk_fastco": {
   "title": "Fast Company: Stability AI and Getty Images UK court battle (Nov 2025)",
   "url": "https://www.fastcompany.com/91435034/stability-ai-getty-images-uk-court-battle"
+ },
+ "iihs_preprint": {
+  "title": "IIHS: Rise of the machines, crash experiences of highly automated vehicles and human drivers (preprint submitted to a journal, Jul 2026)",
+  "url": "https://www.iihs.org/api/datastoredocument/bibliography/2374"
+ },
+ "waymo_sep26": {
+  "title": "Waymo: Safety data update through June 2026 (Sep 24, 2026; company data)",
+  "url": "https://waymo.com/blog/shorts/safetydata-september26/"
  }
 }
