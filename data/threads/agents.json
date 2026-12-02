@@ -161,12 +161,19 @@
    "x": "Agents act on content they read, and that content can hide instructions in web pages, documents or emails. In December 2025 OpenAI wrote that prompt injection is unlikely to ever be fully solved, comparing it to scams and social engineering on the web, and the UK's National Cyber Security Centre warned that such attacks may never be fully mitigated, advising professionals to reduce risk and impact instead.",
    "src": [
     "tc_openai_inj",
-    "openai_atlas"
+    "openai_atlas",
+    "csa_ipi26"
    ],
    "n": [
     "aq3a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "An agent reads web pages, emails and documents and then acts. If any of that text contains hidden instructions, the agent may follow them, so any text it reads could carry an attack.",
+    "Neither OpenAI nor the UK's National Cyber Security Centre expects a complete fix. In December 2025 OpenAI said prompt injection will probably never be fully closed off, comparing it to scams and social engineering on the web. The NCSC cautioned that complete mitigation may be out of reach and urged professionals to shrink the risk and its effects.",
+    "A Cloud Security Alliance note from April 2026, whose PDF calls it unofficial, AI-assisted research, argues that injection has moved from proof of concept to live attacks. It reports that Google saw a 32% relative rise in malicious injected content on the pages it crawls between November 2025 and February 2026, and that Palo Alto Networks' Unit 42 documented twelve detected cases against AI agents. It also lists bug bounties from Anthropic ($100), GitHub ($500) and Google (amount undisclosed) for injection flaws in their coding agents, two of which could expose API keys; none received a public advisory. The note says hidden instructions get past most input filters, doesn't claim any defense is proven, and recommends layered controls, such as restricting an agent's tools and requiring human approval for high-impact actions.",
+    "The move claims that agents carry a risk that can be reduced but not removed. It doesn't show how often real users are harmed."
+   ]
   },
   {
    "id": "aq3a",

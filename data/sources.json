@@ -1950,5 +1950,9 @@
  "iea_kq26": {
   "title": "IEA: Key questions on energy and AI, executive summary (Apr 2026)",
   "url": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+ },
+ "csa_ipi26": {
+  "title": "Cloud Security Alliance AI Safety Initiative: Indirect Prompt Injection Goes Operational (Apr 2026; its PDF calls it unofficial AI-assisted research)",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-indirect-prompt-injection-in-the-wild-2026/"
  }
 }
