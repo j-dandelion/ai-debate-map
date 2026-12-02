@@ -33,7 +33,7 @@
    "id": "rerating",
    "name": "Blind re-rating of a 10% sample",
    "everyDays": 90,
-   "last": null,
+   "last": "2026-12-01",
    "how": "Owner OK'd a separate AI agent (Dec 1, 2026). Give a reviewer the moves of a 10% sample without their ratings, compare, and log every disagreement of more than one step in docs/rating-audit.md."
   }
  ]
