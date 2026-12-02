@@ -42,10 +42,11 @@
    "w": "c",
    "t": "The gains vary a lot",
    "s": 2,
-   "x": "Experienced workers saw little benefit in that study. In METR's trial, experienced developers were actually slowed down while believing they'd been sped up.",
+   "x": "Experienced workers saw little benefit in that study. In METR's early-2025 trial, experienced developers were actually slowed down while believing they'd been sped up; METR's February 2026 follow-up judges newer tools probably faster, though its new measurement is unreliable.",
    "src": [
     "metr",
-    "genai_work"
+    "genai_work",
+    "metr_uplift26"
    ],
    "n": [
     "pd1a"
@@ -56,10 +57,10 @@
      "note": "Whether users overrate the gains they feel."
     }
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that AI makes workers much more productive. The parent cites a study of more than 5,000 customer-support agents, in which AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
-    "The reply says the gains vary a lot. It says experienced workers saw little benefit in that study, and that in METR's trial experienced developers were actually slowed down while believing they'd been sped up.",
+    "The reply says the gains vary a lot. It says experienced workers saw little benefit in that study, and that in METR's early-2025 trial, experienced open-source developers took 19% longer with AI tools while believing they had been sped up. In a February 2026 update, METR said developers are probably faster with late-2025 tools, but called its new experiment an unreliable signal: a growing share of developers wouldn't join if it meant working without AI, and METR thinks that pulls the measured effect toward less speedup.",
     "The reply below says to use it where it helps. It considers the case where AI helps beginners and routine work most, and says that would still be a big deal; it says that is where most people start and where training is expensive."
    ]
   },
