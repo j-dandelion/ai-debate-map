@@ -2342,5 +2342,13 @@
  "ceres_newsweek": {
   "title": "Newsweek: Map shows states using the most water for data centers (on Ceres’s Aug 2026 report)",
   "url": "https://www.newsweek.com/map-shows-states-using-the-most-water-for-data-centers-12374846"
+ },
+ "toms_hw_drought": {
+  "title": "Tom’s Hardware: Most new US AI data centers are going up on drought land (on the Guardian’s June 2026 analysis)",
+  "url": "https://www.tomshardware.com/tech-industry/most-new-us-ai-data-centers-are-going-up-on-drought-land"
+ },
+ "constructconnect_water": {
+  "title": "ConstructConnect: AI data center boom is running into America’s water problem (Jun 2026)",
+  "url": "https://news.constructconnect.com/ai-data-center-boom-is-running-into-americas-water-problem"
  }
 }
