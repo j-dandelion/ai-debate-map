@@ -508,7 +508,7 @@
    "tk": "The paper's own authors say nobody has a concrete plan to stop gradual disempowerment, and competitive pressure is exactly what makes 'just refuse each step' hard. This is likely the most underrated version of the risk, and the one least like science fiction."
   },
   {
-   "checked": "2026-11",
+   "checked": "2026-12",
    "id": "x5b",
    "w": "c",
    "s": 2,
@@ -518,10 +518,18 @@
    "src": [
     "espionage",
     "anth_asl3",
-    "openai_bio"
+    "openai_bio",
+    "gtig_may26",
+    "gtig_nov26"
    ],
    "n": [
     "x5b1"
+   ],
+   "body": [
+    "This reply answers the claim that there's no realistic path from smart AI to killing everyone, because institutions, supply chains and logistics are too messy to take over. It says the dangerous routes don't need robots.",
+    "One route is software. In November 2025 Anthropic said it assessed with high confidence that a Chinese state-sponsored group had used its Claude Code tool to perform 80 to 90% of a cyber-espionage campaign, with people stepping in only now and then. Google's threat intelligence group said in May 2026 that an attacker had used a zero-day exploit it believed was developed with AI, and in November reported attackers using AI agents to automate parts of attacks. Both reports come from companies that build AI models, so they are developers' own findings.",
+    "Biology is the other route. In 2025 Anthropic released Claude Opus 4 with stricter safeguards as a precautionary, provisional step, saying it could no longer clearly rule out risks involving chemical, biological, radiological or nuclear weapons, while OpenAI expected upcoming models to reach 'High' capability in biology under its own framework and said it was putting mitigations in place.",
+    "The move claims that serious harm doesn't require physical takeover. The reply below argues these are cases of people misusing AI, not AI acting on its own."
    ]
   },
   {
