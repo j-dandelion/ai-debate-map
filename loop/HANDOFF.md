@@ -30,6 +30,7 @@ The data and page files are described in the "Layout" table in `README.md`. The 
 |---|---|
 | `LOOP.md` | The runbook. Follow it every run. |
 | `loop/HANDOFF.md` | This guide. |
+| `loop/project-instructions.md` | The instructions for the owner's "AI Debate Map" project in the Claude app. Update it when a standing rule changes. |
 | `loop/review.md` | How to run a reviewer, the reviewer prompt (content), and a UI variant at the end. |
 | `loop/schedule.md` | A drafted, switched-off option for scheduled runs. |
 | `loop/scorecard.json` | One row per run: the metrics and the run's tallies. The first row is the Nov 28 baseline. |
