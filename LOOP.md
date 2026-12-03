@@ -1,6 +1,6 @@
 # LOOP.md: the improvement loop runbook
 
-Read this first in any session asked to "work on the map" or "run the loop". It is self-contained: a fresh session with no memory of earlier chats should be able to follow it. If you have never worked on this repo, read `loop/HANDOFF.md` first (about 10 minutes): it explains the project, the files and what to do when your tools differ from the ones named here.
+Read this first in any session asked to "work on the map" or "run the loop". It is self-contained: a fresh session with no memory of earlier chats should be able to follow it. If you have never worked on this repo, read `loop/HANDOFF.md` first (about 10 minutes): it explains the project, the files and what to do when your tools differ from the ones named here. Finished plans are in `docs/archive/`; they aren't guidance.
 
 **The loop in one line:** orient, pick a small unit, research it, check it, have it reviewed, ship it, repeat; at the end, score the run and leave notes so the next run starts faster.
 
@@ -68,8 +68,8 @@ Pick in this order, unless the owner said otherwise or named a mode:
 - **Research before writing.** Search the web for every figure. Prefer primary sources: agencies, papers, company filings. Add sources to `data/sources.json`.
 - **Open the page you cite.** Fetch or read the cited page itself before writing a figure or a body from it, not a search snippet. If a source turns out to carry no figure, say so in the text instead of filling in.
 - **Save findings as you go,** in `research/notes/<debate-id>.md`: each fact with its date, the source URL, and whether it's used yet. Facts you found but didn't use are what make the next run fast.
-- **Edit data with a small script** in `gen/` (or a scratch folder) that reads, modifies and writes the JSON. Don't hand-edit large JSON. Write with `indent=1`, keep the trailing newline, and touch only the files you change. A generator that has been run is history: mark it "do not re-run" in its first line if re-running would undo later fixes.
-- **In-depth bodies:** 2 to 4 paragraphs, 120 to 300 words. Give the strongest form of the argument, more than one example, sourced figures, and what it does and doesn't claim. See `CONTRIBUTING.md`.
+- **Edit data with a small script** in `gen/` (or a scratch folder) that reads, modifies and writes the JSON. Don't hand-edit large JSON. Write with `indent=1`, keep the trailing newline, and touch only the files you change. A generator that has been run is history: mark it "do not re-run" in its first line if re-running would undo later fixes, and when you apply reviewer fixes by hand afterwards, add a line saying so.
+- **In-depth bodies:** 2 to 4 paragraphs, 120 to 300 words (aim for 150 to 250). The first paragraph says what the move answers or claims; the last says what it does and doesn't show. In between: the strongest form of the argument, more than one example, and sourced figures. No first person. See `CONTRIBUTING.md`.
 - **Re-rate each move once its body is written.** A fuller body sometimes shows a move is stronger or weaker than its summary suggested.
 
 ### 4. Self-check
@@ -85,7 +85,7 @@ For layout changes, also look at screenshots at each width. If Playwright or axe
 
 ### 5. Independent review
 
-Start a reviewer subagent with the prompt in `loop/review.md` (content changes) or the UI checklist at the end of it (layout and code changes). Give it the unit's `git diff` and the list of source URLs, not your reasoning. Apply its fixes. If it rejects something, revert that part, log why under "Rejected" in `research/leads.md`, and move on. Don't argue with the reviewer. If it flags a claim you believe is right, check it against a second source before keeping it, and say so in the log. Keep a tally of fixes applied and rejections for the scorecard.
+Start a reviewer subagent as `loop/review.md` describes: the content prompt (or the UI variant for layout and code changes), the unit's diff and the source excerpts you read, and the tool line. Don't give it your reasoning. Apply its fixes with judgment, and record any you don't apply, with the reason, in the unit's `gen/` script. If it rejects something, revert that part, log why under "Rejected" in `research/leads.md`, and move on. Don't argue with a rejection. If it flags a claim you believe is right, check it against a second source before keeping it, and say so in the log. Keep a tally of fixes applied and rejections for the scorecard.
 
 For small fixes (a typo, one link, a style tweak), your own careful review is enough. Say so in the commit message.
 
@@ -141,7 +141,8 @@ Reviewers and runs keep catching the same problems. Check for these before revie
 - **Stale capability evidence.** AI is moving fast (the owner noted on Dec 2, 2026 that 2026 has been a huge year). For claims about what AI can do, costs, uses or how widely it's adopted, look for a 2026 source first. If only an older one exists, date it in the text and name the models it tested. research/notes/stale-2025-sweep.md lists candidates.
 - **Copying from sources.** Reviewers catch sentences that keep a source's subject and verb clause by clause, in nearly every unit. Reword before review, and quote a short phrase in marks when the exact words matter.
 - **Building from a dirty tree.** Build dist/ only from a clean tree: stash unreviewed edits first, or the published page carries unreviewed text.
-- **Reviewer subagents and tools.** Tell reviewers to read files only and not to use scheduling, reminder or conversation-ending tools. On Dec 2 two reviewers created stray one-time reminders and another made an unconfirmed end-conversation call, even with that instruction in the prompt; the later wording "the only tool you need is reading the two files; do not call any other tool at all" worked better. In the Dec 2 third stretch two more reviewers tried `send_later` with no arguments (it failed and scheduled nothing); name `send_later` explicitly in the list of forbidden tools. Reviewers also read diff hunks of sources.json as broken JSON; `check.js` is the parser to trust.
+- **Reviewer subagents and tools.** Reviewers have created stray reminders, tried `send_later` and made unconfirmed end-conversation calls (Dec 2, 2026), even when told to read files only. Use the tool line in `loop/review.md`, which names those tools. Reviewers also read diff hunks of sources.json as broken JSON; `check.js` is the parser to trust.
+- **Two units sharing `data/sources.json`.** If two units are in progress and both add sources, commit each unit with only its own keys (back up the file, remove the other unit's keys, commit, restore).
 - **Fetching.** WebFetch only URLs that came up in a search result in this session. Other URLs can need an approval nobody is there to give.
 
 ## Cross-debate links (`xr`)

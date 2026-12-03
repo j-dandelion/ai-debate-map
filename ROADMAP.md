@@ -2,21 +2,19 @@
 
 The goal: map the whole conversation about AI, not just the ethics. A reader of almost any viewpoint should find their own way of thinking on the map, stated in a form they'd sign off on, and see honestly where it holds up and where it doesn't.
 
-## Where it stands (Nov 2026)
+## Where it stands (Dec 3, 2026)
 
-Run `node scripts/check.js` for live numbers. At the end of this round:
+`node scripts/check.js` prints the live numbers and `node scripts/scorecard.js` compares them with the Nov 28 baseline. As of Dec 3, 2026:
 
-- 63 debates, 599 moves, 212 end points, 600 sources (Dec 2, 2026, after the two-hour loop and the first pass of the 2025-source sweep)
-- In-depth bodies: 394 of 599 moves (66%); openings and first replies 196 of 231. Strong moves: skeptical side 65 of 289, favorable side 33 of 294. Blind re-rating of a 10% sample (Dec 1) found both sides rated stricter by equal amounts.
-- Earlier figure: 61 debates, 564 moves, 199 end points, 417 sources (Nov 30, 2026, after the reply-rating audit)
-- Openings: 26 against AI, 20 for AI, 15 neutral questions
-- Last word: skeptical side 87, favorable side 97. In v1 it was 36 to 15.
-- Strong moves: skeptical side 68 of 256, favorable side 33 of 263
-- In-depth bodies: 308 of 564 moves (55%)
-- Cross-debate links: 122 debate pairs, all two-way, and every link runs both ways between the exact moves (enforced by `node scripts/check.js`). Standing rule.
-- 30 perspectives tracked: 28 drafted, 2 partly covered, none signed off yet
+- 63 debates, 599 moves, 212 end points, 600 sources
+- Openings: 27 against AI, 20 for AI, 16 neutral questions
+- In-depth bodies: 395 of 599 moves (66%); openings and first replies 197 of 231
+- Last word: skeptical side 104, favorable side 108
+- Strong moves: skeptical side 65 of 289, favorable side 33 of 294
+- Cross-debate links: 126 debate pairs, every link two-way between the exact moves (enforced by `check.js`)
+- 31 perspectives tracked: 30 drafted, 1 partly covered, none signed off yet
 
-**Known open issue:** the skeptical side still has twice as many moves rated strong. It may be honest (critics often make narrow, well-evidenced points, while defenders make broad ones), or it may be leftover overcorrection by Claude. Only an outside re-rating can tell (see Phase 1).
+**Known open issue:** the skeptical side still has about twice the share of moves rated strong. It may be honest (critics often make narrow, well-evidenced points, while defenders make broad ones), or it may be overcorrection by the models that wrote the map. A blind AI re-rating of a 10% sample (Dec 1, 2026) found both sides rated stricter by about equal amounts, which points to honest; a re-rating by people would settle it (Phase 1).
 
 ## Scope
 
@@ -42,7 +40,7 @@ The map has two axes. **Topic** is what the debate is about. **Opening** is wher
 - [x] Split data into one file per debate (`data/threads/*.json`).
 - [x] Added `checked` (evidence date) to every move, `kind` to every end point, and `lenses` (derived from the perspective inventory).
 - [x] Cross-links (`xr`) between debates that share a sub-debate, with "back to where you came from" on the page.
-- [ ] **Outside re-rating of strengths.** Give the moves, without their ratings, to someone who didn't write them (a person, or a reviewer with no access to the current ratings). Compare the results and discuss every disagreement of more than one step. *Needs a human or an independent reviewer.*
+- [ ] **Outside re-rating of strengths.** Give the moves, without their ratings, to someone who didn't write them. A separate AI agent re-rated a 10% sample on Dec 1, 2026 (results in `docs/rating-audit.md`; 23 one-step differences still to work through). A re-rating by people is still the strongest check. *Needs a human.*
 - [ ] Optional `who` field on individual moves ("illustrators on Bluesky," "e/acc founders") for finer-grained lenses.
 
 ## Phase 2: Openings from every direction ✓
@@ -74,7 +72,7 @@ The map has two axes. **Topic** is what the debate is about. **Opening** is wher
 ## Phase 5: Keep the evidence current (partly done)
 
 - [x] Moves whose `checked` date is over six months old get a "may be out of date" note on the page and a warning in `check.js`.
-- [ ] Quarterly scheduled sweep (not yet set up, waiting on the owner's approval): re-verifies the watch list below, re-checks stale moves, reads new feedback and disputes from the database, and proposes changes on a branch for review.
+- [x] Watch-list sweep as a periodic pass: `node scripts/scorecard.js` flags it every 90 days (`loop/periodic.json`, "watchlist"); last done Dec 1, 2026 (`research/notes/watchlist-2026-12-01.md`). Runs aren't scheduled (owner decision, Nov 28, 2026).
 - **Watch list:**
   - NYT v. OpenAI summary judgment
   - Stanford "Canaries" updates
@@ -103,12 +101,12 @@ The map has two axes. **Topic** is what the debate is about. **Opening** is wher
 - Steelman both sides. If a move wouldn't be recognized by people who hold that view, rewrite it.
 - Ratings are about evidence and reasoning, not about which side is right.
 - Every factual claim gets a source, and figures carry their date.
-- Keep the conflict-of-interest note while Claude writes or reviews content.
+- Keep the conflict-of-interest note while models whose makers appear in the evidence (Anthropic, OpenAI, Google) write or review content, and label those companies' self-reported figures.
 - Plain language. Explain a term the first time it appears.
 
 # Round 2 (started Nov 2026)
 
-**Status, end of Nov 2026:** Phases 7 and 9 are done, and Phase 8 is done except the blind re-rating. The map now has 52 debates, 363 moves and 161 sources. After the rubric audit (see `docs/rating-audit.md`), strong moves are 57 of 177 on the skeptical side and 27 of 176 on the favorable side. The last word goes 61 to the skeptical side and 66 to the favorable side.
+**Status:** Phases 7, 8 and 9 are done (the blind re-rating finished Dec 1, 2026). Current numbers are under "Where it stands" at the top.
 
 Round 1 built the map. Round 2 makes it easier to get into, more open about how ratings are made, and fills the biggest remaining gaps.
 
@@ -126,7 +124,7 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 
 - [x] **Rating rubric** on the page. Strong means the move survives the best reply, rests on solid evidence, and claims no more than the evidence shows. Solid means it's reasonable but has a real gap. Weak means it's common but the evidence or logic doesn't hold.
 - [x] **"Why this rating"** on every move rated strong. Audit each against the rubric and change ratings where the rubric disagrees.
-- [ ] **Blind re-rating** by a separate reviewer that never sees the current ratings (a person, or a separate AI agent: the owner OK'd this on Dec 1, 2026). Publish where the reviewer and the map disagree.
+- [x] **Blind re-rating** of a 10% sample by a separate AI agent that never saw the current ratings (owner OK'd, Dec 1, 2026). Results and disagreements are in `docs/rating-audit.md`; it repeats every 90 days as a periodic pass.
 
 ## Phase 9: Fill the biggest gaps
 
@@ -139,16 +137,16 @@ Round 1 built the map. Round 2 makes it easier to get into, more open about how 
 
 ## Phase 10: Upkeep
 
-- [ ] Quarterly evidence sweep as a scheduled task (needs the owner's OK). Until then the sweep is a periodic pass that `node scripts/scorecard.js` flags when due (`loop/periodic.json`, "watchlist"); a weekly scheduled run is drafted, switched off, in `loop/schedule.md`.
+- [x] Evidence sweep: a periodic pass that `node scripts/scorecard.js` flags when due. A weekly scheduled run is drafted, switched off, in `loop/schedule.md`.
 - [ ] Triage reader feedback and disputes after each sweep.
 - [ ] Steelman sign-off and outside re-rating (Phases 1 and 3) remain the most valuable things a person can do.
 
 # Round 3 (Nov 2026): Rosé Pine Moon and a map-first layout
 
-See `docs/plan-round3.md` for the plan, the review and the layout options.
+See `docs/archive/plan-round3.md` for the plan, the review and the layout options.
 
 - [x] Rosé Pine Moon palette, with contrast checked (all text at 4.5:1 or better)
-- [x] Map-first stage with a floating card (design B), and a bottom sheet on phones
+- [x] Map-first stage with a floating card (design B); on phones the bottom sheet was later replaced by a full-screen reader
 - [x] Debate list in a drawer with reading progress; search with highlighting and keyboard navigation
 - [x] Fit and readable default zoom, drag to pan, arrow keys, and reply-to-map highlighting
 - [x] "Where to next" at end points
@@ -167,7 +165,7 @@ Priority order:
 Work in batches of one to three debates per session, re-checking evidence as each move is deepened, and rate-check each move again once its body is written. A fuller body sometimes shows that a move is stronger or weaker than its summary suggested.
 
 - [x] Model debate: "Refusing AI is a privilege" (all moves)
-- [ ] Openings and first replies, across all debates
+- [ ] Openings and first replies, across all debates (197 of 231 on Dec 3, 2026; `node scripts/queue.js` lists the rest)
 - [ ] Strong-rated moves
 - [ ] Remaining moves, debate by debate
 

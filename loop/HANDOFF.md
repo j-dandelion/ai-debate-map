@@ -30,7 +30,7 @@ The data and page files are described in the "Layout" table in `README.md`. The 
 |---|---|
 | `LOOP.md` | The runbook. Follow it every run. |
 | `loop/HANDOFF.md` | This guide. |
-| `loop/review.md` | The reviewer prompt (content), plus a UI variant at the end. |
+| `loop/review.md` | How to run a reviewer, the reviewer prompt (content), and a UI variant at the end. |
 | `loop/schedule.md` | A drafted, switched-off option for scheduled runs. |
 | `loop/scorecard.json` | One row per run: the metrics and the run's tallies. The first row is the Nov 28 baseline. |
 | `loop/periodic.json` | Passes that recur (listening, coherence, links, watch list, re-rating) and when each was last done. |
@@ -40,6 +40,7 @@ The data and page files are described in the "Layout" table in `README.md`. The 
 | `scripts/coherence_dump.py` | Dumps every move with its parent, for the coherence audit. |
 | `docs/loop-log.md` | Owner decisions, then one entry per run. |
 | `docs/rating-audit.md` | The rating rubric and every rating change, with its reason. |
+| `docs/archive/` | Finished plans, kept for history. Not guidance. |
 | `research/` | Memory between runs: leads, listening notes, per-debate facts, triaged reader submissions. |
 | `gen/` | One-off scripts that edited the data. History, not tools: most must not be re-run. |
 

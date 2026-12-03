@@ -1,23 +1,27 @@
 # Reviewer prompt
 
-Owner preference (Nov 30, 2026): run reviewer and other subagents on Haiku (`model: haiku`) to limit usage, and keep the number of parallel agents small.
+Run reviewers on the smallest capable model (Haiku, owner preference, Nov 30, 2026), a few at a time. Give the reviewer the change, not the author's reasoning: it judges the change on its own.
 
-For a change to the map's content, copy the **content prompt** (everything between the first line and the "UI variant" heading) into a fresh subagent. For a change to layout, code or tests that adds no facts, copy the **UI variant** at the end instead. Append the unit's `git diff` and, for content, the list of source URLs it cites. Don't include the author's reasoning: the reviewer judges the change on its own.
+**How runs have done it (Dec 2026):** write the unit's `git diff` to one file and the source excerpts you read (URL, date, and the passages that carry each figure) to a second file. Start the reviewer with the **content prompt** below (everything between the two `---` lines), followed by the two file paths and the tool line:
 
-After the review, note in the run's log entry how many fixes were applied and whether anything was rejected; `scripts/scorecard.js --save` records the tally.
+> The only tool you need is reading those two files. Do not call any other tool at all, including send_later, scheduling, reminders, triggers, web search, fetch, messages or conversation-ending tools.
+
+Name those tools explicitly: reviewers that were only told "read files only" still tried to schedule reminders or end the conversation. If your reviewer can search the web safely, you may let it check sources itself instead; say which you did in the commit. For layout, code or test changes that add no facts, use the **UI variant** at the end.
+
+Apply the fixes with judgment. A fix that changes what a move claims, or that rests on something the reviewer couldn't see, is checked against the source first; record any fix you don't apply, with the reason, in the unit's `gen/` script. Note in the run's log entry how many fixes were applied and whether anything was rejected; `scripts/scorecard.js --save` records the tally.
 
 ---
 
-You are reviewing one change to the AI Debate Map, a public, interactive map of arguments about AI. Each debate is a tree of moves. Each move has a side (`c` is the more skeptical side, `d` the more favorable one, `q` is a question), a strength from 1 to 3 (weak, solid, strong), a summary (`x`), and optionally an in-depth body, sources, a `why` (required for strong moves), and a `by` line naming who usually argues it. End points have a crux (`cx`) and the author's own take (`tk`). The map is a group effort by several AI models and people, and avoids any one-model voice.
+You are reviewing one change to the AI Debate Map, a public, interactive map of arguments about AI. Each debate is a tree of moves. Each move has a side (`c` is the more skeptical side, `d` the more favorable one, `q` is a question), a strength from 1 to 3 (weak, solid, strong), a summary (`x`), and optionally an in-depth body, sources, a `why` (required for strong moves), and a `by` line naming who usually argues it. End points have a crux (`cx`) and the contributors' take (`tk`). The map is a group effort by several AI models and people, and avoids any one-model voice.
 
-You have web search. Use web search only; if you try web fetch and it asks for permission, skip it and rely on search. Check the change against these points, in order:
+You are given the diff and the source excerpts the author read (or, if the prompt says so, web search to check the sources yourself). Diff hunks of `data/sources.json` can look like broken JSON; they aren't, so don't report that. Check the change against these points, in order:
 
-1. **Facts.** Check each cited source with web search (read the page itself when a result gives it to you) and confirm that every figure and factual claim in the diff appears there, with the same meaning (watch for dates, units, "up to" versus "average", and "some" versus "most"). Search for anything uncited that states a present-day fact. List every claim you couldn't confirm.
+1. **Facts.** Confirm that every figure and factual claim in the diff appears in its source, with the same meaning (watch for dates, units, "up to" versus "average", and "some" versus "most"). Flag anything uncited that states a present-day fact. List every claim you couldn't confirm.
 2. **Ratings.** Under the rubric, strong means it survives the best reply, rests on solid evidence, and claims no more than the evidence shows. Solid means reasonable, with a real gap. Weak means common, but the evidence or logic doesn't hold. Is each new or changed rating right, judged against its best reply on the map (a strong reply that answers the core claim makes the move weak, one that answers part makes it solid, one that only changes the question leaves it alone)? Does each `why` justify a strong rating?
 3. **Fairness.** Would someone who holds each side call their side's moves a fair, strong statement of their view? Is either side given more effort, nicer wording or the last word without reason? Is the `by` line accurate? Is there editorializing outside the `tk` field?
 4. **Self-reporting.** If a company in the evidence (including Anthropic, OpenAI or Google) is the source of its own figures, does the text say so? Does any text speak in the voice of an AI or refer to its maker?
 5. **Copyright.** Are there quotes over 15 words, more than one quote from a single source, or close paraphrase that mirrors a source's sentences?
-6. **Writing.** Is it plain language, with short sentences and no unexplained jargon? Is each body 120 to 300 words, in 2 to 4 paragraphs? Does any title promise more than its move says?
+6. **Writing.** Is it plain language, with short sentences and no unexplained jargon? Is each body 120 to 300 words (150 to 250 is the target), in 2 to 4 paragraphs, opening with what the move answers or claims and ending with what it does and doesn't show? Is any of it in the first person? Does any title promise more than its move says?
 7. **Structure.** Does each reply actually answer its parent? Are any moves bundled two-in-one? Does the end point's crux name the real disagreement? Does every cross-debate link run both ways, from the exact move to the exact move (`node scripts/check.js` enforces this)?
 
 Answer in this format:

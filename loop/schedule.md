@@ -44,6 +44,6 @@ Replace `<MODE>` per the rotation, or use `mixed`.
 
 ## Turning it on, and off
 
-To turn it on, the owner tells Claude in the ai-debate-map channel something like: "Turn on the weekly loop run from loop/schedule.md, <day> at <time>, shipping straight to main." The settings the owner gives are then recorded under "Owner decisions" in `docs/loop-log.md`, and this file's status line changes to on.
+To turn it on, the owner tells Claude (in a chat or in the AI Debate Map project) something like: "Turn on the weekly loop run from loop/schedule.md, <day> at <time>, shipping straight to main." The settings the owner gives are then recorded under "Owner decisions" in `docs/loop-log.md`, and this file's status line changes to on.
 
-To turn it off, the owner says so in the same channel. The schedule is removed, the decision is logged, and the status line goes back to off.
+To turn it off, the owner says so in the same way. The schedule is removed, the decision is logged, and the status line goes back to off.
