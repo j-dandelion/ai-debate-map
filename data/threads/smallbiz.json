@@ -15,12 +15,20 @@
    "t": "AI lets anyone start a business",
    "s": 2,
    "x": "One person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
-   "src": [],
+   "src": [
+    "carta_solo25",
+    "carta_owner26"
+   ],
    "n": [
     "sb1",
     "sb2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12",
+   "body": [
+    "This opening argues that AI lowers the cost of starting a business. The claim is that one person can now handle design, copywriting, coding and bookkeeping that used to take a team, so people with an idea but little money or staff can get started.",
+    "One sign is the rise of solo founders among startups. Carta, which runs equity-management software for startups, reported in December 2025 that the share of new US startups led by a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025. Its 2026 report puts the 2025 figure for startups founded on Carta at about 36%, up from 31% in 2024 (the 2025 report gave 30%). The 2025 report's authors say AI lets one person get more done with limited hours, and co-author Peter Walker says technology has made it cheaper to found a company.",
+    "This shows that more founders are starting companies alone. It doesn't show that AI caused the shift, which the report suggests rather than measures, or that these companies do well: solo-led startups were 30% of new startups founded in 2024 but got 14.7% of the money raised that year in priced funding rounds, where investors set a price per share. Both reports are Carta's own, and neither covers small businesses in general. The replies argue that what anyone can do is worth less, and that the gains go to the platforms."
+   ]
   },
   {
    "id": "sb1",
