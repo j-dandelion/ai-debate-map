@@ -183,7 +183,7 @@
    "w": "c",
    "s": 2,
    "t": "Famous books may be the ones most fully recalled",
-   "x": "If recall follows repetition, the famous works are the ones most at risk. A study of 17 open models found that most books were not memorized, but Llama 3.1 70B had memorized 1984 and, under loose settings, about 91% of the first Harry Potter book.",
+   "x": "If recall follows repetition, the famous works are the ones most at risk. A study of 17 open models found that most books were not memorized, but by the authors' account Llama 3.1 70B had memorized 1984 entirely and, under loose settings, about 91% of the first Harry Potter book.",
    "src": [
     "cooper_books_openweight"
    ],
