@@ -280,7 +280,12 @@
    "n": [],
    "kind": "values",
    "checked": "2026-11",
-   "why": "The measured gains for less experienced workers are well documented, and the access point follows directly."
+   "why": "The measured gains for less experienced workers come from one NBER study, and the access point is an argument, not a measurement.",
+   "body": [
+    "This reply answers the claim that AI's gains go to whoever owns the capital, since building AI takes a lot of money but few workers. It says that some of the gains reach ordinary people directly, in two ways.",
+    "First, at work: in a study of customer-support workers, published by the National Bureau of Economic Research as 'Generative AI at Work', the biggest measured gains went to the least experienced workers. Second, outside work: a chatbot that explains a lease, a diagnosis or a bug gives people who can't afford a lawyer, a doctor's time or a programmer a kind of help they didn't have before.",
+    "This shows that the benefits aren't limited to shareholders. It doesn't show that these gains add up to a fair share, or that they show up in wages: a productivity gain for a support worker can go to the employer. The study covers one kind of job, and the chatbot point is an argument rather than a measurement."
+   ]
   },
   {
    "id": "j3",

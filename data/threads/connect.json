@@ -94,7 +94,12 @@
    "cx": "Whether businesses that profit from engagement can be trusted with products built on emotional attachment.",
    "tk": "An AI shouldn't be anyone's main relationship, and products built to maximize attachment are a real worry. Any assistant's own account of this deserves a discount, since it can't judge its own pull.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that some companion chatbots are designed to hook vulnerable users, pointing to lawsuits including wrongful-death claims involving teenagers. It doesn't dispute the cases. It says companies and lawmakers are already responding.",
+    "Character.AI and Meta have barred minors from their AI chatbots, and California and New York have passed laws on companion chatbots. Those steps target the group the lawsuits focus on, teenagers. A February 2026 Bloomberg Government report described chatbot developers bracing for more state rules to come.",
+    "This shows that the problem has been recognized and that some limits are in place. It doesn't show the limits work: age limits depend on how well age is checked, and the laws are new. It also doesn't address adults who are vulnerable, whom the age rules don't cover."
+   ]
   },
   {
    "id": "h2",
