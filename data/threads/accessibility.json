@@ -16,7 +16,9 @@
    "s": 3,
    "x": "Blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings on demand, without waiting for a human volunteer.",
    "src": [
-    "bemyai"
+    "bemyai",
+    "chi26_diary_blv",
+    "chi26_sayitmyway"
    ],
    "n": [
     "ac1",
@@ -33,6 +35,11 @@
      "to": "n1a1",
      "note": "The argument that such uses undercut a 'never' position."
     }
+   ],
+   "body": [
+    "This opening argues that AI can give people with disabilities quick help with everyday tasks, and blind and low-vision people are one clear case. Apps that describe a photo on demand let them read mail, check labels and describe their surroundings without waiting for a human volunteer.",
+    "Two studies presented at the CHI 2026 conference looked at this in daily life. In a Maryland study, 11 blind participants used Be My AI, the AI feature of the Be My Eyes app, for 10 days. The AI gave near-instant answers, compared with waiting for volunteer help, and users rated 83% of their 418 interactions successful. In a two-week Cornell diary study, 20 blind and low-vision people used an app built on GPT-4o to read labels, identify products and describe scenes, mostly at home. They rated it somewhat satisfying (4.13 of 5) and trustworthy (3.76 of 5), and its photo descriptions were highly accurate, with 92% containing no invented details.",
+    "The replies argue that the AI still makes mistakes and that cheap AI help could become an excuse to cut human support. In the Cornell study, 22% of answers were incorrect, and 22% of follow-up responses contained invented details; in one case the AI said there was no visible blue mold on cheese that had mold. Both studies were small, and all the Cornell participants were expert users. This shows that people who rely on these tools find them useful for everyday tasks. It doesn't show they are reliable enough to trust alone."
    ]
   },
   {
