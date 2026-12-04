@@ -22,5 +22,5 @@ i=[x['id'] for x in N].index('d1a1a'); N.insert(i+1,d1b)
 open(f,'w').write(json.dumps(t,indent=1,ensure_ascii=False)+'\n')
 print(sum(len(p.split()) for p in d1b['body']))
 # Reviewer fixes applied afterwards in place (Haiku review, Dec 4, 2026): 5 of 7 (no "easier" comparison; Buma
-# named; three close paraphrases reworded). Not applied: dropping "2026" and the first name "Michael"; the
-# paper's DOI (10.1177/00936502261421437) and author list on the journal page carry both.
+# named; three close paraphrases reworded). Not applied: dropping "2026" (PsyPost, May 2026, calls it a new
+# study in Communication Research). Follow-up commit: authors named by surname as the source gives them.
