@@ -2482,5 +2482,13 @@
  "bloomberg_rsp3": {
   "title": "Bloomberg Law: Anthropic drops hallmark safety pledge in race with AI peers (Feb 25, 2026)",
   "url": "https://news.bloomberglaw.com/artificial-intelligence/anthropic-adds-caveat-to-ai-safety-policy-in-race-against-rivals"
+ },
+ "suzgun_news26": {
+  "title": "Suzgun and Zou: Evaluating commercial AI chatbots as news intermediaries (arXiv preprint 2605.22785, May 2026)",
+  "url": "https://arxiv.org/abs/2605.22785"
+ },
+ "hai_news26": {
+  "title": "Stanford HAI: Reading today’s headlines through AI, a real-time audit of six commercial chatbots (Nov 2026)",
+  "url": "https://hai.stanford.edu/news/reading-todays-headlines-through-ai-a-real-time-audit-of-six-commercial-chatbots"
  }
 }
