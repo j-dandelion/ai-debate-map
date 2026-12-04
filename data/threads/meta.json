@@ -95,7 +95,12 @@
    "tk": "Your instinct is right about the weak arguments. 'No real meat' doesn't survive the strong ones, though. To test your view properly, look at the moves rated Strong on the critic side.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Each named argument is backed by strong evidence elsewhere on the map, and it concedes what it should."
+   "why": "Each named argument is backed by strong evidence elsewhere on the map, and it concedes what it should.",
+   "body": [
+    "This reply answers the claim that arguments against AI have to stand on their own, and that many popular ones are weaker than they sound. It accepts that test and says several arguments pass it.",
+    "It names four that have held up under scrutiny, each covered elsewhere on the map. Entry-level hiring has fallen, according to the Stanford Digital Economy Lab's 'Canaries in the Coal Mine' research, updated in August 2026. Some training data came from pirated books: a judge approved Anthropic's $1.5 billion settlement with authors in July 2026. California's attorney general opened an investigation into xAI's Grok over sexual AI images in January 2026. And data centers' public health harm falls heavily on local communities, according to a 2024 preprint on their public health impact, updated in 2026.",
+    "This shows that the case against AI doesn't depend on its weakest arguments. It doesn't show those four outweigh AI's benefits, or that each one calls for a hard line rather than rules. A fair test sorts the arguments one by one, rather than judging the whole movement by its weakest voices."
+   ]
   },
   {
    "id": "m1b",
