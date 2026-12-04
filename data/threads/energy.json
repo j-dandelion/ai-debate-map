@@ -300,7 +300,12 @@
    "cx": "Whether the companies are on track to cut AI's climate impact, or only to offset their own growth.",
    "tk": "Both are true at once: clean-power buying is real and record-sized, and total emissions still rose. The question that matters is the trend over the next few years, and for now the companies' own reports are the main evidence.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that tech companies' emissions are still rising despite their clean-power deals. It doesn't deny the rise. It says the breakdown matters: the part tied to electricity is falling, and most of the growth comes from building.",
+    "Its evidence is Google's 2026 environmental report, which covers 2025. Google says its electricity-related emissions fell 3% from 2024, even as its electricity use rose 37%. Its supply-chain emissions, from making hardware and building data centers, rose about 25%, and that is where most of the increase came from. Its direct emissions, mostly from backup generators, rose 20%. These are Google's own figures.",
+    "This shows the electricity-related figure fell while use grew, though not why: Google's share of carbon-free electricity, matched hour by hour, slipped from 66% to 65%. It doesn't show total emissions will fall, since building and hardware are growing fast. It also covers one company, and Microsoft's figures, cited in the claim above, rose too."
+   ]
   },
   {
    "id": "e5",
@@ -363,7 +368,12 @@
    "cx": "How much weight modeled health costs deserve, and who should pay them.",
    "tk": "The numbers are uncertain, but the pattern holds across studies: the costs land on particular communities and are rarely counted when data centers are approved. That points to disclosure and who-pays rules.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that data centers' health costs are real, unevenly spread and mostly unpriced. It says the figures are estimates, and that the fixes their own authors propose are rules, not giving up AI.",
+    "The figures cited, from an MIT study and from a Caltech and UC Riverside preprint, come from models. Their results depend on assumptions about how fast data centers grow and how clean the grid becomes. The preprint's authors themselves recommend reporting standards for air pollution from data centers and payments to the hardest-hit communities.",
+    "This shows that the harm, as estimated, can be addressed through policy. It doesn't show the estimates are too high, or that the policies will be adopted. Meanwhile, some low-income communities near power plants and backup generators bear a disproportionate share of the estimated harm."
+   ]
   },
   {
    "id": "e6",
