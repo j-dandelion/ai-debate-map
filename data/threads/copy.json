@@ -307,7 +307,7 @@
    "w": "d",
    "s": 2,
    "t": "Matching older models isn't matching today's",
-   "x": "The openly licensed models matched budget-matched models from 2023 and 2024, such as Llama 1 and 2 at 7 billion parameters. The researchers who built them use Qwen3, trained on 18 to 36 times more data, as their reference point for the current best, and say recent models tend to outperform theirs. A 2023 study found models trained only on a much smaller low-risk text collection did significantly worse, a gap the researchers built their openly licensed text collection to close.",
+   "x": "Matching 2023 and 2024 models may not be enough. The openly licensed models matched budget-matched models from those years, such as Meta's Llama 1 and 2 at 7 billion parameters. Their builders treat Qwen3, trained on 18 to 36 times more data, as the current best and say recent models tend to do better. A 2023 study found models trained only on a smaller low-risk collection did significantly worse. So the disputed works may still have mattered for today's best models.",
    "src": [
     "common_pile",
     "silo"
