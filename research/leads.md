@@ -10,7 +10,7 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 
 1. **Remaining straight-line chains.** Rerun the scan in `research/notes/branching-2026-12-04.md`. Longest left: milcos mc1 (5; Anthropic is a party, so hold every side to the same standard), then runs of 4 in water w1, rsi ri3, race rc3, never n1 and n3, milcos mc2, meta m3, inevit in2/in3, fakes d2, aiart ar2. Fork on purpose toward whichever side is behind on the last word (now c 111 / d 119).
 2. **Counters to the new leaves.** A defender reply is still missing under faith fa3b, and a critic counter under training tn0b1 (mosaic memory). The race rc1a2a1 reply rests on events through October 2026; recheck whether the Justice Department has challenged SB 53 or New York's RAISE Act. Unused sources are listed in the notes file.
-3. **"The reply below" bodies.** Parent bodies whose last paragraph says "the reply below says…" still name only the first reply; update them to mention both replies where the run added a second one.
+3. **Second replies get less space in parent bodies.** The 13 parents that said "the reply below" now name every reply (c325890), but the follow-up detail still describes only the first. Where it matters, give the second reply a sentence too. The reviewer also flagged titles that promise more than their summaries: art a1b, trust tr2a2, xrisk x2a1.
 
 ### Earlier starting points (Dec 4, 2026, branching run)
 

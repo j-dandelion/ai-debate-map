@@ -171,8 +171,8 @@
   "label": "2026-12-04 rebalance run (pro-AI replies + skeptic forks)",
   "agent": "Claude (Anthropic)",
   "minutes": 45,
-  "units": 15,
-  "reviewerFixes": 126,
+  "units": 16,
+  "reviewerFixes": 138,
   "rejected": 0,
   "stopped": null,
   "metrics": {
