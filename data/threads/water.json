@@ -150,11 +150,30 @@
    "s": 2,
    "x": "Each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings. A system that depends on communities blocking projects one by one is not the same as one that protects them in advance.",
    "src": [],
-   "n": [],
-   "cx": "Whether community pushback shows the system works or shows it doesn't.",
-   "tk": "Both readings fit the 75 blocked projects. What would separate them is whether harmful projects also get through, which a count of blocked ones can't show.",
-   "kind": "facts",
+   "n": [
+    "w2a1"
+   ],
    "checked": "2026-11"
+  },
+  {
+   "id": "w2a1",
+   "w": "d",
+   "s": 2,
+   "t": "Some states are moving water checks to before approval",
+   "x": "The check is moving earlier. In September 2026 California barred local approval of certain data-center permits until the applicant submits a water supply assessment, and required operators to report projected and actual water use. Texas paused data-center permits for a water review, and New York ordered an environmental review covering water, and Virginia told agencies to address water use.",
+   "src": [
+    "cov_ca_dc26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that community pushback is a late check, fought project by project after plans are filed. It says states are starting to build the check into the approval process itself, so water use is assessed before a project goes ahead.",
+    "According to a September 2026 summary by the law firm Covington & Burling, California's governor signed a seven-bill data-center package on September 21, 2026. One bill, AB 2469, stops local governments from signing off on certain data-center builds or expansions until the applicant files a water supply assessment and water-use details. Two others require operators to report projected and actual water use and its source to regulators, local agencies and water suppliers. Other states acted through their governors: Texas's governor told the state environmental agency to pause data-center permits for a review of the effects on water, with an update due in October, New York ordered an environmental review covering water use and quality and put some permit applications for facilities of 50 megawatts or more on hold, and Virginia's governor directed the state to define cooling-water scarcity areas.",
+    "This shows the parent's worry is being answered in some states with checks that come before approval. It doesn't show those checks are strong or widespread: California's are new, the other actions are executive orders and reviews rather than laws, and the summary covers only four states. The summary is a law firm's account; the bill texts were not checked."
+   ],
+   "cx": "Whether community pushback shows the system works or shows it doesn't.",
+   "tk": "Pushback stops some projects, and a few states now check water before approval. Whether those early checks are strong enough is still untested, and a count of blocked projects can't show whether harmful ones still get through.",
+   "kind": "facts",
+   "n": []
   },
   {
    "id": "w3",
