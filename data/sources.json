@@ -2438,5 +2438,13 @@
  "gibson_pld26": {
   "title": "Gibson Dunn: EU Product Liability Directive, responding to software, AI and complex supply chains (Mar 2026)",
   "url": "https://gibsondunn.com/eu-product-liability-directive-responding-to-software-ai-and-complex-supply-chains"
+ },
+ "sel_aio_acc26": {
+  "title": "Search Engine Land: Google AI Overviews 90% accurate, yet millions of errors remain (Apr 2026; on a New York Times analysis with Oumi)",
+  "url": "https://searchengineland.com/google-ai-overviews-accuracy-wrong-answers-analysis-473837"
+ },
+ "decoder_aio_acc26": {
+  "title": "The Decoder: Google’s AI Overviews are correct nine out of ten times, study finds (Apr 2026)",
+  "url": "https://the-decoder.com/googles-ai-overviews-are-correct-nine-out-of-ten-times-study-finds/"
  }
 }

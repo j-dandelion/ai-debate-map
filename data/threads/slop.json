@@ -138,7 +138,8 @@
    "x": "Search exists to answer questions. If a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
    "src": [],
    "n": [
-    "sp2a1"
+    "sp2a1",
+    "sp2a2"
    ],
    "checked": "2026-11",
    "s": 2,
@@ -189,6 +190,27 @@
     "Other work complicates the picture. A study by researchers at Meta and NYU, published at ICLR in 2025, found in a simplified statistical setting that even a very small share of AI-made data can stop bigger training sets from improving performance, and that larger models can make this worse; very large ones may soften it without fully preventing it.",
     "The reply shows collapse can be avoided when human data is kept, though the Meta and NYU work suggests small amounts of AI-made data can still stall gains. It doesn't show human writing will keep being produced at the same pace, which the reply itself names as the real question."
    ]
+  },
+  {
+   "id": "sp2a2",
+   "w": "c",
+   "s": 2,
+   "t": "A fast answer is only better if it holds up",
+   "x": "In a test for the New York Times run in February 2026, Google's AI summaries got about 9 in 10 hard factual questions right, and for more than half of the right answers the linked pages didn't fully back them up. Google disputes the test.",
+   "src": [
+    "sel_aio_acc26",
+    "decoder_aio_acc26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that a summary which answers a question in seconds leaves the reader better off, even if a website loses the visit. It says that holds only when the answer is right and can be checked, and that summaries fall short on both often enough to matter.",
+    "Its evidence is a test the AI startup Oumi ran for the New York Times on 4,326 Google searches, using SimpleQA, a set of tricky factual questions. Google's AI summaries were right 85% of the time in October 2025 and 91% in February 2026, after an upgrade to Gemini 3. Checking became harder over the same period: among the right answers, the share whose linked sources did not fully support them rose from 37% to 56%. Facebook and Reddit were among the most-cited sources. A reader who skips the click has less chance to notice the one answer in ten that is wrong.",
+    "Google called the study flawed, saying SimpleQA contains errors and doesn't reflect what people search for. The Decoder also notes that the questions were picked because at least one AI model had failed them, so errors run higher than on ordinary searches. The study also shows accuracy rising from 85% to 91% in four months. It does not show that readers end up worse off overall, only that 'faster' and 'better' are not the same claim."
+   ],
+   "cx": "Whether AI summaries become accurate and checkable enough that skipping the source costs readers little.",
+   "tk": "Ninety percent on hard questions is impressive and improving. The sourcing gap matters more, because it removes the easy way for a reader to catch the misses.",
+   "kind": "facts",
+   "n": []
   },
   {
    "id": "sp3",
