@@ -437,7 +437,12 @@
    ],
    "cx": "Whether people will keep some work only they can do, and where income comes from if they don't.",
    "tk": "This is the strongest form of the worry, and it depends on full automation, which no one can date. If it comes, incomes would have to come from ownership or transfers rather than wages.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the claim that productivity gains create demand for work elsewhere, through cheaper services, new products and more output. It says that demand only turns into jobs if the people who want things can pay for them.",
+    "Its evidence is a 2024 paper by the economists Anton Korinek and Donghyun Suh that models scenarios for the transition to artificial general intelligence. In their model, if machines can do every task people can, wages collapse: there are still unmet wants, but people's labor no longer earns the money to meet them.",
+    "This shows that the demand argument rests on people keeping an income from work. It doesn't show that wages will collapse. The result holds in a scenario where machines can do every task people can, and it comes from a model, not from data."
+   ]
   }
  ]
 }
