@@ -139,7 +139,7 @@
   {
    "id": "wl1b1",
    "w": "c",
-   "t": "The ruler may run out before the progress does",
+   "t": "The tests may max out before progress stops",
    "s": 2,
    "x": "METR says Anthropic's most capable internal model scores above 50% on all 15 benchmarks in the index, and that its public time-horizon suite can't reliably measure above 16 hours. A line can look unbroken while the tools that draw it saturate.",
    "src": [
@@ -160,7 +160,7 @@
   {
    "id": "wl1b1a",
    "w": "d",
-   "t": "The estimate held without the saturated benchmarks",
+   "t": "The speed-up estimate held after dropping tests scored above 85%",
    "s": 2,
    "x": "METR checked: excluding benchmarks once they passed 85% still gave about 1.9 times (range 1.4 to 2.3). Supporters add that saturation is what fast progress looks like, though it leaves less room for later measurement.",
    "src": [
@@ -172,7 +172,7 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that the ruler may run out before the progress does. It says the saturation concern was tested, and the main finding survived.",
+    "This reply answers the claim that the tests may max out before progress stops. It says the saturation concern was tested, and the main finding survived.",
     "METR's report says that excluding benchmarks once they pass 85% still gives an acceleration of about 1.9 times, with a range of 1.4 to 2.3, compared with 1.5 to 2.8 for the full set. Supporters add that benchmarks being maxed out is what fast progress looks like. Skeptics reply that the check covers the past estimate only: as more of the index saturates, there is less left to measure from, and the evidence behind the headline figure was largely redacted by Anthropic. The disagreement is about whether a sound estimate of the recent past gives a sound forecast."
    ]
   },

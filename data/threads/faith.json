@@ -263,9 +263,9 @@
   {
    "id": "fa1",
    "w": "d",
-   "t": "The encyclical asks for guardrails without calling for a rejection",
+   "t": "The Pope's letter on AI asks for guardrails, not rejection",
    "s": 1,
-   "x": "The encyclical calls for regulation and for AI to serve the common good, a narrower claim than that AI inherently degrades work, and not a ban. The Vatican even hosted an Anthropic co-founder at its launch.",
+   "x": "The encyclical, a formal teaching letter from the Pope, calls for regulation and for AI to serve the common good, a narrower claim than that AI inherently degrades work, and not a ban. The Vatican even hosted an Anthropic co-founder at its launch.",
    "src": [
     "pope"
    ],

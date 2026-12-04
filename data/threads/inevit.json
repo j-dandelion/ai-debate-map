@@ -208,7 +208,7 @@
    "id": "in3",
    "w": "c",
    "s": 2,
-   "t": "The framing is not neutral",
+   "t": "Calling AI inevitable is useful to the companies selling it",
    "x": "The claim that AI will spread whatever anyone does is useful to companies that profit from adoption, so it deserves scrutiny. One opinion piece on IE University's IE Insights argues that the framing also lets companies present voluntary slowdowns as responsibility and strengthens their role in defining AI governance, while the public is excluded from the debate about the technology we want.",
    "src": [
     "ie_inevit"
@@ -357,7 +357,7 @@
    "id": "in1b1",
    "w": "c",
    "s": 2,
-   "t": "The dilemma isn't a counsel of despair",
+   "t": "Collingridge's dilemma doesn't mean giving up",
    "x": "A 2025 position paper notes that Collingridge did not claim the dilemma is insurmountable; he advocated governance that adapts as evidence arrives. One practical reading of that answer is rules written to be reviewed and revised, instead of fixed once (an interpretation, and the paper does not quote it). The same paper argues this matters for AI because deployment in high-stakes areas can embed problems before they are recognized.",
    "src": [
     "arxiv_innov_rights"

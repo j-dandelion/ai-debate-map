@@ -199,7 +199,7 @@
   {
    "id": "ri2b",
    "w": "d",
-   "t": "Models of research still allow a runaway",
+   "t": "Bottlenecks don't rule out a runaway speed-up",
    "x": "Bottlenecks in one step don't settle that progress stays slow. A 2026 analysis of automated AI research found that diminishing returns wouldn't by themselves rule out an intelligence explosion, though it rests on limited data and stylized assumptions.",
    "src": [
     "takeoff_2026"

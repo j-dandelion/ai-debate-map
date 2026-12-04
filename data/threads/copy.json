@@ -208,7 +208,7 @@
   {
    "id": "c2a",
    "w": "c",
-   "t": "Scale and replacement change things",
+   "t": "Unlike an artist, a model can compete with all its sources at once",
    "s": 3,
    "x": "An artist influenced by 50 others doesn't compete with all 50 at once, for free, on demand, in each one's own style. Fair-use law itself weighs harm to the original's market.",
    "src": [
@@ -246,7 +246,7 @@
   {
    "id": "c3",
    "w": "d",
-   "t": "The dispute is being settled by deals instead of being treated as theft",
+   "t": "Licensing deals suggest it's a contract question, not theft",
    "s": 2,
    "x": "Publishers, record labels and stock-image sites are signing deals with AI companies, and settlements and partnerships were the big trend in 2025. That suggests the question is being resolved through contracts rather than treated as plain theft.",
    "src": [
@@ -286,7 +286,7 @@
    "id": "c4",
    "w": "d",
    "s": 2,
-   "t": "The disputed works matter less than 'built on stolen work' implies",
+   "t": "Models trained only on openly licensed text were competitive with older ones",
    "x": "'Built on stolen work' overstates how much the disputed material matters to what these models can do. Researchers trained 7-billion-parameter models only on public-domain and openly licensed text, and they were competitive with older models trained on unlicensed text.",
    "src": [
     "common_pile"

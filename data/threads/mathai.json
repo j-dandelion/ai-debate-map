@@ -371,7 +371,7 @@
   {
    "id": "mr5b1",
    "w": "d",
-   "t": "Here the checked statement came from Mathlib instead of from the proof",
+   "t": "Here the statement was checked against the shared math library's definition",
    "x": "The Lean FRO and Mathlib statement says the theorem proved was compared with Mathlib's existing definition of the Riemann hypothesis by two independent tools, and that the exported proof was checked by Lean's official checker and several others, including two that come with a formal proof, relative to set theory, that they cannot accept a false proof. The checks ran on a frozen export of the proof, out of reach of hypothetical malicious code in the Lean sources. The current definition includes the s ≠ 1 condition.",
    "s": 2,
    "src": [
