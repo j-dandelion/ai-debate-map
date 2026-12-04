@@ -416,8 +416,28 @@
     "Its evidence is a Pew Research Center survey of 5,119 US adults in February 2026. Use has grown fast: 49% said they use AI chatbots, up from 33% in 2024, and about a quarter use them daily. Many report benefits: 30% of adults said chatbots help their productivity and 5% that they hurt it. Yet views of AI's wider effects tilt negative: 40% expected a negative impact on society over the next 20 years and 16% a positive one. Separately, 63% said AI is advancing too quickly. Adults under 30, the age group that stands out for using AI, were the most wary: 48% expected a negative effect on society, against 37% of those 50 and older. Pew notes that younger adults use AI more but are not more favorable toward it.",
     "This suggests that using AI and being skeptical of it can go together. It compares age groups, not users with non-users directly, so it does not settle whether trying the tools changes any one person's mind. It also leaves room for the parent's narrower point that some critics speak without having used the tools."
    ],
+   "n": [
+    "m4a2a"
+   ]
+  },
+  {
+   "id": "m4a2a",
+   "w": "d",
+   "s": 2,
+   "t": "Users say chatbots help their productivity, even as many worry about society",
+   "x": "Worry about society isn't a verdict on the tools. In the same 2026 Pew survey, 30% of US adults said chatbots help their productivity and 5% said they hurt it; for how informed they are, 28% said help and 5% hurt. The answers add up to 49%, the share who use chatbots, so they describe users.",
+   "src": [
+    "pew_ai_jun26",
+    "pew_ai_jun26_age"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that young adults use AI more than the average adult and also worry the most, which suggests familiarity breeds concern rather than enthusiasm. It says the survey asks two different questions: what AI will do to society, and what using chatbots does for the person using them. On the second, the answers lean clearly toward help.",
+    "Pew surveyed 5,119 US adults in February 2026. Asked about chatbots' effect on them personally, 30% of all adults said chatbots help how productive they are and 5% said they hurt; 28% said they help how informed they are and 5% said they hurt. Creativity was closer, 21% help to 11% hurt. People who don't use chatbots weren't counted in these answers, and about half of adults use them, so among users the helpful answers outnumber the harmful ones several times over for productivity and knowledge. On happiness and relationships most users saw no effect either way. Among adults under 30, creativity answers were nearly even: 25% said help and 20% hurt.",
+    "This shows users mostly find the tools useful for themselves while many expect wider harm, so heavy use and worry can both be true without contradicting the parent. Views of AI's broader effect on people's own lives were less upbeat: 31% of all adults expected it to be negative and 23% positive. It doesn't show users are right about their own productivity; self-reported gains can be wrong."
+   ],
    "cx": "Whether familiarity with AI tends to win people over, or mainly shows them its limits.",
-   "tk": "Survey data is hard to square with the idea that many critics have never tried the tools, though it does not show that use makes people more critical.",
+   "tk": "Both readings fit the survey: users say it helps them and many still fear for society. Neither answers whether trying the tools changes minds.",
    "kind": "facts",
    "n": []
   }

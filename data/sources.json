@@ -2546,5 +2546,9 @@
  "conv_aiads_oct26": {
   "title": "Ridout, Fowler and Franz (The Conversation, via Fast Company): Researchers tracked $80 million spent on AI-generated political ads for the midterms (Oct 2026)",
   "url": "https://fastcompany.com/91618378/midterms-ai-generated-political-ads-spending-research"
+ },
+ "pew_ai_jun26_age": {
+  "title": "Pew Research Center: How opinions and use of AI differ by age (June 2026; part of Americans and AI 2026)",
+  "url": "https://www.pewresearch.org/internet/2026/06/17/how-opinions-and-use-of-ai-differ-by-age/"
  }
 }
