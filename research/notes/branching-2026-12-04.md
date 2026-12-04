@@ -89,3 +89,20 @@ EOF
   points; over 70% of errors from no or wrong source; false-premise probe 19-70%; Hindi about twice the errors.
   Also found: Artificial Analysis AA-Omniscience v1.1 (Oct 2026) and OfficeChai's Mar 2026 ranking (Gemini 3.1 Pro
   hallucination rate down 38 points vs Gemini 3 Pro; GLM-5 down 56 points, mostly by abstaining).
+
+## Rebalance run (same day, 06:40 to 07:25 UTC)
+
+Owner asked for pro-AI replies to the branching run's new skeptic replies. Defender replies added under rc1a2
+(SB 53, RAISE, EU code), tn0b (LREC 2026 Dutch news study, Getty judgment, Nature Comms mosaic memory), a1b
+(Cornell, Met catalogue, Gilder Lehrman, Saretzky), d1b (NPR/KPBS and The Conversation on 2026 AI ads), m4a2
+(Pew June 2026 help-vs-hurt chart), s1b (PLOS Digital Health 2025, Cognitive Research 2024, COSIT 2026), sp2a2
+(Xu, Iqbal and Montgomery, arXiv 2605.14021; WashU release). After those, the last word stood at c 107 / d 118,
+past the pre-run 104 / 108, so skeptic forks went on long chains: d1c (liar's dividend, APSR 2025), tn1a2 (GEMA v
+OpenAI via Taylor Wessing and CMS), aq1b (Sinch vendor survey via CX Dive and UC Today), rc4a2 (Hugging Face
+spring 2026 via TechCrunch and EqualOcean; Wing on OpenRouter), in1a2 (AI super PACs via TechCrunch and TNW).
+
+Not used: SPINE (arXiv 2609.09090, sycophancy collapse 20-97% within 25 turns); Science Mar 2026 sycophancy
+study; UK AISI "Ask don't tell" (arXiv 2602.23971); TokWatt per-task energy database (arXiv 2610.39846: video
+~360x, agent task ~440x a short chat answer) and Vals AI via Bloomberg (complex tasks up to 10,000x); Artificial
+Analysis Omniscience v1.1 (Oct 2026). The tr1b ("pushed back on, it defends its answer") and fa3b replies still
+lack a defender answer: the sycophancy evidence cuts the other way and retirement-wellbeing evidence is mixed.
