@@ -83,7 +83,8 @@
     "cfr_ds4"
    ],
    "n": [
-    "rc1a1"
+    "rc1a1",
+    "rc1a2"
    ],
    "checked": "2026-11",
    "body": [
@@ -106,6 +107,29 @@
    "tk": "They can, but only with deliberate effort. Framing it as a race tends to make every safety step look like a gift to rivals.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "id": "rc1a2",
+   "w": "c",
+   "s": 2,
+   "t": "Pause pledges were loosened, with the race as a stated reason",
+   "x": "In February 2026 Anthropic dropped its pledge to pause if it couldn't put required safeguards in place, arguing that some commitments only make sense if rivals match them. In July, reviewers for a Future of Life Institute index said Anthropic, OpenAI, Google DeepMind and Meta had all weakened or dropped earlier pause commitments.",
+   "src": [
+    "anthropic_rsp3",
+    "govai_rsp3",
+    "axios_fli_jul26",
+    "bloomberg_rsp3"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that competing doesn't require cutting safety, because US labs kept their safety programs while chip limits slowed China. It says Anthropic's own policy, and an outside index covering several labs, show competition pulling the other way: pause promises have been loosened, and Anthropic gave the race as its reason.",
+    "In February 2026 Anthropic published version 3 of its Responsible Scaling Policy, its framework for catastrophic risks. According to an analysis by GovAI, the new version drops the implied promise that Anthropic would pause if its safeguards fell short, and turns some mitigations into recommendations for the whole industry. Anthropic argued that acting alone could let less careful companies take the lead. It kept its existing protections and added public risk reports and a safety roadmap of goals it calls nonbinding. In July 2026 the Future of Life Institute graded companies in its AI Safety Index. As Axios reported, its reviewers said Anthropic, OpenAI, Google DeepMind and Meta had weakened or eliminated earlier pause commitments.",
+    "This shows safety promises loosening, not safeguards being removed. Anthropic gives the race as its reason; the reports cited here give no reasons for the other labs. GovAI, after initial concern, said the new risk reports and roadmap help compensate for the changes. Whether looser promises lead to riskier releases is not yet known."
+   ],
+   "cx": "Whether voluntary safety promises can hold under competition, or only rules that bind every lab can.",
+   "tk": "Anthropic's own document shows the race shaping its commitments, and an outside index reports that rivals loosened theirs too. That cuts against \"compete and stay careful\" as a description of voluntary policy, while leaving open how careful the releases themselves have been.",
+   "kind": "facts",
+   "n": []
   },
   {
    "id": "rc2",
