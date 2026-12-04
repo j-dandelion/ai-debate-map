@@ -8,7 +8,7 @@ The goal: map the whole conversation about AI, not just the ethics. A reader of 
 
 - 63 debates, 638 moves, 235 end points, 678 sources
 - Openings: 27 against AI, 20 for AI, 16 neutral questions
-- In-depth bodies: 489 of 638 moves (76%); openings and first replies 222 of 233
+- In-depth bodies: 490 of 638 moves (76%); openings and first replies 222 of 233
 - Last word: skeptical side 117, favorable side 118
 - Strong moves: skeptical side 65 of 313, favorable side 33 of 309
 - Cross-debate links: 126 debate pairs, every link two-way between the exact moves (enforced by `check.js`)
