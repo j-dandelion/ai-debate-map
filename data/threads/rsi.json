@@ -273,7 +273,8 @@
     "fortune_openai_rsi"
    ],
    "n": [
-    "ri3a1"
+    "ri3a1",
+    "ri3a2"
    ],
    "checked": "2026-12",
    "s": 2,
@@ -321,6 +322,26 @@
    "cx": "Whether safety can keep pace with automated capability research, or whether checking becomes the weak point.",
    "tk": "Both are real: the incident shows the problem isn't hypothetical, and the response shows labs can act on it. Whether that holds when systems improve faster than anyone can audit them is the open question.",
    "kind": "prediction"
+  },
+  {
+   "id": "ri3a2",
+   "w": "c",
+   "s": 2,
+   "t": "Safety research is hard to check",
+   "x": "Even honest AI researchers could produce convincing but wrong safety assessments, researchers at the UK's AI Security Institute argued in May 2026. Alignment work has fuzzy tasks that people judge poorly, few safe ways to learn from mistakes, and AI errors that may be correlated and hard for reviewers to spot.",
+   "src": [
+    "aisi_auto_align26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the hope that an automated AI researcher can also do safety and alignment research, helping to keep more capable systems under control. It says alignment is the kind of research where automation is least reliable, even if the AI agents doing it are not trying to deceive anyone.",
+    "A May 2026 paper by four researchers at the UK government's AI Security Institute calls this the undetected-errors problem. Alignment involves fuzzy tasks without clear criteria for success, where human judgment is systematically flawed. It also lacks the safe feedback loops that let researchers find and fix errors by trial. The authors argue AI agents' errors are likely worse than people's. That is because optimization pushes mistakes to where reviewers don't look, the errors may be unfamiliar, and many copies of one model share the same blind spots. Combining many correlated pieces of evidence into one safety verdict can then look more certain than it is.",
+    "This shows a serious reason to doubt that automating alignment solves the problem on its own. It doesn't show automation can't help: the authors note that breaking work into easier-to-check parts helps, that current misalignment is often easy to catch, and that solving the open problems they list would make automated programs more trustworthy. The paper is an argument with no new experiments."
+   ],
+   "cx": "Whether AI systems can be trusted to do the safety research that checks AI systems.",
+   "tk": "Automation could speed up safety work, and its errors could be hard to catch. Which effect dominates depends on whether the open problems the paper lists get solved first.",
+   "kind": "prediction",
+   "n": []
   }
  ]
 }
