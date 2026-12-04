@@ -6,7 +6,13 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
-### Start here (Dec 4, 2026, rebalance run)
+### Start here (Dec 4, 2026, hour run)
+
+1. **Title fixes reviewers suggested but weren't made in body units.** Titles that promise more than their move shows: smallbiz sb0 ("anyone"), accessibility ac0 ("breakthrough"; a reviewer also suggests strong to solid), connect h2 ("most people", evidence is US teens), never n6a1 ("found better ones"), energy e4a1 and e6a1, e5a1, dctown dc2 ("lasting"), jobs j2a1 (rated strong, but its why now rests on one study and an argument; check the rating), meta m2a1 ("most critics want", plus its summary's "loud online minority" line, which the Pew survey doesn't support; the coherence audit already proposed reframing it). Openings were left matching their debate names; change those only with the debate name.
+2. **Openings and first replies still without a body:** capture cp0 (the Heritage page refused fetches; the Birhane et al. full text was rate-limited), forced fo0, kids kd0 and open op0 (question openings), race rc0's CSIS source (couldn't be fetched; re-read or drop it). `node scripts/scorecard.js` shows 13 or so first-two moves left.
+3. **Last-word balance and long chains.** Now about even (see the ROADMAP). Chains still running four deep with one reply: never n1 and n3, water w1 and w3, aiart ar2 (a skeptic reply under ar2a1a needs a real source on Getty contributor pay), skills s1a. Run `node scripts/check.js` after any new leaf; the inevit fork this run needed a defender reply to clear a branch warning.
+
+### Earlier starting points (Dec 4, 2026, rebalance run)
 
 1. **Remaining straight-line chains.** Rerun the scan in `research/notes/branching-2026-12-04.md`. Longest left: milcos mc1 (5; Anthropic is a party, so hold every side to the same standard), then runs of 4 in water w1, rsi ri3, race rc3, never n1 and n3, milcos mc2, meta m3, inevit in2/in3, fakes d2, aiart ar2. Fork on purpose toward whichever side is behind on the last word (now c 114 / d 116).
 2. **Counters to the new leaves.** A defender reply is still missing under faith fa3b; add it alongside a skeptic fork elsewhere so the last word stays even. The race rc1a2a1 reply rests on events through October 2026; recheck whether the Justice Department has challenged SB 53 or New York's RAISE Act. Unused sources are listed in the notes file.
@@ -26,11 +32,8 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 
 ### Quick fixes
 
-- **Wording sweep follow-up (Dec 4, 2026).** Titles were swept for vagueness (a14aa26); summaries and bodies were not. Long, dense summaries to simplify: mathai mr5b1, copy c4a. The meta opening reads "The hard line against AI is mostly emotion" and was left matching its debate name.
-
 - **Read two papers directly.** trust tr1b1 (arXiv 2511.18749) rests on Stanford's news summary, and training tn0b1a (arXiv 2505.12546) on a partial read of the paper; arXiv rate-limited the abstract fetch on Dec 4.
 
-- **Duplicate source:** `graphite` and `axios_graphite_2025` have the same URL (the one `check.js` warning). Merge them and repoint the moves that cite the second.
 - **Stiff template bodies.** Several older bodies (for example labor l1) use a "This reply answers ... The parent says ..." template that restates the summary. Rewrite them when the debate is next touched.
 
 ### Ratings
@@ -123,6 +126,7 @@ What a reviewer turned down, and why. (None yet.)
 
 ## Done
 
+- **Dec 4, 2026 hour run:** summaries for mathai mr5b1 and copy c4a simplified (df87135); duplicate sources merged (Graphite 67fdbfb, Cornell diary study f305dda); forks on long chains in milcos, water, fakes, meta, rsi, training, race and inevit; first bodies for the openings privacy p0, faith fa0, south gs0, smallbiz sb0, accessibility ac0, successor su0, race rc0; bodies for forced fo1 and fo2 and about 20 other replies; milcos mc1 and mc2 bodies (the mc1 chain is no longer bodiless). Commits df87135 through the run's last rebuild.
 - **Dec 4, 2026 rebalance run:** seven defender replies (race rc1a2a c2b0a1f, training tn0b1 fbe762d, art a1b1 945a6a0, fakes d1b1 8a101a5, meta m4a2a 96961e0, skills s1b1 48e99b6, slop sp2a2a d65a349) and five critic forks (fakes d1c liar's dividend 607e0a9, training tn1a2 GEMA v OpenAI 229d9e0, agents aq1b b80b520, race rc4a2 3eb6c57, inevit in1a2 25fb59b), then trust tr1b1 (cb58a04), race rc1a2a1 (73e8e50), slop sp2a2a1 (d542cb9) training tn0b1a (2064a3e) and water w3a1a. The liar's dividend lead is done (d1c).
 - **Dec 4, 2026 branching run:** second replies added in skills, trust (x2), career, meta, agents, slop, art, faith, training, fakes, race (06da5b5 through 95e7e19).
 - **Dec 2, 2026 run:** art a0 voice actors restored with NAVA's 2026 survey (1d77d48); xrisk x2 body updated with the 2024 survey (f28902e); METR's GPT-5.6 Sol result placed in auto au4a and wall wl1b1 (008cf04); pd0 re-checked, stays solid (47bcff2); bodies for the openings of xrisk, art, okay, bubble, abundance, ethical, connect and more; xrisk x1a1a1 body; rsi ri3a1 count corrected (b447bda); the blocked arXiv fetches for x0 were worked around through search.

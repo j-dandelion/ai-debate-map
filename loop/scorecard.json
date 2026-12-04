@@ -203,5 +203,43 @@
    "checkWarnings": 3,
    "checkOk": true
   }
+ },
+ {
+  "date": "2026-12-04",
+  "label": "2026-12-04 hour run (forks, bodies, summaries)",
+  "agent": "Claude (Anthropic)",
+  "minutes": 60,
+  "units": 36,
+  "reviewerFixes": 165,
+  "rejected": 0,
+  "stopped": null,
+  "metrics": {
+   "debates": 63,
+   "moves": 638,
+   "endPoints": 235,
+   "sources": 678,
+   "openAgainst": 27,
+   "openFor": 20,
+   "openQuestion": 16,
+   "bodies": 468,
+   "firstTwoBodies": 220,
+   "firstTwo": 233,
+   "strongC": 65,
+   "movesC": 313,
+   "strongD": 33,
+   "movesD": 309,
+   "lastWordC": 117,
+   "lastWordD": 118,
+   "stale": 0,
+   "unsourcedStrong": 0,
+   "thinBodies": 0,
+   "linkPairs": 126,
+   "linkPairsTwoWay": 126,
+   "firstPerson": 1,
+   "perspectivesSignedOff": 0,
+   "perspectives": 31,
+   "checkWarnings": 0,
+   "checkOk": true
+  }
  }
 ]
