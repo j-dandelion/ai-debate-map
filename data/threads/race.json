@@ -243,7 +243,8 @@
     "techpolicy_dhs"
    ],
    "n": [
-    "rc3a1"
+    "rc3a1",
+    "rc3a2"
    ],
    "checked": "2026-11"
   },
@@ -404,6 +405,26 @@
    "tk": "Defenders say the contest is decided by which models other countries adopt. The evidence shows Chinese open models spreading, but not what that does to rules and values where they are used. Critics reply that speed is not the only way to protect those values.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "id": "rc3a2",
+   "w": "c",
+   "s": 2,
+   "t": "The US government also sets content rules for the AI it buys",
+   "x": "The gap is narrower than it looks on one point. Under a July 2025 executive order and December 2025 guidance, US agencies must apply 'truth-seeking' and 'ideological neutrality' principles to the language models they buy, and must ask vendors for documents and a way to report outputs that break them. The rules cover federal purchases; private use isn't addressed.",
+   "src": [
+    "lawfare_omb_woke"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that the US and China differ sharply in how the state shapes what AI says, with China requiring models to follow core socialist values. It says the US government has also started setting content principles for AI, through what it buys.",
+    "A July 2025 executive order titled Preventing Woke AI in the Federal Government set two principles for language models used by federal agencies: truth-seeking, which puts weight on accuracy and objectivity, and ideological neutrality, which asks models to avoid tilting answers toward any ideological creed. Guidance from the Office of Management and Budget in December 2025, reported by Lawfare, told agencies what to ask vendors for. That includes acceptable-use policies, model cards (a maker's description of what a model does and how it was tested) and a way for users to report outputs that break the principles. For some uses, agencies can also ask for system prompts, the hidden instructions that shape a chatbot's answers, and bias evaluations. It applies to new purchases, and to existing contracts where practicable, with agency policies due by March 11, 2026. National security systems are exempt.",
+    "This shows that a democratic government is also using its power to shape what AI models say, which blurs one line in the slogan. It doesn't show the two systems are alike. The US rules apply to what the government buys, not what companies sell to everyone, and they say nothing about the other differences the parent names, intelligence cooperation and court review."
+   ],
+   "cx": "Whether the political differences between the US and China make the race a contest of values, or whether the two governments differ mainly in degree.",
+   "tk": "The US rules are much narrower than China's, and US firms still face warrants and judicial review. Whether procurement rules stay narrow is the open part.",
+   "kind": "values",
+   "n": []
   },
   {
    "id": "rc6",
