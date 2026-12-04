@@ -40,7 +40,12 @@
    "n": [
     "dc1a"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the question of whether a town should welcome a new data center. It says yes, mainly for the tax revenue: data centers pay large tax bills, which can let a local government cut its tax rate.",
+    "Its main example is Loudoun County, Virginia. The county says its data-center tax revenue let it cut its property tax rate from $1.145 to $0.805 per $100 of value between 2016 and 2026. At the state level, Virginia's government cites an estimate by its legislative watchdog that data centers support 74,000 jobs and $9.1 billion of the state's economy.",
+    "This shows what a large cluster can do for a local budget. It doesn't show what a single new data center would do for a typical town, since it covers one county. The county's figures are its own, and the state's job figure is an estimate for all of Virginia. The next reply looks at how much of the revenue states give back in tax breaks."
+   ]
   },
   {
    "id": "dc1a",
@@ -71,7 +76,12 @@
    "n": [
     "dc2a"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the question of whether a town should welcome a new data center. It says the jobs case is weak: a large data center adds few jobs.",
+    "Its evidence is a 2026 Brookings study of about 1,500 US data centers. In a typical case, a county's first large data center added roughly 100 to 200 jobs, and local wages didn't rise. Home prices in those counties rose 2% to 5%.",
+    "This shows a data center isn't a large direct source of jobs. It doesn't settle whether a town should accept one, because jobs are only part of the case: the trade-off is tax revenue against land, power, water and tax breaks. The next reply points to growth in related tech jobs that the same study found over a decade."
+   ]
   },
   {
    "id": "dc2a",
