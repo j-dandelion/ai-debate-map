@@ -2398,5 +2398,13 @@
  "tomsguide_20m": {
   "title": "Tom’s Guide: 20 million ChatGPT logs are to be shown in court",
   "url": "https://www.tomsguide.com/computing/vpns/20-million-chatgpt-logs-are-to-be-shown-in-court-is-there-an-answer-to-ais-vast-data-collection"
+ },
+ "bastani_pnas25": {
+  "title": "Bastani et al.: Generative AI without guardrails can harm learning, evidence from high school mathematics (PNAS, 2025)",
+  "url": "https://doi.org/10.1073/pnas.2422633122"
+ },
+ "gps_spatial20": {
+  "title": "Dahmani and Bohbot: Habitual use of GPS negatively impacts spatial memory during self-guided navigation (Scientific Reports, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7156656/"
  }
 }
