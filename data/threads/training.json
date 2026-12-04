@@ -74,7 +74,8 @@
     "ballard_ross"
    ],
    "n": [
-    "tn1a1"
+    "tn1a1",
+    "tn1a2"
    ],
    "checked": "2026-12",
    "body": [
@@ -113,6 +114,28 @@
     "Other courts have drawn limits too. Judge Chhabria said his ruling for Meta didn't make such training lawful. In September 2026, the Third Circuit, an appeals court, upheld a ruling that a legal research startup, ROSS, couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. That case turned on competition and market harm, not on how the copies were obtained, and the court said ROSS's tool doesn't generate text and left generative AI open.",
     "The move claims the fair-use win depends on how the copies were obtained and isn't settled law. It doesn't show that training on books bought legally is unlawful."
    ]
+  },
+  {
+   "id": "tn1a2",
+   "w": "c",
+   "s": 2,
+   "t": "A German court said memorized lyrics in ChatGPT are copies",
+   "x": "US rulings aren't the only ones. In November 2025 a Munich court held that song lyrics memorized in the weights of OpenAI's models were copies, that Europe's text-and-data-mining exception didn't cover that, and that OpenAI was responsible for outputs repeating them. The ruling is not final.",
+   "src": [
+    "tw_gema25",
+    "cms_gema25",
+    "gema_wipo"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that two US courts found training transformative and therefore fair use. It says that result depends on US law and on the records in those cases, and that a German court, looking at memorized lyrics, reached a different conclusion.",
+    "In GEMA v OpenAI, decided on 11 November 2025, the Regional Court of Munich I ruled for GEMA, the German collecting society for music rights, over lyrics by nine well-known German authors. According to summaries by the law firms Taylor Wessing and CMS, the court held that lyrics a model can reproduce in recognizable form are copied into the model itself, even though they exist only as numbers spread across its parameters. It found that the EU exception for text and data mining permits analyzing works but not memorizing them or repeating them in outputs. It held OpenAI, not its users, responsible for those outputs, and essentially upheld GEMA's claims for a court order to stop, information and damages. A related claim about wrongly attributed altered lyrics was rejected.",
+    "This shows the legal question is open across borders, and that memorization, not training as such, can decide it. It doesn't show US courts will follow: the ruling is not final and was expected to be appealed, and US fair use works differently from German copyright law."
+   ],
+   "cx": "Whether training on works is a lawful use of them, or becomes copying when a model can reproduce what it learned.",
+   "tk": "So far the rulings draw the line in different places: US courts on training with books, a German court on memorized lyrics. Where a given model falls may depend on how much it can repeat.",
+   "kind": "values",
+   "n": []
   },
   {
    "id": "tn0b",
