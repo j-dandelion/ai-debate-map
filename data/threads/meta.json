@@ -348,7 +348,8 @@
    "x": "Enthusiasts tend to be heavy users who've seen the benefits firsthand. Many critics have never seriously tried the tools.",
    "src": [],
    "n": [
-    "m4a1"
+    "m4a1",
+    "m4a2"
    ],
    "checked": "2026-11",
    "body": [
@@ -399,6 +400,26 @@
    "kind": "facts",
    "checked": "2026-11",
    "why": "A large field study with a clear measured effect; it correctly limits what the small trial can show."
+  },
+  {
+   "id": "m4a2",
+   "w": "c",
+   "s": 2,
+   "t": "Young adults use it most and worry most",
+   "x": "About half of US adults now use chatbots, yet in a February 2026 Pew survey more expected AI to harm society over the next 20 years than help it. Adults under 30, who stand out for their use, were the most likely to expect harm.",
+   "src": [
+    "pew_ai_jun26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that pro-AI views at least come from using the tools, while many critics have never tried them. It says the data on who uses AI and what they think doesn't fit that picture: skepticism is widespread even as use has grown.",
+    "Its evidence is a Pew Research Center survey of 5,119 US adults in February 2026. Use has grown fast: 49% said they use AI chatbots, up from 33% in 2024, and about a quarter use them daily. Many report benefits: 30% of adults said chatbots help their productivity and 5% that they hurt it. Yet views of AI's wider effects tilt negative: 40% expected a negative impact on society over the next 20 years and 16% a positive one. Separately, 63% said AI is advancing too quickly. Adults under 30, the age group that stands out for using AI, were the most wary: 48% expected a negative effect on society, against 37% of those 50 and older. Pew notes that younger adults use AI more but are not more favorable toward it.",
+    "This suggests that using AI and being skeptical of it can go together. It compares age groups, not users with non-users directly, so it does not settle whether trying the tools changes any one person's mind. It also leaves room for the parent's narrower point that some critics speak without having used the tools."
+   ],
+   "cx": "Whether familiarity with AI tends to win people over, or mainly shows them its limits.",
+   "tk": "Survey data is hard to square with the idea that many critics have never tried the tools, though it does not show that use makes people more critical.",
+   "kind": "facts",
+   "n": []
   }
  ]
 }

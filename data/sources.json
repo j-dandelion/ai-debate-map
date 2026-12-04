@@ -2430,5 +2430,9 @@
  "npr_grads26": {
   "title": "NPR: Many recent grads say AI is making it harder to get a job. Economists aren’t so sure (Aug 2026)",
   "url": "https://npr.org/2026/08/18/nx-s1-5910677/recent-college-graduates-employment-job-artificial-intelligence"
+ },
+ "pew_ai_jun26": {
+  "title": "Pew Research Center: Americans and AI 2026, chatbots, smart devices and views on impact (June 2026; survey of 5,119 US adults, Feb 2026)",
+  "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/"
  }
 }
