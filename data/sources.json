@@ -544,7 +544,7 @@
   "url": "https://www.merriam-webster.com/wordplay/word-of-the-year"
  },
  "graphite": {
-  "title": "Axios: AI writing hasn't overwhelmed the web yet (Graphite study, 2025)",
+  "title": "Axios: AI writing hasn’t overwhelmed the web yet (Oct 14, 2025; Graphite’s search and chatbot findings)",
   "url": "https://www.axios.com/2025/10/14/ai-generated-writing-humans"
  },
  "graphite_2026": {
@@ -2202,10 +2202,6 @@
  "axios_graphite_2026": {
   "title": "Axios: AI hasn’t overtaken human writers online (May 15, 2026; on Graphite’s 2026 study, an SEO agency)",
   "url": "https://axios.com/2026/05/15/human-vs-ai-written-articles"
- },
- "axios_graphite_2025": {
-  "title": "Axios: AI writing hasn’t overwhelmed the web yet (Oct 14, 2025; Graphite’s search and chatbot findings)",
-  "url": "https://www.axios.com/2025/10/14/ai-generated-writing-humans"
  },
  "getty_uk_ap": {
   "title": "AP via CTV News: Stability AI largely wins UK court battle against Getty Images (Nov 2025)",
