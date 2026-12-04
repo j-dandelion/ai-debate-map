@@ -46,7 +46,8 @@
    "x": "Each new medium, from photography to recorded music to digital art, displaced some work but also created new forms and more creative work overall.",
    "src": [],
    "n": [
-    "a1a"
+    "a1a",
+    "a1b"
    ],
    "checked": "2026-11",
    "body": [
@@ -116,6 +117,26 @@
      "note": "The same 'ladder for beginners' problem in other jobs."
     }
    ]
+  },
+  {
+   "id": "a1b",
+   "w": "c",
+   "s": 2,
+   "t": "Photography did kill miniature painting",
+   "x": "Painting survived, but many of the painters closest to what the camera did lost their trade. After the daguerreotype, an early kind of photograph, arrived in 1839, many portrait miniaturists gave up as clients moved to the new medium, and miniature painting became a lost art.",
+   "src": [
+    "met_miniatures"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that photography didn't kill painting, because each new medium displaced some work but created more creative work overall. It says the overall picture hides who paid: the artists whose work the new tool copied most closely.",
+    "Its example comes from the Metropolitan Museum of Art's history of American portrait miniatures, tiny watercolor portraits on ivory that clients liked to wear and display. In the early 1800s the trade thrived, and most of the era's top oil portraitists took on miniatures too, themselves or through an apprentice. The museum's essay says that once the daguerreotype, an early photographic process, arrived in 1839, many miniaturists gave up as clients turned to it. Some adapted by coloring photographs or offering both in the same studio. As photography grew more popular and easier to get, miniature painting became a lost art.",
+    "The example shows that 'painting survived' and 'painters were fine' are different claims, and that the loss fell on the people doing the work the new tool did best, as commissioned and illustration work may now. It doesn't show that today's artists will fare the same way, or deny that photography opened new creative work."
+   ],
+   "cx": "Whether \"more creative work overall\" makes up for the specific trades a new tool displaces.",
+   "tk": "The history supports both sides: the medium survived and new art forms grew, while one trade became a lost art. Which half matters more is a values question.",
+   "kind": "values",
+   "n": []
   },
   {
    "id": "a2",
