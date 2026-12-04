@@ -16,7 +16,9 @@
    "s": 2,
    "x": "If democracies slow down, China sets the terms. Chinese models are only months behind US ones.",
    "src": [
-    "csis_china"
+    "csis_china",
+    "epoch_uschina_eci",
+    "tnw_aiindex26"
    ],
    "n": [
     "rc1",
@@ -48,6 +50,11 @@
      "to": "ml2",
      "note": "“A country under attack can't afford to wait”, in the “\"Machines must never decide to kill\"” debate."
     }
+   ],
+   "body": [
+    "This opening states the case for racing: on this view, powerful AI is coming either way, and if democracies slow down, an authoritarian rival will build it first and set the terms for how it is used. On this view, the safest course is for democratic countries to stay ahead.",
+    "The case rests on how close China is. Epoch AI, which tracks AI progress, reported in January 2026 that every model at the frontier since 2023 was developed in the US. On its Epoch Capabilities Index, Chinese models trailed by an average of seven months, with the gap ranging from four to 14 months. Stanford's 2026 AI Index, as reported by The Next Web, found that on a leaderboard based on people's preferences, the top American and Chinese models were 2.7% apart as of March 2026. In May 2023 the gap across major benchmarks had been 17.5 to 31.6 percentage points, though that is a different measure. It also found US private AI investment was about 23 times China's, though China's state-directed spending is likely undercounted.",
+    "This shows that the US lead is real but narrow, and on some measures shrinking. The two measures also track different things. Several replies argue that racing pushes safety aside, that winning has no clear finish line, and that racing and slowing down aren't the only choices. The evidence doesn't show that a few months' lead decides who sets the terms, or that racing is the best way to keep it."
    ]
   },
   {
