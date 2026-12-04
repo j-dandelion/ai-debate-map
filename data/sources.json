@@ -2550,5 +2550,17 @@
  "pew_ai_jun26_age": {
   "title": "Pew Research Center: How opinions and use of AI differ by age (June 2026; part of Americans and AI 2026)",
   "url": "https://www.pewresearch.org/internet/2026/06/17/how-opinions-and-use-of-ai-differ-by-age/"
+ },
+ "plos_gps25": {
+  "title": "Morrissey et al.: GPS navigation assistance is associated with driving mobility in older drivers (PLOS Digital Health, Apr 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11967921/"
+ },
+ "topete_gps24": {
+  "title": "Topete et al.: How is GPS used? Understanding navigation system use and its relation to spatial ability (Cognitive Research: Principles and Implications, Mar 2024)",
+  "url": "https://link.springer.com/10.1186/s41235-024-00545-x"
+ },
+ "cosit_gps26": {
+  "title": "Ying, Hilton and Fabrikant: Habitual use of navigation systems impairs spatial learning depending on navigation strategy (COSIT 2026)",
+  "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol393-cosit2026/LIPIcs.COSIT.2026.22/LIPIcs.COSIT.2026.22.pdf"
  }
 }

@@ -103,8 +103,29 @@
     "Its evidence is a 2020 study in Scientific Reports of 50 young adults in Montreal who drove at least four days a week. Those with more lifetime GPS use relied less on memory-based ways of finding their way and drew less accurate maps of a virtual maze they had learned. Three years later, 13 of them were tested again. Those who had used GPS more in the meantime showed a steeper drop in spatial memory. Their own sense of direction did not decline, which the authors take as a sign that the GPS use likely came first and the decline followed, not the other way around.",
     "The study is small, especially its follow-up, and the authors warn against strong conclusions and call for a larger replication. It covers one skill, finding one's way, and says nothing directly about writing or reasoning. It also doesn't show the trade was a bad one: many people may be content to lose a skill they no longer need. What it shows is that 'the old tools did no harm' is not a safe assumption."
    ],
+   "n": [
+    "s1b1"
+   ]
+  },
+  {
+   "id": "s1b1",
+   "w": "d",
+   "s": 2,
+   "t": "The GPS effect looks narrower in later studies, and GPS use goes with more driving",
+   "x": "Later studies paint a mixed picture. Among 895 older drivers, more GPS use went with a weaker sense of direction but not worse scores on objective tests, and with more driving, including among poor navigators. A 2026 walking study found the link to weaker learning only for people who navigate by maps.",
+   "src": [
+    "plos_gps25",
+    "topete_gps24",
+    "cosit_gps26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that GPS use went with a weaker skill, based on a 2020 Montreal study of 50 drivers, 13 of them retested. It accepts that a link exists, and says later studies, two of them larger, suggest it is narrower, partly self-reported, and linked to more driving for people with poor navigation skills.",
+    "A 2025 study in PLOS Digital Health followed 895 drivers with an average age of 71. Those who used GPS more rated their own orientation ability lower, but did no worse on objective cognitive tests, and they drove more, with average annual mileage of 6,923 against 5,475. Among people with poor navigation skills, GPS users also drove more. Two 2024 studies with 249 participants in total found that people who depended more on GPS scored worse on an objective navigation test; they often described using it to add to their knowledge of a place, not replace it, and used it less in familiar places. A small 2026 outdoor study of 45 people, measuring habitual use with one self-report question, linked it to weaker route learning only among people who navigate by map, and found no link for recognizing landmarks or retracing a route.",
+    "This shows the effect depends on the person and the measure. It doesn't overturn the 2020 finding: these are correlations, and the 2024 study's objective result points the same way as the 2020 one."
+   ],
    "cx": "Whether a skill lost to a tool is a real loss, or a fair trade for attention spent elsewhere.",
-   "tk": "The GPS finding is suggestive but rests on a small sample. It weakens the calculator-and-GPS comparison more than it proves that AI will do the same to thinking.",
+   "tk": "Both studies find some link; the newer ones show it is uneven and that GPS use goes with more driving among weak navigators. Whether that trade is worth it is a judgment, not a finding.",
    "kind": "values",
    "n": []
   },
