@@ -2538,5 +2538,13 @@
  "saretzky_njphoto": {
   "title": "Gary Saretzky: Nineteenth-century New Jersey photographers (history essay)",
   "url": "http://www.gary.saretzky.com/photohistory/resources/photo_in_nj_July_2021.pdf"
+ },
+ "npr_aiads_nov26": {
+  "title": "NPR (via KPBS): AI-generated political ads didn't sway voters but they're probably not going anywhere (Nov 2026)",
+  "url": "https://www.kpbs.org/news/politics/2026/11/27/ai-generated-political-ads-didnt-sway-voters-but-theyre-probably-not-going-anywhere"
+ },
+ "conv_aiads_oct26": {
+  "title": "Ridout, Fowler and Franz (The Conversation, via Fast Company): Researchers tracked $80 million spent on AI-generated political ads for the midterms (Oct 2026)",
+  "url": "https://fastcompany.com/91618378/midterms-ai-generated-political-ads-spending-research"
  }
 }

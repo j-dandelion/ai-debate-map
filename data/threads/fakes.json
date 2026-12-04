@@ -141,8 +141,28 @@
     "Its evidence is an experiment by Hameleers, van der Meer, Tulin and Dobber, published in Communication Research in 2026 and run over a week in 2021 with more than 3,000 adults in the United States and the Netherlands. Participants saw deepfake videos of a politician in each country, Nancy Pelosi and the Dutch politician Sybrand Buma, appearing to voice extreme or contradictory views. They rated the videos far less believable than real footage. Yet their opinion of the politician still fell, most of all among the politician's own supporters, and a second viewing made the drop larger among US participants. Fact-checks lowered belief that the videos were real, but did not repair the politicians' standing. Their broader political beliefs stayed the same.",
     "This shows a real harm that vote counts can miss. It also supports part of the parent: the damage had largely faded by the end of the week, it was measured in an experiment, not a live campaign, and the authors call for tests during real elections. It doesn't show that deepfakes have changed an election result."
    ],
-   "cx": "Whether short-lived damage to a targeted candidate is a serious threat to elections, or a cost that fades before votes are cast.",
-   "tk": "The study finds a real effect on how candidates are seen, but it faded within a week in the lab. Timing a fake just before a vote is the scenario it leaves open.",
+   "n": [
+    "d1b1"
+   ]
+  },
+  {
+   "id": "d1b1",
+   "w": "d",
+   "s": 1,
+   "t": "In 2026, a heavily deepfaked candidate still won",
+   "x": "Outside the lab, the 2026 midterms tested whether such damage reaches votes. At least $187 million went into AI-made ads, over 90% of it backing Republicans, many of whom lost. James Talarico, one of the most deepfaked candidates, won his Texas Senate race, and a Democratic strategist told NPR the ads were not necessarily pivotal.",
+   "src": [
+    "npr_aiads_nov26",
+    "conv_aiads_oct26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that a fake can hurt a candidate even when viewers see through it, based on a lab study in which deepfakes lowered views of targeted politicians. It looks only at whether that damage reached votes, in the 2026 US midterms, where AI-made ads were widespread and, NPR reports, did not move the needle in a memorable way.",
+    "In the 2026 US midterms, the Wesleyan Media Project, which tracks political ads, estimated that at least $187 million was spent on ads made with AI, according to NPR; over 90% of that money went to Republicans, many of whom ended up losing. Three researchers, one of them from Wesleyan, wrote in October that only 31% of the AI ads they had tracked, across 35 states, disclosed the use of AI tools. In Texas, Paxton's campaign and supporters ran several deepfake ads about Democrat James Talarico, including a remake of the 'Daisy' ad; Talarico, described by NPR as one of the most deepfaked candidates of the cycle, won the Senate seat. A Democratic strategist told NPR that AI ads may be less decisive than traditional live ads.",
+    "A UC San Diego survey found about 61% of Americans were concerned deepfakes had affected the election; that is a worry, not a measured effect. This is weak evidence on its own: it is one election, neither source measures the ads' effect on votes, and a candidate can win despite real damage. It fits the lab study's finding that the effect faded within a week, but doesn't rule out harm from a well-timed fake."
+   ],
+   "cx": "Whether lab findings that fakes damage candidates translate into lost votes in real campaigns.",
+   "tk": "The 2026 midterms give no sign that AI ads decided races, but neither source measures their effect on votes, and a fake timed just before a vote is still untested. The lab harm and the election outcome can both be true.",
    "kind": "prediction",
    "n": []
   },
