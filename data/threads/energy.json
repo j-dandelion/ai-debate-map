@@ -170,6 +170,11 @@
      "to": "bb3c",
      "note": "“Ratepayers are getting protections”, in the “Is AI a financial bubble, and what happens if it pops?” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that the real environmental problem is the industry's build-out, not anyone's personal use: new gas plants, strain on the grid and costs that can land on household power bills. It accepts that the build-out is the problem and says the fix is energy policy, not refusing AI.",
+    "Its proposal is to make data centers pay their own grid costs and buy clean power. It points to a sign that regulators have started: in June 2026 the Federal Energy Regulatory Commission ordered grid operators to justify or reform how they charge data centers and other very large users.",
+    "This shows that the costs the critics describe can be addressed through rules. It doesn't show the rules will be strong enough or arrive in time. An order to justify or reform rates is a first step, and the order alone doesn't settle the build-out."
    ]
   },
   {
@@ -436,7 +441,12 @@
    "cx": "Whether AI's hardware waste is a new problem or one that existing e-waste rules can handle.",
    "tk": "The waste figures are projections from one modeling study, so treat them as a rough scale. Recycling and reuse rules for data-center hardware look like the right lever.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the projection that generative AI's electronic waste could grow hundreds of times over by 2030. It doesn't dispute the projection. It points out that the projection assumes nothing is done to reduce the waste.",
+    "The same study's authors, as summarized in a 2024 science news release, estimate that keeping data-center equipment in use longer, reusing parts and recycling could cut e-waste by 16% to 86%. The range depends on how many of these steps are adopted.",
+    "This shows that the total depends on how many of these steps are taken. It doesn't show those steps will be taken. The estimate comes from a model, not from measured waste."
+   ]
   }
  ]
 }

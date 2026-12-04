@@ -109,7 +109,12 @@
    "cx": "Whether a 'national standard' means real rules or no rules.",
    "tk": "A national standard is fine in principle. Overriding state laws without putting anything in their place is what critics are right to fight.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers part of the claim that competition among a few giants is still concentration: the point that the industry has pushed to block state AI laws. It doesn't address the point about computing power. It says a single national standard is reasonable in itself, and that the democratic process is pushing back.",
+    "It points to a Senate vote of 99 to 1 against a blanket ban on state AI rules, as described by the Center for American Progress. On this view, a federal standard is not capture by itself.",
+    "This shows that a blanket ban on state rules lost a Senate vote, 99 to 1. It doesn't show that capture isn't happening by other routes, such as the executive order and Justice Department task force described in the claim above, or that a national standard would be as strong as the state laws it replaces."
+   ]
   },
   {
    "id": "k2",
