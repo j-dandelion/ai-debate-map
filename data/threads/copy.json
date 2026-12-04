@@ -317,7 +317,12 @@
    "tk": "The result is real but narrow. It shows the unlicensed data wasn't strictly necessary for decent models; it doesn't yet show the same for the frontier. Even if the frontier did need it, whether 'necessary' justifies taking work is a separate question about values.",
    "kind": "facts",
    "checked": "2026-11",
-   "by": "AI developers"
+   "by": "AI developers",
+   "body": [
+    "This reply answers the point that if openly licensed text is enough to build decent models, taking disputed works was a choice rather than a necessity. It says the evidence shows openly licensed text is enough to match older models, not today's best ones, so the case that the disputed works weren't needed is weaker than it looks.",
+    "The Common Pile v0.1 paper (2025) trained two 7-billion-parameter models only on public-domain and openly licensed text. Its authors report that they matched models from 2023 and 2024 trained with a similar amount of computing, such as Meta's Llama 1 and 2 at the same size. For the current best, the authors point to Qwen3, trained on 18 to 36 times more data, and say recent models tend to outperform theirs. An earlier attempt, the SILO models of 2023, trained only on a smaller collection of low-risk text and did significantly worse.",
+    "This shows that matching today's leading models on openly licensed text alone hasn't been demonstrated. It doesn't show that the disputed works were necessary either, since the evidence covers only 7-billion-parameter models. And even if they were useful, that wouldn't settle whether taking them from pirate sites was lawful, which is a separate question."
+   ]
   },
   {
    "id": "c4b",
