@@ -6,7 +6,13 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
-### Start here (Dec 3, 2026)
+### Start here (Dec 4, 2026)
+
+1. **Remaining straight-line chains.** Rerun the scan in `research/notes/branching-2026-12-04.md`. Longest left: milcos mc1 (5; Anthropic is a party, so hold every side to the same standard), then runs of 4 in water w1, rsi ri3, race rc3, never n1 and n3, milcos mc2, meta m3, inevit in1a/in2/in3, fakes d2, aiart ar2, agents aq1.
+2. **Defender replies to the new critic forks.** The Dec 4 run added mostly critic second replies. Good candidates: training tn0b ("memorization is an output problem, not a training one"), trust tr1b, race rc1a2, slop sp2a2. Also update parent bodies whose last paragraph says "the reply below says…" and names only the first reply.
+3. **Liar's dividend** (Schiff, Schiff and Bueno, APSR 2025) as a move under fakes d1 or d3; notes and the KPBS 2026 midterm piece are in `research/notes/branching-2026-12-04.md`.
+
+### Earlier starting points (Dec 3, 2026)
 
 1. **Amodei's "We Must Pace the Frontier" (Sept 12, 2026).** Now in hype hp0, rsi ri3 and xrisk x2a1a2/x2a1a2a. Read the essay itself (darioamodei.com) and place it further in rsi (ri3a and below), agi, and the safety and regulation debates. Related 2026 events still missing: a July 2026 open letter by 1,300+ AI-company staff asking the US government for tools to pace AI development; an early-June Anthropic call to slow or suspend development; researcher Jacob Coxon's departure (Sept 2026); OpenAI saying it slowed before releasing "Astra"; Altman ruling out a 2026 IPO on safety grounds (X-Risk Daily, to verify). Hold every lab to the same standard.
 2. **Openings still without a body:** accessibility ac0, capture cp0, faith fa0, forced fo0, privacy p0, race rc0, smallbiz sb0, south gs0, successor su0 (question-style openings may not need one). `node scripts/queue.js` lists the first replies after them, and ends with the partly deepened debates to finish when working debate by debate. Use only sources already in the map, or fetch and verify first.
@@ -107,6 +113,7 @@ What a reviewer turned down, and why. (None yet.)
 
 ## Done
 
+- **Dec 4, 2026 branching run:** second replies added in skills, trust (x2), career, meta, agents, slop, art, faith, training, fakes, race (06da5b5 through 95e7e19).
 - **Dec 2, 2026 run:** art a0 voice actors restored with NAVA's 2026 survey (1d77d48); xrisk x2 body updated with the 2024 survey (f28902e); METR's GPT-5.6 Sol result placed in auto au4a and wall wl1b1 (008cf04); pd0 re-checked, stays solid (47bcff2); bodies for the openings of xrisk, art, okay, bubble, abundance, ethical, connect and more; xrisk x1a1a1 body; rsi ri3a1 count corrected (b447bda); the blocked arXiv fetches for x0 were worked around through search.
 - **Watch-list sweep** (87940c3): only the CCW item needed a change (4a67c66); notes in `research/notes/watchlist-2026-12-01.md`. Not re-checked: Glasswing, International AI Safety Report, AI capex and bubble.
 - **Blind re-rating of a 10% sample** (5563612): results in `docs/rating-audit.md`; sv2a now has a source (0e79fb6) and stays solid, so sv2 stays strong.
