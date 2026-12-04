@@ -15,3 +15,4 @@ print(sum(len(p.split()) for p in m['body']))
 # rules" labelled as the reply's reading, removed "smaller, louder group", exact figures in the summary. Not done
 # (in leads): the title and the summary's "loud online minority" line, which the survey doesn't support; the
 # coherence audit already proposed reframing m2a1. The reviewer's placement concern was a misreading of key order.
+# Follow-up (same day): reworded three "X, not Y" constructions that check.js flagged.
