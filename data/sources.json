@@ -2418,5 +2418,17 @@
  "hbs_persuasion": {
   "title": "Harvard Business School AI Institute: Persuasion bombing, why validating AI gets harder the more you question it (Nov 2025)",
   "url": "https://aiinstitute.hbs.edu/persuasion-bombing-why-validating-ai-gets-harder-the-more-you-question-it/"
+ },
+ "census_early26": {
+  "title": "Tucker: You’re (not) hired, AI and early career hiring in the Quarterly Workforce Indicators (US Census Bureau, CES Working Paper 26-27, Apr 2026)",
+  "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html"
+ },
+ "canaries_rates26": {
+  "title": "Brynjolfsson, Chandar and Chen: Canaries, interest rates, and timing (Stanford Digital Economy Lab, Feb 2026)",
+  "url": "https://digitaleconomy.stanford.edu/news/canaries-interest-rates-and-timinga-more-on-recent-drivers-of-employment-changes-for-young-workers"
+ },
+ "npr_grads26": {
+  "title": "NPR: Many recent grads say AI is making it harder to get a job. Economists aren’t so sure (Aug 2026)",
+  "url": "https://npr.org/2026/08/18/nx-s1-5910677/recent-college-graduates-employment-job-artificial-intelligence"
  }
 }

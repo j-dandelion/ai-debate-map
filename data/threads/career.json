@@ -39,7 +39,8 @@
     "cs_enroll"
    ],
    "n": [
-    "cr1a"
+    "cr1a",
+    "cr1b"
    ],
    "xr": [
     {
@@ -69,6 +70,29 @@
     "cr1a1"
    ],
    "checked": "2026-11"
+  },
+  {
+   "id": "cr1b",
+   "w": "d",
+   "s": 2,
+   "t": "Part of the drop has other causes",
+   "x": "The same researchers who found the decline say AI isn't its only cause. With the broadest controls, the drop in AI-exposed jobs is significant only from 2024, and a Census study ties up to a quarter of the wider early-career decline to interest-rate shocks.",
+   "src": [
+    "canaries_rates26",
+    "census_early26",
+    "npr_grads26"
+   ],
+   "checked": "2026-12",
+   "by": "Labor economists",
+   "body": [
+    "This reply answers the claim that ways into many careers are shrinking because of AI. It accepts that young workers in AI-exposed jobs are being hired less, and argues that part of the wider decline in early-career jobs comes from other forces: interest-rate shocks, trends that shifted around the start of the pandemic, and junior roles often being the first cut when firms pull back.",
+    "It draws on the researchers behind the main finding. In a February 2026 note, Stanford's Erik Brynjolfsson, Bharat Chandar and Ruyu Chen wrote that AI is not the sole cause. When they compared workers inside the same firms over time, the relative decline became significant only in 2024, not right after ChatGPT's release, so they judge earlier declines partly due to other factors. An April 2026 US Census Bureau working paper found that up to a quarter of the relative fall in early-career employment through mid-2025 may trace to interest-rate shocks through 2023, saw some trends shifting around the start of the pandemic, and found the hiring rate had largely recovered by early 2025, partly because the base of young workers had shrunk.",
+    "This shows the decline is not all AI's doing. It does not show AI plays no part. Both sources say rates do not explain why AI-exposed jobs fell more than others: the Stanford note finds those jobs are less sensitive to rates than average, and the Census paper finds an immediate drop in young hires in the most exposed industries after ChatGPT's release."
+   ],
+   "cx": "How much of the entry-level slump is AI, and whether it grows or fades as rates and hiring settle.",
+   "tk": "The other causes are real and the authors themselves stress them. The same studies still find a gap that rates do not explain, so the reply narrows the claim more than it overturns it.",
+   "kind": "facts",
+   "n": []
   },
   {
    "id": "cr2",
