@@ -132,8 +132,28 @@
     "In GEMA v OpenAI, decided on 11 November 2025, the Regional Court of Munich I ruled for GEMA, the German collecting society for music rights, over lyrics by nine well-known German authors. According to summaries by the law firms Taylor Wessing and CMS, the court held that lyrics a model can reproduce in recognizable form are copied into the model itself, even though they exist only as numbers spread across its parameters. It found that the EU exception for text and data mining permits analyzing works but not memorizing them or repeating them in outputs. It held OpenAI, not its users, responsible for those outputs, and essentially upheld GEMA's claims for a court order to stop, information and damages. A related claim about wrongly attributed altered lyrics was rejected.",
     "This shows the legal question is open across borders, and that memorization, not training as such, can decide it. It doesn't show US courts will follow: the ruling is not final and was expected to be appealed, and US fair use works differently from German copyright law."
    ],
+   "n": [
+    "tn1a2a"
+   ]
+  },
+  {
+   "id": "tn1a2a",
+   "w": "d",
+   "s": 2,
+   "t": "A British court found an image model was not an infringing copy",
+   "x": "European courts have reached different results so far. In November 2025 England's High Court held that Stable Diffusion was not an infringing copy of Getty's photos, because the model did not store or reproduce them. Getty had dropped its training and output claims before judgment, and permission to appeal was reportedly granted.",
+   "src": [
+    "getty_uk_judgment",
+    "cms_getty_uk"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the Munich ruling that song lyrics memorized in OpenAI's models were copies. It says another European court, looking at a different kind of model, reached a different result on whether a trained model can count as a copy of what it learned from.",
+    "In Getty Images v Stability AI, decided on November 4, 2025, Mrs Justice Joanna Smith of the High Court of England and Wales accepted that an AI model can be an article under UK copyright law, but held that Stable Diffusion was not an infringing copy. According to the CMS case tracker's summary of the judgment, the model did not keep reproductions of Getty's works, in whole or in substantial part, and its parameters held no specific image that could be extracted. Getty had abandoned its main copyright claims about training and outputs late in the trial, partly because the training happened outside the UK. It won narrow trademark findings over watermarks in early model versions. Permission to appeal the copy question was reportedly granted in December 2025.",
+    "This shows that whether a model is a copy depends on the facts of what it retains, and that a court can find it isn't. It doesn't contradict the Munich ruling directly: the lyrics were shown to be reproducible from the model, while the court found that Stable Diffusion did not keep reproductions of Getty's works. As of the tracker's January 2026 update, neither ruling was final."
+   ],
    "cx": "Whether training on works is a lawful use of them, or becomes copying when a model can reproduce what it learned.",
-   "tk": "So far the rulings draw the line in different places: US courts on training with books, a German court on memorized lyrics. Where a given model falls may depend on how much it can repeat.",
+   "tk": "One reading is that the two rulings fit together if the test is whether a model can reproduce a work. Appeals in both countries will decide whether that test holds.",
    "kind": "values",
    "n": []
   },
