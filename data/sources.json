@@ -2622,5 +2622,17 @@
  "deverna_factcheck_arxiv": {
   "title": "DeVerna, Yang, Yan and Menczer: LLM fact-checking of PolitiFact claims with and without curated evidence (arXiv 2511.18749, preprint)",
   "url": "https://doi.org/10.48550/arXiv.2511.18749"
+ },
+ "tnw_preempt26": {
+  "title": "The Next Web: Trump wants to stop states from regulating AI. States and Congress keep saying no. (Apr 19, 2026)",
+  "url": "https://thenextweb.com/news/trump-ai-national-standard-preempt-state-regulation"
+ },
+ "axios_doj_colorado26": {
+  "title": "Axios: Justice Department joins xAI challenge to Colorado AI law (Apr 24, 2026)",
+  "url": "https://axios.com/2026/04/24/justice-department-joins-xai-challenge-colorado-ai-law"
+ },
+ "bgov_doj_retreat26": {
+  "title": "Bloomberg Law (opinion): DOJ's Retreat on AI Enforcement Puts Focus on State Regulators (Oct 16, 2026)",
+  "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/dojs-retreat-on-ai-enforcement-puts-focus-on-state-regulators"
  }
 }

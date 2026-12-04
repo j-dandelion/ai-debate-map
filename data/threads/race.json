@@ -149,8 +149,30 @@
     "California's Transparency in Frontier Artificial Intelligence Act (SB 53) has been in force since January 1, 2026. It requires the largest developers, those with over $500 million in revenue, to write, follow and publish a framework for managing catastrophic risk. They must review it at least yearly and publish any material change, with a justification, within 30 days. Developers must tell the state about critical safety incidents within 15 days, and the law protects whistleblowers. According to an AEI analysis, New York's RAISE Act and Illinois's SB 315 take a similar approach and take effect in January 2027 (Illinois's framework and audit duties start in 2028), with fines of up to $1 million per violation, and $3 million for repeats in those two states. In the EU, obligations for the most capable general-purpose models have applied since August 2025 and have been enforceable since August 2026. The EU's code of practice is a voluntary way to meet them; Anthropic, OpenAI, Google, Microsoft, Amazon and Mistral are among its signers, and xAI signed its safety chapter.",
     "This shows the race now runs inside legal limits that apply to covered rivals alike. It doesn't show those limits are strong: the US laws require disclosure and companies write their own frameworks, with no licensing or pre-release approval, and none lets the state order a recall. They also don't bind labs outside these markets."
    ],
-   "cx": "Whether disclosure laws that let companies write their own safety plans can hold back racing pressure, or only constrain how it is reported.",
-   "tk": "The rules answer the \"only binding rules can work\" worry in form: they bind every large lab in these markets. Whether disclosure without approval powers is enough is still open.",
+   "n": [
+    "rc1a2a1"
+   ]
+  },
+  {
+   "id": "rc1a2a1",
+   "w": "c",
+   "s": 2,
+   "t": "The White House is trying to override those state laws",
+   "x": "The state laws may not last. A December 2025 executive order set up a Justice Department task force to challenge state AI laws, and a March 2026 White House framework asked Congress to override state laws that impose undue burdens. Commerce flagged laws in California, New York and Colorado.",
+   "src": [
+    "tnw_preempt26",
+    "luc",
+    "axios_doj_colorado26",
+    "bgov_doj_retreat26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that state laws such as California's SB 53 now bind the largest AI developers, so the race runs inside legal limits. It says those limits face a federal push for one national standard that could replace them.",
+    "According to an April 2026 account in The Next Web, Executive Order 14365 (December 11, 2025) created a Justice Department AI Litigation Task Force to challenge state AI laws. It also tied broadband funding to states avoiding certain AI rules, with carve-outs for child safety, data center zoning and state procurement. A Commerce Department review flagged laws in Colorado, California and New York for scrutiny. On March 20, 2026, the White House released a national AI policy framework urging Congress to override state AI laws that impose undue burdens. In Utah, a state AI bill died after a White House letter called it unfixable.",
+    "This shows the state rules the parent relies on face a federal push to replace them. It doesn't show that push will succeed. The first court move, in April 2026, was the Justice Department joining xAI's suit against Colorado's algorithmic discrimination law, not a frontier safety law. An October 2026 Bloomberg Law opinion piece described SB 53 as in effect and mentioned no challenge to it. The Senate had voted 99 to 1 against a state AI moratorium, and 36 state attorneys general opposed overriding state laws. It also doesn't touch the EU rules that the parent cites."
+   ],
+   "cx": "Whether state disclosure laws will survive federal pressure, and whether disclosure without approval powers can hold back racing pressure.",
+   "tk": "Whether US state rules hold depends on courts and Congress, and the record so far cuts both ways. The EU rules sit outside this question.",
    "kind": "prediction",
    "n": []
   },
