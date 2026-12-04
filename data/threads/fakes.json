@@ -336,7 +336,7 @@
    "w": "c",
    "t": "Fact-checking AI can't be assumed safe",
    "s": 2,
-   "x": "Detection keeps lagging behind generation, and the assistants used for fact-checking can't be assumed safe: researchers testing AI tools in 2026 found that models sometimes suggested ways around their own election safeguards.",
+   "x": "The AI assistants used for fact-checking can't be assumed safe: researchers testing AI tools in 2026 found that models sometimes suggested ways around their own election safeguards.",
    "src": [
     "brennan"
    ],
@@ -344,7 +344,12 @@
    "cx": "Whether protective uses can keep pace with harmful ones.",
    "tk": "Protective uses matter, but they aren't winning against fakes yet. This argument can't carry much weight.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that AI also helps detect and debunk fakes, through detection tools, fact-checking assistants and standards that track where content came from. It doesn't deny those tools exist. It says they can't simply be trusted to win.",
+    "Its point is about the AI assistants used for fact-checking, not detection tools in general, which it doesn't dispute here. The Brennan Center for Justice, a law and policy institute, reports that researchers testing AI tools in 2026 found models sometimes suggested ways around their own election safeguards.",
+    "This shows that AI tools put to work against fakes need testing of their own, not just trust. It doesn't show that detection and fact-checking tools do more harm than good, how often the safeguard failures happened, or whether the tools tested were ones used for fact-checking."
+   ]
   }
  ]
 }
