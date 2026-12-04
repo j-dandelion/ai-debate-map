@@ -226,7 +226,12 @@
      "note": "Whether policies actually constrain how police and agencies use AI."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply challenges the democracy-versus-authoritarian framing in the case for racing, which says democracies must build powerful AI before authoritarian rivals do. It doesn't deny that the two kinds of government differ. It says the slogan draws the line too cleanly, on both sides, and that a race framed as democracy against dictatorship hides how AI is actually controlled and used in each.",
+    "On the US side, the leading models are built by private companies, not by the democratic government the slogan invokes, and that government is itself adopting AI for surveillance. The Brennan Center, a civil-liberties research group, reports that immigration agents use a face-recognition app on people they stop. It also reports that a 2025 White House budget-office memo, otherwise similar to a 2024 one, dropped some protections, such as requiring agencies to measure and mitigate bias in the AI they use. On the Chinese side, a 2025 legal study by Cheng and Lim argues that the state is usually a minority investor without control in its AI firms, and that limits on sharing data with the state apply in practice.",
+    "This shows the line between the two systems is blurrier than the slogan suggests. It doesn't show the systems are alike, and the next reply sets out real differences in censorship rules, required cooperation with the state and independent courts. The Brennan Center is a civil-liberties research group, and the legal study is one reading of how Chinese firms are governed."
+   ]
   },
   {
    "id": "rc3a",
