@@ -2522,5 +2522,21 @@
  "mosaic_memory26": {
   "title": "Shilov, Meeus and de Montjoye: The mosaic memory of large language models (Nature Communications, Jan 2026)",
   "url": "https://www.nature.com/articles/s41467-026-68603-0"
+ },
+ "cornell_handcolor": {
+  "title": "Cornell University Library, Dawn's Early Light exhibition: Hand-colored photography",
+  "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/hand-colored-photography"
+ },
+ "met_miniatures_cat": {
+  "title": "Metropolitan Museum of Art: American Portrait Miniatures in The Metropolitan Museum of Art (catalogue, 2010)",
+  "url": "https://resources.metmuseum.org/resources/metpublications/pdf/American_Portrait_Miniatures_in_The_Metropolitan_Museum_of_Art.pdf"
+ },
+ "gilder_photo19": {
+  "title": "Gilder Lehrman Institute of American History: Photography in nineteenth-century America",
+  "url": "https://www.gilderlehrman.org/history-resources/essays/photography-nineteenth-century-america"
+ },
+ "saretzky_njphoto": {
+  "title": "Gary Saretzky: Nineteenth-century New Jersey photographers (history essay)",
+  "url": "http://www.gary.saretzky.com/photohistory/resources/photo_in_nj_July_2021.pdf"
  }
 }
