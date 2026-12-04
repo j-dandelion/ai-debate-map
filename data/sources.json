@@ -2462,5 +2462,9 @@
  "reg_extract26": {
   "title": "The Register: Boffins probe commercial AI models, find an entire Harry Potter book (Jan 2026)",
   "url": "https://www.theregister.com/2026/01/09/boffins_probe_commercial_ai_models/"
+ },
+ "hameleers_deepfake26": {
+  "title": "PsyPost: Deepfake videos degrade political reputations even when viewers realize they are fake (May 2026; on Hameleers et al., Communication Research)",
+  "url": "https://www.psypost.org/deepfake-videos-degrade-political-reputations-even-when-viewers-realize-they-are/"
  }
 }

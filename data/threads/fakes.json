@@ -50,7 +50,8 @@
     "fakes78"
    ],
    "n": [
-    "d1a"
+    "d1a",
+    "d1b"
    ],
    "checked": "2026-11",
    "why": "Backed by several post-election analyses.",
@@ -124,6 +125,26 @@
     "The scale has grown with it. Surfshark, a VPN company that compiles publicly reported cases, counted 768 fraud incidents involving deepfakes from 2020 to September 2026, with an estimated $3.91 billion lost. It also found deepfake incidents of all kinds higher in every quarter of 2026 than in the same quarter of 2025.",
     "The reply shows cheap tools make an old crime easier to commit widely. It doesn't show how much of today's fraud would happen anyway without them."
    ]
+  },
+  {
+   "id": "d1b",
+   "w": "c",
+   "s": 2,
+   "t": "A fake can hurt a candidate even when people see through it",
+   "x": "Changing minds about issues is hard, but a fake can still damage a person's standing. In a 2026 study of over 3,000 Americans and Dutch adults, deepfake videos lowered views of the targeted politicians even though viewers found them far less believable than real footage, and fact-checks didn't undo the damage.",
+   "src": [
+    "hameleers_deepfake26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that the election fear hasn't materialized because AI's measurable effect on elections was small and changing many minds at once is hard. It says that measure misses a narrower harm: a fake doesn't have to be believed, or change anyone's politics, to hurt the person in it.",
+    "Its evidence is an experiment by Michael Hameleers and colleagues, published in Communication Research in 2026 and run over a week in 2021 with more than 3,000 adults in the United States and the Netherlands. Participants saw deepfake videos of a politician in each country, Nancy Pelosi and the Dutch politician Sybrand Buma, appearing to voice extreme or contradictory views. They rated the videos far less believable than real footage. Yet their opinion of the politician still fell, most of all among the politician's own supporters, and a second viewing made the drop larger among US participants. Fact-checks lowered belief that the videos were real, but did not repair the politicians' standing. Their broader political beliefs stayed the same.",
+    "This shows a real harm that vote counts can miss. It also supports part of the parent: the damage had largely faded by the end of the week, it was measured in an experiment, not a live campaign, and the authors call for tests during real elections. It doesn't show that deepfakes have changed an election result."
+   ],
+   "cx": "Whether short-lived damage to a targeted candidate is a serious threat to elections, or a cost that fades before votes are cast.",
+   "tk": "The study finds a real effect on how candidates are seen, but it faded within a week in the lab. Timing a fake just before a vote is the scenario it leaves open.",
+   "kind": "prediction",
+   "n": []
   },
   {
    "id": "d2",
