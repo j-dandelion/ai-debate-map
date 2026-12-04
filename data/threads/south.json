@@ -28,6 +28,11 @@
      "to": "l0",
      "note": "Who does the data work behind AI, and how they are treated."
     }
+   ],
+   "body": [
+    "This opening argues that AI's costs and benefits are split unevenly between rich and poor countries. Poorer countries supply cheap labeling work and data, while the computing power, the profits and the decisions about how AI is built stay in a few rich ones.",
+    "Its main evidence is about computing power. A 2025 study by Oxford researchers, reported by TechRepublic, found that only 32 countries, mostly in the Northern Hemisphere, host the specialized data centers used for AI, and that more than 150 have none. US and Chinese companies run over 90% of them. Africa and South America hardly appear on that map, and start-ups and researchers there face a real obstacle in renting computing power from overseas. Vili Lehdonvirta, an Oxford researcher involved in the study, told the New York Times that countries producing computing power could come to have influence like that of oil producers.",
+    "This shows that the hardware behind AI is highly concentrated. It doesn't show that people in poorer countries gain nothing from AI, and the figures date from 2025, when India was subsidizing AI infrastructure, Brazil had pledged $4 billion, and a $500 million project aimed to build five data centers in Africa. The replies argue that AI tools reach anyone with a phone, and that countries can rent computing power rather than build it."
    ]
   },
   {
