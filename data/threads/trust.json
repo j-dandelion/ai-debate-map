@@ -209,7 +209,7 @@
    "id": "tr2a2",
    "w": "d",
    "s": 2,
-   "t": "The best chatbots passed a 2026 news test",
+   "t": "The best chatbots scored over 90% on a 2026 news test",
    "x": "The 2025 test is almost two years old. In a two-week 2026 audit of six chatbots on questions about that day's BBC news, the best ones with web search got over 90% of multiple-choice questions right. When they found the right article, they almost always got the answer right.",
    "src": [
     "suzgun_news26",
