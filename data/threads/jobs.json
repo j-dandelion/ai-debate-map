@@ -385,7 +385,12 @@
    "n": [
     "j1b1"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that technology always creates more jobs. It asks what happens if the new jobs can be automated too, which would break the pattern the claim relies on.",
+    "It draws on a warning from the economist Wassily Leontief in 1983: people could go the way of horses, whose work vanished once engines could do all of it. The reply pairs that warning with a current estimate. Goldman Sachs, as reported by Fortune in January 2026, estimates that about a quarter of work hours could be automated by AI.",
+    "This shows a reason the past pattern might not hold, if AI can do new work as well as old. It doesn't show that it will: a quarter of work hours being automatable is not the same as a quarter of jobs disappearing, and the estimate comes from Goldman Sachs. The next reply argues that people, unlike horses, are also customers whose spending creates new work."
+   ]
   },
   {
    "id": "j1b1",

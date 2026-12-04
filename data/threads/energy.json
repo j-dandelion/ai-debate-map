@@ -287,7 +287,12 @@
    "n": [
     "e4a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that big tech is buying record amounts of clean power. It doesn't dispute the purchases. It says the companies' own emissions counts are still going up.",
+    "Google reported that its greenhouse gas emissions, on its own 'ambition-based' count, rose 18% in 2025, its largest annual increase. Microsoft reported a 25% rise in its 2025 fiscal year, and says part of that came from pausing its use of some renewable-energy certificates. Google's average share of carbon-free electricity, matched hour by hour, slipped from 66% to 65%, and its sustainability chief wrote that its AI build-out is outpacing the grid's shift to clean power. All of these are the companies' own figures.",
+    "This shows that clean-power deals haven't stopped emissions from rising at Google and Microsoft. It doesn't show where the rise comes from: the next reply argues that Google's electricity-related emissions fell, and that most of the increase came from building data centers and making hardware."
+   ]
   },
   {
    "id": "e4a1",
