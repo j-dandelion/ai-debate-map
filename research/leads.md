@@ -26,6 +26,8 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 
 ### Quick fixes
 
+- **Read two papers directly.** trust tr1b1 (arXiv 2511.18749) rests on Stanford's news summary, and training tn0b1a (arXiv 2505.12546) on a partial read of the paper; arXiv rate-limited the abstract fetch on Dec 4.
+
 - **Duplicate source:** `graphite` and `axios_graphite_2025` have the same URL (the one `check.js` warning). Merge them and repoint the moves that cite the second.
 - **Stiff template bodies.** Several older bodies (for example labor l1) use a "This reply answers ... The parent says ..." template that restates the summary. Rewrite them when the debate is next touched.
 
