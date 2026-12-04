@@ -190,7 +190,12 @@
    "n": [
     "w3a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that data centers drain water from the communities around them. It says that, counted on site, all US data centers together use far less water than golf courses or home lawns.",
+    "Its numbers come from three sources. Lawrence Berkeley National Laboratory estimated that US data centers directly consumed about 17 billion gallons of water in 2023. The golf industry's own 2024 survey, released by its superintendents' association, puts US golf course irrigation at about 531 billion gallons a year, or about 1.45 billion a day. A 2021 EPA fact sheet puts residential outdoor use, mainly watering lawns and gardens, at 8 to 9 billion gallons a day.",
+    "This shows that national on-site totals are small next to other familiar uses. It doesn't settle the local question, since a single site can strain one town's supply whatever the national total. It also leaves out the water used at power plants to make data centers' electricity, which the same lab put at about 211 billion gallons in 2023. The next reply presses on that gap."
+   ]
   },
   {
    "id": "w3a",
