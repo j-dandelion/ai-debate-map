@@ -80,7 +80,7 @@
    "body": [
     "This reply answers the claim that predicting well can require real modeling. The parent says that to predict well you have to keep track of what's going on, that some studies of open models find internal representations of places, dates and words not yet written, and that top systems now reach gold-medal level on Math Olympiad problems.",
     "The reply says internal representations aren't understanding the world. It says models still make mistakes nobody who understood the topic would make, invent facts confidently, and fail on small variations of problems they otherwise ace, and that a model can learn to score well on a test without the skill the test is meant to measure.",
-    "The replies below say people also fail in odd ways, that partial understanding still counts, and that capability doesn't need human-like understanding. The first says humans make predictable mistakes too, and we don't conclude they understand nothing, and that the useful question is what a system reliably does instead of whether its insides work like ours."
+    "Three replies follow. One says people also fail in odd ways. Another says partial understanding still counts, and a third says capability doesn't need human-like understanding. The first says humans make predictable mistakes too, yet no one concludes that they understand nothing, and that the useful question is what a system reliably does instead of whether its insides work like ours."
    ]
   },
   {
@@ -88,7 +88,7 @@
    "w": "d",
    "t": "People also fail in odd ways",
    "s": 2,
-   "x": "Humans make predictable mistakes too, and we don't conclude they understand nothing. The useful question is what a system reliably does rather than whether its insides work like ours.",
+   "x": "Humans make predictable mistakes too, yet no one concludes that they understand nothing. The useful question is what a system reliably does rather than whether its insides work like ours.",
    "src": [
     "mitchell_understanding"
    ],

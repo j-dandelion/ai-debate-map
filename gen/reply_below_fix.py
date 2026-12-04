@@ -26,3 +26,5 @@ print('ok',len(FIX))
 # lead-in said "It says ...", which now pointed at the second reply (in skills it moved the MIT study onto the GPS
 # reply), so it reads "The first says ..."; race and trust tr2a lead-ins match their replies' claims; training
 # scoped to US judges and the GEMA ruling marked not final; xrisk "guesses" instead of "made up".
+# Follow-up (Dec 4, 2026, same run): the auto au1a and fakes d1 lead-ins were split into shorter sentences, as the
+# reviewer suggested, and auto au1a's "we don't conclude" (summary and body) became "no one concludes".
