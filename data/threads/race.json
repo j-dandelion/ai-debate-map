@@ -126,9 +126,32 @@
     "In February 2026 Anthropic published version 3 of its Responsible Scaling Policy, its framework for catastrophic risks. According to an analysis by GovAI, the new version drops the implied promise that Anthropic would pause if its safeguards fell short, and turns some mitigations into recommendations for the whole industry. Anthropic argued that acting alone could let less careful companies take the lead. It kept its existing protections and added public risk reports and a safety roadmap of goals it calls nonbinding. In July 2026 the Future of Life Institute graded companies in its AI Safety Index. As Axios reported, its reviewers said Anthropic, OpenAI, Google DeepMind and Meta had weakened or eliminated earlier pause commitments.",
     "This shows safety promises loosening, not safeguards being removed. Anthropic gives the race as its reason; the reports cited here give no reasons for the other labs. GovAI, after initial concern, said the new risk reports and roadmap help compensate for the changes. Whether looser promises lead to riskier releases is not yet known."
    ],
-   "cx": "Whether voluntary safety promises can hold under competition, or only rules that bind every lab can.",
-   "tk": "Anthropic's own document shows the race shaping its commitments, and an outside index reports that rivals loosened theirs too. That cuts against \"compete and stay careful\" as a description of voluntary policy, while leaving open how careful the releases themselves have been.",
-   "kind": "facts",
+   "n": [
+    "rc1a2a"
+   ]
+  },
+  {
+   "id": "rc1a2a",
+   "w": "d",
+   "s": 2,
+   "t": "Laws now make the largest developers follow their own safety plans",
+   "x": "Voluntary pledges are no longer the only check. Since January 2026, California law has required the largest AI developers to write, follow and publish a plan for catastrophic risks and to report critical safety incidents. New York and Illinois laws take effect in 2027, and EU enforcement of its rules for the most capable models began in August 2026.",
+   "src": [
+    "ca_sb53",
+    "cdt_tfaia26",
+    "aei_frontier26",
+    "eu_gpai_code",
+    "lawai_winter26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that labs loosened their pause pledges, with the race as a stated reason. It accepts that voluntary promises bend under competition, and says that is why rules binding every large lab now matter more than any one company's pledge.",
+    "California's Transparency in Frontier Artificial Intelligence Act (SB 53) has been in force since January 1, 2026. It requires the largest developers, those with over $500 million in revenue, to write, follow and publish a framework for managing catastrophic risk. They must review it at least yearly and publish any material change, with a justification, within 30 days. Developers must tell the state about critical safety incidents within 15 days, and the law protects whistleblowers. According to an AEI analysis, New York's RAISE Act and Illinois's SB 315 take a similar approach and take effect in January 2027 (Illinois's framework and audit duties start in 2028), with fines of up to $1 million per violation, and $3 million for repeats in those two states. In the EU, obligations for the most capable general-purpose models have applied since August 2025 and have been enforceable since August 2026. The EU's code of practice is a voluntary way to meet them; Anthropic, OpenAI, Google, Microsoft, Amazon and Mistral are among its signers, and xAI signed its safety chapter.",
+    "This shows the race now runs inside legal limits that apply to covered rivals alike. It doesn't show those limits are strong: the US laws require disclosure and companies write their own frameworks, with no licensing or pre-release approval, and none lets the state order a recall. They also don't bind labs outside these markets."
+   ],
+   "cx": "Whether disclosure laws that let companies write their own safety plans can hold back racing pressure, or only constrain how it is reported.",
+   "tk": "The rules answer the \"only binding rules can work\" worry in form: they bind every large lab in these markets. Whether disclosure without approval powers is enough is still open.",
+   "kind": "prediction",
    "n": []
   },
   {

@@ -2490,5 +2490,25 @@
  "hai_news26": {
   "title": "Stanford HAI: Reading today’s headlines through AI, a real-time audit of six commercial chatbots (Nov 2026)",
   "url": "https://hai.stanford.edu/news/reading-todays-headlines-through-ai-a-real-time-audit-of-six-commercial-chatbots"
+ },
+ "cdt_tfaia26": {
+  "title": "California Department of Technology: Transparency in Frontier Artificial Intelligence Act (SB 53), review of definitions (Nov 2026)",
+  "url": "https://www.cdt.ca.gov/wp-content/uploads/2026/11/CDT-TFAIA-Annual-Report-2027.pdf"
+ },
+ "ca_sb53": {
+  "title": "California SB 53, Transparency in Frontier Artificial Intelligence Act (chaptered Sept 29, 2025)",
+  "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+ },
+ "aei_frontier26": {
+  "title": "AEI: Regulating the frontier, how California, New York and Illinois are governing the most powerful AI models (Oct 2026)",
+  "url": "https://aei.org/research-products/report/regulating-the-frontier-how-california-new-york-and-illinois-are-governing-the-most-powerful-ai-models"
+ },
+ "eu_gpai_code": {
+  "title": "European Commission: The General-Purpose AI Code of Practice, chapters and signatories (page updated Nov 2026)",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+ },
+ "lawai_winter26": {
+  "title": "Institute for Law & AI: Christoph Winter on the EU AI Act and the GPAI Code of Practice (Oct 2026)",
+  "url": "https://law-ai.org/christoph-winter-in-conversation-with-the-simon-institute"
  }
 }
