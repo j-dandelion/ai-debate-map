@@ -26,6 +26,8 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 
 ### Quick fixes
 
+- **Wording sweep follow-up (Dec 4, 2026).** Titles were swept for vagueness (a14aa26); summaries and bodies were not. Long, dense summaries to simplify: mathai mr5b1, copy c4a. The meta opening reads "The hard line against AI is mostly emotion" and was left matching its debate name.
+
 - **Read two papers directly.** trust tr1b1 (arXiv 2511.18749) rests on Stanford's news summary, and training tn0b1a (arXiv 2505.12546) on a partial read of the paper; arXiv rate-limited the abstract fetch on Dec 4.
 
 - **Duplicate source:** `graphite` and `axios_graphite_2025` have the same URL (the one `check.js` warning). Merge them and repoint the moves that cite the second.
