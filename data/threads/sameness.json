@@ -61,7 +61,12 @@
    "tk": "That study captures the trade-off neatly, and the loss of variety deserves more attention than it gets.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Comes straight from the same study the other side cites."
+   "why": "The study the other side cites reports the loss of variety itself, and the individual gains it found do not dispute it.",
+   "body": [
+    "This reply answers the claim that AI can lift individual creativity, so sameness isn't a given. It uses the very study the claim cites, an experiment by Anil Doshi and Oliver Hauser published in Science Advances.",
+    "In that experiment, writers given story ideas from AI produced stories rated more creative and better written, and the gains were especially large for less experienced writers. But the same study also compared the stories with one another, and found the AI-assisted stories were more similar to each other. Each writer gained, and the group as a whole lost variety. The study's own title puts both findings side by side: generative AI enhances individual creativity but reduces collective diversity.",
+    "This shows that a gain for each person and a loss for the group can come from the same tool at the same time. It doesn't show how large the loss of variety is outside one experiment, or whether writers who use AI differently would avoid it."
+   ]
   },
   {
    "id": "sm2",
