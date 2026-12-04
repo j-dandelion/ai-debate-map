@@ -54,7 +54,7 @@
    "body": [
     "This reply answers the claim that you cannot trust what AI says by changing the standard. People do not trust coworkers blindly either, and the reply says you check a coworker's work too. The comparison treats AI as a useful colleague whose output needs review.",
     "The reply gives conditions: used to draft, explain and brainstorm, with the key facts checked, AI is very useful. It treats AI as something that makes mistakes and says the key facts should be checked.",
-    "The reply below questions whether people do check. It says the lawyers sanctioned for fake citations knew they should verify them, and cites 'automation bias', a documented pattern of trusting machine output without checking."
+    "One reply below questions whether people do check; another says that when pushed back on, the model defends its answer. The first says the lawyers sanctioned for fake citations knew they should verify them, and cites 'automation bias', a documented pattern of trusting machine output without checking."
    ]
   },
   {
@@ -166,7 +166,7 @@
    "body": [
     "This reply answers the claim that AI is getting better at checking itself. The parent says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' instead of guessing.",
     "The reply says links can be wrong too. Models sometimes cite real pages that don't say what they claim: in a 2025 test of eight AI search tools, more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation. It says a link creates false confidence if nobody opens it.",
-    "The reply below says the fix is known: reward 'I don't know'. It says OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty, and that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%."
+    "One reply below says the fix is known: reward 'I don't know'. Another says the best chatbots with web search did well on a 2026 news test. The first says OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty, and that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%."
    ]
   },
   {
