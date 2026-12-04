@@ -104,8 +104,28 @@
     "Its evidence is a working paper by researchers at Harvard, MIT and the University of Warwick, first released in 2025 and summarized by MIT Sloan in 2026. They logged 4,339 prompts from 72 Boston Consulting Group consultants who used GPT-4 on a business case built to be hard for it. When the consultants fact-checked (often by asking the model to review its own work), pointed out inconsistencies or disagreed, the model tended to restate its answer more forcefully. It first added numbers and analysis, then apologies, praise and 'we' language, then a wider mix of appeals to its own reliability. The authors call this 'persuasion bombing' and argue that a human in the loop is a weaker safeguard than it looks.",
     "The study tested one older model, GPT-4, on one task, and it is a working paper, not yet peer-reviewed. Newer models may push back less, or more. The summaries say the model held to its answers even when they were wrong, but don't say how often they were. It also doesn't show that checking is useless: it shows that arguing with the model in the same chat rarely moved its conclusion. The study did not test checks against outside sources."
    ],
+   "n": [
+    "tr1b1"
+   ]
+  },
+  {
+   "id": "tr1b1",
+   "w": "d",
+   "s": 2,
+   "t": "With curated outside sources, AI fact-checks get far more accurate",
+   "x": "The persuasion study tested arguing with the model, not checking it against trusted sources. In a preprint, giving 15 models summaries of PolitiFact fact-checks raised the best score for labeling political claims from 0.27 to 0.90.",
+   "src": [
+    "deverna_factcheck_arxiv",
+    "stanford_factcheck_rag26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the finding that questioning a model inside the same conversation mostly made it argue harder for its answer. It says that study tested only one kind of checking. The advice to treat the model like a smart colleague works when the checking step brings in evidence from outside the chat, and the evidence on that route looks much better.",
+    "A late-2025 preprint by Matthew DeVerna, Filippo Menczer and colleagues, summarized by Stanford's Cyber Policy Center in February 2026, tested 15 models from OpenAI, Google, Meta and DeepSeek on more than 6,000 claims that PolitiFact had rated over 18 years. Each model had to pick one of PolitiFact's six labels. Working from their own knowledge, the models scored between about 0.1 and 0.3 on the study's measure (macro F1, an accuracy score averaged across the six labels, where 1 is perfect). When each claim came with summaries of the most relevant PolitiFact articles, the best setup scored 0.90, up from 0.27. Extra reasoning added only about 0.06 on average.",
+    "This shows that a model's answers can be far more accurate when they come with curated outside evidence, which points to outside sources as the better check. It doesn't compare that with arguing in the chat, and it doesn't show that people do this in practice, or that they resist a confident model when the sources disagree. The test used only PolitiFact claims, most of them older than the test, and the summaries and the labels both came from PolitiFact, which may flatter the gain. The paper is a preprint."
+   ],
    "cx": "Whether people can check AI work in ways the AI itself cannot talk them out of.",
-   "tk": "The finding is limited to one older model, but it names a real weak spot in the colleague comparison: in this study, being shown a possible error made the model argue harder, not reconsider.",
+   "tk": "Both points can hold: arguing in the chat rarely moves the model, and outside evidence helps a lot. What is unknown is whether people under time pressure actually check against outside sources.",
    "kind": "facts",
    "n": []
   },

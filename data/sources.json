@@ -2614,5 +2614,13 @@
  "tnw_aipacs26": {
   "title": "The Next Web: AI super PACs lost their biggest general election bet of the midterms (Nov 2026)",
   "url": "https://thenextweb.com/news/ai-super-pacs-midterms-results-leading-the-future"
+ },
+ "stanford_factcheck_rag26": {
+  "title": "Stanford Cyber Policy Center: AI Chatbots Struggle at Fact-Checking, but Curated Evidence Can Help (Feb 17, 2026)",
+  "url": "https://cyber.fsi.stanford.edu/news/ai-chatbots-struggle-fact-checking-curated-evidence-can-help"
+ },
+ "deverna_factcheck_arxiv": {
+  "title": "DeVerna, Yang, Yan and Menczer: LLM fact-checking of PolitiFact claims with and without curated evidence (arXiv 2511.18749, preprint)",
+  "url": "https://doi.org/10.48550/arXiv.2511.18749"
  }
 }
