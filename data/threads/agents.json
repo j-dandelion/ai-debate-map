@@ -32,9 +32,10 @@
     "metr_horizon"
    ],
    "n": [
-    "aq1a"
+    "aq1a",
+    "aq1b"
    ],
-   "checked": "2026-11"
+   "checked": "2026-12"
   },
   {
    "id": "aq1a",
@@ -97,6 +98,27 @@
    "tk": "Controls such as separate agent identities and dev/production separation exist, and respondents who use them report faster revocation, though the survey did not test whether the controls cause that. How many deployments use them is the open question, and the surveys are self-selected or vendor-run, so the numbers point in a direction without measuring it.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "id": "aq1b",
+   "w": "c",
+   "s": 1,
+   "t": "In a vendor survey, three in four large firms had pulled an agent back",
+   "x": "Deploying agents fast isn't the same as keeping them. In a May 2026 vendor survey of over 2,500 senior decision-makers at large companies in 10 countries, about three in four said they had rolled back or shut down a live customer-facing AI agent, most often over governance failures such as exposed customer data.",
+   "src": [
+    "cxdive_sinch26",
+    "uctoday_sinch26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the evidence that companies are rapidly adding agents, arguing that adding agents is not the same as keeping them. A survey of the same kind shows how often companies take agents back out once they act on real customers.",
+    "Sinch, a cloud communications company, surveyed 2,527 senior decision-makers at large companies across 10 countries, including the US, UK, India and Brazil, and released the results in May 2026. About 62% had AI agents live in customer communications, and 74% said they had rolled back or shut down a live customer-facing agent after deploying it. According to CX Dive, most rollbacks were put down to failures of oversight and control: nearly a third named exposed customer data as the main cause, 22% named made-up answers or risk to the brand, and 16% said they couldn't work out what had gone wrong.",
+    "Sinch reads the rollbacks as better monitoring, and a Gartner analyst as a sign of learning, not necessarily failure; nearly nine in ten respondents expect agents to be live within a year. This suggests that acting on real customers exposes problems companies have not yet fixed. It is weak evidence: the survey is a vendor's, and UC Today notes one finding conveniently suits Sinch's products; the articles give no method or question wording, and 'rolled back' isn't defined."
+   ],
+   "cx": "Whether agents that act will become reliable enough to keep, or stay a tool that needs a person checking each step.",
+   "tk": "Companies are both adopting and pulling back agents at high rates. That fits a technology being tested in public; it doesn't yet say which way it settles.",
+   "kind": "prediction",
+   "n": []
   },
   {
    "id": "aq2",
