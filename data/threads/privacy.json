@@ -15,10 +15,12 @@
    "t": "AI collects your private data",
    "s": 2,
    "x": "Chats, documents and scraped personal information become training data and can be kept for years.",
-   "dp": "One example: in 2025 Anthropic began training on consumer chats unless users opt out, and keeps data for five years for users who allow training (30 days otherwise).",
+   "dp": "One example: in 2025 Anthropic asked consumer users to choose whether their chats could train its models, and keeps data for five years for those who agree (30 days otherwise).",
    "src": [
     "anth_terms",
-    "tc_terms"
+    "tc_terms",
+    "gemini_privacy_hub",
+    "tc_meta_ads"
    ],
    "n": [
     "p1",
@@ -30,6 +32,11 @@
      "to": "sv0",
      "note": "Where collected data gets used: surveillance"
     }
+   ],
+   "body": [
+    "This opening argues that AI products collect personal data and keep it. What people type into chatbots can end up as training data, kept for years, or used for other purposes such as advertising.",
+    "The policies of three large companies show how this works. Anthropic changed its consumer terms in 2025. Free, Pro and Max users had to choose whether their chats could be used for training. Data from those who agreed is kept for five years, and from the rest for 30 days. Business and API services were excluded. Google's Gemini privacy page, updated in December 2026, says a subset of chats is read by human reviewers, including its service providers, whatever the user's settings. Reviewed chats are kept for up to three years even if the user deletes their history, and history is deleted automatically after 18 months by default. With history off, chats are kept for about two months. In October 2025, Meta said that conversations with its AI assistant would soon be used to target ads on Facebook and Instagram, with no way to opt out. The change doesn't apply in the EU, the UK or South Korea. It said it would leave out sensitive topics such as health and religion.",
+    "This shows that three large companies keep and reuse chat data, and that their limits differ. It doesn't show that any of them broke its own policy or that data has been misused, and the Anthropic and Meta sources date from 2025. The replies argue that opt-outs exist and that this isn't new compared with social media and search."
    ]
   },
   {

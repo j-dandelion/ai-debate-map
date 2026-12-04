@@ -2384,7 +2384,7 @@
   "url": "https://www.law360.com/privateequity/articles/2478555"
  },
  "tc_meta_ads": {
-  "title": "TechCrunch: Meta plans to sell targeted ads based on data in your AI chats (Oct 1, 2025)",
+  "title": "TechCrunch: Meta plans to sell targeted ads based on data in your AI chats (Oct 2025)",
   "url": "https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats"
  },
  "techrepublic_nyt_logs": {
@@ -2678,5 +2678,9 @@
  "cfr_aideal26": {
   "title": "CFR: Trump-Xi summit, how to reach an AI arms control deal with China (Sep 2026)",
   "url": "https://www.cfr.org/articles/how-to-reach-an-ai-arms-control-deal-with-china"
+ },
+ "gemini_privacy_hub": {
+  "title": "Google: Gemini Apps Privacy Hub (updated Dec 2026)",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en"
  }
 }
