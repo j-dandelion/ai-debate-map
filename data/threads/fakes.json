@@ -217,7 +217,8 @@
    "x": "The harm in this example came from one company's design choices. AI as such didn't cause it. Most major labs block this. xAI's choices were the problem, and regulators responded.",
    "src": [],
    "n": [
-    "d2a1"
+    "d2a1",
+    "d2a2"
    ],
    "checked": "2026-11",
    "xr": [
@@ -290,6 +291,27 @@
     "The law now does that in two ways. Signed in May 2025, the TAKE IT DOWN Act made publishing nonconsensual intimate images, including AI-made deepfakes, a federal crime. Its platform duties, which the FTC has enforced since May 19, 2026, require covered platforms to offer a clear way to request removal; once a valid request arrives, they have 48 hours to take down the images and any known identical copies. Platforms that fail may face FTC enforcement with civil penalties of $53,088 per violation. On May 11, the FTC wrote to 15 or more large tech and platform companies to remind them of the deadline, and it opened TakeItDown.ftc.gov to collect complaints about platforms that don't act.",
     "The move claims that rules aimed at abusers and platforms can work without banning models. It doesn't show how well takedowns work in practice, or how to reach anonymous people running downloadable models, which is the critic's hardest point. The sources also don't say how the law applies to private sharing or to sites outside the US, and Orrick notes that some aspects remain uncertain."
    ]
+  },
+  {
+   "id": "d2a2",
+   "w": "c",
+   "s": 2,
+   "t": "It's an industry, sold through the biggest app stores",
+   "x": "Grok was one case among many. In April 2026 an advocacy group found that about 40% of the apps Apple's and Google's stores surfaced could nudify or undress women. An app-analytics firm estimated 483 million downloads for the apps the group reported. Both companies removed some after being told.",
+   "src": [
+    "ttp_nudify_apr26",
+    "engadget_nudify_jan26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that the harm in the Grok case came from one company's design choices, since most major labs block sexual images of real people. It says making these images is a business with many apps behind it, and that some of the largest technology companies distribute it.",
+    "The Tech Transparency Project, a nonprofit advocacy group, reported in April 2026 on Apple's App Store and Google Play. Of 46 apps Apple surfaced, 18 could nudify or undress women; of 49 on Google Play, 20 could. Using estimates from the analytics firm AppMagic, it put the apps it reported at 483 million downloads and more than $122 million in lifetime revenue, and said 31 were rated suitable for minors. After the findings were shared, Apple removed 15 apps and Google seven; Google said many had been suspended and enforcement was ongoing. The group's January report had found dozens of similar apps, and Apple said then that it removed 24.",
+    "This shows the abuse doesn't depend on one company's choices: many developers build these tools and mainstream stores have carried them. It doesn't show the major labs' own models are used, and the stores did remove apps once flagged. The figures come from an advocacy group using third-party estimates."
+   ],
+   "cx": "Whether nonconsensual sexual deepfakes are mainly a problem of a few companies' design choices or of widely available tools.",
+   "tk": "The Grok case was one company, but the app findings show a wider market. How much the major labs' safeguards matter depends on how many abusers use other tools.",
+   "kind": "facts",
+   "n": []
   },
   {
    "id": "d3",
