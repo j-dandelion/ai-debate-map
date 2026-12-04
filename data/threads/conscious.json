@@ -118,7 +118,12 @@
    "cx": "Which mistake is worse: crediting AI with experiences it lacks, or denying experiences it has.",
    "tk": "Both mistakes are real. Keep the questions separate: be careful about emotional dependence now, and keep studying whether AI systems have experiences.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that treating AI as conscious has its own risks: people crediting AI with feelings can deepen emotional dependence on it, and companies can exploit that. It accepts that risk and says the opposite mistake carries one too.",
+    "Its argument is about scale and uncertainty. If some future systems can suffer, creating them in huge numbers without care would be a moral disaster, and it might pass unseen. It leans on the 2026 Rethink Priorities analysis cited elsewhere in this debate. That analysis found the evidence points against language models from 2024 being conscious, but said the evidence isn't decisive.",
+    "This shows that dismissing the question outright is a choice with its own possible cost, not a neutral default. It doesn't show that any current or planned system can suffer, or how to weigh an uncertain harm to AI against the harms to people that the point describes."
+   ]
   }
  ]
 }
