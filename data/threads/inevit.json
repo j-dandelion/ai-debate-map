@@ -13,8 +13,8 @@
    "id": "in0",
    "w": "d",
    "s": 2,
-   "t": "AI will keep spreading whatever any of us does",
-   "x": "About one in six people worldwide used a generative AI tool in the second half of 2025, by Microsoft's estimate. The cost of a given level of capability keeps falling, and downloadable models trail the best ones by only months, so no single company, country or person can stop it. The useful question is how to shape it rather than whether.",
+   "t": "Holding back won't stop AI from spreading",
+   "x": "About one in six people worldwide used a generative AI tool in the second half of 2025, by Microsoft's estimate. The cost of a given level of capability keeps falling, and downloadable models trail the best ones by only months, so no single company, country or person can stop it by holding back. Effort is better spent on the rules for AI than on whether it should exist.",
    "src": [
     "ms_h2_2025",
     "epoch_price",
@@ -48,8 +48,8 @@
    "id": "in1",
    "w": "c",
    "s": 3,
-   "t": "Spreading is not the same as being unshaped",
-   "x": "'Inevitable' covers two claims. That AI keeps spreading is likely. That nothing about how it spreads can change doesn't follow. Who owns it, who is liable, which uses are banned, how fast it goes and what it costs are all set by laws, contracts and purchases that people make.",
+   "t": "Calling it inevitable hides real choices",
+   "x": "'Inevitable' mixes two claims. That AI keeps spreading is likely. That how it spreads can't be changed doesn't follow. Who owns it, who is liable, which uses are banned, how fast it goes and what it costs are all set by laws, contracts and purchases that people make.",
    "n": [
     "in1a",
     "in1b"
