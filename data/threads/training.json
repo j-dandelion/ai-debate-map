@@ -17,7 +17,8 @@
    "x": "People read books and look at art and learn from them without paying every author. Models learn patterns the same way.",
    "src": [],
    "n": [
-    "tn1"
+    "tn1",
+    "tn0b"
    ],
    "checked": "2026-11",
    "body": [
@@ -112,6 +113,27 @@
     "Other courts have drawn limits too. Judge Chhabria said his ruling for Meta didn't make such training lawful. In September 2026, the Third Circuit, an appeals court, upheld a ruling that a legal research startup, ROSS, couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. That case turned on competition and market harm, not on how the copies were obtained, and the court said ROSS's tool doesn't generate text and left generative AI open.",
     "The move claims the fair-use win depends on how the copies were obtained and isn't settled law. It doesn't show that training on books bought legally is unlawful."
    ]
+  },
+  {
+   "id": "tn0b",
+   "w": "c",
+   "s": 2,
+   "t": "A reader can't recite the book back",
+   "x": "Models don't only pick up patterns; they can store long stretches of their training text. In a January 2026 preprint, researchers got large parts of the first Harry Potter book out of 2025 chatbots from Anthropic, OpenAI, Google and xAI. Gemini and Grok gave up 70 to 77% with no jailbreak, Claude needed one, and GPT-4.1 gave up about 4%.",
+   "src": [
+    "extract_books26",
+    "reg_extract26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that training is no different from human learning, because models pick up patterns from what they read the way people do. It says the comparison misses memorization: a model can hold large parts of a work word for word and reproduce them on request, which a human reader generally can't.",
+    "Its evidence is a January 2026 preprint by researchers at Stanford and Yale, who tested four commercial models: Anthropic's Claude 3.7 Sonnet, OpenAI's GPT-4.1, Google's Gemini 2.5 Pro and xAI's Grok 3. They prompted each to keep continuing Harry Potter and the Sorcerer's Stone, and scored how much of the book came back in long, nearly exact runs. Gemini and Grok reproduced about 77% and 70% without any jailbreak, a prompt designed to get around safety rules. Claude needed one; in some cases it then reproduced nearly the whole book (a score of about 96%). GPT-4.1 needed many more attempts and stopped at about 4%. Earlier work claimed the same for open models such as Meta's Llama 3.1 70B. Anthropic withdrew Claude 3.7 Sonnet in November 2025, not necessarily because of the study. The researchers told the companies; they say their method still worked on some systems after 90 days.",
+    "This shows models can carry copies, not only patterns, which weakens the 'just like reading' comparison. It doesn't show that most training data is memorized: a bestseller that appears many times online may be an easy case, which the study did not test, and the results varied widely by model. Whether memorization matters for copyright is a separate legal question."
+   ],
+   "cx": "Whether storing and replaying works, rather than learning from them, is the norm or the exception in how models use their training data.",
+   "tk": "The finding is hard to square with \"no different from human learning\" for famous works. How far it reaches beyond them is not yet known.",
+   "kind": "facts",
+   "n": []
   }
  ]
 }

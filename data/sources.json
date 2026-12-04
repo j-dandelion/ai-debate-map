@@ -2454,5 +2454,13 @@
  "pew_jobs23": {
   "title": "Pew Research Center: How Americans view their jobs (Mar 2023; survey of 5,188 US workers, Feb 2023)",
   "url": "https://www.pewresearch.org/social-trends/2023/03/30/how-americans-view-their-jobs/"
+ },
+ "extract_books26": {
+  "title": "Ahmed, Cooper, Koyejo and Liang: Extracting books from production language models (arXiv preprint 2601.02671, Jan 2026)",
+  "url": "https://arxiv.org/abs/2601.02671"
+ },
+ "reg_extract26": {
+  "title": "The Register: Boffins probe commercial AI models, find an entire Harry Potter book (Jan 2026)",
+  "url": "https://www.theregister.com/2026/01/09/boffins_probe_commercial_ai_models/"
  }
 }
