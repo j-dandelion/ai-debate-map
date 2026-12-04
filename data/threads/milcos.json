@@ -52,7 +52,8 @@
     "axios_openai_mar1"
    ],
    "n": [
-    "mc1a1"
+    "mc1a1",
+    "mc1a2"
    ],
    "checked": "2026-11"
   },
@@ -108,6 +109,26 @@
    "tk": "One reading is that OpenAI's deal shows the department accepted written limits under an 'all lawful purposes' frame, so the dispute was partly about who holds the veto. The Pentagon's counter-reading is that OpenAI's terms differ in form: cloud-only deployment, safeguards OpenAI controls, and reliance on existing law rather than contract limits on use. Whether such limits hold in practice is untested.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "id": "mc1a2",
+   "w": "c",
+   "s": 2,
+   "t": "A large vendor has already cut off a military unit under its terms",
+   "x": "A vendor has limited a military customer's use before. In September 2025 Microsoft disabled Azure storage and some AI services that Israel's Ministry of Defense held and a military intelligence unit used, after a Guardian report that the unit stored data from surveilling Palestinians' phone calls. Microsoft cited terms of service that bar mass surveillance of civilians.",
+   "src": [
+    "tc_msft_8200"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that elected officials and the chain of command, not vendors, decide how a military uses a tool. It says suppliers already write limits into their terms and enforce them against military customers.",
+    "In September 2025 Microsoft ended certain subscriptions held by Israel's Ministry of Defense, covering Azure cloud storage and some AI services, after an internal review. The review followed a Guardian report that Unit 8200, Israel's military intelligence unit, kept data from phone calls intercepted in Gaza and the West Bank on Azure. In a company blog post, Microsoft's president, Brad Smith, said the company does not offer technology for mass surveillance of civilians, and that its standard terms of service bar that use. The review was still under way when TechCrunch reported the decision.",
+    "This shows that a major supplier has enforced a usage limit against a military customer, against mass surveillance, one of the two uses Anthropic refused. It doesn't settle the parent's point about a country's own armed forces: Microsoft acted against a foreign government's unit, not its home government, and the reports describe an after-the-fact cutoff rather than limits set before a contract. It also comes from a company deciding on its own terms, which is exactly what the parent questions."
+   ],
+   "cx": "Whether a supplier enforcing its own usage terms against a military customer is ordinary business or an intrusion on decisions that belong to governments.",
+   "tk": "Suppliers do enforce terms against military customers, as Microsoft did. Whether that should extend to a company's home government is the open part.",
+   "kind": "values",
+   "n": []
   },
   {
    "id": "mc2",
