@@ -42,7 +42,8 @@
     "gallup_2026"
    ],
    "n": [
-    "fa3a"
+    "fa3a",
+    "fa3b"
    ],
    "checked": "2026-11",
    "s": 2,
@@ -118,6 +119,26 @@
      "note": "Whether sharing the gains is enough."
     }
    ]
+  },
+  {
+   "id": "fa3b",
+   "w": "c",
+   "s": 2,
+   "t": "Not engaged isn't the same as getting nothing from work",
+   "x": "Not being engaged at work is different from getting nothing out of it. In a 2023 Pew survey of US workers, about half found their job fulfilling most of the time, 65% had a close friend at work, and 39% called it extremely or very important to who they are.",
+   "src": [
+    "pew_jobs23"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that most people don't find meaning in their jobs, based on Gallup's finding that only about one in five employees worldwide is engaged at work. It says low engagement is a narrower thing than meaninglessness: people can be unexcited by their work and still get things from it that would be hard to replace.",
+    "Its evidence is a Pew Research Center survey of 5,188 US employees who were not self-employed in February 2023. About half (51%) were extremely or very satisfied with their job overall, half found it enjoyable all or most of the time, and 47% found it fulfilling that often. Many of the goods were social: 65% had at least one close friend at work, 78% felt treated with respect most of the time, and 62% felt their contributions were valued a great deal or a fair amount. Asked about identity, 39% said their job or career was extremely or very important to who they are, and another 34% somewhat important.",
+    "This shows that many workers get social and personal value from jobs they may not be enthusiastic about. It covers US workers only, and it also leaves room for the parent's point: about half did not find their job fulfilling most of the time, and 27% said it was not important to their identity. It doesn't show which of these goods could be found outside paid work."
+   ],
+   "cx": "Whether low engagement at work means a job gives people little beyond pay.",
+   "tk": "The figures cut both ways: most workers have a close friend at work, while a large minority say their job is not important to who they are. Neither side can speak for \"most people\".",
+   "kind": "values",
+   "n": []
   },
   {
    "id": "fa4",
