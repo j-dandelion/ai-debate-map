@@ -2594,5 +2594,17 @@
  "uctoday_sinch26": {
   "title": "UC Today: New Sinch data reveals 74% of enterprises have rolled back AI agents (May 2026)",
   "url": "https://www.uctoday.com/productivity-automation/new-sinch-data-reveals-74-of-enterprises-have-rolled-back-ai-agents/"
+ },
+ "tc_openrace26": {
+  "title": "TechCrunch: The real AI race may no longer be at the frontier (Jul 2026)",
+  "url": "https://techcrunch.com/2026/07/14/the-real-ai-race-may-no-longer-be-at-the-frontier-open-models-hugging-face/"
+ },
+ "eo_hf41_26": {
+  "title": "EqualOcean: Chinese models account for 41% of Hugging Face downloads, overtaking US (Jul 2026; on Hugging Face's spring 2026 report)",
+  "url": "https://equalocean.com/news/2026073122070-chinese-models-account-41-hugging-face-downloads-overtaking-us"
+ },
+ "wing_openweight26": {
+  "title": "Wing VC: China's open-weight takeover (Jun 2026; investor analysis of OpenRouter data)",
+  "url": "https://www.wing.vc/content/chinas-open-weight-takeover"
  }
 }

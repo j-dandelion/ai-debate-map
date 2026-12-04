@@ -268,7 +268,8 @@
     "takeoff_2026"
    ],
    "n": [
-    "rc4a1"
+    "rc4a1",
+    "rc4a2"
    ],
    "xr": [
     {
@@ -295,6 +296,28 @@
    "tk": "The two ways of measuring a lead can point in opposite directions, and today's adoption data doesn't settle which one matters.",
    "kind": "prediction",
    "checked": "2026-11"
+  },
+  {
+   "id": "rc4a2",
+   "w": "c",
+   "s": 2,
+   "t": "Chinese open models are gaining ground with developers",
+   "x": "A frontier lead may not decide what gets used. Chinese open-weight models made up 41% of Hugging Face downloads in spring 2026, ahead of US models, and an investor's analysis of OpenRouter data put them at about 61% of the tokens (the chunks of text models process) routed there by May 2026, up from about 2% in late 2024.",
+   "src": [
+    "tc_openrace26",
+    "eo_hf41_26",
+    "wing_openweight26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that a lasting lead would come from the frontier, where the US is ahead in top models and compute. It says that while the US leads at the top, developers building on models they can download and run are increasingly picking Chinese ones, so the frontier lead isn't turning into a lead in what is used.",
+    "According to TechCrunch and EqualOcean, Hugging Face's own spring 2026 report put Chinese open-weight models at 41% of its downloads, ahead of US models, with Alibaba alone accounting for more than 113,000 derivative models. TechCrunch reported that the six most popular models on OpenRouter, a service that routes requests to many models, were all Chinese open models, from firms including Tencent, Xiaomi and DeepSeek, with Anthropic's Claude Opus 4.7 seventh. Wing, a venture capital firm, estimated Chinese models' share of OpenRouter tokens at about 61% by May 2026, or near 56% counting only identified vendors.",
+    "This shows China gaining ground in the open layer developers build on. It doesn't show the frontier lead is irrelevant: Wing itself says the US still sets the quality ceiling and takes most industry revenue, downloads don't prove production use, automated systems and small models can inflate download counts, American firms such as Meta and Google remain central to the ecosystem, and routers miss the much larger direct traffic to products like ChatGPT and Gemini."
+   ],
+   "cx": "Whether a lasting advantage comes from having the best models or from having the most widely built-on ones.",
+   "tk": "The data shows two different leads: the US at the top, China in open models developers adopt. Which one lasts is the open question.",
+   "kind": "prediction",
+   "n": []
   },
   {
    "id": "rc5",
