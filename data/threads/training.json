@@ -174,8 +174,27 @@
     "A 2026 conference paper from Utrecht University tested GPT-4 and another model on 1,000 random articles from each of several Dutch news outlets, giving them the text before random cut-off points and checking how much of the rest came back word for word. The randomly chosen articles showed no consistent difference from the baseline; the authors call long verbatim recall of random Dutch news rare, unlike earlier work on high-profile outlets. Short, standard passages that recur across an outlet's articles, such as column intros, did stand out from the baseline. In the UK, the High Court's 2025 ruling in Getty Images v Stability AI described an image model as not storing its training data, a point Getty did not dispute.",
     "This suggests recitation depends on repetition, at least for news, so 'models store their training data' may overstate the norm. It doesn't settle the matter: a January 2026 Nature Communications paper found that near-duplicates contribute to memorization about as much as exact repeats, and that this can survive deduplication that isn't fine-grained. One study of four outlets and two models is also a narrow base."
    ],
+   "n": [
+    "tn0b1a"
+   ]
+  },
+  {
+   "id": "tn0b1a",
+   "w": "c",
+   "s": 2,
+   "t": "Famous books may be the ones most fully recalled",
+   "x": "If recall follows repetition, the famous works are the ones most at risk. A study of 17 open models found that most books were not memorized, but Llama 3.1 70B had memorized 1984 and, under loose settings, about 91% of the first Harry Potter book.",
+   "src": [
+    "cooper_books_openweight"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that word-for-word recall seems tied to repetition, so ordinary text is rarely stored. It accepts the pattern and says it cuts the other way for the works people argue about most. If famous books are quoted and copied more often online, a model is likelier to have stored them, though the study did not test that link.",
+    "A study led by A. Feder Cooper with co-authors including Stanford's Mark Lemley and Percy Liang, last revised in November 2025, tested 17 open-weight models on 50 books from Books3, a collection of nearly 200,000 books. Most of the models stored little of most books: the highest average extraction rate on random passages was just over 0.6%. But Meta's Llama 3.1 70B had, in the authors' words, entirely memorized some books, such as 1984. Its extractable share of the first Harry Potter book ranged from about 91% under the loosest setting tested to about 17% under the strictest one reported.",
+    "This fits the repetition idea: most books tested were not stored, while some famous ones were stored nearly whole. It doesn't show this is true of every model; memorization varied widely between models and books, and the tests used open models, not chatbots as sold. The authors say the results complicate both sides of the copyright cases: memorized books could support claims that a model holds a copy, while the results also make class actions harder to bring."
+   ],
    "cx": "How much of its training text a model can replay word for word, and whether that makes it closer to a copier than to a reader.",
-   "tk": "The evidence points to memorization being uneven: rare for random news articles, and found for one widely read book and for repeated boilerplate. Each side's picture fits a different part of the training data.",
+   "tk": "Both readings fit the study: most books tested were not stored, and some famous ones were stored nearly whole. The authors say the legal implications don't clearly favor either side.",
    "kind": "facts",
    "n": []
   }

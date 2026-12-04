@@ -2638,5 +2638,9 @@
  "tc_aio_health26": {
   "title": "TechCrunch: Google removes AI Overviews for certain medical queries (Jan 11, 2026; reporting a Guardian investigation)",
   "url": "https://techcrunch.com/2026/01/11/google-removes-ai-overviews-for-certain-medical-queries"
+ },
+ "cooper_books_openweight": {
+  "title": "Cooper, Gokaslan, Ahmed, Cyphert, De Sa, Lemley, Ho and Liang: Extracting memorized pieces of (copyrighted) books from open-weight language models (arXiv 2505.12546, v4 Nov 2025)",
+  "url": "https://arxiv.org/abs/2505.12546"
  }
 }
