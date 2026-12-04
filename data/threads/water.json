@@ -203,11 +203,31 @@
     "ms_water",
     "dck_reuse"
    ],
-   "n": [],
-   "cx": "Whether the industry's water use will follow its best new designs or today's average facility.",
-   "tk": "The best new designs use almost no water, and the average existing facility still uses a lot. What matters most to a community is which kind is being built near it.",
-   "kind": "prediction",
+   "n": [
+    "w3a1a"
+   ],
    "checked": "2026-11"
+  },
+  {
+   "id": "w3a1a",
+   "w": "c",
+   "s": 2,
+   "t": "Saving water on site can move the cost to the power plant",
+   "x": "Sealed cooling cuts the water a site uses, but the power it draws has a water cost too, often a larger one. In Meta's own 2024 figures, the water tied to its purchased electricity was about 24 times its direct use, though the two are counted differently.",
+   "src": [
+    "techtarget_shadow_water26",
+    "lbnl_dc"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that newer data centers recirculate their cooling water or use almost none. It says that on-site figure leaves out the water used to make the electricity, and the designs that save water on site can use more power.",
+    "A September 2026 TechTarget report gathers the evidence. A Lawrence Berkeley National Laboratory report estimated that US data centers used about 176 terawatt-hours in 2023, and that generating that power consumed nearly 800 billion liters of water. How much water a power plant consumes depends on its type and cooling: federal lab medians range from about 2 gallons per megawatt-hour for a gas plant with dry cooling to about 680 for coal or nuclear plants with recirculating cooling. Meta's own data for 2024 put water embedded in its purchased electricity at about 72,000 megaliters, against about 3,000 used directly, though the report notes the two are measured differently. UC Riverside's Shaolei Ren says the indirect use often far outnumbers the direct use.",
+    "This shows a low on-site water figure is not the whole footprint, and that cooling choices trade water against electricity. It doesn't show newer designs are worse overall: the upstream cost depends on the grid, and a site whose power comes from dry-cooled gas plants adds little. One operator, CyrusOne, cut a water measure that includes its power plants' water by about two-thirds since 2018, mainly by buying renewable power, according to Ceres."
+   ],
+   "cx": "Whether the industry's water use will follow its best new designs or today's average facility.",
+   "tk": "Both points hold: newer cooling saves water on site, and the power behind it carries a water cost that depends on the grid. Which matters more varies by location.",
+   "kind": "prediction",
+   "n": []
   }
  ]
 }
