@@ -6,7 +6,13 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
-### Start here (Dec 4, 2026)
+### Start here (Dec 4, 2026, rebalance run)
+
+1. **Remaining straight-line chains.** Rerun the scan in `research/notes/branching-2026-12-04.md`. Longest left: milcos mc1 (5; Anthropic is a party, so hold every side to the same standard), then runs of 4 in water w1, rsi ri3, race rc3, never n1 and n3, milcos mc2, meta m3, inevit in2/in3, fakes d2, aiart ar2. Fork on purpose toward whichever side is behind on the last word (now c 111 / d 119).
+2. **Counters to the new leaves.** Defender replies are still missing under trust tr1b and faith fa3b. Critic counters would fit under the new defender leaves training tn0b1 (mosaic memory), slop sp2a2a (claim-level vs overview-level accuracy) and race rc1a2a. Unused sources are listed in the notes file.
+3. **"The reply below" bodies.** Parent bodies whose last paragraph says "the reply below says…" still name only the first reply; update them to mention both replies where the run added a second one.
+
+### Earlier starting points (Dec 4, 2026, branching run)
 
 1. **Remaining straight-line chains.** Rerun the scan in `research/notes/branching-2026-12-04.md`. Longest left: milcos mc1 (5; Anthropic is a party, so hold every side to the same standard), then runs of 4 in water w1, rsi ri3, race rc3, never n1 and n3, milcos mc2, meta m3, inevit in1a/in2/in3, fakes d2, aiart ar2, agents aq1.
 2. **Defender replies to the new critic forks.** The Dec 4 run added mostly critic second replies. Good candidates: training tn0b ("memorization is an output problem, not a training one"), trust tr1b, race rc1a2, slop sp2a2. Also update parent bodies whose last paragraph says "the reply below says…" and names only the first reply.
@@ -113,6 +119,7 @@ What a reviewer turned down, and why. (None yet.)
 
 ## Done
 
+- **Dec 4, 2026 rebalance run:** seven defender replies (race rc1a2a c2b0a1f, training tn0b1 fbe762d, art a1b1 945a6a0, fakes d1b1 8a101a5, meta m4a2a 96961e0, skills s1b1 48e99b6, slop sp2a2a d65a349) and five critic forks (fakes d1c liar's dividend 607e0a9, training tn1a2 GEMA v OpenAI 229d9e0, agents aq1b b80b520, race rc4a2 3eb6c57, inevit in1a2 25fb59b). The liar's dividend lead is done (d1c).
 - **Dec 4, 2026 branching run:** second replies added in skills, trust (x2), career, meta, agents, slop, art, faith, training, fakes, race (06da5b5 through 95e7e19).
 - **Dec 2, 2026 run:** art a0 voice actors restored with NAVA's 2026 survey (1d77d48); xrisk x2 body updated with the 2024 survey (f28902e); METR's GPT-5.6 Sol result placed in auto au4a and wall wl1b1 (008cf04); pd0 re-checked, stays solid (47bcff2); bodies for the openings of xrisk, art, okay, bubble, abundance, ethical, connect and more; xrisk x1a1a1 body; rsi ri3a1 count corrected (b447bda); the blocked arXiv fetches for x0 were worked around through search.
 - **Watch-list sweep** (87940c3): only the CCW item needed a change (4a67c66); notes in `research/notes/watchlist-2026-12-01.md`. Not re-checked: Glasswing, International AI Safety Report, AI capex and bubble.
