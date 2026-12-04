@@ -2634,5 +2634,9 @@
  "bgov_doj_retreat26": {
   "title": "Bloomberg Law (opinion): DOJ's Retreat on AI Enforcement Puts Focus on State Regulators (Oct 16, 2026)",
   "url": "https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/dojs-retreat-on-ai-enforcement-puts-focus-on-state-regulators"
+ },
+ "tc_aio_health26": {
+  "title": "TechCrunch: Google removes AI Overviews for certain medical queries (Jan 11, 2026; reporting a Guardian investigation)",
+  "url": "https://techcrunch.com/2026/01/11/google-removes-ai-overviews-for-certain-medical-queries"
  }
 }

@@ -227,8 +227,27 @@
     "Researchers at Washington University in St. Louis ran 55,393 trending searches over 40 days in March and April 2026 and broke the resulting AI Overviews (Google's AI summaries) into 98,020 individual claims. About 89% were clearly or broadly supported by the pages the overview cited. About 4% conflicted with them, and about 7% weren't addressed by them. The cited sites scored as more credible on average than the ordinary first-page results, relied much less on user-generated content, and about 30% of them didn't appear in the first page of results at all.",
     "This shows that, on trending searches, most claims rest on sources that back them. It doesn't settle the parent's point: about 42% of overviews were fully grounded, a figure the authors call likely conservative because some pages could not be collected. A reader who never clicks will still meet unsupported claims. The authors frame their results as a warning, noting that good sources alone don't guarantee faithful summaries."
    ],
+   "n": [
+    "sp2a2a1"
+   ]
+  },
+  {
+   "id": "sp2a2a1",
+   "w": "c",
+   "s": 2,
+   "t": "A claim backed by its source can still mislead",
+   "x": "Support from a cited page doesn't catch missing context. In January 2026 Google pulled AI summaries for two liver test range searches after a Guardian investigation found they ignored age, sex and ethnicity. Google said many of the flagged answers were accurate and backed by good websites.",
+   "src": [
+    "tc_aio_health26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the finding that about 89% of claims in Google's AI summaries on trending searches were backed by the pages they cited. It says that measure checks whether each claim matches a source, not whether the answer as a whole is safe to act on. A summary can pass the first test and still leave a reader with the wrong idea.",
+    "Its example comes from an investigation by The Guardian, reported by TechCrunch in January 2026. Asked for the normal range of liver blood tests, AI Overviews gave figures that did not account for nationality, sex, ethnicity or age, so some people could wrongly take their results as healthy. Google removed the summaries for those searches. A Google spokesperson said its clinicians had reviewed the flagged searches and judged that in many cases the answers were not wrong and drew on reliable websites. The British Liver Trust welcomed the removal but said the wider issue was AI summaries for health in general, and, according to The Guardian, close variants of the searches could still produce summaries. TechCrunch's own check that morning found no summaries for the removed or variant searches it tried, though AI Mode was still offered.",
+    "This shows a case where source support and safe answers came apart, in a field where mistakes are costly. It is one investigation of a few searches, not a measure of how often this happens, and Google removed the summaries for these searches once they were flagged. It doesn't show that most summaries mislead."
+   ],
    "cx": "Whether AI summaries become accurate and checkable enough that skipping the source costs readers little.",
-   "tk": "Claim by claim, most claims are backed; overview by overview, most contain something that isn't fully backed. Which unit matters depends on how readers use them.",
+   "tk": "Claim-level support is a useful check but not a complete one. No source here measures how often missing context changes what readers do.",
    "kind": "facts",
    "n": []
   },
