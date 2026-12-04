@@ -71,7 +71,12 @@
    "cx": "Whether people will use it to learn or to skip learning.",
    "tk": "A good test: ask whether you could do it without AI afterwards.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that using AI defeats the purpose when an assignment exists to build a skill. It doesn't dispute that. It says the problem is when AI comes in, not whether it does: use it as a tutor instead of a ghostwriter.",
+    "Its evidence is the same MIT Media Lab study the point cites, released in June 2025 as a preprint before peer review. Participants who wrote their essays with ChatGPT showed the weakest engagement and the worst recall of what they had written. But in the same study, participants who wrote on their own first and then used AI to revise showed strong engagement. The reply reads that as a lesson about order: write first, then bring in the tool.",
+    "This shows that one way of using AI for essays kept participants engaged in that study. It doesn't show that the effect holds outside a small study of adults writing essays, or that students given the choice will actually write first."
+   ]
   },
   {
    "id": "ok2",
