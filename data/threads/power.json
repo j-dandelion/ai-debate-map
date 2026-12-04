@@ -94,6 +94,11 @@
      "to": "cp1",
      "note": "“No rules locks them in too”, in the “\"Regulating AI now would lock in the big companies\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the claim that competition is fierce, with several labs, downloadable open models and falling prices. It says competition among a few giants is still concentration.",
+    "Its first point is cost: it says building the most advanced models takes computing power that only a handful of companies and governments can afford. Its second is politics. The industry and its allies have pushed to block state AI laws, and a December 2025 executive order set up a Justice Department task force to challenge those laws, as described by the law firm Ropes & Gray and by Loyola University.",
+    "This shows that only a few players can build the most advanced models, and that some of them are working to limit how states can regulate them. It doesn't show that the giants coordinate rather than compete, or that open models can't keep up. The next reply argues that a federal standard isn't capture by itself."
    ]
   },
   {
@@ -147,7 +152,12 @@
    "cx": "Whether existing checks are strong enough for this much concentration.",
    "tk": "Pro-AI people tend to underrate this one. You can love the tools and still want them in fewer hands.",
    "kind": "prediction",
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that every big technology wave had dominant firms, from railroads to search, and that antitrust law eventually caught up with each of them. It says AI may be different, because the same companies could weaken the checks that are supposed to catch up with them.",
+    "If a few companies control the most capable systems and much of the information people see, the usual political checks get weaker. The financial stakes add to this. A JPMorgan analysis, described by EconoFact, estimated that AI-related stocks made up about 75% of the S&P 500's returns from November 2022, when ChatGPT launched, to September 2025. When so much of the market's gains rides on AI-related stocks, the reply argues, reining those companies in becomes costlier.",
+    "This shows a reason the old pattern might not repeat on schedule. It doesn't show that antitrust has failed or will. The estimate covers stock returns, not the companies' influence over information, which the reply argues rather than measures."
+   ]
   }
  ]
 }
