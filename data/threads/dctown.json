@@ -62,7 +62,12 @@
    "checked": "2026-12",
    "cx": "Whether the tax breaks are needed to attract data centers, and who pays for them.",
    "tk": "Local revenue can be large where data centers cluster, while state tax breaks spread the cost to everyone else. Whether a town comes out ahead depends on who keeps the revenue and who pays for the breaks.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers the claim that data centers pay large tax bills, with Loudoun County, Virginia, as the main example. It says states give some of that money back through tax breaks.",
+    "Its first figure is from Virginia: the state gave up $1.6 billion in data-center tax exemptions in fiscal 2025, up 118% in a year, as reported by The Register. A Good Jobs First study, described by Bloomberg Government, found at least 10 states each losing more than $100 million a year to such breaks, over $3 billion in total. And Loudoun County itself expects its data-center revenue to level off within 5 to 10 years.",
+    "This shows that a county's gain and a state's cost can both be true at once, and that the gain may stop growing. It doesn't show that the breaks cost more than the revenue and jobs they bring in, since the sources report a county's revenue and states' tax losses without netting the two against each other."
+   ]
   },
   {
    "id": "dc2",
