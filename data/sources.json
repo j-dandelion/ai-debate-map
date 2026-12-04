@@ -2510,5 +2510,17 @@
  "lawai_winter26": {
   "title": "Institute for Law & AI: Christoph Winter on the EU AI Act and the GPAI Code of Practice (Oct 2026)",
   "url": "https://law-ai.org/christoph-winter-in-conversation-with-the-simon-institute"
+ },
+ "lrec_dutchnews26": {
+  "title": "Veerbeek, Berendsen, Polimeno and van den Bosch: Memorization or lucky guesses? Detecting short sequences from copyrighted Dutch news in LLM output (LREC 2026)",
+  "url": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.473.pdf"
+ },
+ "getty_uk_judgment": {
+  "title": "High Court of England and Wales: Getty Images v Stability AI, judgment (Nov 4, 2025)",
+  "url": "https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf"
+ },
+ "mosaic_memory26": {
+  "title": "Shilov, Meeus and de Montjoye: The mosaic memory of large language models (Nature Communications, Jan 2026)",
+  "url": "https://www.nature.com/articles/s41467-026-68603-0"
  }
 }

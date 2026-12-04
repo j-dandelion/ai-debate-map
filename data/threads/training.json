@@ -130,8 +130,29 @@
     "Its evidence is a January 2026 preprint by researchers at Stanford and Yale, who tested four commercial models: Anthropic's Claude 3.7 Sonnet, OpenAI's GPT-4.1, Google's Gemini 2.5 Pro and xAI's Grok 3. They prompted each to keep continuing Harry Potter and the Sorcerer's Stone, and scored how much of the book came back in long, nearly exact runs. Gemini and Grok reproduced about 77% and 70% without any jailbreak, a prompt designed to get around safety rules. Claude needed one; in some cases it then reproduced nearly the whole book (a score of about 96%). GPT-4.1 needed many more attempts and stopped at about 4%. Earlier work claimed the same for open models such as Meta's Llama 3.1 70B. Anthropic withdrew Claude 3.7 Sonnet in November 2025, not necessarily because of the study. The researchers told the companies; they say their method still worked on some systems after 90 days.",
     "This shows models can carry copies, not only patterns, which weakens the 'just like reading' comparison. It doesn't show that most training data is memorized: a bestseller that appears many times online may be an easy case, which the study did not test, and the results varied widely by model. Whether memorization matters for copyright is a separate legal question."
    ],
-   "cx": "Whether storing and replaying works, rather than learning from them, is the norm or the exception in how models use their training data.",
-   "tk": "The finding is hard to square with \"no different from human learning\" for famous works. How far it reaches beyond them is not yet known.",
+   "n": [
+    "tn0b1"
+   ]
+  },
+  {
+   "id": "tn0b1",
+   "w": "d",
+   "s": 2,
+   "t": "Word-for-word recall seems tied to repetition",
+   "x": "Recall of ordinary text may be much weaker than the Harry Potter case. A 2026 study found GPT-4's continuations of randomly chosen Dutch news articles no different from a baseline, while short boilerplate repeated across a site was retained more often. A 2025 UK High Court judgment described an image model as not storing its training data.",
+   "src": [
+    "lrec_dutchnews26",
+    "getty_uk_judgment",
+    "mosaic_memory26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that a model, unlike a reader, can recite a book back, shown by chatbots reproducing much of the first Harry Potter book. It suggests that case may be unusual: a study of random news articles found long word-for-word recall rare, and the book result was never tested against how often the book's text appears online.",
+    "A 2026 conference paper from Utrecht University tested GPT-4 and another model on 1,000 random articles from each of several Dutch news outlets, giving them the text before random cut-off points and checking how much of the rest came back word for word. The randomly chosen articles showed no consistent difference from the baseline; the authors call long verbatim recall of random Dutch news rare, unlike earlier work on high-profile outlets. Short, standard passages that recur across an outlet's articles, such as column intros, did stand out from the baseline. In the UK, the High Court's 2025 ruling in Getty Images v Stability AI described an image model as not storing its training data, a point Getty did not dispute.",
+    "This suggests recitation depends on repetition, at least for news, so 'models store their training data' may overstate the norm. It doesn't settle the matter: a January 2026 Nature Communications paper found that near-duplicates contribute to memorization about as much as exact repeats, and that this can survive deduplication that isn't fine-grained. One study of four outlets and two models is also a narrow base."
+   ],
+   "cx": "How much of its training text a model can replay word for word, and whether that makes it closer to a copier than to a reader.",
+   "tk": "The evidence points to memorization being uneven: rare for random news articles, and found for one widely read book and for repeated boilerplate. Each side's picture fits a different part of the training data.",
    "kind": "facts",
    "n": []
   }
