@@ -207,8 +207,28 @@
     "Its evidence is a test the AI startup Oumi ran for the New York Times on 4,326 Google searches, using SimpleQA, a set of tricky factual questions. Google's AI summaries were right 85% of the time in October 2025 and 91% in February 2026, after an upgrade to Gemini 3. Checking became harder over the same period: among the right answers, the share whose linked sources did not fully support them rose from 37% to 56%. Facebook and Reddit were among the most-cited sources. A reader who skips the click has less chance to notice the one answer in ten that is wrong.",
     "Google called the study flawed, saying SimpleQA contains errors and doesn't reflect what people search for. The Decoder also notes that the questions were picked because at least one AI model had failed them, so errors run higher than on ordinary searches. The study also shows accuracy rising from 85% to 91% in four months. It does not show that readers end up worse off overall, only that 'faster' and 'better' are not the same claim."
    ],
+   "n": [
+    "sp2a2a"
+   ]
+  },
+  {
+   "id": "sp2a2a",
+   "w": "d",
+   "s": 2,
+   "t": "On trending searches, most AI claims were backed by their cited pages",
+   "x": "The Times test used tricky trivia questions. A 2026 study of about 55,000 trending Google searches found that about 89% of claims in AI summaries were clearly or broadly supported by the pages they cited, and the cited sites were more credible on average than the ordinary first-page results beside them.",
+   "src": [
+    "xu_aio26",
+    "washu_aio26"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that a fast answer is only better if it holds up, based on a test for the New York Times in which, among Google's correct AI answers to hard factual questions in February 2026, more than half were not fully backed by the pages they linked. It argues that, claim by claim, the trivia test overstates the problem for trending searches.",
+    "Researchers at Washington University in St. Louis ran 55,393 trending searches over 40 days in March and April 2026 and broke the resulting AI Overviews (Google's AI summaries) into 98,020 individual claims. About 89% were clearly or broadly supported by the pages the overview cited. About 4% conflicted with them, and about 7% weren't addressed by them. The cited sites scored as more credible on average than the ordinary first-page results, relied much less on user-generated content, and about 30% of them didn't appear in the first page of results at all.",
+    "This shows that, on trending searches, most claims rest on sources that back them. It doesn't settle the parent's point: about 42% of overviews were fully grounded, a figure the authors call likely conservative because some pages could not be collected. A reader who never clicks will still meet unsupported claims. The authors frame their results as a warning, noting that good sources alone don't guarantee faithful summaries."
+   ],
    "cx": "Whether AI summaries become accurate and checkable enough that skipping the source costs readers little.",
-   "tk": "Ninety percent on hard questions is impressive and improving. The sourcing gap matters more, because it removes the easy way for a reader to catch the misses.",
+   "tk": "Claim by claim, most claims are backed; overview by overview, most contain something that isn't fully backed. Which unit matters depends on how readers use them.",
    "kind": "facts",
    "n": []
   },
