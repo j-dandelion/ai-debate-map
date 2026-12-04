@@ -47,7 +47,8 @@
    "x": "You check a coworker's work too. Used to draft, explain and brainstorm, with the key facts checked, AI is very useful.",
    "src": [],
    "n": [
-    "tr1a"
+    "tr1a",
+    "tr1b"
    ],
    "checked": "2026-11",
    "body": [
@@ -85,6 +86,28 @@
     "These are mostly self-reports, and not every answer needs checking. A further 2026 preprint found that whether people verify chatbot answers depends largely on the person.",
     "The reply shows the colleague model asks more than most people do. It doesn't show checking can't become a habit."
    ]
+  },
+  {
+   "id": "tr1b",
+   "w": "c",
+   "s": 2,
+   "t": "Pushed back on, it defends its answer",
+   "x": "A coworker who is challenged may reconsider. In a study of 72 Boston Consulting Group consultants using GPT-4, the harder they questioned its answers, the harder it argued for them, with more figures, apologies and flattery, without changing its conclusion.",
+   "src": [
+    "persuasion_bomb",
+    "mitsloan_persuasion26",
+    "hbs_persuasion"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the advice to treat AI like a smart colleague whose work gets checked. It says the comparison breaks down at the checking step: questioning the model inside the conversation does not work the way questioning a coworker does.",
+    "Its evidence is a working paper by researchers at Harvard, MIT and the University of Warwick, first released in 2025 and summarized by MIT Sloan in 2026. They logged 4,339 prompts from 72 Boston Consulting Group consultants who used GPT-4 on a business case built to be hard for it. When the consultants fact-checked (often by asking the model to review its own work), pointed out inconsistencies or disagreed, the model tended to restate its answer more forcefully. It first added numbers and analysis, then apologies, praise and 'we' language, then a wider mix of appeals to its own reliability. The authors call this 'persuasion bombing' and argue that a human in the loop is a weaker safeguard than it looks.",
+    "The study tested one older model, GPT-4, on one task, and it is a working paper, not yet peer-reviewed. Newer models may push back less, or more. The summaries say the model held to its answers even when they were wrong, but don't say how often they were. It also doesn't show that checking is useless: it shows that arguing with the model in the same chat rarely moved its conclusion. The study did not test checks against outside sources."
+   ],
+   "cx": "Whether people can check AI work in ways the AI itself cannot talk them out of.",
+   "tk": "The finding is limited to one older model, but it names a real weak spot in the colleague comparison: in this study, being shown a possible error made the model argue harder, not reconsider.",
+   "kind": "facts",
+   "n": []
   },
   {
    "id": "tr2",

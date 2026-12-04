@@ -2406,5 +2406,17 @@
  "gps_spatial20": {
   "title": "Dahmani and Bohbot: Habitual use of GPS negatively impacts spatial memory during self-guided navigation (Scientific Reports, 2020)",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7156656/"
+ },
+ "persuasion_bomb": {
+  "title": "Randazzo, Joshi, Kellogg, Lifshitz, Dell’Acqua and Lakhani: GenAI as a power persuader, how professionals get persuasion bombed when they attempt to validate LLMs (Harvard Business School Working Paper 26-021, 2025)",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5678644"
+ },
+ "mitsloan_persuasion26": {
+  "title": "MIT Sloan: How generative AI ‘persuasion bombs’ users, and how to fight back (Apr 2026)",
+  "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-generative-ai-persuasion-bombs-users-and-how-to-fight-back"
+ },
+ "hbs_persuasion": {
+  "title": "Harvard Business School AI Institute: Persuasion bombing, why validating AI gets harder the more you question it (Nov 2025)",
+  "url": "https://aiinstitute.hbs.edu/persuasion-bombing-why-validating-ai-gets-harder-the-more-you-question-it/"
  }
 }
