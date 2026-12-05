@@ -2730,5 +2730,21 @@
  "dsa_art20": {
   "title": "EU Digital Services Act, Article 20: internal complaint-handling system",
   "url": "https://www.springlex.eu/en/packages/dsa/dsa-regulation/article-20/"
+ },
+ "changeres_dc26": {
+  "title": "Change Research: Opposition to data centers has grown sharply since 2025 (Apr 2026)",
+  "url": "https://changeresearch.com/research/2026/2026-04-23-opposition-to-data-centers-has-grown-sharply-since-2025"
+ },
+ "nbc_dcwatch_q1": {
+  "title": "NBC News: Data center opposition is sharply rising in 2026, study finds",
+  "url": "https://www.nbcnews.com/tech/tech-news/data-center-opposition-sharply-rising-2026-study-finds-rcna349728"
+ },
+ "schilke_disclosure": {
+  "title": "Schilke & Reimann: The transparency dilemma: How AI disclosure erodes trust (2025)",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0749597825000172"
+ },
+ "oup_disclosure26": {
+  "title": "Oxford University Press: Supporting researchers to disclose AI use with confidence (Sep 2026)",
+  "url": "https://corp.oup.com/news/supporting-researchers-to-disclose-ai-use-with-confidence/"
  }
 }
