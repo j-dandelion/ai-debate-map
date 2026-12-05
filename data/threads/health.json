@@ -65,8 +65,8 @@
    "id": "hl1a",
    "w": "c",
    "t": "Supporting doctors isn't deciding for them",
-   "s": 3,
-   "x": "Radiologists still reviewed the scans in that trial, and its authors say it doesn't support replacing doctors. The insurance case is about an algorithm overriding doctors to save money.",
+   "s": 2,
+   "x": "Radiologists still reviewed the scans in that trial, and its authors say it doesn't support replacing doctors. The insurance case alleges an algorithm that overrode doctors to save money.",
    "src": [
     "masai",
     "nhpredict",
@@ -76,11 +76,10 @@
    "cx": "Whether AI assists clinicians or overrides them.",
    "tk": "This is the key line. AI as a second pair of eyes has strong evidence behind it. AI overriding medical judgment to cut costs is what people rightly fear.",
    "kind": "values",
-   "checked": "2026-11",
-   "why": "Accurate about what the trial showed and about what the other case is about.",
+   "checked": "2026-12",
    "body": [
     "This reply accepts that AI-supported screening finds more cancers. It answers the step from there to treating one alleged misuse as a case for oversight rather than a ban, and says the misuse is a different kind of use.",
-    "In the Swedish mammography trial the claim cites, known as MASAI, radiologists still reviewed the scans; the AI supported their reading rather than replacing it. The trial's authors say their results don't support replacing doctors. The case this debate opens with is different: a class action alleges that UnitedHealth used an algorithm to cut off rehab care for elderly patients. The reply says the algorithm overrode doctors to save money; that is the plaintiffs' case, not a finding. A judge let parts of that case go forward in 2025.",
+    "In the Swedish mammography trial the claim cites, known as MASAI, radiologists still reviewed the scans; the AI sorted low-risk cases into single reading and high-risk cases into double reading, and radiologists did the reading. The trial's authors say their results don't support replacing doctors. The case this debate opens with is different: a class action alleges that UnitedHealth used an algorithm to cut off rehab care for elderly patients. The reply says the algorithm overrode doctors to save money; that is the plaintiffs' case, not a finding. A judge let parts of that case go forward in 2025.",
     "This shows that the trial's good results were reached with clinicians still reading the scans, which is the line the opening argues for. It doesn't show that the insurance algorithm did harm, since those are the plaintiffs' allegations, or that AI tools never belong in decisions about care."
    ]
   },
