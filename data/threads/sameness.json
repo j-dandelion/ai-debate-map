@@ -124,13 +124,13 @@
    "body": [
     "This reply answers the claim that AI can lift individual creativity, so sameness isn't a given. The parent cites an experiment published in Science Advances in which writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
     "The reply says that even if writers gain, AI output competes with human work. Even if each writer is helped, it says the amount of AI-made work competes with human work for attention, and that more than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day.",
-    "The reply below says listeners mostly ignore it. It says those AI tracks get only 1% to 3% of plays on Deezer, and that up to 85% of their plays were found to be fake and removed from royalty payments."
+    "The reply below says that, on Deezer, listeners mostly ignore it. It says those AI tracks get only 1% to 3% of plays on Deezer, and that up to 85% of their plays were found to be fake and removed from royalty payments."
    ]
   },
   {
    "id": "sm3a",
    "w": "d",
-   "t": "Listeners mostly ignore it",
+   "t": "On Deezer, listeners mostly ignore it",
    "s": 3,
    "x": "Those AI tracks get only 1% to 3% of plays on Deezer, and up to 85% of their plays were found to be fake and removed from royalty payments.",
    "src": [
@@ -147,6 +147,11 @@
      "to": "sp1",
      "note": "“Most of it never gets seen”, in the “\"AI slop is ruining the internet\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that AI output competes with human work for attention, since more than half of the new tracks uploaded to Deezer each day are fully AI-generated, according to Deezer's July 2026 figures.",
+    "It says listeners mostly ignore those tracks. According to Deezer's own April 2026 figures, AI tracks drew only 1% to 3% of plays, and up to 85% of their plays were found to be fake and removed from royalty payments. On this view, uploads measure supply, not attention, and the attention is still going to human-made music.",
+    "This shows that, on one platform, audiences are not choosing AI music in large numbers. It doesn't show that the flood is harmless: fake plays still have to be caught, and the figures come from Deezer itself."
    ]
   }
  ]

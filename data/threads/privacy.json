@@ -55,13 +55,13 @@
    "body": [
     "This reply answers the claim that AI collects your private data. The parent says chats, documents and scraped personal information become training data and can be kept for years.",
     "The reply says you can opt out, and business data is excluded. It says a setting lets you turn training off, and that business and developer data isn't used for training.",
-    "The reply below says defaults decide what most people do. It says that when sharing is on by default, most people end up sharing, and that court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI."
+    "The reply below says defaults steer what most people do. It says that when sharing is on by default, most people end up sharing, and that court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI."
    ]
   },
   {
    "id": "p1a",
    "w": "c",
-   "t": "Defaults decide what most people do",
+   "t": "Defaults steer what most people do",
    "s": 3,
    "x": "When sharing is on by default, most people end up sharing. And court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI.",
    "src": [
@@ -79,6 +79,11 @@
      "to": "fo1a",
      "note": "“Use isn't consent when there's no way out”, in the “AI is being pushed on people who didn't ask for it” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that people can opt out of having their chats used for training, and that business and developer data is excluded anyway, as Anthropic's 2025 terms update set out.",
+    "It makes two points. The first is about defaults: when sharing is switched on unless someone turns it off, people tend to leave it on, so an opt-out setting leaves many users' data in training. TechCrunch's coverage of the 2025 change framed it as a choice users now had to make: opt out or share. The second is that a setting can't override a court. In the New York Times lawsuit against OpenAI, a court order required the company to keep ChatGPT logs it would otherwise have deleted.",
+    "This shows that an opt-out gives users less control than it appears to. It doesn't show that any company misused the data it kept, and whether an opt-out counts as real consent is the open question."
    ]
   },
   {
