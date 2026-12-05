@@ -110,7 +110,7 @@
    "body": [
     "This reply answers the claim that AI runs on exploited workers. The parent says labeling and content moderation are outsourced to places like Kenya, and that a Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
     "The reply says every supply chain has this problem. It says low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules instead of anything peculiar to AI.",
-    "The reply below says to agree and push on all of them. It says the consistent position is to demand standards across every supply chain, and that AI companies are among the richest in the world and paying their moderators fairly would cost them little."
+    "The reply below says to agree and push on all of them. It says the consistent position is to demand standards across every supply chain, and argues that paying the workers who train AI systems fairly would cost AI companies little."
    ]
   },
   {
@@ -118,7 +118,7 @@
    "w": "c",
    "t": "Agreed, so push on all of them",
    "s": 2,
-   "x": "The consistent position is to demand standards across every supply chain. AI companies are among the richest in the world, and paying their moderators fairly would cost them little.",
+   "x": "The consistent position is to demand standards across every supply chain. The reply argues that paying the workers who train AI systems fairly would cost AI companies little.",
    "src": [
     "dla"
    ],
@@ -126,7 +126,12 @@
    "cx": "Whether a common problem is a reason to tolerate it.",
    "tk": "A fair point about consistency, and it cuts both ways: it doesn't make AI special, and it doesn't make the harm go away.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that low pay for hard work runs through many global supply chains, so the fix is pay floors and contract rules rather than anything specific to AI.",
+    "It agrees, and draws a different conclusion. If the problem is everywhere, the consistent position is to demand standards in every supply chain, AI's included. It adds that paying the workers who train AI systems fairly would cost the companies that build them little. 404 Media has reported on those workers organizing.",
+    "This shows that the consistency argument doesn't excuse AI companies. It doesn't show what fair pay would cost them, which the reply asserts without figures. Nor does it show that AI supply chains are worse than others; its case rests on consistency, not on AI being special."
+   ]
   }
  ]
 }

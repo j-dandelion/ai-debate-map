@@ -155,10 +155,15 @@
    ],
    "n": [],
    "cx": "How far to act on early, disputed evidence when the people affected are just starting their careers.",
-   "tk": "The evidence on cause really is mixed. But entry-level hiring in AI-exposed jobs is down sharply, and a pro-AI position is at its weakest when it shrugs that off.",
+   "tk": "The evidence on cause really is mixed. But entry-level employment in AI-exposed jobs is about 19% below where it would otherwise be, and a pro-AI position is at its weakest when it shrugs that off.",
    "kind": "facts",
    "checked": "2026-11",
-   "why": "Two strong pieces of evidence that limit the causal claim, including the original authors' own caveat."
+   "why": "Two strong pieces of evidence that limit the causal claim, including the original authors' own caveat.",
+   "body": [
+    "This reply answers the point that early-career employment in AI-exposed jobs is already falling, as Stanford's payroll study found for workers aged 22 to 25.",
+    "It says the cause isn't settled, for two reasons. The first is Danish data, described in an October 2026 Brookings piece: early-career jobs fell in AI-exposed occupations, but not at the firms that were actually adopting AI. If AI were doing the cutting, the drop should show up most where it is used. The second is the Stanford authors' own caveat: they say their data can't show how much of the decline AI caused.",
+    "This shows that the link between AI use and fewer entry-level jobs is not yet proven. It doesn't show that the decline isn't happening, or that AI plays no part in it; hiring of young workers in exposed jobs is still down."
+   ]
   },
   {
    "id": "j1a2",
@@ -310,7 +315,7 @@
    "w": "c",
    "t": "Then it depends which jobs",
    "s": 2,
-   "x": "Studies that find flat or rising employment where AI assists also find declines concentrated where AI takes over tasks. Whether AI assists or replaces is a design and business choice, and pressure to cut costs pushes toward replacing.",
+   "x": "Studies that find flat or rising employment where AI assists also find declines concentrated where AI takes over tasks. Whether AI assists or replaces is a design and business choice, and the reply argues that cost pressure pushes toward replacing.",
    "src": [
     "canaries"
    ],
@@ -324,6 +329,11 @@
      "to": "cr2",
      "note": "Which jobs bundle tasks AI can take."
     }
+   ],
+   "body": [
+    "This reply answers the point that AI helps workers more than it replaces them, since employment is flat or rising in jobs where AI is used alongside people.",
+    "It says the same research shows the other half. Stanford's payroll study found employment flat or rising where AI mostly assists workers, and declines concentrated in jobs where AI mostly takes over tasks. So the answer depends on which jobs. The reply adds an argument of its own: whether AI assists or replaces is a choice made by the companies that design and deploy it, and pressure to cut costs pushes toward replacing.",
+    "This shows that the helpful pattern holds only for some jobs. It doesn't show how firms will choose; the claim about cost pressure is the reply's reasoning, not a finding of the study."
    ]
   },
   {
@@ -354,7 +364,7 @@
    "id": "j4a",
    "w": "c",
    "s": 2,
-   "t": "A cut made on a hunch still costs a job",
+   "t": "A cut made for the wrong reason still costs a job",
    "x": "In a 2026 Gartner survey, 21% of service leaders had cut agents because of AI, by about 17% on average, but only 7% had rehired so far. Forrester expects reversed jobs to come back offshore or at lower pay, not as the jobs that were lost.",
    "src": [
     "gartner_rehire",
@@ -369,8 +379,13 @@
     }
    ],
    "cx": "Whether AI-blamed layoffs reflect what AI can do, and whether the jobs come back on the same terms.",
-   "tk": "Both sides get something here: blaming AI often overstates what it can do, and workers lose jobs anyway. So far the rehiring is small next to the cuts.",
-   "kind": "facts"
+   "tk": "Both sides get something here: blaming AI often overstates what it can do, and workers lose jobs anyway. So far, little of it has been rehired.",
+   "kind": "facts",
+   "body": [
+    "This reply answers the point that many layoffs blamed on AI aren't really about AI, and that Forrester expects half of them to be quietly reversed.",
+    "It says a cut made for the wrong reason still costs someone a job. In a 2026 Gartner survey, 21% of service and support leaders had cut human agents because of AI, by about 17% on average, but only 7% had rehired so far. Forrester itself expects the reversed jobs to come back offshore or at lower pay, not as the jobs that were lost.",
+    "This shows that rehiring has been limited so far, and that returning jobs may be worse ones. It doesn't show how many AI-blamed cuts were driven by AI, which is the parent's point; both can be true at once."
+   ]
   },
   {
    "id": "j1b",
