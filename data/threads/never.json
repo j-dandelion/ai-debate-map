@@ -448,14 +448,14 @@
    "body": [
     "This reply answers the claim that refusing AI is like refusing a tractor. The parent says nobody remembers the farmers who refused tractors as heroes, that machines let a small share of the old workforce feed everyone, and that calling a new labor-saving tool unethical puts critics on the wrong side of a pattern that has played out many times.",
     "The reply says the farmer owned the tractor. It says a tractor extended what a farmer could do, and the farmer kept farming and kept the gains, while much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. It says the analogy fits the business buying the tool but doesn't fit the person it replaces.",
-    "The reply below says farm jobs vanished, and people found better ones. It says farms employed close to half of US workers around 1900 and about 2% today, and that living standards rose for nearly everyone. It also says displacement was real, but the long-run record of mechanization is strongly positive."
+    "The reply below says farm jobs vanished and living standards rose. It says farms employed close to half of US workers around 1900 and about 2% today, and that living standards rose for nearly everyone. It also says displacement was real, but the long-run record of mechanization is strongly positive."
    ]
   },
   {
    "id": "n6a1",
    "w": "d",
    "s": 2,
-   "t": "Farm jobs vanished, and people found better ones",
+   "t": "Farm jobs vanished, and living standards rose",
    "x": "Farms employed close to half of US workers around 1900 and about 2% today, and living standards rose for nearly everyone. Displacement was real, but the long-run record of mechanization is strongly positive.",
    "src": [
     "ers_transform",

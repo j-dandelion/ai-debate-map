@@ -255,7 +255,7 @@
   {
    "id": "j2a1",
    "w": "d",
-   "s": 3,
+   "s": 2,
    "t": "Cheap expertise reaches ordinary people",
    "src": [
     "genai_work"
@@ -280,7 +280,6 @@
    "n": [],
    "kind": "values",
    "checked": "2026-11",
-   "why": "The measured gains for less experienced workers come from one NBER study, and the access point is an argument, not a measurement.",
    "body": [
     "This reply answers the claim that AI's gains go to whoever owns the capital, since building AI takes a lot of money but few workers. It says that some of the gains reach ordinary people directly, in two ways.",
     "First, at work: in a study of customer-support workers, published by the National Bureau of Economic Research as 'Generative AI at Work', the biggest measured gains went to the least experienced workers. Second, outside work: a chatbot that explains a lease, a diagnosis or a bug gives people who can't afford a lawyer, a doctor's time or a programmer a kind of help they didn't have before.",
@@ -406,7 +405,7 @@
    "xr": [
     {
      "to": "n6a1",
-     "note": "“Farm jobs vanished, and people found better ones”, in the “For ethical reasons, AI should never be used” debate."
+     "note": "“Farm jobs vanished, and living standards rose”, in the “For ethical reasons, AI should never be used” debate."
     }
    ],
    "cx": "Whether there will always be tasks people would rather pay other people to do.",

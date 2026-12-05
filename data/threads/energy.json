@@ -298,7 +298,7 @@
    "id": "e4a1",
    "w": "d",
    "s": 2,
-   "t": "The electricity side is improving; the rise is in building",
+   "t": "Google reports its power emissions fell; the rise is in its supply chain",
    "x": "Google says its electricity-related emissions fell 3% from 2024, even as its electricity use rose 37%. Its supply-chain emissions, from making hardware and building data centers, rose about 25%, which is where most of the increase came from. Its direct emissions, mostly from backup generators, rose 20%.",
    "by": "Tech companies; some energy analysts",
    "src": [
@@ -367,7 +367,7 @@
    "id": "e5a1",
    "w": "d",
    "s": 2,
-   "t": "Those are modeled estimates, and rules can address them",
+   "t": "Those are modeled estimates, and the authors propose fixes",
    "x": "The figures come from models, and the results depend on assumptions about how fast data centers grow and how clean the grid becomes. The preprint's authors recommend reporting standards for air pollution and payments to the hardest-hit communities, which are policy fixes rather than reasons to avoid AI.",
    "by": "Some energy analysts; policy analysts",
    "src": [
@@ -436,7 +436,7 @@
    "id": "e6a1",
    "w": "d",
    "s": 2,
-   "t": "Reuse and recycling could cut a large share of it",
+   "t": "Reuse and recycling could cut e-waste by 16% to 86%",
    "x": "The authors say keeping data-center equipment in use longer, reusing parts and recycling could cut e-waste by 16% to 86%, depending on how many of these steps are adopted.",
    "by": "Circular-economy researchers",
    "src": [
