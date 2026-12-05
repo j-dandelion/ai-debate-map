@@ -106,21 +106,23 @@
    "body": [
     "This reply answers the claim that AI makes workers much more productive. The parent cites a study of more than 5,000 customer-support agents, in which AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
     "The reply says results at companies lag far behind. It says MIT researchers found 95% of corporate AI pilots had no measurable effect on profits, often because the tools didn't fit how the work actually gets done.",
-    "The reply below says new technology always takes time to pay off. It says electricity and computers took years to show up in productivity statistics, because companies had to reorganize around them first."
+    "The reply below says new technology often takes time to pay off. It says electricity and computers took years to show up in productivity statistics, because companies had to reorganize around them first."
    ]
   },
   {
    "id": "pd2a",
    "w": "d",
-   "t": "New technology always takes time to pay off",
+   "t": "New technology often takes time to pay off",
    "s": 2,
    "x": "Electricity and computers took years to show up in productivity statistics, because companies had to reorganize around them first.",
-   "src": [],
+   "src": [
+    "jcurve"
+   ],
    "n": [],
    "cx": "Whether slow results at companies mean the gains are small or just delayed.",
    "tk": "Probably delayed for some companies and small for others. Anyone sure which is which deserves skepticism.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "bn5a",
@@ -128,9 +130,9 @@
     }
    ],
    "body": [
-    "This reply answers the finding that most corporate AI pilots had no measurable effect on profits by pointing to earlier technologies. The reply says electricity and computers took years to show up in productivity statistics because companies had to reorganize around them first.",
-    "The parent says MIT researchers found 95% of corporate AI pilots had no measurable effect on profits.",
-    "The parent adds that this was often because the tools did not fit how the work actually gets done. The reply's point is about how long it takes a new technology to show up in productivity statistics, and why: companies have to reorganize around it first."
+    "This reply answers the finding that most corporate AI pilots had no measurable effect on profits. The parent says MIT researchers found 95% of pilots showed no such effect, often because the tools didn't fit how the work actually gets done.",
+    "The reply says new technology often takes time to pay off. It points to electricity and computers, which, it says, took years to show up in productivity statistics because companies had to reorganize around them first. Economists Erik Brynjolfsson, Daniel Rock and Chad Syverson give a reason: general purpose technologies such as AI need significant complementary investments that are often intangible and poorly measured. Their model says official statistics can understate growth early on and overstate it later, once the benefits of those investments arrive. They call the pattern the productivity J-curve. On this view, the parent's finding that tools don't fit the work could be part of such an early dip.",
+    "This shows that slow early results are consistent with large later gains. It doesn't show that AI will follow that path: the J-curve explains a delay if one is coming, but it can't tell a delay from gains that stay small, which is the open question."
    ]
   },
   {
