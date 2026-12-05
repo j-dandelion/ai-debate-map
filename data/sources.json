@@ -2710,5 +2710,25 @@
  "tnw_aiindex26": {
   "title": "The Next Web: Stanford's AI Index finds China has nearly closed the gap with the US on a human-preference leaderboard (Apr 2026)",
   "url": "https://thenextweb.com/news/stanford-ai-index-2026-china-us-performance-gap"
+ },
+ "tnw_meta_bans": {
+  "title": "The Next Web: Meta's AI moderation and mistaken account bans (Jul 22, 2026)",
+  "url": "https://thenextweb.com/news/meta-ai-moderation-account-bans"
+ },
+ "nyt_meta_bans": {
+  "title": "The New York Times, via The Star: What happened when Meta used AI to ban accounts on Facebook and Instagram (Jul 2026)",
+  "url": "https://www.thestar.com.my/tech/tech-news/2026/07/26/what-happened-when-meta-used-ai-to-ban-accounts-on-facebook-and-instagram"
+ },
+ "oecd_meta_purge": {
+  "title": "OECD AI Incidents Monitor: Meta's AI-driven account purge causes mass suspensions (May 2026)",
+  "url": "https://oecd.ai/en/incidents/2026-05-08-e34b"
+ },
+ "bdnews_meta_mod": {
+  "title": "bdnews24, citing The Guardian: Meta insiders warn about the AI moderation push (Nov 25, 2026)",
+  "url": "https://bdnews24.com/technology/xieq03nflh"
+ },
+ "dsa_art20": {
+  "title": "EU Digital Services Act, Article 20: internal complaint-handling system",
+  "url": "https://www.springlex.eu/en/packages/dsa/dsa-regulation/article-20/"
  }
 }
