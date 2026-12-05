@@ -94,6 +94,11 @@
      "to": "ml2a",
      "note": "“That's exactly why a treaty is needed”, in the “\"Machines must never decide to kill\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that elected officials and the chain of command, not vendors, decide how the military operates. The Pentagon said it had no interest in mass domestic surveillance or autonomous weapons, but would not let a company dictate its operational decisions.",
+    "The reply says that if those uses are off the table anyway, writing that into the contract costs the department nothing. A clause would only record what officials already say they intend. In an expert comment, Brianna Rosen of Oxford's cyber and technology policy programme argues that contract terms can't replace real governance, and that current law falls short on AI surveillance and autonomous weapons. She also notes that DoD Directive 3000.09 on autonomous weapons, from January 2023, is internal policy rather than a statute, which means the department can change it without Congress.",
+    "The reply below says limits that a supplier can invoke during an operation create a dependency the military has reasons to avoid. This shows why a vendor might want limits in writing: the rule that now covers these uses is one the department controls. It doesn't show the clause is really free."
    ]
   },
   {
@@ -109,14 +114,19 @@
    "n": [
     "mc1a1a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that a contract clause ruling out uses the department doesn't intend would cost it nothing.",
+    "The reply says the clause has a real cost: it lets a supplier decide, in the middle of an operation, whether its tool may be used. Military planners need to know a tool will work when it matters, and each vendor could set different limits. In a 2-1 ruling upholding the Pentagon's decision to label Anthropic a supply chain risk, the D.C. Circuit described a dispute over whether Anthropic's contract limits blocked Claude's use in an ongoing overseas military operation. The majority, Judges Katsas and Rao, found the Pentagon had ample support for treating Claude's integration as a national security risk. A January 2026 Pentagon AI strategy memo, as Rosen describes it, had already directed an 'any lawful use' clause into all contracts and told the department that moving too slowly is a bigger risk than imperfect alignment.",
+    "Judge Henderson dissented, reading the supply chain law more narrowly, and the reply below says another lab signed 'all lawful purposes' terms while keeping stated limits. This shows that the department had a concrete reason to resist vendor limits, which a 2-1 majority accepted. It doesn't show the limits were unreasonable."
+   ]
   },
   {
    "id": "mc1a1a1",
    "w": "c",
    "s": 2,
    "t": "Another lab signed 'all lawful purposes' and kept stated limits",
-   "x": "OpenAI agreed to a contract letting the department use its models for all lawful purposes, consistent with law and operational requirements, with stated prohibitions on domestic surveillance and on independently directing autonomous weapons where law or policy requires human control. After backlash it added language on domestic surveillance, and Sam Altman said the Pentagon accepted the same two prohibitions Anthropic had asked for. OpenAI also said it did not think Anthropic should be designated a risk. Critics noted the contract doesn't bar collecting public or commercially acquired information and that the autonomous-weapons provision could change; OpenAI says it cites law as it stands today and keeps its own technical safeguards.",
+   "x": "OpenAI agreed to a contract letting the department use its models for all lawful purposes, consistent with law and operational requirements, with stated prohibitions on domestic surveillance and on independently directing autonomous weapons where law or policy requires human control. After backlash it added language on domestic surveillance, and Sam Altman said the Pentagon accepted the same two prohibitions Anthropic had asked for. OpenAI also said it did not think Anthropic should be designated a risk. Critics noted the first version didn't bar collecting public or commercially acquired information, and, by OpenAI's account, the added language bars deliberate tracking of U.S. persons, including through commercially acquired personal information; critics also noted the autonomous-weapons provision could change; OpenAI says it cites law as it stands today and keeps its own technical safeguards.",
    "src": [
     "openai_dow",
     "nbc_openai_alter",
@@ -127,7 +137,12 @@
    "cx": "Whether limits written into a contract, or enforced by a vendor's own technical safeguards, can satisfy both sides.",
    "tk": "One reading is that OpenAI's deal shows the department accepted written limits under an 'all lawful purposes' frame, so the dispute was partly about who holds the veto. The Pentagon's counter-reading is that OpenAI's terms differ in form: cloud-only deployment, safeguards OpenAI controls, and reliance on existing law rather than contract limits on use. Whether such limits hold in practice is untested.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that a supplier able to set conditions during an operation is a dependency the military has reasons to avoid.",
+    "The reply says another lab found a way through. By OpenAI's account, it signed a contract letting the department use its models for all lawful purposes. The contract states bans on deliberate domestic surveillance of U.S. persons and on independently directing autonomous weapons where law or policy requires human control. After criticism, OpenAI added language that, by its account, also bars deliberate tracking of U.S. persons through commercially acquired personal information. OpenAI says it holds the same two red lines as Anthropic, and that it told the government Anthropic should not be designated a supply chain risk. On this view, the department did accept written limits, so the dispute was partly about who holds the veto.",
+    "On OpenAI's account, limits and 'all lawful purposes' can sit in one contract. That doesn't show the two deals are equivalent. OpenAI's terms rely on running the models only in the cloud, safeguards OpenAI runs and law as it stands today, rather than limits a vendor can invoke on a given mission, and critics say the weapons provision could change. These descriptions come from OpenAI, and whether they hold in practice is untested."
+   ]
   },
   {
    "id": "mc1a2",
