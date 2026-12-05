@@ -277,7 +277,12 @@
    "checked": "2026-12",
    "cx": "Whether schools will move away from detection before detectors do more harm.",
    "tk": "The finding is a strong reason not to punish a student on a detector's score alone. It also supports changing how work is tested, which is the defender's point.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers the point that schools need to change how they test, with oral exams, in-class writing and projects that use AI openly.",
+    "It points to a harm from relying on AI detectors in the meantime. A Stanford study, reported by Stanford's Institute for Human-Centered AI, found that seven AI detectors flagged 61% of essays by non-native English speakers as AI-written, while being nearly perfect on essays by US eighth-graders. On this view, a detector's score is not safe grounds for accusing a student.",
+    "This shows that detectors are an unreliable stopgap that falls hardest on some students. It doesn't argue against changing how work is tested; if anything, it supports the point that testing itself should change."
+   ]
   }
  ]
 }
