@@ -191,8 +191,8 @@
   {
    "id": "ab2b1a",
    "w": "d",
-   "t": "Open models keep up, so no one owns the frontier for long",
-   "x": "Open models have held roughly the same four-month gap behind the newest frontier models, so capability is harder to lock up than internet audiences were. Once a capable model is released, anyone can run it, adapt it and build on it, permanently.",
+   "t": "Open models keep up, so capability can't stay locked up for long",
+   "x": "Open models have held roughly the same four-month gap behind the newest frontier models, so capability is harder to lock up than internet audiences were. Once a capable model is released, anyone can run it, adapt it and build on it.",
    "src": [
     "epoch_open"
    ],
@@ -201,7 +201,12 @@
    "s": 2,
    "cx": "Whether cheap, widely available AI erodes concentrated power or concentrates it further in whoever owns the frontier and the chips.",
    "tk": "This is genuinely uncertain. Falling prices and open models really do spread the ability to use AI; ownership of the frontier, the chips and the platforms is still concentrating. Which force wins probably depends on policy as much as on the technology.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the point that cheap tools can still come with concentrated ownership, as when the internet made information nearly free and a few platforms came to dominate it.",
+    "It says AI differs in one way. According to Epoch AI, open-weight models, whose files anyone can download, have stayed roughly four months behind the newest closed frontier models. Once a capable model is released that way, anyone can run it, adapt it and build on it. On this view, the ability to use advanced AI is harder to lock up than internet audiences were.",
+    "This shows that capability keeps spreading beyond the companies at the frontier. It doesn't show that ownership of the frontier itself, or of the chips and platforms, is spreading too; the parent argues those are concentrating."
+   ]
   }
  ]
 }

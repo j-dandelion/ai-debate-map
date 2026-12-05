@@ -110,7 +110,12 @@
    "cx": "Whether revising and combining AI output gives a person enough control to count as its author.",
    "tk": "The rule can be described, but how much control is enough is a judgment call, and the law asks for at least minimally creative arrangement or modification. The more a person changes and combines, the stronger the claim.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that a director has tighter control than someone writing prompts, since the Copyright Office found that prompts alone don't give enough control over what a model produces.",
+    "It says some AI-assisted work involves more than a prompt. People edit parts of an image, combine several outputs, and mix them with work made by hand. The same Copyright Office report, published in January 2025, says that a human's creative arrangement or modification of AI output can be protected by copyright, as can human-made material that appears in the work.",
+    "This shows that copyright can reach AI-assisted work where a person shapes the result. It doesn't say how much shaping is enough; the law asks for some creative arrangement or modification by a person, and each case is a judgment call."
+   ]
   },
   {
    "id": "ar1a2",
