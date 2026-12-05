@@ -18,7 +18,16 @@
     "mc1",
     "mc2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "src": [
+    "crs_if13217",
+    "hsf_dccir_anthropic"
+   ],
+   "body": [
+    "This opening asks who decides how AI is used in war: the company that built a model, or the government that buys it.",
+    "The question came to a head in 2026. According to the Congressional Research Service, Anthropic said it had asked the Defense Department for two exceptions, on fully autonomous weapons and on mass domestic surveillance of Americans. On February 27 the President directed federal agencies to stop using Anthropic's technology, and the Pentagon designated the company a supply-chain risk, a label under federal procurement law that can bar its products from defense work. The Pentagon went on to approve AI models from xAI, Google and six other companies for classified systems. Courts then split. In August a federal judge in California held one designation unlawful, and in September the D.C. Circuit, in a 2-1 decision, upheld a second designation made under a different law.",
+    "This shows that courts have not settled the question. The replies below argue for company limits on one side and government discretion on the other."
+   ]
   },
   {
    "id": "mc1",

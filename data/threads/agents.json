@@ -19,7 +19,16 @@
     "aq2",
     "aq3"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "src": [
+    "nylas_agentic_h2",
+    "gartner_agent_cancel"
+   ],
+   "body": [
+    "This opening asks how much freedom to give AI agents, the systems that act rather than only answer, and who answers when one gets something wrong.",
+    "Organizations that use agents report that they make mistakes. In its own survey of 1,028 organizations, published in the second half of 2026 by the software company Nylas, 54% reported at least one error caused by an agent in the previous 90 days, most often a workflow the team had to reverse. The rate rose with the number of agents: 45% of organizations running one to five reported an incident, against 70% of those running more than 20. In June 2025 the research firm Gartner forecast that more than 40% of agentic AI projects would be scrapped before the end of 2027, giving rising costs, unclear business value or weak risk controls as reasons. That is a forecast, not a count.",
+    "This shows that most of the surveyed organizations had seen an agent error within three months, often enough to plan for. It doesn't show how serious those errors are, or whether more autonomy is worth them, which the replies below argue over."
+   ]
   },
   {
    "id": "aq1",

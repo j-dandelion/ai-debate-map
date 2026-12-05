@@ -2766,5 +2766,29 @@
  "gt_china_spc26": {
   "title": "Greenberg Traurig: China Newsletter 2026 Q3, Supreme People's Court opinions on AI disputes",
   "url": "https://www.gtlaw.com/en/insights/2026/12/china-newsletter-q3-2026"
+ },
+ "gartner_agent_cancel": {
+  "title": "Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+ },
+ "nylas_agentic_h2": {
+  "title": "Nylas: The State of Agentic AI, H2 2026",
+  "url": "https://www.nylas.com/agentic-ai-report-h2-2026"
+ },
+ "crs_if13217": {
+  "title": "Congressional Research Service: Federal Government and Anthropic, considerations for AI innovation and competition (Oct 2026)",
+  "url": "https://www.congress.gov/crs-product/IF13217"
+ },
+ "hsf_dccir_anthropic": {
+  "title": "Herbert Smith Freehills Kramer: Supply chain risk designation upheld, Anthropic's loss in the D.C. Circuit (Oct 2026)",
+  "url": "https://www.hsfkramer.com/insights/2026-10/supply-chain-risk-designation-upheld-anthropics-loss-in-the-dc-circuit"
+ },
+ "metr_q4_26": {
+  "title": "METR: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (Nov 2026)",
+  "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+ },
+ "aiindex_2026": {
+  "title": "Stanford HAI: The 2026 AI Index Report",
+  "url": "https://hai.stanford.edu/ai-index/2026"
  }
 }
