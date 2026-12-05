@@ -6,7 +6,7 @@ The goal: map the whole conversation about AI, not just the ethics. A reader of 
 
 `node scripts/check.js` prints the live numbers and `node scripts/scorecard.js` compares them with the Nov 28 baseline. As of Dec 5, 2026:
 
-- 63 debates, 641 moves, 236 end points, 713 sources
+- 63 debates, 641 moves, 236 end points, 715 sources
 - Openings: 27 against AI, 20 for AI, 16 neutral questions
 - In-depth bodies: 641 of 641 moves; openings and first replies 234 of 234. About 300 older bodies still restate their summary rather than ending on what the move shows and doesn't show
 - Last word: skeptical side 118, favorable side 118
