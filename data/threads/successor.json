@@ -195,7 +195,12 @@
    "s": 2,
    "cx": "Whether we could ever verify that an AI has the inner life and values that would make it a worthy successor.",
    "tk": "Until the science of consciousness can answer that, the default should be keeping people in the future. Being wrong in that direction can be fixed; the other way can't.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers the point that nobody can currently tell whether an AI has experiences or values at all, so handing it the future would bet everything on a question nobody can answer.",
+    "It says that is exactly why the question needs work now. In IEEE Spectrum, Dan Faggella says the aim of his 'worthy successor' project is to widen the range of futures that AI builders and policymakers consider, including what a successor would need, before anyone builds one. On this view, an open question is a reason to study it early rather than a reason to set it aside.",
+    "This shows that the uncertainty can be a research agenda rather than only a warning. It doesn't show that the question can be answered before someone builds such a system, or what should happen if it can't be."
+   ]
   }
  ]
 }

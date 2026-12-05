@@ -439,7 +439,12 @@
    "cx": "Whether rules can be made early enough to matter and flexible enough not to be wrong.",
    "tk": "Whether adaptive rules can be written and enforced in practice is open. One side points to the cost of waiting until harms are visible, the other to the risk of guessing wrong early and locking in the guess.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point, from David Collingridge's 1980 double bind, that a technology is easiest to steer when least is known about its harms.",
+    "It says the double bind doesn't mean giving up. A 2025 position paper notes that Collingridge did not claim the dilemma is insurmountable; he advocated governance that adapts as evidence arrives. One practical reading, which the paper does not itself spell out, is rules written to be reviewed and revised rather than fixed once. The paper argues this matters for AI because deploying it in high-stakes areas can embed problems before anyone recognizes them.",
+    "This shows that Collingridge's own answer points toward adaptive rules rather than resignation. It doesn't show that such rules can be written and enforced in practice; waiting risks harms becoming visible too late, and acting early risks locking in a wrong guess."
+   ]
   }
  ]
 }
