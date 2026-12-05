@@ -181,13 +181,15 @@
    "id": "e2",
    "w": "d",
    "t": "AI could help cut emissions elsewhere",
-   "s": 1,
+   "s": 2,
    "x": "AI could help cut emissions elsewhere, offsetting some of its own footprint: grid optimization, discovering new materials, better weather forecasts.",
-   "src": [],
+   "src": [
+    "iea_kq26"
+   ],
    "n": [
     "e2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "bn1",
@@ -195,9 +197,9 @@
     }
    ],
    "body": [
-    "This reply answers the claim that AI is bad for the environment. The parent says AI's footprint goes beyond electricity to include rising company emissions, new gas plants, local air pollution and electronic waste, and that data-center electricity use is set to more than double by 2030, with AI the main driver.",
-    "The reply says AI could help cut emissions elsewhere, offsetting some of its own footprint. It names grid optimization, discovering new materials and better weather forecasts as examples.",
-    "The reply below says that's a promise with no balance sheet behind it. It says the emissions are certain and happening now, while the climate benefits are hoped for and depend on who uses AI for what, and that most computing power today goes to chat, code and media rather than climate work."
+    "This reply answers the claim that AI is bad for the environment. The parent points to rising company emissions, new gas plants, local air pollution and electronic waste, and to data-center electricity use set to roughly double by 2030.",
+    "The reply says AI could help cut emissions elsewhere, offsetting some of its own footprint. It names grid management, the search for new materials and better weather forecasts. The International Energy Agency's April 2026 review gives the idea some numbers. By 2035, well-documented uses could save more than 13 exajoules of energy, about 3% of global final energy use, if barriers to wider uptake are overcome. It also describes AI helping grid operators spot equipment failures and get more out of existing lines. For scale, the same review projects data-center emissions doubling to about 350 million tonnes by 2035, about 2% of global electricity-sector emissions.",
+    "This shows that the offset is plausible on paper. It doesn't show that it is happening. The IEA's savings are conditional, and it names a lack of digital skills as the single largest barrier to AI adoption in the energy sector. It also gives no direct comparison between the emissions AI adds and the ones it could avoid."
    ]
   },
   {
