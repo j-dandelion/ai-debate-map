@@ -123,6 +123,11 @@
      "to": "mr4a",
      "note": "“It works where answers can be scored automatically”, in the “Is AI now doing real research, or just looking impressive?” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that outside trackers show AI capabilities still climbing fast, with Epoch's capability index and METR's measure of task length both rising steadily.",
+    "It says benchmarks aren't the world. Tests max out and can be gamed, and METR's tasks are mostly software; METR itself says its suite is nearly saturated. Epoch rates the ARC-AGI-3 test as flawed: GPT-6 Astra scored 62.7% in the standard setup and 98.6% in a setup that keeps the model's reasoning between steps. And a 2025 MIT report, as Fortune covered it, found that most generative AI pilots at companies had no measurable effect on profits.",
+    "This shows that rising scores don't by themselves mean rising value in use. It doesn't show that the measured trend is false; the two sides are watching different numbers."
    ]
   },
   {
@@ -269,14 +274,14 @@
    "body": [
     "This reply answers the claim that AI is now helping build the next AI. The parent says Anthropic says AI writes most of its code, that both it and OpenAI say AI runs growing parts of their research, and that if the tools that make AI better are themselves AI, progress doesn't have to depend on bigger models alone.",
     "The reply says faster coding isn't faster progress. Writing code is one step in research, and deciding what to try, reviewing results and getting enough computing power can become the limits. It says Anthropic's own essay names these limits and says progress could flatten.",
-    "The reply below says AI can now run whole experiments, not just write code. It cites Anthropic's report that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week, that humans still chose the problem and the scoring rule, and that Anthropic says the result didn't transfer cleanly to production-scale models."
+    "The reply below says that, in one lab test, AI agents ran whole experiments. It cites Anthropic's report that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week, that humans still chose the problem and the scoring rule, and that Anthropic says the result didn't transfer cleanly to production-scale models."
    ]
   },
   {
    "id": "wl3a1",
    "w": "d",
    "s": 2,
-   "t": "AI can now run whole experiments, not just write code",
+   "t": "In one lab test, AI agents ran whole experiments",
    "x": "Anthropic reports that in an April 2026 test, nine AI agents, each given a vague starting direction, came up with their own research ideas, ran the experiments and recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week. Anthropic chose the problem and set up the scoring. Anthropic says the best method showed no significant gain on a production-scale model, which the authors say may reflect the early trial.",
    "by": "AI lab researchers",
    "src": [
@@ -293,7 +298,12 @@
      "note": "The debate on whether whole research loops are being automated."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that faster coding isn't faster progress, since deciding what to try, reviewing results and getting enough computing power can become the limits.",
+    "It says AI can now run whole experiments, at least in one lab test. Anthropic reports that in an April 2026 test, nine AI agents, each given a vague starting direction, came up with their own research ideas, ran the experiments and recovered 97% of a performance gap in about 800 hours of work, roughly $18,000 of computing. Two human researchers recovered 23% in about a week. Anthropic chose the problem, set up the scoring and reported the result itself.",
+    "This shows AI doing more of the research loop than writing code, in this one trial. It doesn't show faster progress for the field: Anthropic says the best method showed no significant gain on a production-scale model, which its authors say may reflect how early the trial was."
+   ]
   },
   {
    "id": "wl4",
