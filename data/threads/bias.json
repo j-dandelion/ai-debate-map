@@ -49,16 +49,18 @@
    "w": "d",
    "t": "Humans are biased too, and AI can be audited",
    "s": 2,
-   "x": "You can test a model on thousands of cases and fix it. You can't audit a hiring manager's gut.",
-   "src": [],
+   "x": "You can test a model on thousands of cases and measure what it does. You can't audit a hiring manager's gut.",
+   "src": [
+    "uw_bias"
+   ],
    "n": [
     "b1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI bakes in discrimination by pointing out that people are biased too. The parent says models trained on human data repeat human bias in hiring, lending and policing, and the reply says humans are biased as well.",
-    "The reply adds that AI can be audited: a model can be tested on thousands of cases and fixed, while a hiring manager's judgment cannot be audited.",
-    "The reply below says the advantage is mostly unused. Apart from one New York City law, there is no requirement for independent audits of hiring AI, and in a follow-up study people given an AI's recommendations copied its biases."
+    "This reply answers the claim that AI bakes in discrimination, since models trained on human data repeat human bias in hiring, lending and policing.",
+    "The reply says humans are biased too, a point it makes on its own rather than from this research, and that AI can be audited. A model can be run on thousands of test cases and its patterns measured, which no one can do with a hiring manager's gut. The research the parent relies on shows this at work. University of Washington researchers ran three language models through more than three million comparisons of over 550 real resumes against job listings, varying 120 first names associated with white and Black men and women. The models favored white-associated names 85% of the time and Black-associated names 9% of the time. On this view, that kind of test is exactly what makes AI's bias possible to find and, in principle, to fix.",
+    "This shows that bias in AI systems can be measured at scale. It doesn't show that it gets fixed: the same study found the bias, not a cure, and the reply below says such audits are rarely required."
    ]
   },
   {
