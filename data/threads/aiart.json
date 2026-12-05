@@ -141,7 +141,8 @@
    "s": 2,
    "x": "On a film, the composer, actors and effects artists are usually named, hired and paid. Many of the artists whose work trained these models say they weren't asked or paid, so delegating to a model isn't the same as delegating to collaborators.",
    "src": [
-    "lawsuits"
+    "lawsuits",
+    "ai_statement_hyp"
    ],
    "n": [],
    "cx": "Whether delegating to a model counts like delegating to collaborators when the people behind it weren't asked or paid.",
@@ -150,7 +151,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the point that credit in the arts follows responsibility for the whole, the way a film director is credited without acting in every scene.",
-    "It says the comparison breaks down on consent and pay. On a film, the composer, the actors and the effects artists are usually named, hired and paid for their part. Artists whose work was used to train image models have said they were never asked or paid, and some have sued, as described in a review of 2025 lawsuits by the Copyright Alliance, a group that represents rights holders. On this view, handing work to a model isn't the same as handing it to collaborators.",
+    "It says the comparison breaks down on consent and pay. On a film, the composer, the actors and the effects artists are usually named, hired and paid for their part. Artists whose work was used to train image models have said they were never asked or paid, and some have sued, as described in a review of 2025 lawsuits by the Copyright Alliance, a group that represents rights holders. By October 2024 at least 25,000 artists had signed a petition against the unlicensed use of creative works to train AI, Hyperallergic reported. On this view, handing work to a model isn't the same as handing it to collaborators.",
     "This shows a real difference in how contributors are treated. It doesn't settle whether unpaid contribution changes who the author is, or only whether the process was fair, which is the open question."
    ]
   },
