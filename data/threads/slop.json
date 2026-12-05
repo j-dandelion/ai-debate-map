@@ -98,7 +98,13 @@
    "s": 1,
    "cx": "Whether platforms will crack down on content that earns them views.",
    "tk": "Results should come before trust in the pledge. Slop is cheap engagement, and platforms profit from engagement whoever made it.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the point that recommendation feeds push AI slop at people whether they search for it or not, as when 104 of the first 500 Shorts shown to a new YouTube account were slop.",
+    "The reply says YouTube is starting to fight it. Neal Mohan, YouTube's chief executive, adopted the term 'slop' in a January 2026 annual letter and promised to use the company's spam and clickbait systems against it, according to Search Engine Journal. On this view, YouTube has named the problem and has existing tools it can turn on it.",
+    "A pledge is not a result, though. A Search Engine Journal heading says YouTube is building the flood and the dam at once, and the outlet reported creator complaints about YouTube's AI-driven moderation shutting down channels and rejecting appeals. Slop also draws views: the slop channels in the parent move had 63 billion between them.",
+    "This shows that at least one major platform has said it will act. It doesn't show that feeds now carry less slop, and the parent's figures stand until results show otherwise."
+   ]
   },
   {
    "id": "sp2",

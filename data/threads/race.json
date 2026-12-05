@@ -268,7 +268,12 @@
     "rc3a1",
     "rc3a2"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the democracy-versus-dictatorship split is messier than the slogan, since US models come from private companies, the US government is adopting AI surveillance, and a 2025 legal study argues that China's state is usually a non-controlling investor in its AI firms.",
+    "The reply grants that the line is blurry and says the differences are still real. Beijing requires generative AI to follow 'core socialist values', and the Financial Times reported in 2024 that regulators test models on political topics and that popular chatbots decline subjects such as Tiananmen. In testimony to a US commission, Nigel Cory argues that China's National Intelligence Law obliges companies to cooperate with intelligence work, with no independent court to limit state access. US firms, by contrast, face warrants and court orders that judges review, and publish transparency reports. Cory notes that Jeremy Daum of China Law Translate reads the law more narrowly. A peer-reviewed study found that Chinese facial-recognition firms benefit from government surveillance data through public-security contracts.",
+    "This shows that the two systems differ in censorship, state access to data and independent courts. It doesn't show the US side is clean: the ACLU has sued over immigration-enforcement practices that include facial scans. Nor does it show that winning a race is what protects those differences, which the replies below take up."
+   ]
   },
   {
    "id": "rc3a1",
