@@ -72,7 +72,12 @@
    "cx": "How much responsibility falls on makers and how much on users.",
    "tk": "Makers carry real responsibility for misuse they can foresee, and users for what they do. 'Just a tool' undersells the makers' part.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that how a tool is designed shapes how it's used, as when xAI's Grok image tool produced sexualized images of real women and girls at scale.",
+    "It agrees that design matters and draws a narrower conclusion: the fix is liability for careless design, not blame for the whole technology. It points to regulators starting to act. In January 2026, California's attorney general opened an investigation into xAI over the Grok images. On this view, the right target is the company that built and released a tool carelessly, and other makers who design more carefully shouldn't carry that blame.",
+    "This shows that existing accountability tools can reach a careless maker. It doesn't show that they work quickly or well enough; an investigation is not yet a finding."
+   ]
   },
   {
    "id": "tl2",

@@ -21,4 +21,4 @@ print([sum(len(x.split()) for x in n['body']) for n in (a,b)])
 
 # Reviewer fixes applied 2026-12-05: unsourced present-day claims attributed to the reply; "kept rising" softened to
 # what the UIC title supports; the 52% tied to one quiz; OpenAI's figure labelled as its own; a long sentence split.
-# Declined: dropping the $1.5 billion settlement (it is sourced in the map, in inevit in1a1a1's NPR-cited move).
+# Declined: dropping the $1.5 billion settlement (it is sourced in the map, on inevit in1a1a1).

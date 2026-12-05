@@ -91,7 +91,12 @@
    "cx": "How to balance accountability against discouraging useful tools.",
    "tk": "A reasonable-care standard for makers fits, as with other products, especially for minors. Unlimited liability and no liability both seem wrong.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that courts are starting to treat chatbots as products, after a federal judge let a wrongful-death suit against Character.AI go forward.",
+    "It warns about the other side of liability. If makers are held responsible for every misuse, it argues, they will lock their tools down for everyone, including people who use them safely. It also notes, as Bloomberg Law reports, that some argue chatbot output deserves free-speech protection, like books or video games. That question is part of what courts are now being asked to decide.",
+    "This shows that liability has costs as well as benefits. It doesn't show where the line should fall; a standard of reasonable care, as for other products, sits between unlimited liability and none, and the reply doesn't argue against that."
+   ]
   },
   {
    "id": "rs2",
