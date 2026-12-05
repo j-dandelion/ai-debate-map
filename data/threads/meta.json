@@ -254,13 +254,18 @@
    "src": [
     "detectors"
    ],
-   "x": "Shaming AI use lands hardest on people who rely on it: non-native English writers, disabled users, people who can't pay for help. AI detectors used to enforce 'no AI' rules flagged over half of essays by non-native English speakers as AI-written.",
+   "x": "Shaming AI use can land hardest on some people who rely on it, such as non-native English writers. AI detectors used to enforce 'no AI' rules flagged over half of essays by non-native English speakers as AI-written.",
    "cx": "Whether a social norm against AI is worth the collateral damage to people it misjudges or needs.",
    "tk": "This is a real cost of the hard line that critics rarely mention. A norm aimed at companies can end up policing individuals, often the wrong ones.",
    "n": [],
    "kind": "values",
    "checked": "2026-11",
-   "why": "A peer-reviewed finding about AI detectors shows how enforcing anti-AI norms lands on people who were already disadvantaged."
+   "why": "A peer-reviewed finding about AI detectors shows how enforcing anti-AI norms lands on people who were already disadvantaged.",
+   "body": [
+    "This reply answers the point that symbolic refusals are how norms form, by sending signals to schools, employers and clients, backed by steps like creative communities' bans on AI submissions.",
+    "It says such norms can land hardest on some of the people who rely on AI, such as non-native English writers. It gives one concrete case. A peer-reviewed Stanford study, reported by Stanford's Institute for Human-Centered AI, found that AI detectors, the tools often used to enforce 'no AI' rules, flagged over half of essays by non-native English speakers as AI-written. On this view, a norm aimed at companies can end up policing individuals.",
+    "This shows that enforcing an anti-AI norm has costs, and that they fall unevenly. It doesn't show that the norm itself is wrong; the detector finding is about one way of enforcing it."
+   ]
   },
   {
    "id": "m3",
@@ -411,14 +416,14 @@
    "body": [
     "This reply answers the claim that pro-AI views at least come from using the tools. The parent says enthusiasts tend to be heavy users who have seen the benefits firsthand, while many critics have never seriously tried them.",
     "The reply says users overrate AI too. In METR's early-2025 controlled trial, experienced developers believed AI had made them about 20% faster, and it had actually made them 19% slower, so firsthand experience comes with its own bias. METR's February 2026 follow-up said newer tools probably make developers faster, though it called its new measurement unreliable.",
-    "The reply below says larger studies do show real gains. In a study of over 5,000 customer-support agents, AI help raised issues resolved per hour by 14% on average and 34% for newer, less-skilled workers, and it says one small trial of experts on their own code doesn't settle the question."
+    "The reply below says a larger study does show real gains. In a study of over 5,000 customer-support agents, AI help raised issues resolved per hour by 14% on average and 34% for newer, less-skilled workers, and it says one small trial of experts on their own code doesn't settle the question."
    ]
   },
   {
    "id": "m4a1a",
    "w": "d",
    "s": 3,
-   "t": "Larger studies do show real gains",
+   "t": "A larger study does show real gains",
    "src": [
     "genai_work"
    ],
@@ -428,7 +433,12 @@
    "n": [],
    "kind": "facts",
    "checked": "2026-11",
-   "why": "A large field study with a clear measured effect; it correctly limits what the small trial can show."
+   "why": "A large field study with a clear measured effect; it correctly limits what the small trial can show.",
+   "body": [
+    "This reply answers the point that users overrate AI too, since experienced developers in an early-2025 trial by the research group METR believed AI made them about 20% faster when it had made them 19% slower.",
+    "It says a larger study does show real gains. In a National Bureau of Economic Research study of over 5,000 customer-support agents, AI help raised the number of issues resolved per hour by 14% on average and by 34% for newer, less-skilled workers. On this view, one small trial of experienced developers working on their own code can't settle whether AI speeds up work in general.",
+    "This shows that AI can measurably raise output, especially for newer workers in customer support. It doesn't overturn the METR finding, which was about experts. The two results are consistent with AI helping newer workers more than experts, though two studies can't establish that pattern, and a user's own sense of speed remains a weak guide."
+   ]
   },
   {
    "id": "m4a2",
