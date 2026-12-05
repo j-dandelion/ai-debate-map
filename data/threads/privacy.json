@@ -137,8 +137,12 @@
    "w": "d",
    "s": 2,
    "t": "Private options exist",
-   "src": [],
-   "x": "Models can run on your own device, many services let you turn off training, and business plans usually exclude your data. People who look for them can get many of the benefits while sharing less.",
+   "src": [
+    "apple_fm",
+    "anth_terms",
+    "openai_entpriv"
+   ],
+   "x": "Models can run on your own device, some services let you turn off training, and business plans usually exclude your data. People who look for them can get many of the benefits while sharing less.",
    "cx": "Whether privacy should depend on users choosing the right settings.",
    "tk": "True for people who know to look. Defaults still decide what most people get, so stricter rules are still worth pushing for.",
    "n": [],
@@ -146,7 +150,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the point that people tell chatbots more than they tell search engines, including health worries, relationship problems and work secrets, and that AI agents can now read email and files. It speaks to chats rather than agents.",
-    "The reply says private options exist. Some models are small enough to run on a person's own computer or phone, so the data can stay on the device. Many services say they offer a setting to keep chats out of training, and business plans often promise, in the providers' own policies, not to train on customer data. On this view, someone who wants the benefits of AI doesn't have to hand over their secrets to get them. The choice is about which tool and which settings, not whether to use AI at all.",
+    "The reply says private options exist. Some models are small enough to run on a person's own device: Apple says apps built on its small on-device model keep prompts on the device and work offline. Some services also offer settings, by the companies' own account. Anthropic's August 2025 terms let consumer users turn off training on new chats, though data already in training that has started stays included. Anthropic says its consumer update doesn't cover its business plans or API. OpenAI says data from its business plans and API isn't used for training by default. On this view, someone who wants the benefits of AI doesn't have to hand over their secrets to get them. The choice is about which tool and which settings, not whether to use AI at all.",
     "This shows that privacy and AI use are not all-or-nothing. It doesn't show that most people are protected. These options help people who know to look for them, while defaults decide what most users get, and a setting that stops training may not stop a company from keeping or reviewing chats. That is why many who accept this reply still push for stricter rules."
    ]
   }

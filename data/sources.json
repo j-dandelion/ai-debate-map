@@ -2822,5 +2822,13 @@
  "ilo_trends26": {
   "title": "ILO: Employment and Social Trends 2026, global job quality stagnates (Jan 2026)",
   "url": "https://www.ilo.org/resource/news/global-job-quality-stagnates-despite-resilient-growth"
+ },
+ "apple_fm": {
+  "title": "Apple Newsroom: Foundation Models framework, apps using the on-device model (Sep 2025)",
+  "url": "https://www.apple.com/newsroom/2025/09/apples-foundation-models-framework-unlocks-new-intelligent-app-experiences/"
+ },
+ "openai_entpriv": {
+  "title": "OpenAI: Enterprise privacy (updated Jan 2026)",
+  "url": "https://openai.com/enterprise-privacy/"
  }
 }
