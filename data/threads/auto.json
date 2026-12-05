@@ -102,6 +102,11 @@
      "to": "cn0",
      "note": "The experience question, taken up in the consciousness debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that AI models make mistakes nobody who understood a topic would make, invent facts with confidence, and fail on small variations of problems they otherwise solve.",
+    "It says odd failures don't settle the question, because people fail in predictable ways too, and no one concludes from that that people understand nothing. It draws on a 2023 paper in the journal PNAS by Melanie Mitchell and David Krakauer that sets out the debate over whether large language models understand. The paper lays out the competing positions; the reply takes the view that the useful question is what a system reliably does, not whether its insides work the way human minds do.",
+    "This shows that error patterns alone can't decide whether a system understands. It doesn't show that the models do understand, and it leaves the disagreement partly about what the word means."
    ]
   },
   {
