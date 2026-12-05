@@ -85,7 +85,7 @@
     }
    ],
    "body": [
-    "This reply answers the claim that humans are biased too, and AI can be audited. The parent says you can test a model on thousands of cases and fix it, and that you can't audit a hiring manager's gut.",
+    "This reply answers the claim that humans are biased too, and AI can be audited. The parent says you can test a model on thousands of cases and measure what it does, and that you can't audit a hiring manager's gut.",
     "The reply says it could be audited, but mostly isn't. It says that apart from one New York City law, there's no requirement for independent audits of hiring AI, and that in one study people given an AI's recommendations copied its biases.",
     "The reply below says to require audits. It says the fix is rules, without giving up a tool that could end up fairer than people."
    ]
