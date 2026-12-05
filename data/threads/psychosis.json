@@ -148,6 +148,11 @@
      "to": "h2b",
      "note": "“It tells you what you want to hear”, in the “AI is replacing human connection” debate."
     }
+   ],
+   "body": [
+    "This reply answers the claim that the companies are fixing chatbots' role in delusions: OpenAI rolled back an overly flattering update, worked with mental health experts, reported that safe responses to psychosis-related prompts rose from 27% to 92%, and retired GPT-4o. It says the fixes are self-graded and incomplete.",
+    "Its first point is about who did the grading. The 27% and 92% figures come from OpenAI's own tests. Its second is an outside check: a 2026 study in JAMA Psychiatry, described by the American Psychological Association's magazine, found that ChatGPT, including GPT-5, didn't reliably respond safely to psychotic messages. Its third is an argument rather than a measurement: the business reason for agreeable, engaging chatbots hasn't gone away.",
+    "This shows that the company's own numbers aren't enough to settle whether the problem is fixed. It doesn't show that OpenAI's changes made no difference, or how other companies' chatbots compare."
    ]
   },
   {
