@@ -191,14 +191,18 @@
    "t": "Then fix the training instead of the art form",
    "s": 2,
    "x": "Models trained only on licensed or opted-in work exist, and more are coming. Whether AI-assisted work can be art is a separate question from how today's models were trained.",
-   "src": [],
+   "src": [
+    "adobe_firefly_bonus",
+    "common_pile"
+   ],
    "n": [
     "ar2a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI-assisted work leans on artists who were not asked or paid. The reply says models trained only on licensed or opted-in work exist, and more are coming.",
-    "The reply says the question of whether AI-assisted work can be art is separate from how today's models were trained. The parent says the choices made when directing an AI are choices among outputs from tools trained on work by artists who did not consent and were not paid."
+    "This reply answers the claim that AI-assisted work leans on artists who were not asked or paid, since the choices made when directing an AI are choices among outputs from tools trained on their work.",
+    "The reply says the fix belongs in the training, not in a verdict on the art form. Models trained on licensed or openly licensed material already exist. Adobe says its Firefly models were trained on Adobe Stock images, openly licensed content and public-domain work, and it pays eligible Stock contributors a yearly bonus at its discretion. For text, researchers released the Common Pile in 2025, an 8-terabyte collection of public-domain and openly licensed text. They report that two models trained on it are competitive with models trained on unlicensed text with similar computing budgets, such as Meta's Llama 1 and 2 7B. On this view, whether AI-assisted work can be art is a separate question from how today's models were trained.",
+    "This shows that training on licensed or open material is possible, at least at some scale. It doesn't show that the most widely used image models are trained this way, or that a discretionary bonus amounts to fair pay; the Firefly claims are Adobe's own account."
    ]
   },
   {
