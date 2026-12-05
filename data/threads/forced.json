@@ -206,7 +206,12 @@
    "n": [
     "fo3a1"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the complaint that Meta's AI bans accounts and that users often find it hard to reach anyone at the company.",
+    "Its evidence is Meta's own. The company says its tests show its newer AI systems make 13% fewer mistakes than human reviewers did and catch 10% more violations, and that users can appeal. It also points to the law in one region: in the EU, the Digital Services Act requires that an appeal against a ban be decided with qualified staff involved, not by automated tools alone. On this view, automation at Meta's scale can be more accurate than people, with a human check where it matters.",
+    "This shows what Meta claims and what EU law requires. It doesn't show that the claim holds, since the figures are Meta's own, or that users outside the EU get the same human review."
+   ]
   },
   {
    "id": "fo3a1",
@@ -224,8 +229,13 @@
    "n": [],
    "checked": "2026-12",
    "cx": "Whether automated moderation makes fewer mistakes than people did, and whether users can reach a person when it errs.",
-   "tk": "Meta argues that moderation at its scale needs automation, and its claim may be right. But it is self-reported and unchecked, and the sharpest complaints are about appeals that never reach a person. Published error rates and a human appeal everywhere, not only in the EU, would settle much of this.",
-   "kind": "facts"
+   "tk": "Meta argues that moderation at its scale needs automation, and its claim may be right. But it is self-reported and unchecked, and the sharpest complaints are about appeals that don't reach a person. Published error rates and a human appeal everywhere, not only in the EU, would settle much of this.",
+   "kind": "facts",
+   "body": [
+    "This reply answers Meta's claim that its newer AI systems make 13% fewer mistakes than human reviewers.",
+    "It says a company's own test isn't an audit. None of the reports give Meta's method or error rates for the 13% figure. When The New York Times raised five banned accounts with Meta, the company said two were banned by mistake, two had been hacked and one was banned for a legitimate reason, and that all five bans came from its older tools. Insiders quoted by The Guardian, as reported by bdnews24, said some moderation teams had been cut by half or two-thirds. And the EU's appeal rule protects users there, not everywhere.",
+    "This shows that Meta's accuracy claim can't yet be checked from outside. It doesn't show that the newer systems are worse than people; published error rates and a human appeal in every region would settle much of the dispute."
+   ]
   }
  ]
 }
