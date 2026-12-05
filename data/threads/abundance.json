@@ -38,7 +38,7 @@
    "w": "c",
    "t": "Serious estimates are much more modest",
    "s": 2,
-   "x": "Economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years. Goldman Sachs forecast about 7% added to global GDP. Neither looks like abundance.",
+   "x": "Economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years. Goldman Sachs forecast about 7% added to global GDP over ten years. Neither looks like abundance.",
    "src": [
     "acemoglu"
    ],
@@ -54,7 +54,7 @@
    ],
    "body": [
     "This reply answers the claim that AI will create abundance for everyone. The parent says that if AI makes knowledge work cheap, goods and services get cheaper, science speeds up, and everyone ends up richer, the way industrialization raised living standards.",
-    "The reply says serious estimates are much more modest. It says economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years, that Goldman Sachs forecast about 7% added to global GDP, and that neither looks like abundance.",
+    "The reply says serious estimates are much more modest. It says economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years, that Goldman Sachs forecast about 7% added to global GDP over ten years, and that neither looks like abundance.",
     "The reply below says early estimates miss what's new. It says Acemoglu's estimate assumed AI could profitably do only about 5% of tasks, and that if capabilities keep compounding, that assumption ages quickly."
    ]
   },
@@ -74,7 +74,7 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "This reply answers the point that serious estimates of AI's economic effect are much more modest than talk of abundance: the economist Daron Acemoglu estimated a productivity gain of only about 0.7% over ten years, and Goldman Sachs forecast about 7% added to global GDP. It says those estimates are tied to what AI could do when they were made.",
+    "This reply answers the point that serious estimates of AI's economic effect are much more modest than talk of abundance: the economist Daron Acemoglu estimated a productivity gain of only about 0.7% over ten years, and Goldman Sachs forecast about 7% added to global GDP over ten years. It says those estimates are tied to what AI could do when they were made.",
     "Its main target is an assumption inside Acemoglu's estimate: that AI could profitably do only about 5% of tasks. The reply argues that this share is not fixed. It points to METR, a group that measures AI capabilities. Its Time Horizon 1.1 update, from January 2026, tracks how long a task AI systems can complete at a set success rate. If capabilities keep compounding, the reply says, an estimate built on today's share of tasks ages quickly.",
     "This shows that the modest estimates rest on an assumption that may not hold. It doesn't show that capabilities will keep growing at the same pace, or that more capable systems will turn into the large gains that abundance would require."
    ]
