@@ -208,15 +208,18 @@
    "t": "That's a promise with no balance sheet behind it",
    "s": 2,
    "x": "The emissions are certain and happening now. The climate benefits are hoped for and depend on who uses AI for what. Most computing power today goes to chat, code and media instead of climate work.",
-   "src": [],
+   "src": [
+    "iea_kq26"
+   ],
    "n": [],
    "cx": "How to weigh certain costs now against uncertain benefits later.",
    "tk": "Fair hit. 'AI will fix climate' is the pro-AI argument to drop first, unless someone can point to specific results already in use.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI could help cut emissions elsewhere by comparing what is certain with what is hoped for. The reply says the emissions are certain and happening now, while the climate benefits are hoped for and depend on who uses AI for what.",
-    "The reply adds that, in its words, most computing power today goes to chat, code and media rather than climate work. The parent names grid optimization, discovering new materials and better weather forecasts as the possible savings."
+    "This reply answers the claim that AI could help cut emissions elsewhere, through grid management, the search for new materials and better weather forecasts, offsetting some of its own footprint.",
+    "The reply says that is a promise with no balance sheet behind it. The emissions are already rising; the benefits are hoped for and depend on who uses AI for what. The International Energy Agency's April 2026 review projects data-center emissions doubling to about 350 million tonnes by 2035, still about 2% of global electricity-sector emissions. Its estimate of AI's energy savings, more than 13 exajoules by 2035, holds only if barriers to wider uptake are overcome. It sets no direct comparison between the two. The reply adds, in its own words and without a figure, that most computing power today goes to chat, code and media rather than climate work.",
+    "This shows that the offset argument rests on conditional estimates, while the IEA expects data-center emissions to double. It doesn't show the offset won't come, and its claim about where computing goes is unsourced."
    ]
   },
   {
