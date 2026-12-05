@@ -14,7 +14,10 @@
    "w": "q",
    "t": "Is AI progress hitting a wall?",
    "x": "'Hitting a wall' can mean the best systems stop improving, stop becoming reliable enough to use, or run out of money, chips or power. Since 2024, critics have argued that bigger models pay off less. Others point to measures that keep climbing, to AI starting to speed up AI research, and to new proofs of open math problems.",
-   "src": [],
+   "src": [
+    "metr_q4_26",
+    "aiindex_2026"
+   ],
    "n": [
     "wl1",
     "wl2",
@@ -44,6 +47,11 @@
      "to": "bb0",
      "note": "“Is AI a financial bubble, and what happens if it pops?”, in the “Is AI a financial bubble, and what happens if it pops?” debate."
     }
+   ],
+   "body": [
+    "This opening asks whether AI progress is slowing to a stop. 'Hitting a wall' can mean three different things: the best systems stop getting better, they stop getting reliable enough to use, or the money, chips and power run out.",
+    "On the first meaning, two major measures from late 2026 still point up. METR, a nonprofit that tests AI systems, reported in November 2026 that the length of task the best public models can finish half the time keeps doubling roughly every 3.6 months. A separate METR index showed no strong overall speed-up or slowdown. Coverage of the report noted weaker results on tasks that call for judgment, such as open-ended research, than on tasks with a clear right answer. Stanford's 2026 AI Index said capability is not plateauing, but warned that some widely used tests are unreliable: a review found invalid questions in 2% to 42% of items, depending on the test.",
+    "This shows that measured capability is still climbing quickly. It doesn't settle the other two meanings, reliability and cost, or whether the measures capture real-world usefulness, which the replies below argue over."
    ]
   },
   {
