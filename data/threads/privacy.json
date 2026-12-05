@@ -66,14 +66,15 @@
    "x": "When sharing is on by default, most people end up sharing. And court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI.",
    "src": [
     "tc_terms",
-    "logs"
+    "logs",
+    "defaults_jg"
    ],
    "n": [],
    "cx": "Whether an opt-out counts as consent.",
    "tk": "Opt-in is the more respectful default, even though several large companies, Anthropic among them, chose opt-out.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Defaults are well studied, and the court order is a documented fact.",
+   "why": "Default effects are well documented, for example in a 2003 study of organ-donor consent under opt-in and opt-out rules, and the court order is a documented fact.",
    "xr": [
     {
      "to": "fo1a",
