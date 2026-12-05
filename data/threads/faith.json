@@ -178,7 +178,7 @@
   {
    "id": "fa4a",
    "w": "d",
-   "t": "Used well, machines give carers more time for people",
+   "t": "Used well, machines can give carers more time for people",
    "x": "A study of about 860 Japanese nursing homes found that adopting robots came with more care workers and nurses rather than fewer. In the US, AI note-taking cut the share of clinicians reporting burnout from about 52% to 39% in a month.",
    "src": [
     "stanford_robots",
@@ -190,7 +190,12 @@
    "why": "Two independent studies, one using a natural experiment, show tools taking work off carers without replacing them. It claims only what 'used well' allows.",
    "cx": "Whether automating the tasks around care frees people for the human part or replaces it.",
    "tk": "The better evidence points to tools that take paperwork and heavy lifting off carers without replacing them. The risk comes when cost-cutting treats the tool as a substitute for the person.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers a field study (an ethnography) of one Japanese care home, which found that robots added work for staff and cut into the hands-on contact that made the job meaningful.",
+    "It cites two larger studies. A Stanford study of about 860 Japanese nursing homes found that adopting robots came with more care workers and nurses rather than fewer, according to Stanford's account of the research. In the US, a study in JAMA Network Open found that the share of clinicians reporting burnout fell from about 52% to 39% within a month of adopting AI note-taking tools. On this view, tools that take paperwork and heavy lifting off carers can leave them more time for people.",
+    "This shows that care technology doesn't have to replace or burden staff, across many more settings than one home. It doesn't show that every home will use it that way; the risk remains where cost-cutting treats the tool as a substitute for the person."
+   ]
   },
   {
    "id": "fa5",

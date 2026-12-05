@@ -344,7 +344,12 @@
     "c4a"
    ],
    "checked": "2026-11",
-   "by": "Authors, publishers and creators' advocates"
+   "by": "Authors, publishers and creators' advocates",
+   "body": [
+    "This reply answers the finding that models trained only on public-domain and openly licensed text were competitive with older models trained on unlicensed text.",
+    "It turns that finding around. If openly licensed text is enough to build decent models, it says, then taking disputed works was a choice, not a necessity. Its example is Anthropic, which downloaded millions of books from pirate sites and agreed to pay $1.5 billion to settle claims over roughly 482,000 of them; a judge approved the settlement in July 2026. The court's ruling also notes that the company later bought and scanned print books, so lawful sources were available to it.",
+    "This shows that at least one major developer used pirated copies when lawful options existed. It doesn't show that the openly licensed models match today's leading ones, since the study compared them with older models."
+   ]
   }
  ]
 }
