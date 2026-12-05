@@ -155,7 +155,7 @@
   {
    "id": "aq2a",
    "w": "d",
-   "t": "Existing law already puts it on the deployer",
+   "t": "Existing law points toward the deployer",
    "x": "A British Columbia small-claims tribunal held that the chatbot was part of Air Canada's website, that the company was responsible for what it said and that it hadn't taken reasonable care. A Canadian law firm's 2026 commentary says those who design, deploy or control an agent may be liable for its wrongful acts. Tribunal rulings don't bind courts, and the commentary is mostly about outputs such as defamation rather than autonomous actions. Defenders argue that new tools usually get handled by analogy to old duties.",
    "s": 2,
    "src": [
@@ -165,7 +165,12 @@
    "n": [
     "aq2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the worry that no one is clearly responsible when an AI agent acts, since a developer, a deploying company and a user are all involved. It says existing law already puts responsibility on the company that deploys it.",
+    "Its main case is Air Canada. In 2024 a British Columbia small-claims tribunal held that the airline's chatbot was part of its website, that the company was responsible for what the chatbot said, and that it hadn't taken reasonable care. A Canadian law firm's 2026 commentary adds that those who design, deploy or control an agent may be liable for its wrongful acts. Defenders argue that new tools usually get handled by stretching old duties to cover them.",
+    "This shows that courts and tribunals are willing to hold deployers responsible. It doesn't settle the question for agents that act on their own: tribunal rulings don't bind courts, and the commentary is mostly about what AI says, such as defamation, rather than what it does."
+   ]
   },
   {
    "id": "aq2a1",

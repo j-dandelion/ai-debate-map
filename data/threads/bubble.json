@@ -138,6 +138,11 @@
      "to": "k0",
      "note": "Whether a few buyers and sellers hold up the demand."
     }
+   ],
+   "body": [
+    "This reply answers the claim that demand for AI keeps outrunning supply, since cloud providers say they are limited by power and chips rather than by customers. It says the demand is real but concentrated, and partly circular.",
+    "Its first point is concentration: a small number of AI labs account for much of the demand. Its second is where the money comes from. Those labs often pay with funding from the same suppliers they buy from, as a piece on Nvidia's financing deals on the IEEE Communications Society's tech blog describes. When a supplier invests in a customer that then spends the money on the supplier's products, sales can look stronger than outside demand alone would make them.",
+    "This shows a way demand could fall quickly if a few large buyers stumble. It doesn't show that they will, or how much of today's demand depends on such deals."
    ]
   },
   {
