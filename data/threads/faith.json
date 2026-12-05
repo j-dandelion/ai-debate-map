@@ -267,7 +267,9 @@
    "t": "Only if the gains are shared",
    "s": 2,
    "x": "Free time is a blessing if you have an income and a curse if you don't. The concern of Pope Leo XIV's 2026 encyclical is who benefits.",
-   "src": [],
+   "src": [
+    "pope"
+   ],
    "n": [],
    "xr": [
     {
@@ -278,7 +280,12 @@
    "cx": "Whether automation frees people or discards them.",
    "tk": "That's the heart of it. The same technology can do either, depending on the economic choices made around it.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that freeing people from drudgery is humane: machines took over backbreaking labor before, and if AI does the same for tedious mental work, people gain time for relationships and meaningful work.",
+    "The reply says that is true only if the gains are shared. Free time is a blessing for someone with an income and a curse for someone who has lost theirs. Pope Leo XIV's May 2026 encyclical, Magnifica humanitas, makes this its concern. According to Vatican News, it grants that technology can lift burdensome or repetitive tasks, but says it must not cost people their jobs to save money and raise profits. It also warns against power over technology falling to a small group, and calls for measuring development by shared prosperity and the dignity of work rather than by GDP alone.",
+    "This shows that whether automation frees people or discards them depends on economic choices made around it, not on the technology alone. It doesn't show which choices will be made, or that automation must wait until sharing is guaranteed."
+   ]
   },
   {
    "id": "fa1",
@@ -305,12 +312,19 @@
    "t": "Serving people means accepting limits",
    "s": 2,
    "x": "The encyclical's point is that work, relationships and truth have value beyond efficiency. Tools that replace them for profit fail that test even when they're legal.",
-   "src": [],
+   "src": [
+    "pope"
+   ],
    "n": [],
    "cx": "Whether gains in efficiency can justify replacing human work and relationships.",
    "tk": "This view asks a question many economic arguments skip: what is work for? It deserves an answer, and a shrug won't do.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the Pope's encyclical on AI asks for guardrails rather than rejection, a narrower claim than saying AI inherently degrades work.",
+    "The reply agrees the encyclical is not a ban and says its guardrails still carry real limits. According to Vatican News, Magnifica humanitas says technology is not inherently evil but is never neutral, and warns against a mindset where every choice is decided by efficiency and profit. It says people must not be valued only for what they achieve or produce, since dignity does not have to be earned. It also says AI's promised productivity often pushes workers to keep pace with machines. On this view, a tool that replaces human work or relationships for profit goes against the encyclical's warning about choices driven by efficiency and profit, even if it is legal.",
+    "This shows that 'guardrails, not rejection' can still mean firm limits on some uses. It doesn't settle which uses cross the line. The encyclical sets principles rather than rules, and people who share them can still disagree about a given product."
+   ]
   }
  ]
 }
