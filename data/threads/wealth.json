@@ -308,14 +308,14 @@
    "body": [
     "This reply answers the claim that governments can share the gains on purpose. The parent says that in 2026 Congress saw a token tax, a robot tax, data center taxes, and a bill to put half the stock of the biggest AI firms into a public fund paying every American about $1,000 a year, and that Alaska has paid oil dividends to residents for decades.",
     "The reply says proposals aren't policy. It says none of the 2026 AI tax bills has passed and the wealth fund bill is seen as unlikely to become law, and that voluntary limits are fragile too: OpenAI dropped its cap on investor profits in 2025, though its nonprofit kept a stake now worth about $130 billion.",
-    "The reply below says ideas become policy when pressure builds. It says Social Security, the minimum wage and the weekend all started as proposals that couldn't pass, and that interest in sharing AI's gains now crosses party lines, even though the two sides disagree about the form it should take."
+    "The reply below says some ideas that failed at first became policy. It says Social Security and a national minimum wage were both proposed and blocked before they became law, and that interest in sharing AI's gains now crosses party lines, even though the two sides disagree about the form it should take."
    ]
   },
   {
    "id": "wr4a1",
    "w": "d",
    "s": 2,
-   "t": "Ideas become policy when pressure builds",
+   "t": "Some ideas that failed at first became policy",
    "x": "Social Security, the minimum wage and the weekend all started as proposals that couldn't pass. Interest in sharing AI's gains now crosses party lines, even though the two sides disagree about the form it should take.",
    "src": [
     "vance_stake",
@@ -325,7 +325,12 @@
    "cx": "Whether governments will choose to share AI's gains, and in what form.",
    "tk": "This is a political choice rather than a technical one, so its outcome is hard to predict. The technology doesn't decide who gets the money; laws do.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that proposals aren't policy, since none of the 2026 AI tax bills has passed and a proposed AI wealth fund is seen as unlikely to become law.",
+    "It says that is how many policies start. Social Security and a national minimum wage, it points out, were both proposed and blocked before they became law. It adds that interest in sharing AI's gains now crosses party lines. In 2026 Senator Bernie Sanders filed a bill for a public stake in US AI companies. Vice President JD Vance said the administration supports giving Americans a stake too, though the two sides disagree about the form it should take.",
+    "This shows that the idea has backers on both sides. It doesn't show that any version will pass; the outcome is a political choice, and the history of past reforms shows what is possible, not what is likely."
+   ]
   },
   {
    "id": "wr4b",
