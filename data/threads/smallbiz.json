@@ -95,13 +95,13 @@
    "body": [
     "This reply answers the claim that AI lets anyone start a business. The parent says one person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
     "The reply says the platforms take the gains. It says small businesses that depend on a few AI and cloud providers are renting their capabilities, that those providers can raise prices or change terms, and that three providers handle about 88% of US business use of AI through their APIs, the connections that let other companies' software call their AI models.",
-    "The reply below says open models are the way out: open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider."
+    "The reply below says open models are one way out: open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider."
    ]
   },
   {
    "id": "sb2a",
    "w": "d",
-   "t": "Open models are the way out",
+   "t": "Open models are one way out",
    "s": 2,
    "x": "Open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider.",
    "src": [],
@@ -115,7 +115,12 @@
    "cx": "Whether open models keep AI from becoming a landlord's market.",
    "tk": "They help, and keeping them viable matters. Whether they keep pace with closed models is the open question.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that small businesses relying on a few AI and cloud providers are renting their capabilities, and that those providers can raise prices or change terms.",
+    "The reply says open models are one way out. Open-weight models can be downloaded and run by anyone, on their own hardware or with a hosting company of their choice. A small business that uses one can switch suppliers, keep its data in house and avoid sudden changes to a single provider's prices or rules. On this view, keeping open models viable gives smaller firms a real alternative and puts pressure on the big providers to keep their terms fair.",
+    "This shows that dependence on a few platforms isn't the only option. It doesn't show that open models are a full answer. Running them can take skills and hardware that many small firms lack, so many would still rely on a hosting company, and whether open models keep pace with the best closed ones is still an open question."
+   ]
   }
  ]
 }

@@ -255,7 +255,12 @@
    "cx": "Whether cheaper goods and services make up for a smaller share of income.",
    "tk": "Cheap AI is one of the most real benefits on this map, but a benefit is a different thing from a share. Calling it redistribution mixes up the two.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that cheap AI spreads its gains as lower prices, since the cost of a given level of AI performance has fallen fast and free tiers put useful help in anyone's hands.",
+    "The reply says cheaper help isn't a bigger share. Free tools are real value, but they don't pay rent, and they don't give anyone a say in how the gains from AI are used or who owns the companies that make it. If AI lowers wages for some workers while it lowers the price of services, those workers can be better served and worse off at the same time. On this view, calling low prices a way of sharing wealth mixes up two different things: a benefit people receive and a share of what is produced.",
+    "This shows that falling prices alone can't settle whether AI's gains are fairly shared. It doesn't show that low prices are unimportant. Cheap AI may be one of its most widely felt benefits, and how it nets out depends on what happens to wages and ownership, which this reply doesn't measure."
+   ]
   },
   {
    "id": "wr4",

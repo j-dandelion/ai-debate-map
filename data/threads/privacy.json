@@ -142,7 +142,12 @@
    "tk": "True for people who know to look. Defaults still decide what most people get, so stricter rules are still worth pushing for.",
    "n": [],
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that people tell chatbots more than they tell search engines, including health worries, relationship problems and work secrets, and that AI agents can now read email and files. It speaks to chats rather than agents.",
+    "The reply says private options exist. Some models are small enough to run on a person's own computer or phone, so the data can stay on the device. Many services say they offer a setting to keep chats out of training, and business plans often promise, in the providers' own policies, not to train on customer data. On this view, someone who wants the benefits of AI doesn't have to hand over their secrets to get them. The choice is about which tool and which settings, not whether to use AI at all.",
+    "This shows that privacy and AI use are not all-or-nothing. It doesn't show that most people are protected. These options help people who know to look for them, while defaults decide what most users get, and a setting that stops training may not stop a company from keeping or reviewing chats. That is why many who accept this reply still push for stricter rules."
+   ]
   }
  ]
 }

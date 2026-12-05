@@ -114,13 +114,13 @@
    "body": [
     "This reply answers the question of who's responsible when AI causes harm. The parent lists the person who used it, the company that built it, the company that deployed it, or nobody.",
     "The reply says the people who use it. It says lawyers who file fake citations get sanctioned while the chatbot maker does not, and that professionals who use tools are responsible for their own work.",
-    "The reply below says users can't see inside the tool. It says that when a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook."
+    "The reply below says users often can't see inside the tool. It says that when a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook."
    ]
   },
   {
    "id": "rs2a",
    "w": "c",
-   "t": "Users can't see inside the tool",
+   "t": "Users often can't see inside the tool",
    "s": 2,
    "x": "When a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook.",
    "src": [],
@@ -128,7 +128,12 @@
    "cx": "How to split responsibility between the people who build and the people who use.",
    "tk": "Responsibility should be shared, and weighted toward whoever had the most control and knowledge. For professionals, that's often them. For kids, it's the company.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the people who use AI are responsible for what it does, as when lawyers who file fake citations are sanctioned and the chatbot maker is not.",
+    "The reply says users often can't see inside the tool. When a system's flaws are hidden, such as how often it invents facts, or its design nudges people to trust it, putting all the blame on users shifts responsibility away from the makers. A professional can check citations, but a teenager talking to a chatbot, or a customer relying on an automated decision, may have no way to know what went wrong. On this view, responsibility should follow knowledge and control, and makers may have more of both.",
+    "This shows why blame shouldn't rest only on users. It doesn't show that users carry none. For trained professionals with a duty to check their work, much of the responsibility may still be theirs, while for children it may fall mostly on the company. How to split it in a given case is left open."
+   ]
   }
  ]
 }

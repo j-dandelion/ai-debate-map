@@ -86,7 +86,12 @@
    "cx": "In which situations people are owed disclosure.",
    "tk": "Disclose when the reader's trust depends on your personal effort, like apologies, schoolwork or creative work you sell; routine work emails don't need it.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that people who disclose AI use get trusted less, even when the use was appropriate, which pushes people to hide it.",
+    "The reply says a penalty doesn't make hiding honest. If people would trust someone less after learning how a piece of work was made, that is often information they are entitled to. A personal apology, a graded essay or a piece of art sold as handmade all carry value partly because of the effort and judgment behind them. Hiding AI use in those cases avoids the penalty by withholding something the other person cares about. On this view, the fact that honesty has a cost doesn't change what honesty requires.",
+    "This shows why disclosure still matters where trust depends on personal effort. It doesn't show that every use needs disclosing. In routine work, such as a scheduling email, readers may not care how it was written, and a rule demanding disclosure everywhere could make the penalty worse without telling anyone anything useful."
+   ]
   },
   {
    "id": "ds2",

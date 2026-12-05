@@ -143,7 +143,12 @@
    "cx": "Whether companies will use AI to take on more work or to shrink teams.",
    "tk": "Both will happen. It depends on the company and how much demand there is for its work, which is why your industry matters more than your job title.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that most jobs are bundles of tasks, that AI usually takes over only some of them, and that employment is flat or rising where AI works alongside people.",
+    "The reply says losing the easy tasks can still cost jobs. If AI does the routine half of five people's work, a company may decide it only needs three of them to cover the rest. Looking task by task can make it seem that every job survives, while the number of people doing that job falls.",
+    "This shows that 'AI only does some tasks' doesn't rule out job cuts. It doesn't show cuts will follow. If cheaper work raises demand for what a company sells, it may keep or even add staff. Which happens depends on the company and its market, which is why a person's industry may matter more than their job title."
+   ]
   },
   {
    "id": "cr1a1",
