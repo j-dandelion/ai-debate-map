@@ -342,11 +342,12 @@
    "w": "c",
    "s": 2,
    "t": "Taxing AI is harder than it sounds",
-   "x": "What counts as one robot or one token? Payroll taxes bring in about $1.8 trillion a year against about $404 billion from corporate taxes, so replacing workers can shrink the tax base faster than AI profits refill it. Free-market critics add that AI taxes would slow the gains they're meant to share.",
+   "x": "What counts as one robot or one token? In the US, payroll taxes brought in about $1.8 trillion in fiscal 2026 against about $381 billion from corporate income taxes, so replacing workers can shrink the tax base faster than AI profits refill it. Free-market critics add that AI taxes would slow the gains they're meant to share.",
    "by": "Tax economists of several views, including free-market critics of AI taxes",
    "src": [
     "tax_define",
-    "cato_aitax"
+    "cato_aitax",
+    "cbo_mbr26"
    ],
    "n": [
     "wr4b1"
@@ -354,7 +355,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that governments can share the gains on purpose. The parent says that in 2026 Congress saw a token tax, a robot tax, data center taxes, and a bill to put half the stock of the biggest AI firms into a public fund paying every American about $1,000 a year, and that Alaska has paid oil dividends to residents for decades.",
-    "The reply says taxing AI is harder than it sounds. It asks what counts as one robot or one token, says payroll taxes bring in about $1.8 trillion a year against about $404 billion from corporate taxes, so replacing workers can shrink the tax base faster than AI profits refill it, and adds that free-market critics say AI taxes would slow the gains they're meant to share.",
+    "The reply says taxing AI is harder than it sounds. It asks what counts as one robot or one token, says that in the US payroll taxes brought in about $1.8 trillion in fiscal 2026, against about $381 billion from corporate income taxes, according to the Congressional Budget Office, so replacing workers can shrink the tax base faster than AI profits refill it, and adds that free-market critics say AI taxes would slow the gains they're meant to share.",
     "The reply below says to tax capital instead of robots. It says some economists, including authors at Brookings, suggest changing how capital is taxed in general, such as corporate profits and capital gains, instead of trying to define 'AI' in the tax code, which sidesteps the definition problem."
    ]
   },

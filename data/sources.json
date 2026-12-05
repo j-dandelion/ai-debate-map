@@ -2830,5 +2830,9 @@
  "openai_entpriv": {
   "title": "OpenAI: Enterprise privacy (updated Jan 2026)",
   "url": "https://openai.com/enterprise-privacy/"
+ },
+ "cbo_mbr26": {
+  "title": "CBO: Monthly Budget Review, summary for fiscal year 2026 (Nov 2026)",
+  "url": "https://www.cbo.gov/publication/61986"
  }
 }
