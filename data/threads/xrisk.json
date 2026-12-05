@@ -335,6 +335,11 @@
      "to": "sl2",
      "note": "“Lives lost in a catastrophe count too”, in the “\"Slowing AI down costs lives\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that published odds of an AI catastrophe are guesses rather than real probabilities, and that critics say a survey of AI researchers' funding ties and wording pushed answers toward alarm.",
+    "It says that if nobody can estimate a risk well, that isn't evidence the risk is low; not knowing cuts both ways. It points to the 2026 International AI Safety Report, written by more than 100 experts and backed by more than 30 countries, which found current safety practices insufficient and new capabilities hard to predict. On this view, being unable to put a number on the danger is itself a reason to move carefully.",
+    "This shows that weak estimates don't justify confidence that things will be fine. It doesn't show how large the risk is, or how much caution is worth what it costs; the reply below argues that caution has costs of its own."
    ]
   },
   {
@@ -588,7 +593,7 @@
    "id": "x5b1",
    "w": "d",
    "s": 3,
-   "t": "Those are people misusing AI, not AI taking over",
+   "t": "Those cases are people misusing AI, not AI acting on its own",
    "x": "Cyberattacks and bioweapons are real risks, but they come from people using AI, and they call for misuse controls, which labs are adding. That's a different problem from AI deciding on its own to wipe us out.",
    "by": "Many AI researchers, including some who take misuse seriously",
    "src": [
@@ -598,7 +603,12 @@
    "cx": "Whether the main danger is people misusing powerful AI or AI systems acting against people on their own.",
    "kind": "facts",
    "tk": "Both can be true. Misuse is the nearer and better-evidenced risk. The 'acting on its own' risk rests on the stress-test findings in this debate, which deserve to be taken seriously but aren't settled.",
-   "why": "The cyber and bio evidence it answers is about people misusing AI, which is a different claim from AI acting on its own. It names that gap without denying the risk."
+   "why": "The cyber and bio evidence it answers is about people misusing AI, which is a different claim from AI acting on its own. It names that gap without denying the risk.",
+   "body": [
+    "This reply answers the point that the dangerous routes don't need robots, since software attacks and biology need no factory or army, as an AI-run cyber-espionage campaign and the labs' own 2025 announcements of biology safeguards suggest.",
+    "It agrees the risks are real and says they come from people using AI. In the espionage case, which Anthropic reported about its own tool, a state-backed group used an AI agent to run most of the campaign; in biology, the worry is that a model might help someone make a weapon. Problems like these call for controls on misuse, and labs are adding them: Anthropic, for one, says it switched on stricter safeguards in 2025. That is a different problem, the reply says, from AI deciding on its own to turn against people.",
+    "This shows that the parent's evidence is about misuse, not about AI acting on its own. It doesn't show that the second risk is absent; that rests on other evidence in this debate, such as stress tests of AI models, whose meaning is not settled."
+   ]
   },
   {
    "id": "x5a2",
