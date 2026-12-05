@@ -102,7 +102,7 @@
   {
    "id": "ri1a1",
    "w": "d",
-   "t": "An outside team estimated progress runs about twice as fast",
+   "t": "An outside team estimated progress at one lab runs about twice as fast",
    "x": "METR, an independent evaluator, got high access to Anthropic's internal data for about eleven weeks, with Anthropic holding the right to redact, and estimated that capability progress there is about twice its 2024 to 2025 pace on well-specified tasks, with a plausible range of 1.3x to 3x. It judged that most of the acceleration likely comes from using AI in R&D.",
    "src": [
     "metr_anthropic"
@@ -118,6 +118,11 @@
      "to": "ag2a",
      "note": "“Outside evaluators report fast progress too”, in the “\"Human-level AI is only a few years away\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that AI labs' figures on their own research speed-ups measure activity, and that the labs chose, measured and reported them themselves.",
+    "It points to an outside check. METR, an independent evaluator, had high access to Anthropic's internal data for about eleven weeks, with Anthropic holding the right to redact. In a November 2026 report, it estimated that capability progress at Anthropic was running at about twice its 2024 to 2025 pace on well-specified tasks, with a plausible range of 1.3 to 3 times. It judged that most of the acceleration likely comes from using AI in research and development.",
+    "This shows that an outside evaluator found real acceleration at one lab. It doesn't settle how fast: the assessment covered one company, Anthropic redacted most of the evidence METR found most informative, and the range is wide."
    ]
   },
   {

@@ -567,7 +567,7 @@
    "id": "x5a1",
    "w": "d",
    "s": 2,
-   "t": "Each step is a choice we can refuse",
+   "t": "Each step is a choice, and rules can keep humans in charge",
    "x": "Handing over control happens through decisions people make, and rules can require humans to stay in charge. The EU AI Act requires high-risk systems to be built so people can effectively oversee them while they're in use, starting December 2027.",
    "by": "AI optimists and policymakers",
    "src": [
@@ -576,7 +576,12 @@
    "n": [],
    "cx": "Whether societies will keep meaningful human control as handing work to AI keeps getting cheaper and more competitive.",
    "kind": "prediction",
-   "tk": "The paper's own authors say nobody has a concrete plan to stop gradual disempowerment, and competitive pressure is exactly what makes 'just refuse each step' hard. This is likely the most underrated version of the risk, and the one least like science fiction."
+   "tk": "The paper's own authors say nobody has a concrete plan to stop gradual disempowerment, and competitive pressure is exactly what makes 'just refuse each step' hard. This is likely the most underrated version of the risk, and the one least like science fiction.",
+   "body": [
+    "This reply answers the point, made in a 2025 paper by Jan Kulveit and colleagues, that humans could lose control without any AI taking over, by handing it over one reasonable step at a time.",
+    "It says each of those steps is a decision people make, and rules can require humans to stay in charge. It points to the EU AI Act: Article 14 requires high-risk AI systems to be built so that people can effectively oversee them while they are in use, with that duty starting in December 2027. On this view, gradual handover is something laws can limit, step by step.",
+    "This shows that at least one major law already writes human oversight in. It doesn't show that such rules can hold against competitive pressure, which is what makes refusing each step hard."
+   ]
   },
   {
    "checked": "2026-12",
