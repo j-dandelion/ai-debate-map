@@ -2,15 +2,15 @@
 
 The goal: map the whole conversation about AI, not just the ethics. A reader of almost any viewpoint should find their own way of thinking on the map, stated in a form they'd sign off on, and see honestly where it holds up and where it doesn't.
 
-## Where it stands (Dec 4, 2026)
+## Where it stands (Dec 5, 2026)
 
-`node scripts/check.js` prints the live numbers and `node scripts/scorecard.js` compares them with the Nov 28 baseline. As of Dec 4, 2026:
+`node scripts/check.js` prints the live numbers and `node scripts/scorecard.js` compares them with the Nov 28 baseline. As of Dec 5, 2026:
 
-- 63 debates, 638 moves, 235 end points, 678 sources
+- 63 debates, 641 moves, 236 end points, 700 sources
 - Openings: 27 against AI, 20 for AI, 16 neutral questions
-- In-depth bodies: 491 of 638 moves (76%); openings and first replies 222 of 233
-- Last word: skeptical side 117, favorable side 118
-- Strong moves: skeptical side 65 of 313, favorable side 33 of 309
+- In-depth bodies: 589 of 641 moves (92%); openings and first replies 234 of 234
+- Last word: skeptical side 118, favorable side 118
+- Strong moves: skeptical side 61 of 315, favorable side 31 of 310
 - Cross-debate links: 126 debate pairs, every link two-way between the exact moves (enforced by `check.js`)
 - 31 perspectives tracked: 30 drafted, 1 partly covered, none signed off yet
 

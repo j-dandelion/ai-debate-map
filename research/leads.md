@@ -6,6 +6,14 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
+### Start here (Dec 5, 2026, hour run)
+
+Done this run: the listening pass, the sf1a, op1a, hl1a, cn1a and j2a1 flags, the title fixes from the Dec 4 list, and bodies for every opening. See **Done**.
+
+1. **Strong-move imbalance** (c 61 / d 31). Reviewers this run pushed several defender moves toward solid (m2b1a, m4a1a, sm3a, p1a's why); those were declined but are worth a second look by a person. Candidates the other way: hypocrisy hy1a (its why should say what reply it survives) and faith fa4a (may earn strong).
+2. **Facts reviewers flagged but couldn't check:** capture cp0's Heritage source, the Gravitee survey base, aiart ar1a2a and forced fo2a1 sourcing, dctown dc2a's take line, forced fo3's petition and Taiwan figures, privacy p1a's why ("defaults are well studied", uncited), race rc3a's Cory testimony wording, milcos mc2a1a's title ("what a vendor does"; the ruling was about Anthropic) and the Oct 13 rehearing date (sourced to a Lawfare opinion piece), psychosis ps3a's schizophrenia figure (which source carries it), labor l2's unsourced supply-chain claim, wealth wr4b (two points in one move; its payroll and corporate tax figures need a year and a country), water w3's LBNL total.
+3. **Bodies still missing on sourced moves:** 24 left (`node scripts/queue.js`). Many are side-c parents whose side-d replies now have bodies (m2b1, m4a1 have them; check rsi, wealth, milcos chains). Also copy c2a could use a reply on the 2025 transformative-use rulings, and bubble_circ links to a category page rather than an article.
+
 ### Start here (Dec 4, 2026, hour run)
 
 0. **Listening pass is due** (`node scripts/scorecard.js` flags it: 4 runs since Dec 1, every 3). See LOOP.md step 2 and record it in research/listening.md before more body units.
@@ -128,6 +136,7 @@ What a reviewer turned down, and why. (None yet.)
 
 ## Done
 
+- **Dec 5, 2026 hour run:** listening pass (2c42cc3) and the forced moderation-bans branch (bceec7c); rechecks of sf1a, op1a, hl1a, cn1a (d9886a7, ff10fa1); nine title fixes from the Dec 4 list, j2a1 to solid, m2a1's unsupported line dropped (b989624); bodies for every remaining opening (forced, kids, open, dctown, disclose, career, responsible, agents, milcos, wall, capture) and about 80 replies. Commits 2c42cc3 through the run's rebuild.
 - **Dec 4, 2026 hour run:** summaries for mathai mr5b1 and copy c4a simplified (df87135); duplicate sources merged (Graphite 67fdbfb, Cornell diary study f305dda); forks on long chains in milcos, water, fakes, meta, rsi, training, race and inevit; first bodies for the openings privacy p0, faith fa0, south gs0, smallbiz sb0, accessibility ac0, successor su0, race rc0; bodies for forced fo1 and fo2 and about 20 other replies; milcos mc1 and mc2 bodies (the mc1 chain is no longer bodiless). Commits df87135 through the run's last rebuild.
 - **Dec 4, 2026 rebalance run:** seven defender replies (race rc1a2a c2b0a1f, training tn0b1 fbe762d, art a1b1 945a6a0, fakes d1b1 8a101a5, meta m4a2a 96961e0, skills s1b1 48e99b6, slop sp2a2a d65a349) and five critic forks (fakes d1c liar's dividend 607e0a9, training tn1a2 GEMA v OpenAI 229d9e0, agents aq1b b80b520, race rc4a2 3eb6c57, inevit in1a2 25fb59b), then trust tr1b1 (cb58a04), race rc1a2a1 (73e8e50), slop sp2a2a1 (d542cb9) training tn0b1a (2064a3e) and water w3a1a. The liar's dividend lead is done (d1c).
 - **Dec 4, 2026 branching run:** second replies added in skills, trust (x2), career, meta, agents, slop, art, faith, training, fakes, race (06da5b5 through 95e7e19).
