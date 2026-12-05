@@ -364,7 +364,7 @@
    "w": "c",
    "t": "Labels shape how much we trust it",
    "s": 2,
-   "x": "Calling it 'intelligent' makes people defer to it. The 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it.",
+   "x": "Calling it 'intelligent' can lead people to defer to it. The 2026 International AI Safety Report warns about 'automation bias', the habit of trusting AI output without checking it.",
    "src": [
     "iasr_sum"
    ],
@@ -372,7 +372,12 @@
    "cx": "Whether describing AI modestly or impressively does more harm.",
    "tk": "Both mistakes are costly: underrating it leaves people unprepared, and overrating it makes them trust it too much. It is best described plainly: very capable, and unreliable in specific ways.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the label doesn't matter: if, by Anthropic's own account, AI writes working code and finds real security bugs, calling it 'autocomplete' doesn't change what it does.",
+    "It says labels do matter, because they shape how much people trust what the system says. Calling it 'intelligent' can lead people to defer to it. The 2026 International AI Safety Report warns about automation bias, the habit of accepting AI output without checking it, as described in heise's summary of the report. On this view, the words used to describe AI affect how carefully people use it.",
+    "This shows a reason to choose descriptions with care, since overrating AI has costs. It doesn't show that 'autocomplete' is the better label: underrating what AI can do can leave people unprepared, which is the concern on the other side."
+   ]
   }
  ]
 }

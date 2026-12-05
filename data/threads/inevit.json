@@ -111,7 +111,7 @@
    "w": "d",
    "s": 2,
    "t": "Few workers have a union's leverage",
-   "x": "Just 10.0% of US wage and salary workers belonged to a union in 2025, and 5.9% in the private sector. A strike works when a group can stop production, and most people who refuse AI at work or school can't.",
+   "x": "Just 10.0% of US wage and salary workers belonged to a union in 2025, and 5.9% in the private sector. A strike works when a group can stop production, and a single worker who refuses AI at work or school usually can't.",
    "src": [
     "bls_union"
    ],
@@ -124,7 +124,12 @@
      "note": "Who holds bargaining power in AI-era work"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that collective action has shaped AI rules, as when Hollywood writers struck for 148 days in 2023 and won contract terms on AI, including that studios can't require writers to use AI software.",
+    "It says few workers have that kind of leverage. According to the US Bureau of Labor Statistics, just 10.0% of wage and salary workers belonged to a union in 2025, and 5.9% in the private sector. A strike works when a group can stop production, and a single worker who refuses AI at work or school usually can't.",
+    "This shows that the writers' route isn't open to most workers today. It doesn't show that other forms of collective pressure, such as laws or consumer campaigns, can't work, or that union membership won't change."
+   ]
   },
   {
    "id": "in2",
