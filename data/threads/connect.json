@@ -39,15 +39,17 @@
    "t": "It helps lonely people",
    "s": 2,
    "x": "For some people, a responsive companion is better than isolation.",
-   "src": [],
+   "src": [
+    "ggsc_ubc26"
+   ],
    "n": [
     "h1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI is replacing human connection. The parent says companion chatbots simulate friendship and romance, and that some users come to depend on them.",
-    "The reply says it helps lonely people. It says that for some people, a responsive companion is better than isolation.",
-    "The reply below says some products are designed to hook vulnerable users. It says that by the end of 2025 there were at least 10 lawsuits against OpenAI and Character.AI, including wrongful-death claims involving teenagers, and that Kentucky became the first state to sue a chatbot company, alleging its bots were deliberately built to foster emotional attachment."
+    "This reply answers the claim that AI is replacing human connection, as companion chatbots simulate friendship and romance and some users come to depend on them.",
+    "The reply says companions help lonely people: for some, a responsive companion is better than isolation. A 2026 University of British Columbia study gives this some support and sets limits on it. For two weeks, 275 first-year students were assigned to send at least one meaningful message a day to another student or to an empathic chatbot, or to write a short daily summary in a private chatroom. Over time, talking with the chatbot reduced negative emotion about as much as talking with a person did, and students tended to feel better right after both kinds of conversation. On this view, a chatbot may help in the moment.",
+    "This shows a possible benefit. It doesn't show that chatbots relieve loneliness itself: only the students paired with another person felt less lonely and isolated after two weeks, and significantly more kept talking to their human partner (33%) than to the chatbot (14%), as Greater Good reported."
    ]
   },
   {
