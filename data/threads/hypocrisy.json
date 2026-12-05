@@ -83,7 +83,12 @@
    "tk": "The critique lands, and it applies to every lab. 'Better us than them' can't be checked from outside. That's why independent oversight matters more than any lab's promises.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Sound logic about racing dynamics; no reply answers it."
+   "why": "Sound logic about racing dynamics; no reply answers it.",
+   "body": [
+    "This reply answers the defense that, if the technology will be built anyway, it's better for safety-focused labs to lead and set the norms, which is the stated reason several labs exist. It says that logic justifies anything, because any lab can use it.",
+    "Its first point is about belief. Every lab sees itself as the careful one, so the argument doesn't pick out a careful lab; it gives each of them a reason to build faster, and the sum of those reasons is a race. Its second point is about checking. Safety claims are hard to verify from outside, and the Foundation Model Transparency Index, a 2025 assessment by Stanford researchers and partners, rates how much the major developers disclose about their models. Without that disclosure, outsiders can't tell which lab is careful.",
+    "This shows that 'better us than them' can't settle which lab should lead, since every lab can say it. It doesn't show that no lab is more careful than another, only that the claim needs evidence from outside the lab."
+   ]
   },
   {
    "id": "hy2",
