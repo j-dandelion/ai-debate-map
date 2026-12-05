@@ -2790,5 +2790,13 @@
  "aiindex_2026": {
   "title": "Stanford HAI: The 2026 AI Index Report",
   "url": "https://hai.stanford.edu/ai-index/2026"
+ },
+ "bruegel_aiact26": {
+  "title": "Bruegel: The right balance, how to fix EU artificial intelligence regulation (Jun 2026)",
+  "url": "https://www.bruegel.org/policy-brief/right-balance-how-fix-european-union-artificial-intelligence-regulation"
+ },
+ "pogo_ai_lobby26": {
+  "title": "POGO Investigates: Boom in major AI company spending on lobbyists (Oct 2026)",
+  "url": "https://www.pogo.org/investigates/boom-in-major-ai-company-spending-on-lobbyists"
  }
 }

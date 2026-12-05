@@ -18,7 +18,9 @@
    "dp": "This is called regulatory capture: an industry influencing its regulators so that rules serve the industry rather than the public.",
    "src": [
     "capture_birhane",
-    "capture_heritage"
+    "capture_heritage",
+    "bruegel_aiact26",
+    "pogo_ai_lobby26"
    ],
    "n": [
     "cp1",
@@ -34,6 +36,11 @@
      "to": "et1a",
      "note": "“That would favor the biggest companies”, in the “What would make an AI product ethical enough to use?” debate."
     }
+   ],
+   "body": [
+    "This opening argues that AI rules written now would protect the biggest companies. Large firms can pay to comply; startups often can't, and established companies can shape the rules to keep competitors out.",
+    "Its first point is cost. A June 2026 brief from Bruegel, a European economic think tank, cites a 2021 estimate that compliance under the EU's AI Act would cost a developer about €14,600 to €29,300 for an average AI system costing €170,000 to build, roughly 9% to 17% of that cost. It adds that total compliance costs across the economy may be low. Because the requirements don't shrink for small developers, the brief says, the Act risks favoring large firms. Its second point is influence. Federal lobbying filings compiled by POGO show Anthropic's spending rising from $1.04 million in 2024 to $8.11 million so far in 2026, Nvidia's from $0.64 million to $6.04 million, and OpenAI's from $2.45 million to $4.77 million. Those totals cover every issue the companies lobby on, and their stances on regulation differ.",
+    "This suggests that compliance costs weigh most on small firms, and shows that AI companies' federal lobbying has grown fast, though those totals include issues other than AI. It doesn't show that any rule has actually been written to shut out competitors, which the replies below dispute."
    ]
   },
   {
