@@ -240,7 +240,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI is just fancy autocomplete. It says the label describes only how these systems start out, so it undersells what the finished systems are.",
-    "Language models are first trained to predict the next piece of text. Developers then train them further. OpenAI's 2022 InstructGPT paper describes fine-tuning with human feedback (training that rewards outputs people prefer), because predicting web text is a different goal from following instructions helpfully and safely. In OpenAI's own human evaluations, outputs from a 1.3 billion parameter InstructGPT model were preferred to outputs from the 175 billion parameter GPT-3, which is about 100 times larger. A 2025 Nature paper from DeepSeek describes a later stage, reinforcement learning on problems with checkable answers such as math and coding, and reports that reasoning emerged from reinforcement learning alone, without human-written reasoning examples, and that the resulting model outperformed models trained on human demonstrations. Both sets of results come from the developers' own papers.",
+    "Language models are first trained to predict the next piece of text. Developers then train them further. OpenAI's 2022 InstructGPT paper describes fine-tuning with human feedback (training that rewards outputs people prefer), because predicting web text is a different goal from following instructions helpfully and safely. In OpenAI's own human evaluations, outputs from a 1.3 billion parameter InstructGPT model were preferred to outputs from the 175 billion parameter GPT-3, which is more than 100 times larger. A 2025 Nature paper from DeepSeek describes a later stage, reinforcement learning on problems with checkable answers such as math and coding, and reports that reasoning emerged from reinforcement learning alone, without human-written reasoning examples, and that the resulting model outperformed models trained on human demonstrations. Both sets of results come from the developers' own papers.",
     "The replies below take two routes. One says extra training changes how the system behaves, while what it is stays the same. Whether that counts as understanding depends on what the word is taken to mean, and the studies above measure behavior. The other says training still rewards plausible answers over true ones, citing OpenAI's own 2025 paper on why models invent facts."
    ]
   },
@@ -255,7 +255,12 @@
    "cx": "Whether post-training changes what the system does internally or only what it outputs. What counts as 'what it is' also shapes how any answer is read. The training papers measure behavior and say little about the inside.",
    "tk": "Judging by behavior is testable. Judging by internals is what interpretability research aims at. Neither settles the word.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that 'autocomplete' describes only how AI chatbots start out, since developers train them further with human feedback and reinforcement learning.",
+    "It accepts that the extra training happens and that it changes what the systems produce. Its claim is about what that change means. Fine-tuning and reinforcement learning shape which outputs a text predictor gives, it says, but shaping outputs isn't the same as understanding. On this view, a system can get much better at answering without becoming a different kind of thing, so 'autocomplete' can still describe its core fairly.",
+    "This is a claim about meaning rather than a new finding, and the reply gives no source of its own. It shows that better results alone don't settle whether these systems understand anything. It doesn't say what evidence would count as understanding, which leaves the disagreement partly about the word."
+   ]
   },
   {
    "id": "au3b",
