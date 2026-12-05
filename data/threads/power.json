@@ -130,15 +130,17 @@
    "t": "Every big tech wave had dominant firms",
    "s": 2,
    "x": "Railroads, oil, telephones, search. Antitrust law eventually caught up with each of them.",
-   "src": [],
+   "src": [
+    "bgov_google_appeal26"
+   ],
    "n": [
     "k2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI concentrates power in a few companies by pointing to history. Railroads, oil, telephones and search all had dominant firms, and the reply says antitrust law eventually caught up with each of them. On this view, concentration at the start of a technology wave is normal and can be corrected.",
-    "The argument is about precedent. If earlier waves produced dominant firms that were later brought under rules, then the presence of dominant firms in AI is not by itself a sign that this wave is different.",
-    "The reply below says the correction may not come, because if the same companies control the most capable systems and much of the information people see, the usual political checks weaken. It also cites a JPMorgan analysis estimating that AI-related stocks made up about 75% of the S&P 500's returns from November 2022 to September 2025."
+    "This reply answers the claim that AI concentrates power in a few companies, by pointing to history.",
+    "The reply says every big technology wave had dominant firms: railroads, oil, telephones, search. Antitrust law eventually caught up with each of them. Search is the recent case. A federal judge ruled that Google had illegally monopolized search, and in September 2025 set remedies, including limits on Google's contracts for search and AI apps. On this view, concentration early in a technology wave is normal, and the law has tools to correct it.",
+    "This shows that antitrust law can still reach the largest tech firms. It doesn't show that the correction is strong or fast. Bloomberg Law described the September 2025 remedies as only modest limits; Google avoided a forced sale of its Chrome browser, and the Justice Department and a group of states appealed in February 2026."
    ]
   },
   {
