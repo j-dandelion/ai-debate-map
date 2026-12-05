@@ -119,16 +119,20 @@
    "t": "Existing laws already cover a lot",
    "s": 2,
    "x": "Laws against fraud and discrimination, and product-safety laws, already apply to AI. Enforce them before writing new ones.",
-   "src": [],
+   "src": [
+    "ftc_aicomply24",
+    "hk_aicomply26",
+    "ftc_tida26"
+   ],
    "n": [],
    "cx": "Whether old laws are enough for a new technology.",
    "tk": "They cover more than people think, and less than is needed. New, targeted rules seem justified where the gaps are clear.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that some harms need rules regardless by saying existing law already applies to AI. The reply says laws against fraud and discrimination, and product-safety laws, already apply, and that they should be enforced before new ones are written.",
-    "The parent names deepfake abuse, discrimination in hiring and unsafe chatbots for kids as harms already happening, and says waiting for perfect rules means accepting them.",
-    "The reply says existing laws cover 'a lot'. This is the reply's answer to the parent's call for rules: enforce the laws that exist first, and write new ones afterward."
+    "This reply answers the claim that some harms need rules regardless. The parent names deepfake abuse, discrimination in hiring and unsafe chatbots for kids as harms already happening, and says waiting for perfect rules means accepting them.",
+    "The reply says existing law already covers a lot. In its view, laws against fraud and discrimination, and product-safety laws, apply to AI as they do to anything else, so the first step is to enforce them. US consumer-protection enforcement offers an example. In September 2024 the Federal Trade Commission announced five actions against deceptive AI claims and schemes. Its chair at the time, Lina Khan, said the actions made clear there is \"no AI exemption from the laws on the books.\" In 2025 the FTC started more than a dozen cases over exaggerated AI claims, according to the law firm Holland & Knight, which said enforcement had not softened since.",
+    "This shows that old laws can reach some AI harms, especially deception. It doesn't show they cover the parent's examples: the cases cited are about misleading claims, not hiring discrimination or chatbots' effects on children, and Congress passed a new law, the Take It Down Act, for sexual deepfakes."
    ]
   }
  ]
