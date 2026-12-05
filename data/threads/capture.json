@@ -79,7 +79,12 @@
    "cx": "Whether regulation can be designed so it doesn't favor the incumbents.",
    "tk": "Tiered rules aimed at the biggest systems are the best answer to both worries.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that having no rules also locks in the biggest AI companies, since they then set the terms alone, and that the capture experts worry about most is regulation that ends up weak or absent.",
+    "The reply says the fix is to write rules that scale with size. Obligations such as safety testing, reporting and audits can apply only to the largest models or the largest companies, using thresholds such as the computing power used to train a model or a company's revenue. Small developers, researchers and open-source projects would then stay free of costs they can't easily bear, while the firms with the most power and the most capable systems carry the most duties. On this view, that answers both worries at once: rules exist, and they don't become a barrier that protects incumbents.",
+    "This shows that regulation doesn't have to favor the biggest players by design. It doesn't show that tiered rules will work as intended. Thresholds can be gamed or fall out of date as technology changes, and large companies may still have more say in how the tiers are set."
+   ]
   },
   {
    "id": "cp2",

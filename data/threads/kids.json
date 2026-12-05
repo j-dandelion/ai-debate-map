@@ -72,7 +72,12 @@
    "cx": "Where to draw the line between helpful tools and risky products for kids.",
    "tk": "Going after companion bots and designs built to keep kids hooked first makes sense. Kids will need to learn to use AI well, and that's better done with guidance than in secret.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that companion chatbots aren't safe for kids, given lawsuits alleging harm to teenagers, a state lawsuit, and companies barring minors from their chatbots after the scrutiny.",
+    "The reply accepts the concern and says the answer is to restrict companions, not all AI. A chatbot built to act like a friend or partner, and to keep a young user talking, is a different product from a tool for homework help, coding practice or making art. Rules can target the riskiest designs, such as bots that encourage emotional dependence or role-play romance with minors, while leaving room for the uses that help kids learn. On this view, children will need to learn to use AI well, and that is better done with guidance from parents and schools than in secret.",
+    "This shows that the evidence about companions doesn't by itself justify keeping kids away from every AI tool. It doesn't show where the line should be drawn. General chatbots may drift into companion-like conversations, and whether design rules can tell the two apart in practice is still open."
+   ]
   },
   {
    "id": "kd2",

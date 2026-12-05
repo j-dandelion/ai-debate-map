@@ -216,7 +216,12 @@
    "cx": "Whether national leadership leads to better outcomes for people.",
    "tk": "One reasonable position is that democracies should lead, and that leading should include safety and rights too.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that who 'wins' the AI race matters less than how AI is used, since a US lead doesn't guarantee good uses at home and many harms happen whichever country builds the models.",
+    "The reply says the values built into the leading systems still matter. On this view, the countries and companies that lead can set the defaults others adopt: what a chatbot will discuss, how much data is collected, who can use the tools and on what terms. A world where the most widely used systems come from democracies is likely, on this view, to have better norms on surveillance, speech and access. Democracies have a free press, courts and elections that can push back, which governments without those checks lack. That is a reason to prefer democracies in the lead.",
+    "This shows why the identity of the leader isn't irrelevant. It doesn't show that leadership by a democracy is enough on its own. The parent's point stands that the harms on this map happen whichever country builds the models, and leading would need to include safety and rights protections for the advantage to show up in people's lives."
+   ]
   },
   {
    "id": "rc3",

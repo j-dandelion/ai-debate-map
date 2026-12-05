@@ -138,7 +138,12 @@
    "cx": "How much policy should rest on speculative risks.",
    "tk": "Concrete harms come first, with targeted oversight added for the most capable systems, because waiting for proof of a catastrophe isn't an option.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that present and future AI risks aren't rivals, since testing, audits and liability help with both, and real incidents already show dangerous capabilities.",
+    "The reply says to regulate the harms that can be seen. Fraud, deepfakes and discrimination are concrete, and on this view many can be handled with existing law on fraud, defamation, consumer protection and civil rights, applied to new tools. Sweeping rules built around speculative extinction scenarios, on this view, risk being vague, hard to enforce and easy for large companies to shape in their favor. Policy should rest on harms that have happened and can be measured.",
+    "This shows that, where existing law applies, much of today's harm may not need new or far-reaching rules. It doesn't show that future risks can safely wait. The parent's point is that some safeguards help with both, and if a serious risk only becomes concrete once it happens, waiting for proof may come too late. Many people who favor this reply would still add targeted oversight for the most capable systems."
+   ]
   }
  ]
 }

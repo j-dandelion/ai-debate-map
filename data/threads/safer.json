@@ -147,7 +147,12 @@
    "cx": "Whether fewer but stranger failures are acceptable.",
    "tk": "The total amount of harm should count most, with every strange failure thoroughly investigated.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that when AI fails it fails strangely, making mistakes no human would, and that it is harder to know who is accountable when it does.",
+    "The reply says fewer injuries overall is what matters. If an automated system hurts fewer people in total than the human-run alternative, then its occasional strange failure is a price worth paying, as long as each one is investigated and fixed. People already accept this trade with many technologies, judging a system by its overall safety record even when it fails in unusual ways. On this view, judging a system by its worst odd case, rather than by the total harm it prevents, would keep a more dangerous status quo in place.",
+    "This shows why total harm is a strong way to compare a new system with the old one. It doesn't settle the parent's accountability point: someone still has to be responsible for the strange failures, and investigating them only works if the system can be examined. It also assumes the overall safety record is measured well, which for new systems may take time."
+   ]
   }
  ]
 }
