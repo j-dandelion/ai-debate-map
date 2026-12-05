@@ -239,23 +239,25 @@
    "id": "mc2a1a",
    "w": "d",
    "s": 2,
-   "t": "A divided appeals court said the test is what a vendor does, regardless of why",
-   "x": "On September 25 a divided D.C. Circuit panel upheld a separate designation under a 2018 supply-chain law. The majority said the question turns on what Anthropic does regardless of why it does it, and cited instances where Claude's restrictions stopped it from performing tasks requested by government users, leaving the department uncertain whether Claude would perform as needed in an ongoing operation. It held the First Amendment claim failed because Anthropic was excluded over refusing a contract term the department deemed essential, rather than for advocating regulation. It said it had no reason to doubt Anthropic's good intentions and distinguished the California ruling, which concerned a different statute; Anthropic and The Hill describe the two rulings as in conflict on the First Amendment. Judge Henderson dissented, arguing the government read the statute too broadly and that a risk finding should require a 'significant risk', and warned that any replacement contractor would face the same choice between accepting the department's terms and being designated. Anthropic filed for rehearing en banc on October 13; no ruling was found as of this check.",
+   "t": "A divided appeals court said the test is what Anthropic does, regardless of why",
+   "x": "On September 25 a divided D.C. Circuit panel upheld a separate designation under a 2018 supply-chain law. The majority said the question turns on what Anthropic does regardless of why it does it, and cited instances where Claude's restrictions stopped it from performing tasks requested by government users, leaving the department uncertain whether Claude would perform as needed in an ongoing operation. It held the First Amendment claim failed because Anthropic was excluded over refusing a contract term the department deemed essential, rather than for advocating regulation. It said it had no reason to doubt Anthropic's good intentions and distinguished the California ruling, which concerned a different statute; Anthropic and The Hill describe the two rulings as in conflict on the First Amendment. Judge Henderson dissented, arguing the government read the statute too broadly and that a risk finding should require a 'significant risk', and warned that any replacement contractor would face the same choice between accepting the department's terms and being designated. Anthropic asked for rehearing on October 13, and the government opposed it on November 18; no ruling was found as of early December 2026.",
    "src": [
     "ctv_dc",
     "hill_dc",
     "cn_dc",
-    "lawfare_rehear"
+    "lawfare_rehear",
+    "reuters_rehear",
+    "lawfare_enbanc"
    ],
    "n": [],
    "cx": "Whether a government can brand a domestic supplier a security risk because of the limits it sets.",
    "tk": "Two courts have so far split by statute and by reasoning: one found the designation illegal retaliation, the other allowed a separate designation and rejected a retaliation theory for it. The D.C. ruling covers defense work and doesn't extend to the whole federal government. Anthropic's rehearing petition at the D.C. Circuit and the government's Ninth Circuit appeal of the California ruling were both pending in the sources found as of late November 2026.",
    "kind": "facts",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the point that a California judge found little basis for treating Anthropic as a security risk.",
     "It points to a different court. On September 25, 2026, a divided D.C. Circuit panel upheld a separate designation under a 2018 supply-chain law. The majority said the question is what Anthropic does, regardless of why it does it. It cited cases where Claude's restrictions stopped it from doing tasks government users asked for, which left the department unsure Claude would perform in an ongoing operation. It rejected Anthropic's free-speech claim, because the company was excluded for refusing a contract term the department deemed essential, not for advocating regulation. It also said it had no reason to doubt the company's good intentions. Judge Henderson dissented, saying the government read the law too broadly and that any replacement contractor would face the same choice between accepting the department's terms and being designated.",
-    "This shows that courts have split, by statute and by reasoning. It doesn't settle the matter: Anthropic asked the full appeals court to rehear the case on October 13, and no ruling had been found as of late November 2026."
+    "This shows that courts have split, by statute and by reasoning. It doesn't settle the matter: Anthropic asked the appeals court to rehear the case on October 13, the government opposed that on November 18, and no ruling had been found as of early December 2026."
    ]
   }
  ],
