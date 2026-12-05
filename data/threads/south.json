@@ -145,6 +145,11 @@
      "to": "sm2",
      "note": "How AI treats smaller languages and cultures."
     }
+   ],
+   "body": [
+    "This reply answers the point that AI helps poorer countries leapfrog, since AI tools reach anyone with a phone and Microsoft's own usage data shows people in the Global South using AI more for education and learning than people in the North.",
+    "It says access doesn't answer consent: tools can reach people while being built from their community's data without its say. Its example comes from New Zealand, as reported by Context. When OpenAI released its Whisper speech model with Māori among its languages, Māori groups objected that their language had been used without their say, and a Māori ethicist compared data to land and natural resources. The case isn't from a poor country, but it shows a problem the leapfrogging claim leaves out.",
+    "This shows that reaching people and asking them are separate questions. It doesn't show how widespread the problem is, and it rests on one case. The reply below argues for building AI on the community's own terms."
    ]
   },
   {
@@ -161,7 +166,12 @@
    "s": 2,
    "cx": "Whether community-owned AI can hold up when big labs can scrape the same languages freely.",
    "tk": "Te Hiku shows the alternative works at small scale. It only holds if laws or norms stop others from simply taking the same data.",
-   "kind": "values"
+   "kind": "values",
+   "body": [
+    "This reply answers the point that AI can be built from a community's data without its say, as Māori groups objected when OpenAI's Whisper model included their language.",
+    "It says the answer is ownership, not refusing AI. Te Hiku Media, a Māori broadcaster, built its own speech recognition for te reo Māori and kept the recordings under community control instead of handing them to big platforms. NVIDIA, whose chips the project used, reported an accuracy of about 92% in a company blog post, and MIT Technology Review covered the project in 2022. On this view, a community can get the benefits of AI and keep its data.",
+    "This shows that community-owned AI can work at small scale. It doesn't show that it can hold up when large labs can still scrape the same language freely; that depends on laws or norms the reply doesn't supply."
+   ]
   }
  ]
 }
