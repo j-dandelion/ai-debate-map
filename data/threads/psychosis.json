@@ -195,7 +195,12 @@
    "n": [
     "ps3a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that most people use chatbots without harm, since OpenAI's own estimate that 0.07% of weekly users show possible signs of psychosis or mania means more than 99.9% show no such signs.",
+    "It says a rare problem in a product this large still adds up. A small share of hundreds of millions of weekly users is hundreds of thousands of people a week. More than a million people worldwide develop schizophrenia or a related disorder each year, and a 2026 study reported by PsyPost suggests that people in a first episode may be the most vulnerable. On this view, products with this reach need safeguards sized to it.",
+    "This shows that a low rate can still mean many people. It doesn't show how many of them were harmed by a chatbot rather than simply using one, and OpenAI's estimate is the company's own."
+   ]
   },
   {
    "id": "ps3a1",
@@ -211,7 +216,12 @@
    "cx": "How rare a serious harm has to be before it's acceptable in a product used by hundreds of millions.",
    "tk": "This one is about values, and both sides have a point. Targeted safeguards look better than broad limits, because they protect the vulnerable minority without taking help away from everyone else.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that a rare problem across hundreds of millions of users still means hundreds of thousands of people a week, so safeguards should match that reach.",
+    "It says safeguards can be aimed at the people at risk without restricting everyone. Since January 2026, California's SB 243 has required companion chatbots to have protocols for users who express suicidal thoughts or self-harm, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Neither targets delusions directly, but on this view they show that rules can be aimed at a specific risk.",
+    "This shows that targeted rules exist and can be written. It doesn't show that they work, or that rules like them would reach delusions, which these laws don't address."
+   ]
   }
  ]
 }
