@@ -215,6 +215,11 @@
    "checked": "2026-11",
    "src": [
     "insurers_tc"
+   ],
+   "body": [
+    "This reply answers the point that a ruling about a chatbot's false statement doesn't settle who pays when an agent deletes data, moves money or sends messages.",
+    "It borrows a familiar model, taking as its premise that employers already answer for what their employees do at work. An agent can be treated the same way, it says, with the company that deploys it liable first and free to recover the cost from the vendor under their contract. It names the weak spot itself. In late 2025 the insurers AIG, Great American and WR Berkley asked US regulators to approve exclusions for AI-related claims, according to TechCrunch, citing the Financial Times. AIG said at the time it had no plans to use them.",
+    "This shows a workable way to assign the cost of an agent's mistakes using rules that already exist. It doesn't show that courts will apply employer liability to software, or that insurance will be available to back it."
    ]
   },
   {

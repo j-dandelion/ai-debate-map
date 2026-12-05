@@ -100,22 +100,26 @@
    "id": "a1a1a",
    "w": "c",
    "t": "Cheap work is how artists get started",
-   "s": 3,
+   "s": 2,
    "x": "The small gigs are the apprenticeship. If they disappear, fewer people ever reach the high end.",
    "src": [
     "canaries"
    ],
    "n": [],
    "cx": "Whether a shrinking way into creative careers is an acceptable price for cheaper content.",
-   "tk": "This is one of the strongest critiques on the map. 'The top is doing fine' doesn't answer 'the ladder is gone.'",
+   "tk": "'The top is doing fine' doesn't answer 'the ladder is gone.'",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Matches the entry-level evidence from the jobs debate, and no reply on the map answers it.",
    "xr": [
     {
      "to": "j1a1a",
      "note": "The same 'ladder for beginners' problem in other jobs."
     }
+   ],
+   "body": [
+    "This reply answers the point that high-end work is doing fine. Upwork's own research found that earnings for high-value writing contracts on its platform rose after generative AI arrived, while cheap, repetitive work fell.",
+    "It says the cheap work is how people get started. Small gigs are where beginners practice, so if those gigs disappear, fewer people ever reach the high end. Its evidence comes from outside art: Stanford researchers found employment of 22- to 25-year-olds in highly AI-exposed jobs about 19% below where it would be had it kept pace with less-exposed peers, mainly through less hiring of young workers.",
+    "This shows a pattern in entry-level work that could also apply to artists. It doesn't show that it does: the study isn't about creative work, and no source here tracks how many new artists are entering the field."
    ]
   },
   {
