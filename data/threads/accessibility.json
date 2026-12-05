@@ -90,11 +90,13 @@
    "t": "On-demand AI can become the excuse to withdraw human help",
    "s": 2,
    "x": "The same instant, cheap help can be used to justify cutting the human support it replaces. Disability advocates worry that cheap AI will be used to cut human support workers, interpreters and caregivers.",
-   "src": [],
+   "src": [
+    "atwell_slt25"
+   ],
    "n": [
     "ac2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "fa4",
@@ -103,8 +105,8 @@
    ],
    "body": [
     "This reply answers the claim that AI is an accessibility breakthrough. The parent says blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings on demand, without waiting for a human volunteer.",
-    "The reply says on-demand AI can become the excuse to withdraw human help. It says the same instant, cheap help can be used to justify cutting the human support it replaces, and that disability advocates worry that cheap AI will be used to cut human support workers, interpreters and caregivers.",
-    "The reply below says to fight the cuts instead of the tool. It says the danger is in budget decisions rather than in assistive technology, and that disabled people should have both options."
+    "The reply says on-demand AI can become the excuse to withdraw human help: the same instant, cheap help can be used to justify cutting the support it replaces, from support workers to interpreters and caregivers. Some deaf and hard-of-hearing people voice this worry about sign language technology. In a survey of 42 people from around the world, run from June 2024 to May 2025 and including nine hearing respondents, some participants worried these tools will replace interpreters. One warned that hearing people might then do even less to meet their language needs. Others in the same survey discussed their potential where no interpreter is available.",
+    "This shows that some of the people the tools are meant to serve share the worry. It doesn't show that cuts have followed, and the survey is small, with 42 people, so it may not represent the wider community. The reply below says the fight belongs with budget decisions rather than the tools."
    ]
   },
   {
