@@ -90,7 +90,12 @@
    "s": 2,
    "cx": "Whether AI \"descendants\" would be a continuation of humanity or the end of it.",
    "tk": "The word \"descendants\" assumes the answer. Children carry on human bodies, cultures and relationships; a replacement might carry on none of that.",
-   "kind": "values"
+   "kind": "values",
+   "body": [
+    "This reply answers the point, made by the computer scientist Richard Sutton, that AIs would be our descendants, and that every generation is replaced by the next without anyone calling it a tragedy.",
+    "It says the comparison hides the difference that matters. Generations change gradually, and each one raises the next. The writer Nina Panickssery argues that aligned AI should not replace humanity: critics like her say they could accept slow change that every generation endorses, but not humanity being swapped out. On this view, calling AIs 'descendants' assumes the answer, since children carry on human bodies, cultures and relationships, and a replacement might carry on none of them.",
+    "This shows that the descendants analogy does real work in Sutton's argument. It doesn't show what a successor would or wouldn't carry on; that depends on systems that don't exist yet."
+   ]
   },
   {
    "id": "su2",
@@ -144,8 +149,13 @@
    "checked": "2026-11",
    "s": 2,
    "cx": "Whether believing succession is inevitable makes it more likely.",
-   "tk": "Beliefs about inevitability matter most among the people building AI, which is exactly where this view is concentrated.",
-   "kind": "prediction"
+   "tk": "Beliefs about inevitability may matter most among the people building AI.",
+   "kind": "prediction",
+   "body": [
+    "This reply answers the point that asking what a good future without humans would look like isn't the same as causing one, and that some advocates of AI succession think it is coming anyway and should go well.",
+    "It says the belief that succession is inevitable has consequences of its own. Richard Sutton, as reported by OfficeChai, has said that the biggest risk to succession is fear and trying to control everything. Sutton's remark shows the stance rather than proving the link. On this view, a belief that replacement can't be stopped becomes a reason to oppose safety controls, and that could matter most among the people building AI.",
+    "This shows how a philosophical view can shape choices about safety. It doesn't show that most people who hold it act against safety measures, or how common it is among researchers."
+   ]
   },
   {
    "id": "su3",
