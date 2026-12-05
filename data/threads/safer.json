@@ -72,9 +72,9 @@
   {
    "id": "sf1a",
    "w": "d",
-   "t": "Independent checks agree",
+   "t": "An insurer-funded study finds fewer crashes",
    "s": 3,
-   "x": "The benchmark is human drivers in the same cities. IIHS, which is funded by insurers, reached a similar conclusion after cleaning up federal crash reports.",
+   "x": "IIHS, a research group funded by insurers, ran its own comparison. After cleaning up the crash reports that companies must file with federal regulators, it found Waymo's driverless cars were involved in 68% fewer likely police-reportable crashes per mile than human drivers in the same places and years. Waymo gave its mileage voluntarily.",
    "src": [
     "waymo_iihs"
    ],
@@ -82,12 +82,13 @@
    "cx": "How much independent evidence is enough to trust AI with people's lives.",
    "tk": "The evidence for these specific systems in these cities is fairly strong. It doesn't automatically carry over to other places or other kinds of AI.",
    "kind": "facts",
-   "checked": "2026-11",
-   "why": "An insurer-funded group, not Waymo, reached a similar result.",
+   "checked": "2026-12",
+   "why": "An insurer-funded group ran its own analysis of federal crash reports against human drivers in the same places and found a large gap.",
    "body": [
-    "This reply answers the objection that Waymo is grading itself, since most of the safety data comes from Waymo and is compared against human benchmarks Waymo builds. It says an outside study reaches a similar answer.",
-    "Its first point is about the comparison: the benchmark is human drivers in the same cities where the robotaxis run, not drivers everywhere. Its second is an outside study. In July 2026 the Insurance Institute for Highway Safety, a research group funded by insurers, reported lower crash rates for Waymo's driverless cars than for people, after cleaning up the federal crash reports it worked from.",
-    "This shows that the safety finding doesn't rest only on Waymo's own numbers. It doesn't show that the result holds for other companies' systems, in other cities, or in weather and roads the cars haven't yet driven at scale."
+    "This reply answers the objection that Waymo is grading itself, since most of the safety data comes from Waymo and is compared against human benchmarks Waymo builds. It says an outside study, built mainly on federal crash reports rather than Waymo's own analysis, reaches a similar answer.",
+    "The Insurance Institute for Highway Safety, a research group supported by auto insurers, published the study in July 2026. It started from the crash reports that Waymo, Cruise, Zoox and others are required to file with federal regulators for 2021 to 2024. It removed about a quarter of them: duplicates, cases where the automated system wasn't engaged, crashes off public roads, and events that weren't real crashes. It kept only crashes likely to be reported to police, and compared Waymo's roughly 50 million driverless miles with about 222 billion miles driven by people in the same places over the same period.",
+    "Per mile, Waymo's cars were involved in 68% fewer such crashes overall and 81% fewer injury crashes. The gap was 76% in Phoenix, 71% in Los Angeles and 35% in San Francisco; in Austin, with a small sample, Waymo's rate was 4% higher. Waymo gave its mileage voluntarily, since companies aren't required to report it.",
+    "This shows that the safety finding doesn't rest only on Waymo's own analysis. It doesn't show that the result holds for other companies or other cities, and IIHS itself called the evidence limited in scale and said the federal reporting system isn't good enough for a large expansion."
    ]
   },
   {

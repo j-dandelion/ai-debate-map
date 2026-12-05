@@ -67,8 +67,8 @@
    "id": "op1a",
    "w": "d",
    "t": "Openness lets the world test and check",
-   "s": 3,
-   "x": "Stripped-down models are the ones defenders most need to study, and they can only do that if the weights are public. Independent researchers can only verify safety claims they can examine. Three providers handle about 88% of US business use of AI through their APIs, and open models reduce that dependence.",
+   "s": 2,
+   "x": "Stripped-down models are the ones defenders most need to study, and they can only do that if the weights are public. Independent researchers can only verify safety claims they can examine. A World Economic Forum opinion piece cites a Menlo Ventures estimate that three providers account for about 88% of US companies' production use of AI through APIs, and argues that open weights let organizations avoid that lock-in.",
    "src": [
     "open_wef"
    ],
@@ -76,11 +76,10 @@
    "cx": "Whether openness makes AI safer through scrutiny or riskier through access.",
    "tk": "It depends on how capable the model is. Open models below the cutting edge have big benefits. For the most capable systems, the argument that release can't be undone is persuasive. Some labs are on each side of this, so check claims against independent sources.",
    "kind": "values",
-   "checked": "2026-11",
-   "why": "A sound verification argument plus market concentration data.",
+   "checked": "2026-12",
    "body": [
     "This reply answers the worry that once a model's weights (its learned settings) are released, its safeguards can be stripped out and the release can't be taken back. It doesn't deny that. It says openness is also what lets outsiders test and check these systems.",
-    "It makes two points about checking. Stripped-down models are the ones defenders most need to study, and they can only study them if the weights are public. More broadly, independent researchers can verify only the safety claims they can examine. Its third point is about power. A World Economic Forum piece on open-weight AI and tech sovereignty says three providers handle about 88% of US business use of AI through their APIs. It also says open models reduce that dependence.",
+    "It makes two points about checking. Stripped-down models are the ones defenders most need to study, and they can only study them if the weights are public. More broadly, independent researchers can verify only the safety claims they can examine. Its third point is about power. A September 2026 World Economic Forum opinion piece, by an AI governance lead at an open-model company, cites a Menlo Ventures estimate that three providers account for about 88% of production use of AI through APIs among US companies. It argues that open weights let organizations compete without depending on a single provider.",
     "This shows that closing models has costs too, both for outside scrutiny and for who controls access. It doesn't show that those benefits outweigh the misuse the parent describes, which depends on how capable a given model is."
    ]
   },
