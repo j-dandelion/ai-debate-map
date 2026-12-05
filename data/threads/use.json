@@ -99,7 +99,13 @@
    "cx": "Whether everyday use is the price of the breakthroughs or a separate choice.",
    "tk": "The critic's distinction is persuasive. You can be very pro-AI for science and still think some consumer products aren't worth what they cost. That's a more precise position than just 'pro' or 'anti'.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the big benefits of AI, such as protein folding and security scanning, don't depend on anyone generating images, so a critic can support AI for science and still object to consumer products.",
+    "The reply says the two are linked by money. Consumer subscriptions and business sales can help fund computing power and research labs. On this view, everyday use helps pay for the research, so refusing consumer AI also withdraws a little support from the breakthroughs.",
+    "The link is loose, though. A lab could fund science in other ways, so consumer money is not the only route. Even where consumer money does reach research, the connection runs through company choices that a user doesn't control.",
+    "This shows that consumer AI and scientific AI are not fully separate businesses. It doesn't show that any one person's use is needed for the science, or that supporting the research requires using every consumer product. A person can back AI for science and still judge some consumer uses not worth their cost."
+   ]
   },
   {
    "id": "o2",
@@ -152,7 +158,12 @@
    "cx": "Whether ethics is mostly about keeping your own hands clean or about changing the system.",
    "tk": "Using AI thoughtfully while backing guardrails seems more effective than abstaining. People who abstain aren't necessarily irrational, though. They're choosing a different lever.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that 'I'm just one person' excuses every shared harm, from littering to not voting, because everyone saying it adds up to the whole.",
+    "The reply accepts that small choices add up, and asks which choices add up to the most. On this view, laws, company decisions and where large sums of money go shape how AI is built and used more than one person's abstaining does. On this view, someone who cares about AI's harms will do more by supporting better rules, pressing employers and institutions on how they buy and use AI, and using the tools thoughtfully than by refusing them. Voting is a useful comparison. Each voter's choice seems too small to matter, and on this view the better answer to that problem is to take part rather than stay out.",
+    "This shows that personal abstention is not the only lever, and probably not the strongest one. It doesn't show that abstaining is irrational. Some people choose not to use AI as a signal or a form of protest, and the two approaches can be combined. Which lever works best is a question about strategy that this reply doesn't settle."
+   ]
   }
  ]
 }
