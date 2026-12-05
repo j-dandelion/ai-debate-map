@@ -195,7 +195,12 @@
    "cx": "Whether a wrong in how something was made means it can never be used, or means the wrong must be repaired.",
    "tk": "This calls for repair: consent and payment for creators from now on, and compensation where possible. 'Never' would be stronger if repair were impossible. Repair is happening, if slowly; the $1.5B book settlement is one example.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that much of modern life has tainted origins, from medicine built partly on unethical experiments to land taken by force. People usually respond to such wrongs with acknowledgment, compensation and better rules, not by refusing the benefits forever.",
+    "It says the comparison breaks down because the harm isn't over. Unlike those past cases, it says, the scraping of creators' work is still going on: in its account, most creators haven't been paid and companies are still collecting more data. It points to the Copyright Alliance's tracking of AI copyright lawsuits as a sign that the dispute is live. On this view, 'never' is easier to justify against a harm that is still happening than against one in the past.",
+    "This shows why the tainted-origins comparison doesn't fully fit. It doesn't show that refusal is the right response; the wrong could also be met with consent and payment from now on, and some repair, such as the $1.5 billion book settlement, is already under way."
+   ]
   },
   {
    "id": "n2b",

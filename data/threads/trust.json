@@ -203,7 +203,12 @@
    "cx": "Whether AI is moving toward reliably checking what it says before it says it.",
    "tk": "Checking is improving for facts that can be looked up, and much less for judgment calls with nothing to check against. Until that changes, verify what matters.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the fix for made-up answers is known, since OpenAI's own researchers found a model trained to admit uncertainty declined 52% of the questions on one hard quiz instead of guessing.",
+    "It says better test results haven't yet carried over to real use. On a 2026 benchmark of hard real-world questions, reported by The Decoder, the best setup tested, Anthropic's Claude Opus 4.5 with web search, still got about 30% wrong, and about 60% without search. Court filings with invented citations kept appearing into 2026, according to the UIC Law Library's tracking of sanctions.",
+    "This shows that confident errors remain common even in the best systems tested. It doesn't show that the training fix fails, only that it hasn't closed the gap yet; checking may also improve sooner for facts that can be looked up than for judgment calls with nothing to check against."
+   ]
   },
   {
    "id": "tr2a2",
