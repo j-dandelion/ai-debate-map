@@ -2838,5 +2838,9 @@
  "jcurve": {
   "title": "Brynjolfsson, Rock and Syverson: The productivity J-curve, how intangibles complement general purpose technologies (AEJ: Macroeconomics, 2021)",
   "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20180386"
+ },
+ "c2pa": {
+  "title": "C2PA: Coalition for Content Provenance and Authenticity, Content Credentials standard",
+  "url": "https://c2pa.org/"
  }
 }

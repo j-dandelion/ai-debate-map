@@ -317,18 +317,21 @@
    "id": "d3",
    "w": "d",
    "t": "AI also helps detect and debunk fakes",
-   "s": 1,
+   "s": 2,
    "x": "Detection tools, fact-checking assistants and standards that track where content came from.",
-   "src": [],
+   "src": [
+    "c2pa",
+    "stanford_factcheck_rag26"
+   ],
    "n": [
     "d3a",
     "d2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that AI floods the world with fakes. The parent lists deepfake scams, fake news, cloned voices and nonconsensual sexual images.",
-    "The reply says AI also helps detect and debunk fakes, through detection tools, fact-checking assistants and standards that track where content came from.",
-    "Two replies below respond to it. One says fact-checking AI can't be assumed safe: detection keeps lagging behind generation, and researchers testing AI tools in 2026 found that models sometimes suggested ways around their own election safeguards. The other says debunking doesn't undo nonconsensual sexual deepfakes, because the harm is the image itself, and it cites Grok being used in January 2026 to make sexualized images of real women and girls at huge scale."
+    "The reply says AI also helps detect and debunk fakes. Part of the answer is provenance rather than detection: an open standard for recording where a picture or video came from and how it was edited, known as Content Credentials. Its coalition, C2PA, lists Adobe, Google, Meta, Microsoft, OpenAI, the BBC and TikTok among its steering committee members, by its own account. Another is AI that helps check claims. A Stanford team tested 15 models on more than 6,000 PolitiFact claims: working from their own knowledge they scored poorly, but given a curated database of fact-checks, the best setup reached a score of 0.90, up from 0.27, on the study's accuracy score (macro F1). On this view, the same technology that makes fakes can help catch them.",
+    "This shows that the tools exist and can work when fed good evidence. It doesn't show they keep pace with fakes. The fact-checking gain depended on fact-checks people had already written, and Content Credentials, by design, need publishers and platforms to attach and display them. The replies below press on the limits: AI fact-checkers have their own failures, and debunking doesn't undo a sexual deepfake, whose harm is the image itself."
    ]
   },
   {
