@@ -125,7 +125,12 @@
    "s": 2,
    "cx": "Whether depending on foreign-owned AI infrastructure is an acceptable trade for access.",
    "tk": "Renting is a sensible start. But control over a resource everyone needs has turned into leverage before, as with oil, and the Oxford researchers make the same comparison.",
-   "kind": "values"
+   "kind": "values",
+   "body": [
+    "This reply answers the point that countries can rent computing instead of building it, since few countries make their own chips or airplanes either and cloud access lets anyone use top models.",
+    "It says renting means depending on someone else. According to Brookings, Africa and Latin America together have about 3% of the world's AI computing capacity, so their data is mostly processed abroad, under foreign companies and laws. A Kenyan startup building African-language models says it has to rent servers far away. Vili Lehdonvirta, one of the Oxford researchers behind a 2025 study of where AI data centers sit, has compared countries that produce computing power to oil producers.",
+    "This shows that renting carries a dependence on foreign companies and laws. It doesn't show that building local capacity would be affordable for most countries, or that it would remove every outside dependence."
+   ]
   },
   {
    "id": "gs3",

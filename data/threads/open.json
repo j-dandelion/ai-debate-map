@@ -126,7 +126,12 @@
    "cx": "Whether openness spreads power or just moves it.",
    "tk": "Both arguments have force. Because computing power is so concentrated, openness helps less than its supporters hope, but more than nothing.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that keeping the best AI behind a few companies' walls gives those companies enormous control, so open models spread power out.",
+    "It says openness moves power rather than spreading it. Dario Amodei, chief executive of Anthropic, argued in August 2026, as The New Stack reported, that releasing a model's weights (the trained numbers that make it work) shifts power to whoever has the most chips rather than spreading it out. Anthropic does not release its main models openly, so Amodei is arguing for his own company's approach. On this view, open weights help those who already have the hardware most.",
+    "This shows that openness alone doesn't remove the advantage of concentrated computing power. It doesn't show that open models help no one, or how much they help where computing is scarce."
+   ]
   }
  ]
 }
