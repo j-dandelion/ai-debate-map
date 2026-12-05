@@ -473,7 +473,7 @@
   {
    "id": "x4",
    "w": "d",
-   "t": "The takeover scenario is speculative next to harms we can see",
+   "t": "The takeover scenario is speculative next to harms already visible",
    "s": 2,
    "x": "Unlike bias, labor disruption and deepfakes, extinction rests on untested assumptions about future systems having goals of their own, and talking it up conveniently makes AI sound more powerful than it is.",
    "src": [],
@@ -516,7 +516,7 @@
     }
    ],
    "body": [
-    "This reply answers the view that the takeover scenario is speculative next to harms we can already see, such as bias, labor disruption and deepfakes. It says the choice is a false one: the same oversight helps with both, and serious misuse is already happening.",
+    "This reply answers the view that the takeover scenario is speculative next to harms already visible, such as bias, labor disruption and deepfakes. It says the choice is a false one: the same oversight helps with both, and serious misuse is already happening.",
     "Its first point is about tools. Testing, audits and legal liability can address both today's bias and tomorrow's more capable systems, so attention to one need not take from the other. Its second point is a case. Anthropic reported that a group it assessed as state-sponsored used an AI agent to carry out most of a cyber-espionage campaign against about 30 targets. That account comes from the company whose model was used.",
     "This shows that present harms and future risks can be addressed with one set of tools, and that AI agents are already being misused against real targets. It doesn't show that the takeover scenario itself is likely, which is what the parent doubts."
    ]
