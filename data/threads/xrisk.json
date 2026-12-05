@@ -478,7 +478,7 @@
    "id": "x4a",
    "w": "c",
    "t": "It's not either/or",
-   "s": 3,
+   "s": 2,
    "x": "The same oversight, like testing, audits and liability, helps with harms now and later. And serious misuse is already here: a group Anthropic assessed as state-sponsored used an AI agent to carry out most of a cyber-espionage campaign against about 30 targets.",
    "src": [
     "espionage"
@@ -488,13 +488,17 @@
    "tk": "They support each other. 'It's hype' and 'it's a real risk' can both be true.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Shows the same oversight helps with both, with a real misuse incident.",
    "by": "People worried about extinction risk",
    "xr": [
     {
      "to": "hp2",
      "note": "“Present and future risks aren't rivals”, in the “\"AI doom talk is marketing\"” debate."
     }
+   ],
+   "body": [
+    "This reply answers the view that the takeover scenario is speculative next to harms we can already see, such as bias, labor disruption and deepfakes. It says the choice is a false one: the same oversight helps with both, and serious misuse is already happening.",
+    "Its first point is about tools. Testing, audits and legal liability can address both today's bias and tomorrow's more capable systems, so attention to one need not take from the other. Its second point is a case. Anthropic reported that a group it assessed as state-sponsored used an AI agent to carry out most of a cyber-espionage campaign against about 30 targets. That account comes from the company whose model was used.",
+    "This shows that present harms and future risks can be addressed with one set of tools, and that AI agents are already being misused against real targets. It doesn't show that the takeover scenario itself is likely, which is what the parent doubts."
    ]
   },
   {
