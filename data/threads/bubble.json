@@ -334,7 +334,12 @@
    "n": [],
    "cx": "Whether households will be shielded from the costs of power built for data centers that never arrive.",
    "kind": "prediction",
-   "tk": "The tools exist and are spreading quickly. Whether ordinary customers are protected will depend on how strictly each state writes and enforces them, so it will vary a lot by where you live."
+   "tk": "The tools exist and are spreading quickly. Whether ordinary customers are protected will depend on how strictly each state writes and enforces them, so it will vary a lot by where you live.",
+   "body": [
+    "This reply answers the point that electricity customers are getting protections from data-center costs, such as Ohio's large-load tariff, which makes data centers pay for a minimum share of the power they reserve.",
+    "It says those protections are uneven. Many of them are pledges by the industry, and others are rules that differ from state to state. A 2026 Brookings analysis argued that the industry's pledge to protect electricity customers still needs enforcement through utility commissions and state legislatures. On this view, a customer's protection depends on where they live and how strictly their state acts.",
+    "This shows that the safeguards are not yet consistent or binding everywhere. It doesn't show that customers in states without them are already paying more, or how quickly other states will follow Ohio."
+   ]
   }
  ]
 }

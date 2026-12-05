@@ -247,7 +247,12 @@
    "cx": "Whether being new justifies more scrutiny than older uses get.",
    "tk": "Some extra scrutiny for new, fast-growing demand is reasonable. Treating AI as uniquely evil while ignoring older uses isn't.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the question of why AI's energy use should be singled out when streaming, gaming, crypto, air conditioning and holiday lights use energy too.",
+    "It gives two reasons. The first is timing: new demand deserves extra scrutiny because there is still time to choose how it is built and powered. The second is speed. The International Energy Agency expects data-center use to grow more than four times faster than electricity use in every other sector.",
+    "This shows a reason to pay attention to AI's energy use now, while choices about it are still open. It doesn't show that AI's energy use is worse than older uses, and the IEA figure is a forecast."
+   ]
   },
   {
    "id": "e4",
