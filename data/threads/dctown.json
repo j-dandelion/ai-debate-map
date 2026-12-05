@@ -100,7 +100,7 @@
    "id": "dc2a",
    "w": "d",
    "s": 1,
-   "t": "Related tech jobs grow over time",
+   "t": "Related jobs grew over a decade",
    "x": "The same study found data-processing jobs in those counties rose 56% over a decade, and telecom jobs 43%.",
    "src": [
     "brookings_dcjobs"
@@ -109,7 +109,12 @@
    "checked": "2026-12",
    "cx": "Whether a few hundred jobs and a tax base justify the land, power and water a data center takes.",
    "tk": "By the study's own numbers, the jobs case is modest. The stronger case for a town is tax revenue, so pitches that lead with jobs tend to oversell.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers the finding that a county's first large data center adds roughly 100 to 200 jobs in a typical case, with no rise in local wages.",
+    "It points to a longer-term trend in the same Brookings study of about 1,500 US data centers. Over a decade, data-processing jobs in those counties rose 56%, and telecom jobs 43%. On this view, a data center can draw related work to a county over time, beyond the jobs inside the building.",
+    "This shows some growth in related jobs over a decade. It doesn't show how many jobs that is in absolute terms, or that the data center caused it. By the study's own numbers, the jobs case remains modest."
+   ]
   }
  ]
 }

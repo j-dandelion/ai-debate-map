@@ -225,7 +225,12 @@
    "s": 2,
    "cx": "Whether people will keep up skills they no longer need day to day.",
    "tk": "Deskilling is real in principle, and the evidence so far is thin. The bigger question is whether institutions will make room for practice once AI makes it look inefficient.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the finding that experienced doctors at four Polish clinics found fewer precancerous growths in exams done without AI, about 22% instead of 28%, after an AI polyp detector came into use.",
+    "It questions how much one study can show. The research, published in Lancet Gastroenterology & Hepatology in 2025, looked back at records from four clinics; it wasn't a trial, so other changes during the same period could explain the drop. It also points to a remedy: fields that depend on automation can keep skills alive by requiring regular practice without it.",
+    "This shows that the evidence for skill loss is still thin. It doesn't show that skill loss isn't happening, and it leaves open whether institutions will keep making room for practice once AI makes that practice look inefficient."
+   ]
   },
   {
    "id": "fa2",
