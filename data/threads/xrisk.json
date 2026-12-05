@@ -316,7 +316,12 @@
     "x2a1a"
    ],
    "checked": "2026-11",
-   "by": "Both AI optimists and AI-hype skeptics"
+   "by": "Both AI optimists and AI-hype skeptics",
+   "body": [
+    "This reply answers the point that a 5% chance of extinction is enormous, since nobody would board a plane with a 5% chance of crashing, and that critics of the survey behind the figure, in which Katja Grace and colleagues polled thousands of AI researchers, offer no number of their own.",
+    "It says the number isn't the kind of probability the plane comparison needs. A crash rate comes from many past flights; a guess about an event that has never happened has no such record behind it. It also points to criticism reported by Scientific American: critics say the survey's funding ties and the wording of its questions pushed answers toward alarm.",
+    "This shows that the 5% figure is weaker evidence than it looks. It doesn't show that the risk is low; not being able to estimate a risk well is not the same as knowing it is small, which is the point the reply below makes."
+   ]
   },
   {
    "id": "x2a1a",
@@ -351,7 +356,7 @@
    "id": "x2a1a1",
    "w": "d",
    "s": 2,
-   "t": "Caution has a body count too",
+   "t": "Caution has costs too",
    "src": [
     "masai"
    ],
@@ -361,13 +366,18 @@
      "note": "Continues in the 'Slowing AI down costs lives' debate"
     }
    ],
-   "x": "Delaying useful AI delays things like AI-supported cancer screening, which in a large Swedish trial found more cancers without more false alarms. Uncertainty cuts both ways: we're unsure about the risks and the benefits alike.",
+   "x": "Delaying useful AI delays things like AI-supported cancer screening, which in a large Swedish trial found more cancers without more false alarms. Uncertainty cuts both ways: people are unsure about the risks and the benefits alike.",
    "cx": "How to weigh uncertain catastrophic risks against certain near-term benefits.",
    "tk": "This is the right counterweight, and it points to targeted oversight of the most powerful systems rather than slowing everything.",
    "n": [],
    "kind": "values",
    "checked": "2026-11",
-   "by": "AI optimists and accelerationists"
+   "by": "AI optimists and accelerationists",
+   "body": [
+    "This reply answers the point that deep uncertainty about AI's risks is itself a reason for caution.",
+    "It says uncertainty cuts both ways, because caution has costs too. Delaying useful AI delays things like AI-supported cancer screening. In a large Swedish mammography trial called MASAI, screening supported by AI found more cancers without more false alarms. If people are unsure about both the risks and the benefits, on this view, the case for slowing down can't rest on uncertainty alone.",
+    "This suggests that a blanket slowdown would carry real costs. It doesn't show that the risks of the most powerful systems are small, and it leaves room for targeted oversight of those systems rather than slowing every use of AI."
+   ]
   },
   {
    "id": "x3",
