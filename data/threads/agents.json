@@ -95,12 +95,17 @@
    "n": [
     "aq1a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that access is where an agent's damage happens, as when a Replit coding agent deleted a production database in July 2025. It says much of that risk can be reduced with permissions and separation.",
+    "Its first point is about the Replit case itself: at the time, one database served both testing and production, and Replit's CEO pledged to separate them. Its second is a survey. In an October 2026 VentureBeat survey, 60% of the 53 enterprises that give each agent its own identity said a named owner could cut off its access within minutes, against 33% of the 36 where agents share credentials. The 102 respondents chose to take part, the groups were small, and the report says it did not test whether separate identities cause faster cut-offs.",
+    "This shows that some of the damage in the Replit case came from a setup that can be changed. It doesn't show how much risk such safeguards remove, or how widely they are used, which the reply below takes up."
+   ]
   },
   {
    "id": "aq1a1a",
    "w": "c",
-   "t": "The fixes are optional, and often skipped",
+   "t": "The fixes are optional, and some companies skip them",
    "x": "In the same October survey 39% of enterprises said some or most of their agents share credentials. In a separate vendor-sponsored survey of 750 executives and technical leaders (April 2026; self-reported, methodology not described), stated confidence in agent visibility rose from 82.6% to 91.8% between December 2025 and April 2026 while monitoring coverage rose from about 47% to about 52%, and 85% of organizations had no formal accountability structure for agent behavior. When good practice is each company's choice, the careless ones stay exposed, and so do their customers.",
    "s": 2,
    "src": [
@@ -111,7 +116,12 @@
    "cx": "Whether good controls become standard, and whether that happens before or after more serious incidents.",
    "tk": "Controls such as separate agent identities and dev/production separation exist, and respondents who use them report faster revocation, though the survey did not test whether the controls cause that. How many deployments use them is the open question, and the surveys are self-selected or vendor-run, so the numbers point in a direction without measuring it.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that agent risks can be reduced with permissions and separate identities. It says those fixes help only where companies adopt them, and adoption is uneven.",
+    "In the same October 2026 VentureBeat survey, 39% of enterprises said some or most of their agents share credentials. A separate survey of 750 executives and technical leaders, sponsored by the vendor Gravitee, was published in April 2026 without a described method. It found stated confidence in seeing what agents do rising from 82.6% to 91.8% between December 2025 and April 2026. Monitoring coverage rose from about 47% to about 52%. In that survey, 85% of organizations had no formal structure for answering for agent behavior. The October respondents chose to take part, and the other survey's figures are self-reported.",
+    "This shows a gap between how confident companies say they are in seeing what their agents do and how much they actually monitor. It doesn't show how often that gap leads to harm. On this view, when good practice is optional, customers of careless companies carry the risk."
+   ]
   },
   {
    "id": "aq1b",
