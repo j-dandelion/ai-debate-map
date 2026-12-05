@@ -696,7 +696,8 @@
    "t": "That math leaves out everyone not yet born",
    "x": "Bostrom's model deliberately counts only people alive today. His 2003 paper found that, counting future generations, even very long delays could in theory be worth it if they lower the risk. Eliezer Yudkowsky and Nate Soares, whom the paper describes as seeing near-certain doom, call for a global ban.",
    "src": [
-    "bostrom_timing"
+    "bostrom_timing",
+    "bostrom_aw"
    ],
    "n": [],
    "checked": "2026-12",
