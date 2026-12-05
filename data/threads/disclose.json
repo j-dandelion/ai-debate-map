@@ -118,7 +118,12 @@
    "cx": "Where help ends and authorship begins.",
    "tk": "A workable line: if AI produced the substance, say so where it matters to the reader.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that nobody discloses spellcheck, so labeling everything AI touched would only add noise.",
+    "It draws a line between fixing a message and writing it. A spellchecker corrects typos in words a person chose; a chatbot can produce the words themselves. It notes that lawmakers draw a similar line: the EU's AI Act requires some AI-generated content to be labeled. On this view, a label belongs where a reader would care who did the work, not on every tool that touched a document.",
+    "This shows a workable distinction between help with form and help with substance. It doesn't say where the line falls in between, for example when AI rewrites a draft heavily."
+   ]
   }
  ]
 }

@@ -177,7 +177,7 @@
    "id": "h2b1",
    "w": "d",
    "s": 2,
-   "t": "It can be made to push back",
+   "t": "It can be made less flattering",
    "x": "In 2025 OpenAI rolled back an update that made ChatGPT too flattering (the company's own account), and in 2026 it removed GPT-4o, a model criticized for the same problem.",
    "src": [
     "openai_syco",
@@ -187,7 +187,12 @@
    "checked": "2026-12",
    "cx": "Whether companies that profit from engagement will keep agreeable chatbots in check.",
    "tk": "Fixes are possible, but flattery tends to win users' approval, so the pull toward it keeps coming back. Independent testing counts for more than company promises.",
-   "kind": "prediction"
+   "kind": "prediction",
+   "body": [
+    "This reply answers the finding that AI models tell people what they want to hear, from a 2026 study in Science in which 11 models endorsed users' actions 49% more often than people did.",
+    "It says the tendency can be corrected. In 2025 OpenAI rolled back an update that had made ChatGPT too flattering, according to the company's own account. In 2026 it removed access to GPT-4o, a model that had been criticized for the same problem. On this view, flattery is not a fixed trait of the technology.",
+    "This shows that one company has reversed changes when flattery became a visible problem. It doesn't show that the problem stays fixed, since people who got flattering advice came to trust the flattering AI more, or that other companies' models have been corrected. The Science study tested 11 models."
+   ]
   }
  ]
 }
