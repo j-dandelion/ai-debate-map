@@ -46,13 +46,13 @@
    "body": [
     "This reply answers the claim that AI lets anyone start a business. The parent says one person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
     "The reply says that if anyone can do it, it's worth less. It says that when everyone has the same tools, the work gets cheaper and more crowded, and that on freelance platforms, demand for easily automated writing and coding jobs fell sharply after ChatGPT arrived.",
-    "The reply below says the advantage moves to judgment and taste. It says that on Upwork, high-value contracts did better while cheap, repetitive work shrank, and that knowing what to build, and for whom, still matters."
+    "The reply below says the advantage moves to knowing what to build. It says that on Upwork, high-value contracts did better while cheap, repetitive work shrank, and that knowing what to build, and for whom, still matters."
    ]
   },
   {
    "id": "sb1a",
    "w": "d",
-   "t": "The advantage moves to judgment and taste",
+   "t": "The advantage moves to knowing what to build",
    "s": 2,
    "x": "On Upwork, high-value contracts did better while cheap, repetitive work shrank. Knowing what to build, and for whom, still matters.",
    "src": [
@@ -62,7 +62,12 @@
    "cx": "Whether cheap tools lift everyone or just crowd the field.",
    "tk": "Both happen: more people can start, and simple offerings quickly become commodities. The lasting advantage is knowing a customer's problem well.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that when everyone has the same AI tools, work gets cheaper and more crowded, as a Management Science study found when demand for easily automated freelance writing and coding fell after ChatGPT arrived.",
+    "It says the value moves rather than disappears. Upwork's own research on its platform found that high-value contracts did better while cheap, repetitive work shrank. Upwork runs the marketplace, so these are its own figures. On this view, what AI makes cheap is the routine part of the job; knowing what to build, and for whom, still matters.",
+    "This shows that some work gains value as other work loses it. It doesn't show that the people who lost the cheap work are the ones who gained the high-value contracts, or that most small businesses can move up."
+   ]
   },
   {
    "id": "sb2",

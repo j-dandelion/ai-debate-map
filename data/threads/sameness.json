@@ -84,7 +84,7 @@
    "body": [
     "This reply answers the claim that AI can lift individual creativity. The parent cites an experiment published in Science Advances in which writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
     "The reply says the gains don't reach speakers of smaller languages. It says the gains aren't evenly shared, that models perform much worse in many African and other less-documented languages, so their speakers get worse tools, and that online content tilts further toward English.",
-    "The reply below says that gap is closing. It says researchers are building test sets and data for dozens of African languages and newer models do better on them, though still well behind English."
+    "The reply below says performance in these languages is improving. It says researchers are building test sets and data for dozens of African languages and newer models do better on them, though still well behind English."
    ],
    "xr": [
     {
@@ -96,7 +96,7 @@
   {
    "id": "sm2a",
    "w": "d",
-   "t": "That gap is closing",
+   "t": "Performance in these languages is improving",
    "s": 2,
    "x": "Researchers are building test sets and data for dozens of African languages, and newer models do better on them, though still well behind English.",
    "src": [
@@ -106,7 +106,12 @@
    "cx": "Whether AI will narrow or widen the gap between big and small languages.",
    "tk": "Both forces are real. Without deliberate investment in smaller languages, the gap will likely persist.",
    "kind": "prediction",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that AI's gains don't reach speakers of smaller languages, since models perform much worse in many African and other less-documented languages.",
+    "It says performance in these languages is improving. Researchers are building test sets and data for dozens of African languages, and AfroBench found newer models doing better on them. They are still well behind their performance in English. On this view, the problem is now being measured language by language, which is the first step to fixing it.",
+    "This shows that performance in African languages is improving and that the tools to track it exist. It doesn't show that the gap will close; without deliberate investment in smaller languages, it may persist even as every language improves."
+   ]
   },
   {
    "id": "sm3",
