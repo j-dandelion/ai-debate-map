@@ -102,15 +102,18 @@
    "t": "Every supply chain has this problem",
    "s": 2,
    "x": "Low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules instead of anything peculiar to AI.",
-   "src": [],
+   "src": [
+    "ilo_trends26"
+   ],
    "n": [
     "l2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI runs on exploited workers. The parent says labeling and content moderation are outsourced to places like Kenya, and that a Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
-    "The reply says every supply chain has this problem. It says low pay for hard labor runs through many global supply chains, so the fix is pay floors and contract rules instead of anything peculiar to AI.",
-    "The reply below says to agree and push on all of them. It says the consistent position is to demand standards across every supply chain, and argues that paying the workers who train AI systems fairly would cost AI companies little."
+    "This reply answers the claim that AI runs on exploited workers, where a Time investigation found workers in Kenya screening disturbing material for an OpenAI contractor for under $2 an hour.",
+    "The reply says every supply chain has this problem. Low pay is widespread. The International Labour Organization's Employment and Social Trends 2026 report says nearly 300 million workers live in extreme poverty, earning less than $3 a day. It also says 2.1 billion workers were expected to hold informal jobs by 2026, with limited access to social protection, rights at work and job security. On this view, data labeling and moderation are one more case of a familiar pattern, and the fix is the familiar one: pay floors, contract rules and labor standards, rather than anything peculiar to AI.",
+    "The reply below agrees and draws a different conclusion: if the problem is everywhere, the consistent position is to demand standards in every supply chain, AI's included.",
+    "This shows that low pay for hard work is not unique to AI. It doesn't show that AI's supply chain is no worse than others, or that the problem is less pressing because it is common; the ILO figures are global and say nothing about AI data work in particular."
    ]
   },
   {
