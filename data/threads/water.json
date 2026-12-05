@@ -185,7 +185,7 @@
    "w": "d",
    "s": 2,
    "t": "On site, all data centers combined use far less water than golf courses or lawns",
-   "x": "Lawrence Berkeley National Laboratory estimated that US data centers directly consumed about 17 billion gallons of water in 2023, roughly 48 million gallons a day. The golf industry's 2024 survey puts US golf course irrigation at about 531 billion gallons a year, or about 1.45 billion a day, and EPA puts residential outdoor water use, mainly lawn and garden watering, at 8 to 9 billion gallons a day. These counts leave out the water used at power plants to generate data centers' electricity, which the lab put at about 211 billion gallons in 2023.",
+   "x": "Lawrence Berkeley National Laboratory estimated that US data centers directly consumed about 17 billion gallons of water in 2023, roughly 47 million gallons a day. The golf industry's 2024 survey puts US golf course irrigation at about 531 billion gallons a year, or about 1.45 billion a day, and EPA puts residential outdoor water use, mainly lawn and garden watering, at 8 to 9 billion gallons a day. These counts leave out the water used at power plants to generate data centers' electricity, which the lab put at about 211 billion gallons in 2023.",
    "by": "AI companies and data-center developers; some water analysts",
    "src": [
     "lbnl_dc",
