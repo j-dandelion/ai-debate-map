@@ -153,7 +153,12 @@
    "n": [
     "w2a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that communities push back, so the system works: in the first three months of 2026, local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
+    "The reply says that kind of pushback comes late and protects few people in advance. Each of those projects had to be fought separately, by residents who showed up at zoning meetings. Places with fewer people able to organize, or less warning, may not get the same result. On this view, a system that relies on communities blocking projects one at a time is different from rules that check water supply before anything is approved, and only the second counts as protection.",
+    "This shows that local opposition is a check that depends on who is paying attention, not a safeguard. It doesn't show that rules made in advance are missing everywhere. The reply below says some states have started moving water checks to before approval, so how far this gap remains depends on where a project is built."
+   ]
   },
   {
    "id": "w2a1",
@@ -235,7 +240,12 @@
    "n": [
     "w3a1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that comparisons of data centers with golf courses and lawns leave out water used at power plants, local supply and growth. It speaks to water used on site; the reply below takes up the power plants.",
+    "The reply says newer cooling designs can cut water use on site. In closed-loop systems the water or other fluid stays sealed in pipes, so nearly all of it is reused, according to Data Center Knowledge. Microsoft says its newest standard sends liquid straight to each chip in a closed loop with no evaporation. It says that on its hottest days it switches to evaporative cooling, where part of the water evaporates, and that the water cycles through the system two to five times before the rest is typically sent to the local wastewater plant. It also says it uses recycled or reclaimed water where available. These are Microsoft's own statements about its own sites.",
+    "This shows that high on-site water use is a design choice that can be reduced. It doesn't show that most data centers have made that choice. Data Center Knowledge reports that most still use evaporative cooling and don't reuse their water, largely because of how those systems work, and that sealed systems cost more to build and often use more electricity. The reply below says that extra power has its own water cost at the power plant."
+   ]
   },
   {
    "id": "w3a1a",
