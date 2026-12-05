@@ -130,7 +130,13 @@
    "cx": "How much weight to give the track record of tech panics compared with the details of this technology.",
    "tk": "The track record is a fair starting point, and it does lean toward 'mostly overblown.' But the analogy is weakest exactly where AI is new: how fast it's moving, how many kinds of work it touches, and that it can act on its own.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that novels, radio, comics, video games and the internet all set off moral panics, and that most of those fears didn't come true.",
+    "The reply says some panics were right. Worries about social media were waved off as panic in their time too, and its effects on attention, on teenagers and on the spread of misinformation are now mainstream concerns. A track record of past panics tells people how often alarm has been overblown. It can't say whether this particular alarm is. Each case has to be judged on what the technology actually does.",
+    "The reply also points to where the comparison is weakest. AI is moving faster than earlier media, touches many kinds of work at once, and can act on its own. The comparison is weakest where those features are new.",
+    "This shows that 'it's just another panic' can't settle the question by itself. It doesn't show that the current fears are right. The track record still leans toward fears being overblown, and the reply grants that it is a fair starting point."
+   ]
   },
   {
    "id": "m2",
@@ -335,7 +341,12 @@
    "tk": "Both sides have a point. The loss is real and deserves support, but 'my work matters to me' doesn't on its own give anyone a veto.",
    "n": [],
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that the real objection to AI is often about meaning: losing a craft, being replaced, or being treated as raw material. The parent says these are claims about values, not mistakes.",
+    "The reply accepts that the loss is real and says it still can't bind everyone else. Weavers, scribes and typesetters all lost crafts to machines. Societies have often helped people through those changes, with retraining or support, but they didn't ban looms or printing presses so that the old craft could stay paid. On this view, the fact that work matters deeply to the people who do it is a reason to support them. It isn't a reason to stop others from using a tool that helps them.",
+    "This shows that 'my work matters to me' doesn't, on its own, give anyone a veto over a technology. It doesn't show that the loss should simply be accepted. Past transitions were often hard on the people who lived through them, and how much support is owed to people losing a craft is a fair question that this reply leaves open."
+   ]
   },
   {
    "id": "m3a2",

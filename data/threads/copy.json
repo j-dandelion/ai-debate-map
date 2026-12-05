@@ -246,7 +246,12 @@
    "cx": "Whether copyright's old lines fit a tool that can mass-produce a style.",
    "tk": "Legally the defender is right. Ethically, 'technically allowed' is cold comfort to a living artist whose name has become a prompt.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that a model, unlike a human artist, can compete with all its sources at once, for free and on demand, and that fair-use law weighs harm to the original's market.",
+    "The reply says competition isn't copying. Copyright protects specific works, such as a particular drawing or article. On this view, it doesn't protect a style, a genre or a way of working. Imitating a style is how genres form, and human artists have always competed with the people who influenced them. A cheaper source of similar work can hurt an artist's income without infringing anything. On this view, the market harm that fair use asks about is harm from copies of the work itself, not from new work in the same style.",
+    "This shows that, under current law, imitating a style is generally not infringement. It doesn't settle whether that line still fits a tool that can mass-produce a living artist's style on request. Courts and lawmakers may yet draw new lines."
+   ]
   },
   {
    "id": "c3",
@@ -277,15 +282,23 @@
   {
    "id": "c3a",
    "w": "c",
-   "t": "The deals go to big rights-holders instead of individuals",
+   "t": "Most deals go to big rights-holders, not individuals",
    "s": 2,
    "x": "A record label or stock agency gets paid. The independent illustrator or blogger whose work was scraped doesn't. And opting out after the fact isn't consent.",
-   "src": [],
+   "src": [
+    "bartz"
+   ],
    "n": [],
    "cx": "Whether consent can be given after the fact, and on someone's behalf.",
    "tk": "Licensing is the right direction. Until it reaches individual creators, the consent critique keeps most of its force.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that licensing deals show the training question is being settled by contract rather than treated as plain theft.",
+    "The reply says the deals go mostly to large rights-holders. A record label, a stock-image agency or a big publisher can negotiate with an AI company and get paid. An independent illustrator or blogger whose work was scraped is not a party to these deals. The reply adds that opting out after training has happened isn't consent: the work has already been used. On this view, licensing settles terms between big companies while leaving most individual creators where they were.",
+    "There is a partial counterexample in the parent's own evidence. The Bartz v. Anthropic settlement was a court settlement rather than a negotiated license, and paid about $3,000 for each of 482,460 pirated books, though it resolved only claims about pirated copies, not the training question.",
+    "This shows that the spread of licensing deals doesn't yet answer, for most creators, the argument that they should have been asked first. It doesn't show that licensing can't reach individuals, through shared licensing schemes or group settlements, and whether it will is still open."
+   ]
   },
   {
    "id": "c4",
