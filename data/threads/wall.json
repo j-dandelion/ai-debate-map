@@ -195,15 +195,17 @@
    "t": "New methods keep taking over",
    "s": 2,
    "x": "When plain scaling slowed, reasoning models and agents took over. So far, a wall for one technique has sent the field on a detour without stopping it.",
-   "src": [],
+   "src": [
+    "epoch_eci"
+   ],
    "n": [
     "wl2a"
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the claim that AI progress is hitting a wall by pointing to what happened when one method slowed. When plain scaling, making models bigger, paid off less, reasoning models and agents took over. The reply says that so far a wall for one technique has sent the field on a detour without stopping it.",
-    "The argument is from track record: when plain scaling slowed, other methods took its place, so the reply treats a limit on one technique as a detour the field routes around.",
-    "The reply below says this reasoning has a history on the other side: earlier AI booms in the 1970s and 1980s ended in 'AI winters' when promises outran results, and confidence that a new trick will always turn up is not itself evidence."
+    "This reply answers the question of whether AI progress is hitting a wall. The opening notes that since 2024 critics have argued bigger models pay off less, while others point to measures that keep climbing.",
+    "The reply grants that plain scaling, making models bigger and training them on more data, has paid off less. Its point is what followed. Labs turned to reasoning models, which work through a problem in steps before answering, and to agents that carry out longer tasks. On Epoch AI's capabilities index, a composite of many benchmarks, progress has run at about 14 points a year since reasoning models arrived, compared with about 6 for models without that step. On this view, a wall for one technique has so far sent the field on a detour rather than stopping it.",
+    "This shows that one method slowing hasn't stopped measured progress so far. It doesn't show that a new method will always turn up, and the reply below points to earlier AI booms that ended in 'AI winters' when promises outran results."
    ]
   },
   {
