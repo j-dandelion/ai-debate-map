@@ -2746,5 +2746,25 @@
  "oup_disclosure26": {
   "title": "Oxford University Press: Supporting researchers to disclose AI use with confidence (Sep 2026)",
   "url": "https://corp.oup.com/news/supporting-researchers-to-disclose-ai-use-with-confidence/"
+ },
+ "stanford_aiei_nov26": {
+  "title": "Stanford Digital Economy Lab: The AI Economic Indicators (Nov 2026)",
+  "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf"
+ },
+ "vanguard_young26": {
+  "title": "Vanguard: What's behind young workers' job struggles (Nov 2026)",
+  "url": "https://workplace.vanguard.com/insights-and-research/perspective/whats-behind-young-workers-job-struggles.html"
+ },
+ "ec_pld": {
+  "title": "European Commission: Liability for defective products",
+  "url": "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en"
+ },
+ "aos_ukjt26": {
+  "title": "A&O Shearman: AI liability under English law, the UKJT legal statement (Jul 2026)",
+  "url": "https://www.aoshearman.com/en/insights/ao-shearman-on-tech/ai-liability-no-regulation-no-caselaw-no-problem-for-english-law-says-the-ukjt"
+ },
+ "gt_china_spc26": {
+  "title": "Greenberg Traurig: China Newsletter 2026 Q3, Supreme People's Court opinions on AI disputes",
+  "url": "https://www.gtlaw.com/en/insights/2026/12/china-newsletter-q3-2026"
  }
 }
