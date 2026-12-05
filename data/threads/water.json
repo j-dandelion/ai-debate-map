@@ -214,7 +214,12 @@
    "n": [
     "w3a1"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the claim that, counted on site, all US data centers use far less water than golf courses or lawns. It says the comparison leaves out three things: water used at power plants, where the water comes from, and how fast data-center use is growing.",
+    "On the first, the Lawrence Berkeley National Laboratory put on-site use at about 17 billion gallons in 2023, but the water used at power plants to supply data centers at about 211 billion, roughly twelve times as much. On the second, a 2026 analysis found golf courses got only about 7 to 9% of their irrigation water from municipal supplies between 2005 and 2024. Data centers mostly draw on local public systems. Lawns are often watered from those systems too, so this point bears more on golf than on lawns. On the third, the lab projects on-site use could double or quadruple by 2028 while golf use is falling, and one analysis that counts power-plant water has data centers passing golf courses by about 2028.",
+    "This shows that the on-site comparison understates data centers' pull on public supplies and its possible growth. It doesn't show how much of the power-plant water comes from stressed local sources, which varies by grid and region."
+   ]
   },
   {
    "id": "w3a1",

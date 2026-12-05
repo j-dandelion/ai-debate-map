@@ -317,7 +317,12 @@
      "note": "Whether AI is speeding up AI research, which would decide if a lead widens."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the objection that the AI race has no clear finish line, since nobody says whether winning means the best model, the widest use or military advantage. It says the finish line, if there is one, is at the frontier: the most capable models and the computing power to build them.",
+    "Its evidence is a May 2026 analysis by JPMorgan Chase's Center for Geopolitics, which found the US still ahead in frontier models and advanced compute. The analysis describes the two countries as making different bets: the US on turning its frontier lead into a lasting advantage, China on adoption, getting AI into wide everyday use. Some supporters of racing add a further step. If AI starts to speed up AI research itself, as a 2026 preprint on automated research considers, an early lead could widen rather than shrink.",
+    "This shows one coherent answer to what winning would mean. It doesn't show that a frontier lead will last, or that it matters more than China's bet on adoption; the self-improvement debate covers whether AI is speeding up its own research."
+   ]
   },
   {
    "id": "rc4a1",
