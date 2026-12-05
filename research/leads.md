@@ -6,7 +6,17 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
-### Start here (Dec 5, 2026, hour run)
+### Start here (Dec 5, 2026, morning run)
+
+Done this run: the rsi source check (every lab figure read against its page), the depth queue (bodies 641 of 641), and from the lists below: bubble_circ, the Bostrom 2003 source, ps3a's figure, ok1's MIT wording, ab1's Goldman time frame, p1a's why, water w3's figure, mc2a1a's title and rehearing date, ok3, ar1a2a and labor l2 sourcing, kd1 (to solid), p2a1 (sourced, summary narrowed), wr4b's tax figures (the $404 billion corporate figure matched no source; replaced with CBO's fiscal 2026 totals), and sources plus template bodies for six favorable moves that had none (aiart ar2a, power k1, productivity pd2a, wall wl2, energy e2 (weak to solid), fakes d3 (weak to solid), capture cp2a), sp1a1's and hp2a's titles.
+
+1. **Strong-move imbalance** (c 60 / d 31 after kd1 moved to solid). Still a question for a person; see the item below from the earlier run.
+2. **Sourcing gaps left:** capture cp0's Heritage source, forced fo2a1 and fo3 (petition and Taiwan figures), wealth wr4b (two points in one move: the definition problem and the shrinking payroll base; its figures now come from CBO's fiscal 2026 summary), privacy p2a1's hedged line that an opt-out "may not stop a company from keeping or reviewing chats" (uncited), dctown dc2a's take line, aiart ar1a2a's "never paid" (still rests only on the Copyright Alliance review, a rights-holder group).
+3. **Unsourced and thin moves (found Dec 5).** 102 moves have no source: 67 favorable, 35 skeptical. Many are values arguments that need none, but some favorable ones make checkable claims (bias b2 "newer models do better", south gs2, power k2, bias b1; on the skeptical side, energy e2a's "most computing goes to chat, code and media"). This asymmetry may feed the strong-move imbalance: a favorable move without evidence can't earn strong. Separately, about 300 older bodies restate their summary and describe the reply below instead of ending on what the move shows and doesn't show; ar2a, k1, pd2a, wl2, e2, d3 and cp2a were upgraded this run as examples.
+4. **Phrasing:** a reviewer noted the bodies lean on the same frame ("This reply answers…", "On this view", "This shows… It doesn't show…"). It is the house template, but a light pass for variety in the middle paragraph would read better. Don't bulk-reword without the owner's go-ahead.
+5. **Review method:** give reviewers verbatim source excerpts, not summaries; with excerpts they caught a misattributed METR figure (1.4x) and conditions dropped from numbers ("by 2026", "extreme poverty"). Without them they can only flag.
+
+### Earlier starting points (Dec 5, 2026, hour run)
 
 Done this run: the listening pass, the sf1a, op1a, hl1a, cn1a and j2a1 flags, the title fixes from the Dec 4 list, and bodies for every opening. See **Done**.
 
@@ -14,7 +24,7 @@ Done this run: the listening pass, the sf1a, op1a, hl1a, cn1a and j2a1 flags, th
 2. **Facts reviewers flagged but couldn't check:** capture cp0's Heritage source, the Gravitee survey base, aiart ar1a2a and forced fo2a1 sourcing, dctown dc2a's take line, forced fo3's petition and Taiwan figures, privacy p1a's why ("defaults are well studied", uncited), race rc3a's Cory testimony wording, milcos mc2a1a's title ("what a vendor does"; the ruling was about Anthropic) and the Oct 13 rehearing date (sourced to a Lawfare opinion piece), psychosis ps3a's schizophrenia figure (which source carries it), xrisk x2a2a's 2003 Bostrom paper (Astronomical Waste) needs its own source entry, labor l2's unsourced supply-chain claim, wealth wr4b (two points in one move; its payroll and corporate tax figures need a year and a country), water w3's LBNL total.
 3. **Bodies still missing on sourced moves:** 6 left (`node scripts/queue.js`). Many are side-c parents whose side-d replies now have bodies (m2b1, m4a1 have them; check rsi, wealth, milcos chains). Also copy c2a could use a reply on the 2025 transformative-use rulings, and bubble_circ links to a category page rather than an article.
 
-### Start here (Dec 4, 2026, hour run)
+### Earlier starting points (Dec 4, 2026, hour run)
 
 0. **Listening pass is due** (`node scripts/scorecard.js` flags it: 4 runs since Dec 1, every 3). See LOOP.md step 2 and record it in research/listening.md before more body units.
 1. **Title fixes reviewers suggested but weren't made in body units.** Titles that promise more than their move shows: smallbiz sb0 ("anyone"), accessibility ac0 ("breakthrough"; a reviewer also suggests strong to solid), connect h2 ("most people", evidence is US teens), never n6a1 ("found better ones"), energy e4a1 and e6a1, e5a1, dctown dc2 ("lasting"), jobs j2a1 (rated strong, but its why now rests on one study and an argument; check the rating), meta m2a1 ("most critics want", plus its summary's "loud online minority" line, which the Pew survey doesn't support; the coherence audit already proposed reframing it). Openings were left matching their debate names; change those only with the debate name.
