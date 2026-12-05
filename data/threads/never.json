@@ -118,7 +118,12 @@
    "cx": "Whether using a product can be wrong in itself, or only matters through the money and demand it sends to its maker.",
    "tk": "This is the strongest form of 'never', a boycott argument that doesn't claim AI is wrong in itself. Boycott arguments are legitimate, but they're about strategy and complicity. They don't make every user a wrongdoer.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that even generative AI has uses that are hard to call wrong, such as describing a photo for a blind person or helping a non-native speaker write a work email.",
+    "The reply agrees those uses aren't wrong in themselves. Its claim is about what each use supports. Every prompt adds demand for a company's product, and often revenue too. The reply says those companies' practices are the problem. Critics point to training on work used without consent, the energy and water used, and the push to replace workers. A boycott works the same way. People who refused to buy goods from a company were not saying the goods were evil. They were refusing to pay the company. On this reading, 'never' is about whom you fund and strengthen.",
+    "This shows that the strongest form of 'never' doesn't need AI to be wrong in itself. It doesn't show that every user is a wrongdoer. A boycott is a strategy, and whether it is the best one depends on whether it can change how the companies behave, which this reply doesn't settle. It also may not apply to models whose use sends no money to a large company."
+   ]
   },
   {
    "id": "n2",
@@ -238,7 +243,12 @@
    "cx": "Whether one person refusing AI is a meaningful lever on how the most advanced AI gets built.",
    "tk": "Refusal is a weak lever here and policy is a strong one. Someone worried about extinction risk is more consistent backing oversight than avoiding a spell-checker.",
    "kind": "facts",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the worry that catastrophic risk from advanced AI can't be fixed later. The parent says the cautious move is not to fuel the race at all, since every user is demand that justifies building the next, bigger model.",
+    "The reply says caution points somewhere else. The risk that worries people comes from training ever more powerful systems, and those choices are made by a few labs and governments. One person skipping a chatbot removes a tiny share of demand. Backing safety rules, such as testing before release or limits on the largest training runs, acts on the decision that matters. On this view, someone who takes extinction risk seriously should spend effort on oversight rather than on personal refusal.",
+    "This shows that personal refusal is a weak lever on how frontier AI gets built. It doesn't show refusal has no effect at all: many people refusing together can shift norms and politics, and that is the case the 'never' side would make. It also doesn't say which safety rules would work."
+   ]
   },
   {
    "id": "n3",
@@ -309,6 +319,11 @@
      "to": "et1",
      "note": "“Consent and payment for training data”, in the “What would make an AI product ethical enough to use?” debate."
     }
+   ],
+   "body": [
+    "This reply answers the point that strikes have demands and an end date, while 'never' sets no conditions, so it can't win anything.",
+    "The reply says many critics do have demands, and they are concrete. Common ones are consent before a person's work is used for training, payment for creators whose work is used, data use that people opt into rather than out of, labels on AI-made content, and protections for workers whose jobs change. Some critics say they would soften their stance when a product meets some of these. On this view, 'never' is shorthand: a slogan that holds the line until the demands are met, as a picket line does.",
+    "This shows that 'never' can be read as a negotiating position with real conditions behind it, which makes it coherent. It doesn't show that everyone who says 'never' means it that way. Some do mean a universal moral rule, which this reply does not defend. It also doesn't show which demands companies will meet."
    ]
   },
   {
