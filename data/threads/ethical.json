@@ -120,7 +120,7 @@
   {
    "id": "et2a",
    "w": "d",
-   "t": "Many products are already moving that way",
+   "t": "Parts of the checklist are becoming standard",
    "s": 2,
    "x": "Much of this checklist is already becoming baseline rather than an extra demand on any one product. Some states now require chatbots to disclose they're not human and to protect minors, the EU requires labeling, and some companies publish their safety tests.",
    "src": [
@@ -131,7 +131,12 @@
    "cx": "Whether progress is fast enough to justify using AI now.",
    "tk": "One person can reasonably use AI now while pushing for this checklist, and another can reasonably wait for more of it. That's a fair disagreement, and neither side has a moral failing.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers a checklist for an ethical enough AI product: clear labeling, opt-in use of people's data, independent safety testing, protections for minors, and liability for foreseeable harm.",
+    "It says much of that list is becoming a baseline rather than something to demand of each product. Some US states have passed laws requiring chatbots to disclose that they aren't human and to protect minors, as Bloomberg Government reported in February 2026. The EU's AI Act requires some AI-generated content to be labeled. Some companies publish the results of their own safety tests.",
+    "This shows that parts of the checklist are moving into law and common practice. It doesn't show that the rest is: independent testing and liability for harm are not yet standard, and company-published test results are self-reported."
+   ]
   }
  ]
 }
