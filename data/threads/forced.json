@@ -125,7 +125,7 @@
    "id": "fo2a",
    "w": "c",
    "s": 2,
-   "t": "Customers don't want them, and wrong answers cost money",
+   "t": "Most customers don't want them, and wrong answers cost money",
    "x": "In a 2024 Gartner survey, 64% of customers said they'd prefer companies didn't use AI for customer service, and 53% said they'd consider switching to a competitor. Air Canada was held liable in 2024 after its chatbot gave a customer wrong information about bereavement fares.",
    "src": [
     "gartner_cs",
@@ -134,7 +134,12 @@
    "n": [
     "fo2a1"
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that support bots answer easy questions quickly, citing Klarna's own figure that its AI assistant handled two-thirds of its customer service chats in its first month.",
+    "It makes two points. The first is what customers say they want. In a 2024 Gartner survey, 64% of customers said they would prefer companies didn't use AI for customer service, and 53% said they would consider switching to a competitor if a company did. The second is cost. In 2024 a British Columbia tribunal held Air Canada liable after its chatbot gave a customer wrong information about bereavement fares.",
+    "This shows that many customers dislike AI service and that a bot's mistakes can cost the company. It doesn't show how customers behave in practice, since saying they would consider switching isn't the same as switching."
+   ]
   },
   {
    "id": "fo2a1",
@@ -157,7 +162,12 @@
    ],
    "cx": "Whether support bots are used to help customers or to cut costs by making people hard to reach.",
    "tk": "The evidence points to a mix: bots for simple requests, with an easy route to a person. Bots that hide the human option are where the complaint is strongest, and even early adopters have backed away from them.",
-   "kind": "facts"
+   "kind": "facts",
+   "body": [
+    "This reply answers the point that customers don't want AI support and that wrong answers cost money.",
+    "It says the fix is to keep a human within reach, and that some companies have already moved that way. In 2025 Klarna began hiring people again so customers could always reach a person, after its CEO said the AI-first approach had led to lower quality. A Gartner survey published in November 2026 found that some service leaders who had cut human agents because of AI had already rehired, or planned to.",
+    "This shows that at least one early adopter, Klarna, has moved back toward human agents. It doesn't show how many companies offer an easy route to a person, or how well it works for the customers who need it."
+   ]
   },
   {
    "id": "fo3",
