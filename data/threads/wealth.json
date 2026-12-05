@@ -361,7 +361,12 @@
    "cx": "Whether to tax AI specifically or capital in general, and whether either is politically possible.",
    "tk": "'Tax capital broadly' looks more workable than token or robot taxes. It's also the harder sell, because it isn't really about AI.",
    "kind": "values",
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "body": [
+    "This reply answers the point that taxing AI is harder than it sounds. Nobody agrees on what counts as one robot or one token, and replacing workers can shrink payroll taxes faster than AI profits refill them.",
+    "It says the definition problem can be sidestepped. Some economists, including authors at Brookings, as Thomson Reuters reported in 2026, suggest changing how capital is taxed in general, such as corporate profits and capital gains, instead of trying to define 'AI' in the tax code. A broad tax on capital would reach AI's gains without needing to say which machines or software count as AI.",
+    "This shows a way around the definition problem. It doesn't show that such a tax is politically possible, and it doesn't answer the objection from free-market critics that taxes aimed at AI's gains would slow the gains they are meant to share."
+   ]
   },
   {
    "id": "wr5",
@@ -455,7 +460,12 @@
    "checked": "2026-12",
    "cx": "Whether stakes in capital can grow large enough to stand in for wages.",
    "tk": "Ownership is a sound way to spread AI's gains, but at today's size these accounts are a savings nudge, not an income. The open questions are how big they get and who pays for them.",
-   "kind": "values"
+   "kind": "values",
+   "body": [
+    "This reply answers the point that, instead of taxing AI afterward, people could be given ownership, as with the US Trump Accounts, which give eligible children born from 2025 through 2028 a one-time $1,000 government deposit if a parent elects it.",
+    "It says $1,000 isn't a stake that can replace a wage. The growth figures it cites are White House projections, reported by GOBankingRates: a $1,000 deposit might reach about $2,577 to $21,229 by age 18, assuming steady returns and no other deposits or withdrawals. That is useful savings for a young adult, but it is nowhere near an income.",
+    "This shows that the accounts, at their current size, are a savings nudge rather than a share of AI's gains. It doesn't show that ownership is the wrong approach; how large such stakes could become, and who would pay for them, is the open question."
+   ]
   }
  ]
 }
